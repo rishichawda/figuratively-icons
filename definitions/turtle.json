@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "slow but steady",
+  "use": "Use it for a long-term plan, a slow lane or something that gets there in the end. For real slowness, use `snail`.",
+  "mustShow": "turtle with a patterned shell",
+  "moves": "the shell",
+  "not": {
+    "snail": "steady, not stuck",
+    "shield": "it carries its own cover"
+  },
+  "tags": [
+    "slow and steady",
+    "patience",
+    "longevity",
+    "tortoise"
+  ]
+}

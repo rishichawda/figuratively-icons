@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "one leap forward",
+  "use": "Use it for a jump to the next stage, a pond or the hardest task done first. For slow progress, use `snail`. For a change of form, use `butterfly`.",
+  "mustShow": "green frog's head with eyes on top and a wide mouth",
+  "moves": "the eyes",
+  "not": {
+    "turtle": "jumps, does not crawl",
+    "butterfly": "a leap, not a change"
+  },
+  "tags": [
+    "toad",
+    "leapfrog",
+    "hardest task first",
+    "pond life"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "danger you do not see at once",
+  "use": "Use it for a hidden risk, a treacherous person or the desert. For a gift that hides an attack, use `trojan-horse`.",
+  "mustShow": "coiled snake with a raised head and a split tongue",
+  "moves": "the tongue",
+  "not": {
+    "spider": "bites without a web",
+    "warning": "hidden, not announced"
+  },
+  "tags": [
+    "serpent",
+    "viper",
+    "venom",
+    "python"
+  ]
+}

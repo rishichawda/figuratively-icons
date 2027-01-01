@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "too slow",
+  "use": "Use it for a slow page, a long queue or post sent on paper. For slow but reliable, use `turtle`.",
+  "mustShow": "snail with a spiral shell",
+  "moves": "the shell",
+  "not": {
+    "turtle": "a problem, not a virtue",
+    "hourglass": "it moves, but hardly"
+  },
+  "tags": [
+    "slow",
+    "slow query",
+    "sluggish",
+    "lag"
+  ]
+}
