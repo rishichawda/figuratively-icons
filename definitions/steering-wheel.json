@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "being in charge of where it goes",
+  "use": "Use it for manual control, a product someone steers or driving itself. For the direction to take, use `compass`.",
+  "mustShow": "wheel with three spokes and a hub",
+  "moves": "the hub",
+  "not": {
+    "compass": "control, not direction",
+    "gear": "held in the hands, not a mechanism"
+  },
+  "tags": [
+    "driving",
+    "manual control",
+    "steer",
+    "captain"
+  ]
+}

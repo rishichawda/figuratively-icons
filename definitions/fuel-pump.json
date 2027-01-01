@@ -1,0 +1,26 @@
+{
+  "area": "transport",
+  "standsFor": "filling up with fuel",
+  "use": "Mark a filling station, fuel costs or a stop on a delivery route. It also stands for petrol and diesel in an energy comparison.",
+  "mustShow": "pump with a display, hose and nozzle",
+  "moves": "display",
+  "not": {
+    "battery": "liquid through a hose",
+    "plug": "liquid through a hose"
+  },
+  "tags": [
+    "petrol",
+    "gas station",
+    "refuel",
+    "diesel"
+  ],
+  "slots": [
+    {
+      "x": 54,
+      "y": 46,
+      "max": 46,
+      "anchor": "middle",
+      "fill": "ink"
+    }
+  ]
+}

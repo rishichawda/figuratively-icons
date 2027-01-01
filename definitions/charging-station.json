@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "a place to charge an electric car",
+  "use": "Show electric transport, a charging network or a stop to refill. For fuel, use `fuel-pump`.",
+  "mustShow": "post with a bolt and a cable with a plug",
+  "moves": "the bolt",
+  "not": {
+    "fuel-pump": "electricity, not fuel",
+    "battery-charging": "the place, not the state"
+  },
+  "tags": [
+    "ev charger",
+    "electric car",
+    "recharge point",
+    "charge point"
+  ]
+}

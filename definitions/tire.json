@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "a wheel ready to be fitted",
+  "use": "Show a spare, a change of tyres or wear that builds up with use. For a whole vehicle, use `car`.",
+  "mustShow": "thick tyre with tread and a rim",
+  "moves": "the rim",
+  "not": {
+    "steering-wheel": "it rolls, nobody holds it",
+    "gear": "rubber, not teeth"
+  },
+  "tags": [
+    "tyre",
+    "spare wheel",
+    "wear",
+    "pit stop"
+  ]
+}
