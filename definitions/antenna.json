@@ -1,0 +1,17 @@
+{
+  "area": "communication",
+  "standsFor": "a mast that sends a signal to an area",
+  "use": "Draw it where a signal leaves for many receivers at once, such as mobile coverage or a radio broadcast. It belongs on coverage maps and in telecoms diagrams.",
+  "mustShow": "lattice mast with waves on both sides",
+  "moves": "waves",
+  "not": {
+    "router": "a public mast, not a box in a room",
+    "power-tower": "waves, no wires"
+  },
+  "tags": [
+    "cell tower",
+    "broadcast",
+    "transmitter",
+    "mobile network"
+  ]
+}

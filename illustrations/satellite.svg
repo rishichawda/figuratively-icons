@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(1 0)">
+    <g transform="rotate(-30 72 66)">
+      <path d="M44 56H100" stroke="blue.d" stroke-width="5"/>
+      <path d="M4 40H13.6Q15.6 40 15.6 42V70Q15.6 72 13.6 72H4Q2 72 2 70V42Q2 40 4 40Z" fill="blue"/>
+      <path d="M4 56H13.6M8.8 42V70" stroke="blue.e" stroke-width="2"/>
+      <path d="M19.5 40H29.1Q31.1 40 31.1 42V70Q31.1 72 29.1 72H19.5Q17.5 72 17.5 70V42Q17.5 40 19.5 40Z" fill="blue"/>
+      <path d="M19.5 56H29.1M24.3 42V70" stroke="blue.e" stroke-width="2"/>
+      <path d="M35 40H44.6Q46.6 40 46.6 42V70Q46.6 72 44.6 72H35Q33 72 33 70V42Q33 40 35 40Z" fill="blue"/>
+      <path d="M35 56H44.6M39.8 42V70" stroke="blue.e" stroke-width="2"/>
+      <path d="M99.8 40H109.4Q111.4 40 111.4 42V70Q111.4 72 109.4 72H99.8Q97.8 72 97.8 70V42Q97.8 40 99.8 40Z" fill="blue"/>
+      <path d="M99.8 56H109.39999999999999M104.6 42V70" stroke="blue.e" stroke-width="2"/>
+      <path d="M115.3 40H124.9Q126.9 40 126.9 42V70Q126.9 72 124.9 72H115.3Q113.3 72 113.3 70V42Q113.3 40 115.3 40Z" fill="blue"/>
+      <path d="M115.3 56H124.89999999999999M120.1 42V70" stroke="blue.e" stroke-width="2"/>
+      <path d="M130.8 40H140.4Q142.4 40 142.4 42V70Q142.4 72 140.4 72H130.8Q128.8 72 128.8 70V42Q128.8 40 130.8 40Z" fill="blue"/>
+      <path d="M130.8 56H140.4M135.60000000000002 42V70" stroke="blue.e" stroke-width="2"/>
+      <path d="M64 32L67 23H77L80 32Z" fill="slate"/>
+      <path d="M61 30H83Q89 30 89 36V76Q89 82 83 82H61Q55 82 55 76V36Q55 30 61 30Z" fill="blue.l"/>
+      <path d="M56 44H88Q89 44 89 45V67Q89 68 88 68H56Q55 68 55 67V45Q55 44 56 44Z" fill="amber"/>
+      <path d="M62 62L70 50M72 62L80 50" stroke="amber.d" stroke-width="2.5"/>
+      <path d="M65 35H79Q81 35 81 37V37Q81 39 79 39H65Q63 39 63 37V37Q63 35 65 35Z" fill="blue.e"/>
+      <circle cx="72" cy="75" r="3" fill="blue.d"/>
+      <path d="M68 81H76V92H68Z" fill="blue.d"/>
+      <path d="M44 111C45 96 57 89 72 89S99 96 100 111Z" fill="blue"/>
+      <ellipse cx="72" cy="111" rx="28" ry="6" fill="blue.d"/>
+      <path d="M72 111V120" stroke="amber" stroke-width="3.5"/>
+      <g class="act">
+        <circle cx="72" cy="121" r="4.5" fill="amber"/>
+        <path d="M55 127a24 24 0 0 0 34 0" stroke="blue.d" stroke-width="5" data-area=""/>
+      </g>
+    </g>
+  </g>
+</svg>

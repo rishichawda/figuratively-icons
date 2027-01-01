@@ -1,0 +1,17 @@
+{
+  "area": "communication",
+  "standsFor": "sound broadcast to everyone who tunes in",
+  "use": "Show a station, a broadcast or news that is heard. For the mast that sends it, use `antenna`.",
+  "mustShow": "case with a dial, a round speaker and an aerial",
+  "moves": "the needle on the dial",
+  "not": {
+    "speaker": "it receives, it does not only play",
+    "walkie-talkie": "one side speaks"
+  },
+  "tags": [
+    "station",
+    "broadcasting",
+    "fm",
+    "tune in"
+  ]
+}

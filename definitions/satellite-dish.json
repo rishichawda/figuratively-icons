@@ -1,0 +1,17 @@
+{
+  "area": "communication",
+  "standsFor": "receiving a signal from far away",
+  "use": "Show a ground station, a feed from outside or a link that listens. For the thing in orbit, use `satellite`.",
+  "mustShow": "tilted dish on a base with waves arriving",
+  "moves": "the waves",
+  "not": {
+    "antenna": "it listens, it does not send",
+    "satellite": "on the ground, not in orbit"
+  },
+  "tags": [
+    "receiver",
+    "ground station",
+    "downlink",
+    "feed"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "communication",
+  "standsFor": "a link relayed from orbit",
+  "use": "Show positioning, images of the Earth or internet service where no cable reaches. Ground stations and mobile masts are better shown as `antenna`.",
+  "mustShow": "box body between two solar wings, with a dish",
+  "moves": "signal",
+  "not": {
+    "antenna": "in orbit, with solar wings",
+    "solar-panel": "two wings on a craft, no leg or sun"
+  },
+  "tags": [
+    "gps",
+    "spacecraft",
+    "uplink",
+    "remote sensing"
+  ]
+}
