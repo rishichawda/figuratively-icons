@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "something held in place, or a harbour",
+  "use": "Mark a port, a mooring or the fixed point that other things depend on. For the vessel itself, use `ship`.",
+  "mustShow": "ring, crossbar and shank over two curved flukes",
+  "moves": "rope",
+  "not": {
+    "ship": "the weight, not the vessel",
+    "webhook": "two flukes and a crossbar"
+  },
+  "tags": [
+    "harbour",
+    "mooring",
+    "marine",
+    "fixed"
+  ]
+}

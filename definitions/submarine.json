@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "a vessel under water",
+  "use": "Use it for the navy, research in the deep sea or a dive into a subject. For transport on the water, use `ship`. For parts that nobody sees, use `iceberg`.",
+  "mustShow": "rounded hull with portholes and a periscope",
+  "moves": "the periscope",
+  "not": {
+    "ship": "under the water, not on it",
+    "iceberg": "it moves"
+  },
+  "tags": [
+    "deep dive",
+    "underwater",
+    "deep sea",
+    "navy"
+  ]
+}
