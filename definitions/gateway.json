@@ -11,6 +11,7 @@
   "tags": [
     "api gateway",
     "ingress",
-    "proxy"
+    "proxy",
+    "nat gateway"
   ]
 }

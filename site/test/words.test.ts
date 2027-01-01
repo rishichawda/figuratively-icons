@@ -45,6 +45,11 @@ test('the verbs of everyday sentences have a drawing', () => {
   assert.deepEqual(Object.keys(verbs).map(verb => read(verb)[0]), Object.entries(verbs).map(([verb, icon]) => `${verb} = ${icon}`));
 });
 
+test('the words for cloud things find the icon that stands for them', () => {
+  const cloud = { 'nat gateway': 'gateway', 'block storage': 'hard-drive', 'audit log': 'event-log', 'call center': 'headset', 'contact center': 'headset', 'batch job': 'queue', 'bare metal': 'server', marketplace: 'store', runbook: 'book', 'private link': 'vpn' };
+  assert.deepEqual(Object.keys(cloud).map(phrase => read(phrase)), Object.entries(cloud).map(([phrase, icon]) => [`${phrase} = ${icon}`]));
+});
+
 test('commas end a phrase, and letters with accents stay in their word', () => {
   assert.deepEqual(read('low, battery'), ['battery = battery']);
   assert.deepEqual(words.read(index, 'trucké'), []);

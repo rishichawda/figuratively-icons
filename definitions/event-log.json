@@ -12,6 +12,7 @@
     "logs",
     "audit trail",
     "history",
-    "append only"
+    "append only",
+    "audit log"
   ]
 }

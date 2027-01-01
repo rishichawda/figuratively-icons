@@ -11,6 +11,7 @@
     "host",
     "rack",
     "compute",
-    "backend"
+    "backend",
+    "bare metal"
   ]
 }

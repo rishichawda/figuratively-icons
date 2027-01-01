@@ -12,6 +12,7 @@
     "jobs",
     "backlog",
     "messages",
-    "kafka topic"
+    "kafka topic",
+    "batch job"
   ]
 }

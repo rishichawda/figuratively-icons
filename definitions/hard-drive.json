@@ -12,6 +12,7 @@
     "disk",
     "hdd",
     "volume",
-    "backup"
+    "backup",
+    "block storage"
   ]
 }
