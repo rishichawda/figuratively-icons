@@ -1,0 +1,7 @@
+[
+  { "kind": "Pictures", "tools": [{ "id": "slides", "name": "Slides and documents" }, { "id": "html", "name": "HTML", "code": true }] },
+  { "kind": "Code", "tools": [{ "id": "react", "name": "React", "code": true }, { "id": "vue", "name": "Vue", "code": true }, { "id": "svelte", "name": "Svelte", "code": true }, { "id": "javascript", "name": "JavaScript", "code": true }] },
+  { "kind": "Diagrams", "tools": [{ "id": "mermaid", "name": "Mermaid", "code": true }, { "id": "drawio", "name": "draw.io" }] },
+  { "kind": "Design", "tools": [{ "id": "figma", "name": "Figma" }] },
+  { "kind": "Agents", "tools": [{ "id": "agents", "name": "llms.txt" }] }
+]

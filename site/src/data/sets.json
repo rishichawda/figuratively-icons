@@ -1,0 +1,4 @@
+[
+  { "id": "icons", "name": "Icons", "one": "Icon", "range": "16 to 47 px", "for": "Simpler drawings for buttons, menus and lists, from 16 to 47 px", "shown": [32, 24, 20, 16] },
+  { "id": "illustrations", "name": "Illustrations", "one": "Illustration", "range": "48 px and up", "for": "Detailed drawings for pages, slides and diagrams, from 48 px up" }
+]
