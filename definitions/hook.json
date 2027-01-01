@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "something that catches and holds",
+  "use": "Use it for a crane's hook, code that runs at an event or an opening line that catches readers. For fishing, use `fishing-rod`. For a call from another system, use `webhook`.",
+  "mustShow": "heavy crane hook under a pulley block",
+  "moves": "the hook",
+  "not": {
+    "anchor": "lifts, does not hold a ship",
+    "webhook": "the thing itself, not a message"
+  },
+  "tags": [
+    "crane hook",
+    "callback",
+    "attention grabber",
+    "hang up"
+  ]
+}

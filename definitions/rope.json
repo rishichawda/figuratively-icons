@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "a line that ties and pulls",
+  "use": "Use it for a boat, a climb or things that are held together. For two things that are joined, use `link`. For a line that carries power, use `cable`.",
+  "mustShow": "coil of rope with a loose end",
+  "moves": "the loose end",
+  "not": {
+    "link": "bends, and is not made of links",
+    "cable": "made to pull, not to carry power"
+  },
+  "tags": [
+    "cord",
+    "lasso",
+    "tie down",
+    "line"
+  ]
+}

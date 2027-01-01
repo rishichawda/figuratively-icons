@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "moving things bit by bit",
+  "use": "Use it for garden work, a building site or one load after the other. For boxes, use `hand-truck`.",
+  "mustShow": "barrow with one wheel and two handles",
+  "moves": "the tray",
+  "not": {
+    "hand-truck": "loose things, not boxes",
+    "truck": "by hand"
+  },
+  "tags": [
+    "gardening load",
+    "barrow",
+    "earth",
+    "garden work"
+  ]
+}

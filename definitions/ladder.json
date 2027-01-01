@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "reaching what is too high",
+  "use": "Use it for the next rung of a career, access to a roof or help to get up. For a way that is built in, use `stairs`.",
+  "mustShow": "two rails with rungs",
+  "moves": "the top rungs",
+  "not": {
+    "stairs": "moved to where it is needed",
+    "org-chart": "a climb, not a rank"
+  },
+  "tags": [
+    "climb",
+    "career ladder",
+    "reach",
+    "rungs"
+  ]
+}

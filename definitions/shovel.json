@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "digging, or work on the ground",
+  "use": "Use it for a start of construction, gardening or snow to clear. For farm work by machine, use `tractor`. For getting to the bottom of something, use `magnifier`.",
+  "mustShow": "spade with a grip",
+  "moves": "the blade",
+  "not": {
+    "excavator": "by hand",
+    "pen": "earth, not paper"
+  },
+  "tags": [
+    "dig",
+    "spade",
+    "groundbreaking",
+    "gardening"
+  ]
+}
