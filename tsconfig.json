@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "es2023", "module": "nodenext", "strict": true, "rootDir": "src", "declaration": true,
+    "outDir": "dist",
+    "rewriteRelativeImportExtensions": true, "erasableSyntaxOnly": true, "verbatimModuleSyntax": true,
+    "skipLibCheck": true, "types": ["node"]
+  },
+  "include": ["src"]
+}

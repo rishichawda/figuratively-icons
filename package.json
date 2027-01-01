@@ -1,0 +1,117 @@
+{
+  "name": "figuratively-icons",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Icons and illustrations for apps, diagrams, docs and slides. Every name has a written definition and comes in three themes.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./draw": {
+      "types": "./dist/draw.d.ts",
+      "default": "./dist/draw.js"
+    },
+    "./icons/*": {
+      "types": "./dist/gen/icons/*.d.ts",
+      "default": "./dist/gen/icons/*.js"
+    },
+    "./illustrations/*": {
+      "types": "./dist/gen/illustrations/*.d.ts",
+      "default": "./dist/gen/illustrations/*.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "default": "./dist/vue.js"
+    },
+    "./svelte": {
+      "types": "./dist/svelte/index.d.ts",
+      "svelte": "./dist/svelte/index.js",
+      "default": "./dist/svelte/index.js"
+    },
+    "./svg/*": "./dist/svg/*",
+    "./iconify/*": "./dist/iconify/*",
+    "./drawio/*": "./dist/drawio/*",
+    "./icons.json": "./dist/icons.json",
+    "./llms.txt": "./dist/llms.txt",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "NOTICE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "generate": "node scripts/generate.ts",
+    "build": "npm run generate && node -e \"fs.rmSync('dist', { recursive: true, force: true })\" && tsc -p . && node scripts/files.ts",
+    "typecheck": "npm run generate && tsc -p . --noEmit",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "check": "npm run build && npm test",
+    "sheet": "node scripts/sheet.ts",
+    "site": "npm run generate && npm --prefix site run check",
+    "figma": "npm run generate && node scripts/figma.ts",
+    "dev": "npm run generate && npm --prefix site run dev",
+    "released": "node scripts/released.ts",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "svelte": ">=5",
+    "vue": ">=3.3"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "svelte": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "esbuild": "0.28.2",
+    "pathkit-wasm": "1.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "svelte": "5.63.0",
+    "typescript": "7.1.2",
+    "vue": "3.5.48"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishichawda/figuratively-icons.git"
+  },
+  "homepage": "https://icons.figuratively.dev",
+  "bugs": "https://github.com/rishichawda/figuratively-icons/issues",
+  "keywords": [
+    "icons",
+    "svg",
+    "illustrations",
+    "icon-pack",
+    "diagrams",
+    "illustrated-icons",
+    "iconify",
+    "mermaid",
+    "drawio",
+    "react",
+    "vue",
+    "svelte"
+  ]
+}
