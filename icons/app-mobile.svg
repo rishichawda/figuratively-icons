@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7.8 1H16.2Q19 1 19 3.8V20.2Q19 23 16.2 23H7.8Q5 23 5 20.2V3.8Q5 1 7.8 1Z" fill="slate"/>
+  <path d="M7.9 2.8H16.1Q17.3 2.8 17.3 4V20Q17.3 21.2 16.1 21.2H7.9Q6.7 21.2 6.7 20V4Q6.7 2.8 7.9 2.8Z" fill="paper"/>
+  <path d="M7.9 2.8H16.1Q17.3 2.8 17.3 4V7.4H6.7V4Q6.7 2.8 7.9 2.8Z" fill="blue"/>
+  <path d="M8.9 8.9H10.8Q11.5 8.9 11.5 9.6V11.5Q11.5 12.2 10.8 12.2H8.9Q8.2 12.2 8.2 11.5V9.6Q8.2 8.9 8.9 8.9Z" fill="orange"/>
+  <path d="M13.2 8.9H15.1Q15.8 8.9 15.8 9.6V11.5Q15.8 12.2 15.1 12.2H13.2Q12.5 12.2 12.5 11.5V9.6Q12.5 8.9 13.2 8.9Z" fill="green"/>
+  <path d="M8.95 13.7H15.05Q15.8 13.7 15.8 14.45V14.45Q15.8 15.2 15.05 15.2H8.95Q8.2 15.2 8.2 14.45V14.45Q8.2 13.7 8.95 13.7Z" fill="steel" class="act"/>
+  <path d="M6.7 16.8H17.3V20Q17.3 21.2 16.1 21.2H7.9Q6.7 21.2 6.7 20V16.8Z" fill="steel.l"/>
+  <circle cx="9" cy="19" r="1.05" fill="blue.d"/>
+  <circle cx="12" cy="19" r="1.05" fill="steel"/>
+  <circle cx="15" cy="19" r="1.05" fill="steel"/>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "variantOf": "browser",
+  "differsBy": "addition",
+  "standsFor": "signing in on a website",
+  "use": "Use it for a login page, a members' area or an account someone has to open first. For the secret typed there, use `password`.",
+  "mustShow": "window with a person, two fields and a button",
+  "moves": "the button",
+  "not": {},
+  "tags": [
+    "login page",
+    "sign-in page",
+    "account access"
+  ]
+}

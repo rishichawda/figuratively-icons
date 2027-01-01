@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a program a person works in",
+  "use": "Show software with a window of its own, such as a desktop tool or an internal system. A web page is `browser`; a program without a screen is `service`.",
+  "mustShow": "window with three dots, a side menu and tiles",
+  "moves": "a row in the content",
+  "not": {
+    "browser": "a side menu, no address bar",
+    "dashboard": "a whole program, not a set of readings"
+  },
+  "tags": [
+    "application",
+    "program",
+    "software",
+    "desktop app"
+  ]
+}

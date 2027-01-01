@@ -1,0 +1,17 @@
+{
+  "variantOf": "app",
+  "differsBy": "view",
+  "standsFor": "a program on a phone",
+  "use": "Show the version of a product that people carry with them, next to its desktop or web version. For the device itself, use `phone`.",
+  "mustShow": "phone body with a title bar, tiles and a bottom menu",
+  "moves": "a row in the content",
+  "not": {
+    "phone": "the program, not the device"
+  },
+  "tags": [
+    "mobile app",
+    "ios",
+    "android",
+    "smartphone app"
+  ]
+}

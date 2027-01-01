@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "a small addition to a browser",
+  "use": "Use it for an add-on that blocks adverts, checks spelling or changes a page. For something added to a program in general, use `puzzle`.",
+  "mustShow": "browser window with a puzzle piece at its corner",
+  "moves": "the puzzle piece",
+  "markAt": "top-right",
+  "not": {
+    "puzzle": "it belongs to a browser",
+    "browser": "with something added"
+  },
+  "tags": [
+    "add-on",
+    "browser add-on",
+    "toolbar button",
+    "chrome extension"
+  ]
+}

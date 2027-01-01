@@ -1,0 +1,15 @@
+{
+  "variantOf": "browser",
+  "differsBy": "state",
+  "standsFor": "a page that could not be shown",
+  "use": "Use it for a missing page, a failed request or a site that is down. For a page that works, use `browser`.",
+  "mustShow": "window with a torn page and a cross",
+  "moves": "the cross",
+  "not": {},
+  "tags": [
+    "page not found",
+    "site down",
+    "failed page",
+    "http error"
+  ]
+}

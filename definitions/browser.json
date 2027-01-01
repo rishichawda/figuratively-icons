@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "a web page a person sees",
+  "use": "Put it at the front of a web architecture, where a person loads the page. It also frames a screenshot or a list of supported web clients.",
+  "mustShow": "window with an address pill and page blocks",
+  "moves": "a content block",
+  "not": {
+    "app": "an address bar, no side menu"
+  },
+  "tags": [
+    "website",
+    "web page",
+    "url",
+    "frontend"
+  ]
+}

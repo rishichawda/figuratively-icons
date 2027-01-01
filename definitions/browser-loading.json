@@ -1,0 +1,15 @@
+{
+  "variantOf": "browser",
+  "differsBy": "state",
+  "standsFor": "a page that is still loading",
+  "use": "Use it for the wait before the content appears, a slow connection or a first visit. For a page that is there, use `browser`.",
+  "mustShow": "browser window with a loading ring over the page",
+  "moves": "the ring",
+  "not": {},
+  "tags": [
+    "skeleton screen",
+    "placeholder",
+    "loading state",
+    "slow page"
+  ]
+}

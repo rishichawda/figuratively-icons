@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "asking a visitor before data is stored",
+  "use": "Use it for the notice on a website where people accept or refuse. For the data that is kept from others, use `data-privacy`.",
+  "mustShow": "notice with a cookie, a line of text and two buttons",
+  "moves": "the button to accept",
+  "not": {
+    "cookie": "a question to a visitor, not a treat",
+    "form": "one choice, not many fields"
+  },
+  "tags": [
+    "cookie banner",
+    "gdpr notice",
+    "tracking choice",
+    "cookie notice"
+  ]
+}
