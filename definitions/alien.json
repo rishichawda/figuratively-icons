@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "something from another world",
+  "use": "Use it for life in space, or something that does not fit in where it is. For a person in space, use `astronaut`.",
+  "mustShow": "green head with large dark eyes and two feelers",
+  "moves": "the feelers",
+  "not": {
+    "astronaut": "comes from there, does not go there",
+    "robot": "lives, is not built"
+  },
+  "tags": [
+    "extraterrestrial",
+    "foreign body",
+    "outer space",
+    "strange visitor"
+  ]
+}

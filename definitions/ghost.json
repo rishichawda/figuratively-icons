@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "something that is gone and still appears",
+  "use": "Use it for an account nobody uses, a job that is over but still runs, or a thing that haunts a project. For the end of something, use `skull`.",
+  "mustShow": "pale ghost with two eyes and a wavy hem",
+  "moves": "the eyes",
+  "not": {
+    "skull": "gone, but it comes back",
+    "spy": "seen by accident, it hides nothing"
+  },
+  "tags": [
+    "haunted",
+    "phantom",
+    "orphaned",
+    "left behind"
+  ]
+}
