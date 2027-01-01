@@ -1,0 +1,18 @@
+{
+  "area": "nature",
+  "standsFor": "curious, and full of tricks",
+  "use": "Use it for play, a copycat or tests that press every button at random. For a planned trial of two versions, use `ab-test`. For playing a part, use `theatre-masks`.",
+  "mustShow": "monkey's head with large ears and a light face",
+  "moves": "the ears",
+  "not": {
+    "cat": "climbs and copies",
+    "bear": "clever, not strong"
+  },
+  "tags": [
+    "ape",
+    "chimp",
+    "monkey test",
+    "playful",
+    "mischief"
+  ]
+}

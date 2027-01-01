@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "rare, and worth protecting",
+  "use": "Use it for a protected species, nature conservation or China. For a wild brown one, use `bear`. For protection in general, use `shield`.",
+  "mustShow": "black and white panda's head with a bamboo stalk",
+  "moves": "the bamboo",
+  "not": {
+    "bear": "black and white, and gentle",
+    "teddy-bear": "a real animal"
+  },
+  "tags": [
+    "endangered species",
+    "conservation",
+    "giant panda",
+    "wildlife fund"
+  ]
+}

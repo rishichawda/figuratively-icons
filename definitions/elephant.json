@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "something very large",
+  "use": "Use it for a zoo, a safari or a size that is hard to grasp. For huge amounts of data, use `data-lake`.",
+  "mustShow": "elephant head with large ears and a trunk",
+  "moves": "the ears",
+  "not": {
+    "database": "an animal, not a store",
+    "mouse": "the animal, not the device"
+  },
+  "tags": [
+    "huge",
+    "giant",
+    "safari",
+    "zoo animal"
+  ]
+}

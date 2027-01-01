@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "strong, and better left alone",
+  "use": "Use it for the wild, a national park or a falling market. For a soft toy, use `teddy-bear`. For its black and white cousin, use `panda`.",
+  "mustShow": "brown bear's head with round ears and a light muzzle",
+  "moves": "the ears",
+  "not": {
+    "teddy-bear": "wild, not a toy",
+    "panda": "brown, and dangerous"
+  },
+  "tags": [
+    "grizzly",
+    "bear market",
+    "wildlife",
+    "brown bear"
+  ]
+}
