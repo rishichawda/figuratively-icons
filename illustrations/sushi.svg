@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M58 104c0-16 8-24 40-24s40 8 40 24v14c0 10-6 14-14 14H72c-8 0-14-4-14-14z" fill="white" stroke="white" stroke-width="2.547" transform="matrix(0.9814 0 0 0.9814 -0.87 0.36)"/>
+  <path d="M72 118h6M90 122h6M108 118h6M122 108h4" stroke="white.d" stroke-width="4" transform="matrix(0.9814 0 0 0.9814 -0.87 0.36)"/>
+  <path d="M50 100c-2-22 16-34 48-34s44 12 42 34c-4 6-10 4-14 0-20-8-38-8-56 0-6 6-16 6-20 0z" fill="orange" stroke="orange" stroke-width="2.547" transform="matrix(0.9814 0 0 0.9814 -0.87 0.36)" class="act"/>
+  <path d="M72 74l-8 20M90 70l-6 20M108 71l2 19M124 78l6 16" stroke="orange.l" stroke-width="5" transform="matrix(0.9814 0 0 0.9814 -0.87 0.36)"/>
+  <ellipse cx="46" cy="34" rx="38" ry="20" fill="slate.l" stroke="slate.l" stroke-width="2.547" transform="matrix(0.9814 0 0 0.9814 -0.87 0.36)"/>
+  <path d="M8 34v28c0 12 16 20 38 20s38-8 38-20V34z" fill="slate" stroke="slate" stroke-width="2.547" transform="matrix(0.9814 0 0 0.9814 -0.87 0.36)"/>
+  <ellipse cx="46" cy="34" rx="31" ry="15" fill="paper" stroke="paper" stroke-width="2.547" transform="matrix(0.9814 0 0 0.9814 -0.87 0.36)"/>
+  <ellipse cx="46" cy="34" rx="15" ry="8" fill="orange" stroke="orange" stroke-width="2.547" transform="matrix(0.9814 0 0 0.9814 -0.87 0.36)"/>
+  <ellipse cx="52" cy="36" rx="5" ry="3.500" fill="green" transform="matrix(0.9814 0 0 0.9814 -0.87 0.36)"/>
+  <g transform="translate(-0.87 0.36) scale(0.981)">
+    <ellipse cx="40" cy="32" rx="7" ry="5" fill="rose.d"/>
+    <ellipse cx="51" cy="38" rx="6" ry="4.5" fill="orange"/>
+    <ellipse cx="53" cy="30" rx="5" ry="4" fill="green"/>
+    <path d="M18 56V68M30 62V74" stroke="slate.l" stroke-width="2.6" data-area=""/>
+    <path d="M22 34h3M66 37h3M42 23h3M34 44h3M60 26h2M56 46h2" stroke="steel" stroke-width="2.4" data-area=""/>
+  </g>
+</svg>

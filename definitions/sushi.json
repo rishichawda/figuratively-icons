@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "raw, fresh and exact",
+  "use": "Use it for Japanese food, a lunch in small pieces or work done with great care. For fish as an animal, use `fish`. For rice alone, use `rice`.",
+  "mustShow": "roll with a filling, and a piece of salmon on rice",
+  "moves": "the salmon",
+  "not": {
+    "rice": "rolled, with fish",
+    "fish": "a dish, not an animal"
+  },
+  "tags": [
+    "japanese food",
+    "maki",
+    "nigiri",
+    "raw fish"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "seafood, or life in water",
+  "use": "Mark seafood on a menu, a fishing quota or life in rivers and seas. In an allergen list it stands for fish.",
+  "mustShow": "side view with a tail, a fin and a gill line",
+  "moves": "tail",
+  "not": {
+    "ship": "alive, with fins"
+  },
+  "tags": [
+    "seafood",
+    "ocean",
+    "aquatic",
+    "fishing"
+  ]
+}
