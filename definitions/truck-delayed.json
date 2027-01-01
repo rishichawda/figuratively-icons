@@ -1,0 +1,15 @@
+{
+  "variantOf": "truck",
+  "differsBy": "state",
+  "mark": "clock",
+  "standsFor": "a delivery that comes later",
+  "use": "Use it for goods held up on the road, a new arrival time or a load that waits. For normal transport, use `truck`.",
+  "mustShow": "truck with the clock mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "late delivery",
+    "shipment delay",
+    "estimated arrival"
+  ]
+}

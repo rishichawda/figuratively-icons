@@ -1,0 +1,17 @@
+{
+  "variantOf": "truck",
+  "differsBy": "view",
+  "standsFor": "a delivery that is arriving",
+  "use": "Show a vehicle coming towards the reader, such as goods at your own gate or traffic ahead. On the way between two places, use `truck`.",
+  "mustShow": "cab seen from the front with two headlights and mirrors",
+  "moves": "grille",
+  "not": {
+    "bus": "a cab with a cargo box behind it"
+  },
+  "tags": [
+    "arrival",
+    "incoming goods",
+    "front view",
+    "lorry front"
+  ]
+}

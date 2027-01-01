@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "the fire crew on its way",
+  "use": "Use it for a fire, a rescue or an urgent repair that cannot wait. For the person, use `firefighter`. For the fire itself, use `fire`.",
+  "mustShow": "red truck with a ladder on its roof",
+  "moves": "the ladder",
+  "not": {
+    "truck": "a ladder and a light",
+    "ambulance": "puts out fires, does not carry patients"
+  },
+  "tags": [
+    "fire truck",
+    "fire brigade",
+    "ladder truck",
+    "fire department"
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(1.07 -4.1) scale(0.98507)">
+    <path d="M26 54H35Q37 54 37 56V66Q37 68 35 68H26Q24 68 24 66V56Q24 54 26 54Z" fill="steel.d"/>
+  </g>
+  <g class="act">
+    <path d="M8 50L94 26M12 64L98 40" stroke="steel.d" stroke-width="5" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+    <path d="M24 46l4 13M42 41l4 13M60 36l4 13M78 31l4 13" stroke="steel" stroke-width="4" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  </g>
+  <rect x="102" y="38" width="18" height="11" rx="4" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <path d="M6 66h82v46H10a4 4 0 0 1-4-4z" fill="rose.s" stroke="rose.s" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <path d="M88 49h30a6 6 0 0 1 5 3l14 26a8 8 0 0 1 1 4v26a4 4 0 0 1-4 4H88z" fill="rose.d" stroke="rose.d" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <path d="M97 58h18l10 20H97z" fill="blue.l" stroke="blue.l" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <rect x="6" y="86" width="131" height="8" fill="paper" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <rect x="16" y="70" width="18" height="13" rx="2" fill="steel.l" stroke="steel.l" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <rect x="40" y="70" width="18" height="13" rx="2" fill="steel.l" stroke="steel.l" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <circle cx="73" cy="77" r="7" fill="slate" stroke="slate" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <circle cx="32" cy="114" r="16" fill="page" stroke="page" stroke-width="7.614" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)" data-line=""/>
+  <circle cx="32" cy="114" r="16" fill="slate" stroke="slate" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <circle cx="32" cy="114" r="6.4" fill="steel.l" stroke="steel.l" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <circle cx="110" cy="114" r="16" fill="page" stroke="page" stroke-width="7.614" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)" data-line=""/>
+  <circle cx="110" cy="114" r="16" fill="slate" stroke="slate" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <circle cx="110" cy="114" r="6.4" fill="steel.l" stroke="steel.l" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <rect x="128" y="98" width="9" height="8" rx="3" fill="amber" transform="matrix(0.9851 0 0 0.9851 1.07 -4.1)"/>
+  <g transform="translate(1.07 -4.1) scale(0.98507)">
+    <path d="M18 74.500H32M18 78.500H32M42 74.500H56M42 78.500H56" stroke="steel" stroke-width="1.6" data-area=""/>
+    <circle cx="73" cy="77" r="2.6" fill="amber"/>
+    <circle cx="32" cy="114" r="2.2" fill="steel.d"/>
+    <circle cx="110" cy="114" r="2.2" fill="steel.d"/>
+    <path d="M126 107H137Q139 107 139 109V110Q139 112 137 112H126Q124 112 124 110V109Q124 107 126 107Z" fill="steel.d"/>
+  </g>
+</svg>

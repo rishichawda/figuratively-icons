@@ -1,0 +1,17 @@
+{
+  "variantOf": "truck",
+  "differsBy": "state",
+  "standsFor": "loading or unloading goods",
+  "use": "Show the dock step in a supply chain, where parcels go in or come out. The goods on the road are `truck`.",
+  "mustShow": "truck from the side with its cargo box open and parcels inside",
+  "moves": "parcels",
+  "not": {
+    "conveyor": "into a vehicle, not along a line"
+  },
+  "tags": [
+    "loading",
+    "unloading",
+    "dock",
+    "cargo"
+  ]
+}

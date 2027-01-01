@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "waste collected from the street",
+  "use": "Use it for the day the bins are emptied, a city service or a fee for waste. For one thing thrown away, use `trash`. For tidying up data or memory, use `broom`.",
+  "mustShow": "truck with a rounded body and a loader at the back",
+  "moves": "the loader",
+  "not": {
+    "truck": "it takes waste away",
+    "trash": "a service, not one bin"
+  },
+  "tags": [
+    "waste collection",
+    "refuse lorry",
+    "bin day",
+    "dustcart"
+  ]
+}

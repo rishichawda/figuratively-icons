@@ -1,0 +1,26 @@
+{
+  "area": "transport",
+  "standsFor": "goods moving by road",
+  "use": "Show goods on the road between a warehouse and a customer, or a haulage company. Its side has a place for a short word.",
+  "mustShow": "cargo box and cab on two axles",
+  "moves": "wheels",
+  "markAt": "top-right",
+  "not": {
+    "bus": "a separate cab and no passenger windows"
+  },
+  "tags": [
+    "delivery",
+    "shipping",
+    "lorry",
+    "freight"
+  ],
+  "slots": [
+    {
+      "x": 24,
+      "y": 56,
+      "max": 34,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}
