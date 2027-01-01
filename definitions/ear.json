@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "hearing, or listening to someone",
+  "use": "Use it for feedback that is taken in, an audio check or a sense of hearing. For sound sent out, use `speaker`.",
+  "mustShow": "ear with sound arriving",
+  "moves": "the sound",
+  "not": {
+    "eye": "sound, not sight",
+    "headphones": "the sense, not a device"
+  },
+  "tags": [
+    "listen",
+    "hearing",
+    "feedback",
+    "audiology"
+  ]
+}

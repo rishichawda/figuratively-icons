@@ -1,0 +1,18 @@
+{
+  "area": "health",
+  "standsFor": "the sense of smell",
+  "use": "Use it for a scent, a cold or a good nose for problems. For taste, use `mouth`. For what makes you ill, use `virus`.",
+  "mustShow": "nose from the front with a scent that reaches it",
+  "moves": "the scent",
+  "not": {
+    "ear": "smells, does not hear",
+    "mouth": "from a distance, not by taste"
+  },
+  "tags": [
+    "smell",
+    "scent",
+    "sniff",
+    "code smell",
+    "odour"
+  ]
+}

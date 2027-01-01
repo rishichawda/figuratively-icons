@@ -1,0 +1,15 @@
+{
+  "variantOf": "hand",
+  "differsBy": "view",
+  "standsFor": "a finger that shows where to look",
+  "use": "Use it for a hint, a choice someone makes or the one item that matters. For a hand held up, use `hand`.",
+  "mustShow": "hand with one finger out and a cuff",
+  "moves": "the finger",
+  "not": {},
+  "tags": [
+    "point",
+    "index finger",
+    "look here",
+    "hint"
+  ]
+}

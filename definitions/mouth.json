@@ -1,0 +1,18 @@
+{
+  "area": "health",
+  "standsFor": "speaking, tasting, eating",
+  "use": "Use it for speech, the sense of taste or word of mouth. For a conversation, use `chat`. For the teeth, use `tooth`.",
+  "mustShow": "open mouth with teeth and a tongue",
+  "moves": "the tongue",
+  "not": {
+    "tooth": "the whole mouth",
+    "ear": "gives sound, does not take it"
+  },
+  "tags": [
+    "lips",
+    "taste",
+    "word of mouth",
+    "oral",
+    "speech"
+  ]
+}

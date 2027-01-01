@@ -1,0 +1,15 @@
+{
+  "variantOf": "eye",
+  "differsBy": "state",
+  "standsFor": "something hidden from view",
+  "use": "Use it for a concealed value, a private item or someone who looks away. For notices turned off, use `bell-off`.",
+  "mustShow": "closed lid with lashes",
+  "moves": "the lashes",
+  "not": {},
+  "tags": [
+    "hidden",
+    "hide",
+    "private view",
+    "invisible"
+  ]
+}

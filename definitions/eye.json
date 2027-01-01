@@ -1,0 +1,16 @@
+{
+  "area": "health",
+  "standsFor": "seeing, or being visible",
+  "use": "Show that something can be seen or is being watched, such as page views or a preview. It also stands for sight in a health context.",
+  "mustShow": "almond outline with an iris and pupil",
+  "moves": "pupil",
+  "not": {
+    "camera": "a living view, no lens body"
+  },
+  "tags": [
+    "view",
+    "visibility",
+    "vision",
+    "watch"
+  ]
+}

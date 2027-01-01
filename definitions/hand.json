@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "an offer to help, or a hand raised",
+  "use": "Use it for a volunteer, a question from the audience or a stop asked for by a person. For an agreement, use `handshake`.",
+  "mustShow": "open hand with fingers up",
+  "moves": "the hand",
+  "not": {
+    "handshake": "one person",
+    "stop-sign": "a person asks, not a rule"
+  },
+  "tags": [
+    "volunteer",
+    "raise hand",
+    "wait",
+    "palm"
+  ]
+}
