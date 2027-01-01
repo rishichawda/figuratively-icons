@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "cash from a machine",
+  "use": "Use it for a withdrawal, self-service or getting value out of an account. For a payment by card, use `payment-terminal`.",
+  "mustShow": "wall machine with a screen, keys and a note coming out",
+  "moves": "the note",
+  "not": {
+    "bank": "a machine, not a branch",
+    "cash-register": "it gives money out"
+  },
+  "tags": [
+    "cash machine",
+    "withdrawal",
+    "self-service",
+    "payout"
+  ]
+}

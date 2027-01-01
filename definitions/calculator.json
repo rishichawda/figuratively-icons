@@ -1,0 +1,25 @@
+{
+  "area": "money",
+  "standsFor": "working a number out",
+  "use": "Show the step where numbers are worked out, such as a quote, a tax sum or an estimate. It also labels a pricing tool.",
+  "mustShow": "keypad under a display",
+  "moves": "one key",
+  "not": {
+    "keyboard": "a display and a number pad"
+  },
+  "tags": [
+    "calculate",
+    "sum",
+    "estimate",
+    "maths"
+  ],
+  "slots": [
+    {
+      "x": 70,
+      "y": 39.5,
+      "max": 32,
+      "anchor": "start",
+      "fill": "ink.d"
+    }
+  ]
+}

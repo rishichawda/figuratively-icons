@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "an institution that holds money",
+  "use": "Use it for the institution at the far end of a payment, such as the issuer or the acquirer. It also fits loans, deposits and regulation.",
+  "mustShow": "pediment on columns over steps",
+  "moves": "coin in the pediment",
+  "not": {
+    "school": "columns, no clock or flag",
+    "wallet": "an institution, not a person"
+  },
+  "tags": [
+    "finance",
+    "institution",
+    "treasury",
+    "landmark"
+  ]
+}

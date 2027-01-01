@@ -1,0 +1,15 @@
+{
+  "variantOf": "safe",
+  "differsBy": "state",
+  "standsFor": "valuables that are not protected right now",
+  "use": "Use it for savings paid out, a vault under inspection or a secret store left open. For a locked one, use `safe`.",
+  "mustShow": "safe with its door swung open and gold inside",
+  "moves": "the gold",
+  "not": {},
+  "tags": [
+    "open vault",
+    "exposed secrets",
+    "payout",
+    "unlocked safe"
+  ]
+}

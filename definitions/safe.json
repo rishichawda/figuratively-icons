@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "valuables locked away",
+  "use": "Use it for a vault of secrets, a deposit or a reserve nobody touches. For one locked thing, use `lock`.",
+  "mustShow": "heavy steel box with a dial and a handle",
+  "moves": "the dial",
+  "not": {
+    "lock": "a place for many things",
+    "bank": "a box, not an institution"
+  },
+  "tags": [
+    "vault",
+    "secrets manager",
+    "deposit",
+    "strongbox"
+  ]
+}
