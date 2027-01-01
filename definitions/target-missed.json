@@ -1,0 +1,15 @@
+{
+  "variantOf": "target",
+  "differsBy": "state",
+  "standsFor": "an aim that was not met",
+  "use": "Use it for a goal not reached, a wrong guess or a try that fell short. For success, use `target-hit`.",
+  "mustShow": "target with an arrow stuck beside it",
+  "moves": "the arrow",
+  "not": {},
+  "tags": [
+    "missed goal",
+    "off target",
+    "failure",
+    "fell short"
+  ]
+}

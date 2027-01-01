@@ -1,0 +1,17 @@
+{
+  "variantOf": "target",
+  "differsBy": "state",
+  "standsFor": "an aim that was met",
+  "use": "Show that a goal has been reached, such as a quarter that closed on plan. For the goal before the result is known, use `target`.",
+  "mustShow": "rings with an arrow in the centre",
+  "moves": "arrow",
+  "not": {
+    "trophy": "an aim met, not a contest won"
+  },
+  "tags": [
+    "bullseye",
+    "achieved",
+    "on target",
+    "accuracy"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "area": "time",
+  "standsFor": "a choice between ways",
+  "use": "Mark a point where the reader or a process can go more than one way. A decision guide can open with it.",
+  "mustShow": "post with two boards pointing opposite ways",
+  "moves": "one board",
+  "not": {
+    "flag": "directions, not a point"
+  },
+  "tags": [
+    "direction",
+    "decision",
+    "fork",
+    "wayfinding"
+  ],
+  "slots": [
+    {
+      "x": 48,
+      "y": 92,
+      "max": 72,
+      "anchor": "start",
+      "fill": "ink.d"
+    },
+    {
+      "x": 30,
+      "y": 46,
+      "max": 76,
+      "anchor": "start",
+      "fill": "ink.d"
+    }
+  ]
+}

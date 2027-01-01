@@ -1,0 +1,16 @@
+{
+  "area": "time",
+  "standsFor": "a point reached on the way",
+  "use": "Mark a milestone reached or a date that matters on a timeline. Give it a date or a short label.",
+  "mustShow": "flag on a pole planted in a base",
+  "moves": "cloth",
+  "not": {
+    "signpost": "one point, no choice of ways"
+  },
+  "tags": [
+    "milestone",
+    "goal",
+    "waypoint",
+    "country"
+  ]
+}

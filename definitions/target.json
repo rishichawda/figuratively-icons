@@ -1,0 +1,16 @@
+{
+  "area": "time",
+  "standsFor": "an aim to hit",
+  "use": "State a goal with a number on it, such as a quarterly objective. When the aim has been met, `flag` or `trophy` can take over.",
+  "mustShow": "rings with a solid centre",
+  "moves": "centre",
+  "not": {
+    "life-buoy": "a solid centre, no rope"
+  },
+  "tags": [
+    "goal",
+    "objective",
+    "aim",
+    "focus"
+  ]
+}

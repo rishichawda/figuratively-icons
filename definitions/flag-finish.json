@@ -1,0 +1,15 @@
+{
+  "variantOf": "flag",
+  "differsBy": "state",
+  "standsFor": "the end of a race or project",
+  "use": "Use it for completed work, a deadline that was kept or the last step of a route. For a point on the way, use `flag`.",
+  "mustShow": "flag with a chequered pattern",
+  "moves": "the flag",
+  "not": {},
+  "tags": [
+    "chequered flag",
+    "finish line",
+    "completed",
+    "done"
+  ]
+}

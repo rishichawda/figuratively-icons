@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="64" cy="80" r="54" fill="rose" stroke="rose" stroke-width="2.5"/>
+  <circle cx="64" cy="80" r="41" fill="paper" stroke="paper" stroke-width="2.5"/>
+  <circle cx="64" cy="80" r="28" fill="rose.s" stroke="rose.s" stroke-width="2.5"/>
+  <circle cx="64" cy="80" r="15" fill="paper"/>
+  <circle cx="64" cy="80" r="7" fill="rose.d"/>
+  <g transform="translate(64 80) scale(1)">
+    <g transform="rotate(-45 0 0)">
+      <circle cx="0" cy="0" r="3.4" fill="ink"/>
+      <g class="act">
+        <path d="M-1 -2.38H97V2.38H-1V-2.38Z" fill="cocoa.d"/>
+        <path d="M58.25 -2.38Q57.25 -2.38 57.87 -3.16L66.63 -14.22Q67.25 -15 68.25 -15L93.75 -15Q94.75 -15 94.38 -14.07L90.12 -3.3Q89.75 -2.38 88.75 -2.38Z" fill="blue"/>
+        <path d="M58.25 2.38Q57.25 2.38 57.87 3.16L66.63 14.22Q67.25 15 68.25 15L93.75 15Q94.75 15 94.38 14.07L90.12 3.3Q89.75 2.38 88.75 2.38Z" fill="blue.s"/>
+      </g>
+      <path d="M72.25 -5L76 -12.5M82.25 -5L86 -12.5M72.25 5L76 12.5M82.25 5L86 12.5" stroke="blue.d" stroke-width="2.25" data-area=""/>
+      <path d="M95.38 -3.25H99.13Q101 -3.25 101 -1.38V1.38Q101 3.25 99.13 3.25H95.38Q93.5 3.25 93.5 1.38V-1.38Q93.5 -3.25 95.38 -3.25Z" fill="slate"/>
+    </g>
+  </g>
+</svg>
