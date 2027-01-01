@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "doing many things at once",
+  "use": "Use it for an aquarium, or for a person or tool with a hand in everything. For one tool with many uses, use `pocket-knife`. For the part that steers the others, use `control-plane`.",
+  "mustShow": "round head with curling arms",
+  "moves": "the arms",
+  "not": {
+    "spider": "it does many things, it does not search",
+    "pocket-knife": "at once, not one after another"
+  },
+  "tags": [
+    "multitasking",
+    "tentacles",
+    "many hands",
+    "sea animal"
+  ]
+}

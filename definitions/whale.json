@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "the largest of all",
+  "use": "Use it for a giant customer, a very large holder of shares or Docker's world of containers. For something small and clever, use `dolphin`. For large and heavy on land, use `elephant`.",
+  "mustShow": "round blue whale that blows water",
+  "moves": "the water it blows",
+  "not": {
+    "elephant": "in the sea",
+    "shark": "large, not dangerous"
+  },
+  "tags": [
+    "huge",
+    "big customer",
+    "large investor",
+    "marine giant"
+  ]
+}

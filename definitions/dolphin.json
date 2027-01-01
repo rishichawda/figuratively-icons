@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "clever and friendly",
+  "use": "Use it for the open sea, teamwork or a helper who understands quickly. For the danger in the water, use `shark`. For something huge, use `whale`.",
+  "mustShow": "blue dolphin that leaps over the water",
+  "moves": "the dolphin",
+  "not": {
+    "shark": "helps, does not hunt people",
+    "whale": "small and quick"
+  },
+  "tags": [
+    "porpoise",
+    "marine life",
+    "intelligent",
+    "playful swimmer"
+  ]
+}

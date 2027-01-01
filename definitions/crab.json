@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "sideways, with claws",
+  "use": "Use it for the seaside, the Rust language or progress that goes to the side. For a many-armed helper, use `octopus`. For the sea itself, use `wave`.",
+  "mustShow": "red crab with two raised claws",
+  "moves": "the claws",
+  "not": {
+    "octopus": "claws, not arms",
+    "bug": "an animal, not a fault"
+  },
+  "tags": [
+    "rustlang",
+    "shellfish",
+    "seafood",
+    "sideways"
+  ]
+}

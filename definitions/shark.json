@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "a danger that circles",
+  "use": "Use it for a predator in business, a loan with cruel terms or a beach warning. For a harmless swimmer, use `dolphin`. For any fish, use `fish`.",
+  "mustShow": "grey-blue shark with a high fin and open teeth",
+  "moves": "the teeth",
+  "not": {
+    "dolphin": "bites, does not play",
+    "fish": "hunts the others"
+  },
+  "tags": [
+    "predator",
+    "shark attack",
+    "ruthless",
+    "jaws"
+  ]
+}
