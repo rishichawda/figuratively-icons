@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "something partly done or partly used",
+  "use": "Use it for a download, a budget used to three fifths or the state of a project. For work still waiting, use `queue`. For a measured value, use `gauge`.",
+  "mustShow": "one long bar, filled for three fifths, with slanted stripes in the filled part",
+  "moves": "the end of the filled part",
+  "not": {
+    "gauge": "how much is done, not how high a value is",
+    "hourglass": "shows how far, not only that it takes time"
+  },
+  "tags": [
+    "percent complete",
+    "partly used",
+    "download state",
+    "completion"
+  ]
+}

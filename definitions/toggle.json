@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "something that can be turned on or off",
+  "use": "Use it for a feature flag, a preference or a kill switch. For a whole set of options, use `gear`.",
+  "mustShow": "two-way switch in the on position",
+  "moves": "the knob",
+  "not": {
+    "switch": "it turns one thing on, it does not spread traffic",
+    "sliders": "two positions, not a range"
+  },
+  "tags": [
+    "feature flag",
+    "on",
+    "enable",
+    "preference"
+  ]
+}

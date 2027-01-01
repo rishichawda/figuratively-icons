@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "values tuned by hand",
+  "use": "Show parameters that someone adjusts until the result is right, such as model settings, sound levels or filters. For on or off, use `toggle`.",
+  "mustShow": "three sliding controls at different heights",
+  "moves": "the middle control",
+  "not": {
+    "toggle": "a range, not two positions",
+    "gear": "values, not a mechanism"
+  },
+  "tags": [
+    "parameters",
+    "adjust",
+    "tuning",
+    "equaliser"
+  ]
+}

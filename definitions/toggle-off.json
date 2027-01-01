@@ -1,0 +1,15 @@
+{
+  "variantOf": "toggle",
+  "differsBy": "state",
+  "standsFor": "an option that is turned off",
+  "use": "Use it for a disabled setting, a feature flag that is closed or consent that was not given. For an option in use, use `toggle`.",
+  "mustShow": "switch with its knob on the left and an empty ring on the right",
+  "moves": "the knob",
+  "not": {},
+  "tags": [
+    "disabled",
+    "deactivated",
+    "feature flag off",
+    "opt out"
+  ]
+}

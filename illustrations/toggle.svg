@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="6" y="34" width="132" height="76" rx="38" fill="green.d" stroke="green.d" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="14" y="42" width="116" height="60" rx="30" fill="green" stroke="green" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <path d="M42 60v24" stroke="paper" stroke-width="6" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <circle cx="98" cy="72" r="34" fill="paper" stroke="paper" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)" class="act"/>
+  <circle cx="98" cy="72" r="22" fill="steel.l" stroke="steel.l" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+</svg>

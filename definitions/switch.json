@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "the box that joins the cables of a network",
+  "use": "Draw it in an office network or a rack, where many devices are plugged into one box. For wireless access, use `router`. For requests shared out over machines, use `load-balancer`.",
+  "mustShow": "flat box with a row of ports and cables out the top",
+  "moves": "the port in use",
+  "not": {
+    "router": "a row of ports, no aerials",
+    "load-balancer": "it joins cables, it does not share out work"
+  },
+  "tags": [
+    "network switch",
+    "ethernet",
+    "lan",
+    "network ports"
+  ]
+}
