@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "the home of the bees",
+  "use": "Use it for honey, beekeeping or pollination. For the insect, use `bee`. For people around one interest, use `community`.",
+  "mustShow": "domed hive with an entrance and bees",
+  "moves": "the bees",
+  "not": {
+    "bee": "the place, not the insect",
+    "greenhouse": "for bees, not plants"
+  },
+  "tags": [
+    "hive",
+    "honeycomb",
+    "apiary",
+    "beekeeper"
+  ]
+}

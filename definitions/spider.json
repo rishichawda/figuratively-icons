@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "something that follows every link",
+  "use": "Use it for a crawler, an index of the web or a trap others get caught in. For a fault in software, use `bug`.",
+  "mustShow": "spider hanging in its web",
+  "moves": "the spider",
+  "not": {
+    "bug": "it searches, it is no fault",
+    "search-index": "it gathers, it does not store"
+  },
+  "tags": [
+    "crawler",
+    "web crawler",
+    "scraper",
+    "cobweb"
+  ]
+}

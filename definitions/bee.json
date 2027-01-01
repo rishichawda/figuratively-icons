@@ -1,0 +1,16 @@
+{
+  "area": "nature",
+  "standsFor": "pollination, or busy shared work",
+  "use": "Show pollination, a honey product or many small helpers working together. In an ecology text it stands for insects that people want to protect.",
+  "mustShow": "striped body with two wings and feelers",
+  "moves": "wings",
+  "not": {
+    "bug": "striped with wings, a helper and not a fault"
+  },
+  "tags": [
+    "insect",
+    "honey",
+    "hive",
+    "pollinator"
+  ]
+}
