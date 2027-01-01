@@ -1,6 +1,5 @@
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
-import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
@@ -206,7 +205,8 @@ test('an address without a page gets one that works from any folder', () => {
 });
 
 test('the site also works below a folder', () => {
-  const folder = mkdtempSync(join(tmpdir(), 'site-'));
+  // astro moves files there with a rename, which fails when the temp folder is on another drive
+  const folder = mkdtempSync(fileURLToPath(new URL('../../build/site-', import.meta.url)));
   try {
     const site = fileURLToPath(new URL('../', import.meta.url));
     execFileSync(process.execPath, [join(site, 'node_modules/astro/bin/astro.mjs'), 'build', '--site', 'https://icons.example', '--base', '/pack', '--outDir', folder], { cwd: site, stdio: 'pipe' });
