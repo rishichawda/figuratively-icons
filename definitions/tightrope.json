@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "one wrong step has consequences",
+  "use": "Use it for a careful balance between two risks, or a project with no room for mistakes. For weighing two things, use `scale`. For something about to fall, use `house-of-cards`.",
+  "mustShow": "small figure with a long pole on a rope between two posts",
+  "moves": "the figure",
+  "not": {
+    "scale": "a person keeps the balance",
+    "bridge": "a narrow way over"
+  },
+  "tags": [
+    "balancing act",
+    "narrow margin",
+    "high wire",
+    "no safety net"
+  ]
+}

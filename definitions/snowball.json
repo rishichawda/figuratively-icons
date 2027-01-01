@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "something that grows as it rolls",
+  "use": "Use it for a small start that becomes large, such as a debt, a rumour or a trend. For growth that feeds itself, use `flywheel`. For one fall that starts the next, use `domino`.",
+  "mustShow": "snowball that gets larger on its way down a slope",
+  "moves": "the largest ball",
+  "not": {
+    "domino": "it grows, the others only fall",
+    "flywheel": "rolls downhill, does not turn in place"
+  },
+  "tags": [
+    "snowball effect",
+    "grows and grows",
+    "compounding",
+    "getting out of hand"
+  ]
+}

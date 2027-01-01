@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "falls when one part is touched",
+  "use": "Use it for a plan or a system in which each part leans on the next. For one part that holds all others, use `single-point-of-failure`. For a risk that is ticking, use `bomb`.",
+  "mustShow": "playing cards leaned together in two storeys",
+  "moves": "the card on top",
+  "not": {
+    "single-point-of-failure": "any part can bring it down",
+    "domino": "it has not started to fall"
+  },
+  "tags": [
+    "fragile structure",
+    "unstable",
+    "collapse",
+    "leaning on each other"
+  ]
+}
