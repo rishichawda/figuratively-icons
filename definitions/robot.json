@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "a machine that acts for a person",
+  "use": "Show a machine with a body that works in place of a person, such as a service robot. Software that acts by itself is `agent`.",
+  "mustShow": "robot with a boxy head, an aerial, two lamps and arms",
+  "moves": "lamps",
+  "not": {
+    "agent": "a physical machine",
+    "robot-arm": "a head"
+  },
+  "tags": [
+    "bot",
+    "automation",
+    "android",
+    "assistant"
+  ]
+}

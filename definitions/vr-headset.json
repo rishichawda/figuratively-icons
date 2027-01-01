@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "being inside a simulated place",
+  "use": "Use it for virtual or mixed reality, a simulation or training in a model of the real thing. For a game on a screen, use `game-controller`.",
+  "mustShow": "goggles with a head strap",
+  "moves": "the lenses",
+  "not": {
+    "glasses": "a screen over the eyes, not lenses to see better"
+  },
+  "tags": [
+    "virtual reality",
+    "augmented reality",
+    "simulation",
+    "metaverse"
+  ]
+}

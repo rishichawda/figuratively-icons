@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 26V12" stroke="slate" stroke-width="4"/>
+  <circle cx="72" cy="9.5" r="7" fill="amber"/>
+  <circle cx="69.8" cy="7.3" r="2" fill="amber.l"/>
+  <path d="M38 90L20 98V112" stroke="steel.d" stroke-width="8" data-area=""/>
+  <path d="M106 90L126 96V76" stroke="steel.d" stroke-width="8" data-area=""/>
+  <path d="M13 126A8.500 8.500 0 1 1 27 126" stroke="slate" stroke-width="5" data-area=""/>
+  <path d="M119 62A8.500 8.500 0 1 0 133 62" stroke="slate" stroke-width="5" data-area=""/>
+  <path d="M62 74H82Q84 74 84 76V84Q84 86 82 86H62Q60 86 60 84V76Q60 74 62 74Z" fill="slate"/>
+  <path d="M61 80H83" stroke="slate.l" stroke-width="2"/>
+  <path d="M41.3 94.93Q40 83 52 83L92 83Q104 83 102.7 94.93L99.3 126.07Q98 138 86 138L58 138Q46 138 44.7 126.07Z" fill="blue"/>
+  <path d="M43.65 129.77Q42 124 48 124L96 124Q102 124 100.35 129.77L99.65 132.23Q98 138 92 138L52 138Q46 138 44.35 132.23Z" fill="blue.s"/>
+  <circle cx="38" cy="91" r="8.5" fill="steel"/>
+  <circle cx="106" cy="91" r="8.5" fill="steel"/>
+  <path d="M59 92H85Q90 92 90 97V111Q90 116 85 116H59Q54 116 54 111V97Q54 92 59 92Z" fill="white.l"/>
+  <circle cx="63" cy="104" r="4" fill="green"/>
+  <circle cx="74" cy="104" r="4" fill="amber"/>
+  <path d="M82 98V110" stroke="steel" stroke-width="3"/>
+  <path d="M29 38H31Q36 38 36 43V57Q36 62 31 62H29Q24 62 24 57V43Q24 38 29 38Z" fill="blue.d"/>
+  <path d="M113 38H115Q120 38 120 43V57Q120 62 115 62H113Q108 62 108 57V43Q108 38 113 38Z" fill="blue.d"/>
+  <path d="M50 21H94Q112 21 112 39V58Q112 76 94 76H50Q32 76 32 58V39Q32 21 50 21Z" fill="white"/>
+  <path d="M32 58H112A18 18 0 0 1 94 76H50A18 18 0 0 1 32 58Z" fill="white.d"/>
+  <path d="M42 34Q43 29 49 28" stroke="white.l" stroke-width="4" data-area=""/>
+  <path d="M53 31H91Q102 31 102 42V46Q102 57 91 57H53Q42 57 42 46V42Q42 31 53 31Z" fill="ink"/>
+  <g class="act">
+    <circle cx="57" cy="44" r="6.5" fill="green"/>
+    <circle cx="87" cy="44" r="6.5" fill="green"/>
+    <circle cx="59" cy="42" r="2" fill="paper"/>
+    <circle cx="89" cy="42" r="2" fill="paper"/>
+  </g>
+  <path d="M63 64V70M69 64V70M75 64V70M81 64V70" stroke="slate" stroke-width="3" data-area=""/>
+</svg>

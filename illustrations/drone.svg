@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g class="act">
+    <ellipse cx="42" cy="25" rx="24" ry="4" fill="slate.l"/>
+    <ellipse cx="102" cy="25" rx="24" ry="4" fill="slate.l"/>
+    <path d="M60 58L42 30M84 58L102 30" stroke="steel.d" stroke-width="6" data-area=""/>
+    <path d="M40.5 24H43.5Q45.5 24 45.5 26V32Q45.5 34 43.5 34H40.5Q38.5 34 38.5 32V26Q38.5 24 40.5 24Z" fill="slate"/>
+    <path d="M100.5 24H103.5Q105.5 24 105.5 26V32Q105.5 34 103.5 34H100.5Q98.5 34 98.5 32V26Q98.5 24 100.5 24Z" fill="slate"/>
+    <path d="M52 92L42 121M92 92L102 121M32 121H52M92 121H112" stroke="slate" stroke-width="5" data-area=""/>
+    <path d="M46 66L24 50M98 66L120 50" stroke="slate" stroke-width="9" data-area=""/>
+    <path d="M21.5 40H26.5Q30.5 40 30.5 44V52Q30.5 56 26.5 56H21.5Q17.5 56 17.5 52V44Q17.5 40 21.5 40Z" fill="steel.s"/>
+    <path d="M117.5 40H122.5Q126.5 40 126.5 44V52Q126.5 56 122.5 56H117.5Q113.5 56 113.5 52V44Q113.5 40 117.5 40Z" fill="steel.s"/>
+  </g>
+  <ellipse cx="24" cy="38" rx="22" ry="4.5" fill="slate.l"/>
+  <ellipse cx="120" cy="38" rx="22" ry="4.5" fill="slate.l"/>
+  <circle cx="24" cy="38" r="4" fill="ink"/>
+  <circle cx="120" cy="38" r="4" fill="ink"/>
+  <circle cx="24" cy="51" r="2.6" fill="rose"/>
+  <circle cx="120" cy="51" r="2.6" fill="green"/>
+  <path d="M37.14 70.53Q36 62 43 57L43 57Q50 52 58.6 52L85.4 52Q94 52 101 57L101 57Q108 62 106.86 70.53L105.85 78.12Q104 92 90 92L54 92Q40 92 38.15 78.12Z" fill="steel"/>
+  <path d="M50.85 62.54Q48 54 57 54L87 54Q96 54 93.15 62.54L92.85 63.46Q90 72 81 72L63 72Q54 72 51.15 63.46Z" fill="steel.l"/>
+  <path d="M62.65 56.93Q62 54 65 54L79 54Q82 54 81.35 56.93L78.65 69.07Q78 72 75 72L69 72Q66 72 65.35 69.07Z" fill="violet"/>
+  <path d="M46 82H54M90 82H98" stroke="steel.d" stroke-width="3"/>
+  <path d="M64 84H80Q84 84 84 88V92Q84 96 80 96H64Q60 96 60 92V88Q60 84 64 84Z" fill="slate"/>
+  <circle cx="72" cy="102" r="14" fill="black"/>
+  <circle cx="72" cy="102" r="11" stroke="slate.l" stroke-width="2"/>
+  <circle cx="72" cy="102" r="7" fill="blue"/>
+  <circle cx="69.5" cy="99.5" r="2.4" fill="blue.l"/>
+</svg>

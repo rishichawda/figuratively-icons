@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "a small aircraft with no one on board",
+  "use": "Mark an aerial survey, a roof inspection or a delivery from the air. It is flown from the ground, so pair it with `pilot` if the person who flies it matters.",
+  "mustShow": "body with a camera under rotors on arms",
+  "moves": "rotors",
+  "not": {
+    "plane": "rotors, no wings",
+    "robot": "it flies"
+  },
+  "tags": [
+    "quadcopter",
+    "uav",
+    "aerial",
+    "inspection"
+  ]
+}

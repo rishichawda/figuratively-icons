@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 66C24 32 46 20 72 20S120 32 124 66" stroke="violet.d" stroke-width="9" data-area=""/>
+  <path d="M67 14H77Q82 14 82 19V57Q82 62 77 62H67Q62 62 62 57V19Q62 14 67 14Z" fill="violet"/>
+  <path d="M67 24H77M67 31H77M67 38H77" stroke="violet.d" stroke-width="3" data-area=""/>
+  <path d="M7 66H11Q16 66 16 71V95Q16 100 11 100H7Q2 100 2 95V71Q2 66 7 66Z" fill="slate"/>
+  <path d="M133 66H137Q142 66 142 71V95Q142 100 137 100H133Q128 100 128 95V71Q128 66 133 66Z" fill="slate"/>
+  <path d="M7.33 79.99Q8 60 28 60L116 60Q136 60 136.67 79.99L137.62 108.6Q138 120 129 127L129 127Q120 134 108.6 134L104.26 134Q94 134 87 126.5L85.46 124.85Q80 119 72 119L72 119Q64 119 58.54 124.85L57 126.5Q50 134 39.74 134L35.4 134Q24 134 15 127L15 127Q6 120 6.38 108.6Z" fill="white.d"/>
+  <path d="M7.31 73.99Q8 54 28 54L116 54Q136 54 136.69 73.99L137.61 100.61Q138 112 129 119L129 119Q120 126 108.6 126L104.26 126Q94 126 87 118.5L85.46 116.85Q80 111 72 111L72 111Q64 111 58.54 116.85L57 118.5Q50 126 39.74 126L35.4 126Q24 126 15 119L15 119Q6 112 6.39 100.61Z" fill="white"/>
+  <path d="M20 79Q20 64 35 64L109 64Q124 64 124 79L124 91.78Q124 101 118 108L117.21 108.93Q112 115 104 115L104 115Q96 115 90.73 108.98L88.59 106.53Q82 99 72 99L72 99Q62 99 55.41 106.53L53.27 108.98Q48 115 40 115L40 115Q32 115 26.79 108.93L26 108Q20 101 20 91.78Z" fill="ink"/>
+  <g class="act">
+    <circle cx="46" cy="84" r="16" fill="slate.l"/>
+    <circle cx="46" cy="84" r="13.5" fill="blue.d"/>
+    <circle cx="46" cy="84" r="11" fill="blue"/>
+    <circle cx="42" cy="80" r="3.5" fill="blue.l"/>
+    <g transform="translate(144 0) scale(-1 1)">
+      <circle cx="46" cy="84" r="16" fill="slate.l"/>
+    </g>
+  </g>
+  <g transform="translate(144 0) scale(-1 1)">
+    <circle cx="46" cy="84" r="13.5" fill="blue.d"/>
+    <circle cx="46" cy="84" r="11" fill="blue"/>
+    <circle cx="42" cy="80" r="3.5" fill="blue.l"/>
+  </g>
+</svg>

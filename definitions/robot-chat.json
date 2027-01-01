@@ -1,0 +1,18 @@
+{
+  "variantOf": "robot",
+  "differsBy": "addition",
+  "standsFor": "a program that answers people",
+  "use": "Use it for a support bot or an assistant in a chat window. For an agent that carries out work, use `agent`.",
+  "mustShow": "robot with a speech bubble",
+  "moves": "the bubble",
+  "not": {
+    "headset": "a program, not a person",
+    "agent": "it answers, it does not act"
+  },
+  "tags": [
+    "chatbot",
+    "virtual assistant",
+    "support bot",
+    "conversational ai"
+  ]
+}
