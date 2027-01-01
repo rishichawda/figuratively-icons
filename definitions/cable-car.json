@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "up a mountain on a rope",
+  "use": "Use it for a lift to the top, a ski area or a city line in the air. For a ride up inside a building, use `elevator`.",
+  "mustShow": "cabin that hangs from a cable in front of mountains",
+  "moves": "the cabin",
+  "not": {
+    "elevator": "hangs from a rope over a slope",
+    "bus": "goes through the air"
+  },
+  "tags": [
+    "gondola",
+    "ropeway",
+    "ski lift",
+    "aerial tramway"
+  ]
+}

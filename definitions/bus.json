@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "shared transport by road",
+  "use": "Show public transport by road, a shuttle between sites or a school run. In a trip plan it marks the leg shared with other passengers.",
+  "mustShow": "long body with a row of windows and two wheels",
+  "moves": "door",
+  "not": {
+    "truck": "passenger windows",
+    "train": "tyres"
+  },
+  "tags": [
+    "coach",
+    "transit",
+    "public transport",
+    "shuttle"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "the way a train follows",
+  "use": "Use it for a rail line, a fixed route or a plan that cannot turn left or right. For the train itself, use `train`. For a choice of ways, use `signpost`.",
+  "mustShow": "two rails that meet at the horizon, on wooden sleepers",
+  "moves": "the signal",
+  "not": {
+    "road": "for trains only",
+    "train": "the way, not the vehicle"
+  },
+  "tags": [
+    "rails",
+    "rail line",
+    "fixed route",
+    "on track"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "moving many by rail",
+  "use": "Mark a rail journey, a metro line or freight on tracks. In a commute comparison it carries many people at once along a fixed route.",
+  "mustShow": "front of a rail car with a windscreen, lamps and track",
+  "moves": "lamps",
+  "not": {
+    "bus": "track, not tyres"
+  },
+  "tags": [
+    "rail",
+    "metro",
+    "tram",
+    "commute"
+  ]
+}
