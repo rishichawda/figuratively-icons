@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "two sides that pull against each other",
+  "use": "Use it for a conflict of goals, such as speed against care. For two sides that agree, use `handshake`. For a fight, use `sword`.",
+  "mustShow": "two people who pull at one rope with a flag in the middle",
+  "moves": "the flag",
+  "not": {
+    "handshake": "they pull apart",
+    "scale": "a struggle, not a comparison"
+  },
+  "tags": [
+    "conflicting goals",
+    "rivalry",
+    "power struggle",
+    "opposing forces"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "treasure-chest",
+  "differsBy": "state",
+  "standsFor": "something precious nobody has found yet",
+  "use": "Use it for a hidden reward, a prize to unlock or value kept for later. For what is inside, use `treasure-chest`.",
+  "mustShow": "shut chest with bands and a lock",
+  "moves": "the lock",
+  "not": {},
+  "tags": [
+    "locked chest",
+    "hidden reward",
+    "loot box",
+    "unlockable"
+  ]
+}

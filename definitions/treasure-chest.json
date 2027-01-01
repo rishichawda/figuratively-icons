@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "a find worth the search",
+  "use": "Show a reward after effort, a collection of valuables or loot in a game. For things locked away, use `safe`.",
+  "mustShow": "open chest full of gold",
+  "moves": "the gold",
+  "not": {
+    "safe": "found, not stored",
+    "gift": "earned, not given"
+  },
+  "tags": [
+    "treasure",
+    "loot",
+    "jackpot",
+    "hidden value"
+  ]
+}

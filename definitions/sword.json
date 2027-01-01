@@ -1,0 +1,18 @@
+{
+  "area": "signs",
+  "standsFor": "a fight",
+  "use": "Use it for a battle, a rivalry or a game about knights. For defence, use `shield`. For a sporting contest, use `boxing-glove`.",
+  "mustShow": "straight sword with a guard and a golden knob",
+  "moves": "the shine on the blade",
+  "not": {
+    "shield": "attacks, does not protect",
+    "axe": "a weapon, not a tool"
+  },
+  "tags": [
+    "blade",
+    "knight",
+    "duel",
+    "weapon",
+    "battle"
+  ]
+}
