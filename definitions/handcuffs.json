@@ -1,0 +1,16 @@
+{
+  "area": "security",
+  "standsFor": "someone held by the law",
+  "use": "Use it for an arrest, an offence or a story about crime. For a thing that is locked, use `lock`. For a supplier that is hard to leave, use `vendor-lock-in`.",
+  "mustShow": "two rings joined by a chain",
+  "moves": "the chain",
+  "not": {
+    "lock": "a person is held, not a thing"
+  },
+  "tags": [
+    "arrest",
+    "crime",
+    "custody",
+    "police"
+  ]
+}

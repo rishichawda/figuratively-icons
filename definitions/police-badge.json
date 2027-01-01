@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "the police",
+  "use": "Use it for law enforcement, an authority that can step in or a rule with force behind it. For protection of a system, use `shield`.",
+  "mustShow": "shield with points and a star in the middle",
+  "moves": "the star",
+  "not": {
+    "shield": "people with power, not a defence",
+    "medal": "an office, not a reward"
+  },
+  "tags": [
+    "sheriff",
+    "officer",
+    "law enforcement",
+    "authority"
+  ]
+}

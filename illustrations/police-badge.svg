@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 4C82 13 94 15 106 9L134 29C126 38 128 50 129 64C130 98 107 124 72 140C37 124 14 98 15 64C16 50 18 38 10 29L38 9C50 15 62 13 72 4Z" fill="amber.d"/>
+  <path d="M72 9.500C82 17 94 19 105.500 14L127.500 30C122 40 124 52 124.500 64C125 95 104 119 72 134.500C40 119 19 95 19.500 64C20 52 22 40 16.500 30L38.500 14C50 19 62 17 72 9.500Z" fill="amber"/>
+  <path d="M30 31C50 37 94 37 114 31L116 44C94 51 50 51 28 44Z" fill="blue.d"/>
+  <path d="M56 41.500H88" stroke="amber.l" stroke-width="3.6"/>
+  <circle cx="72" cy="82" r="31" fill="blue"/>
+  <circle cx="72" cy="82" r="26" fill="blue.d"/>
+  <g class="act">
+    <path d="M71.44 61.39Q72 60 72.56 61.39L77.44 73.61Q78 75 79.5 75.09L92.5 75.91Q94 76 92.83 76.94L82.67 85.06Q81.5 86 81.91 87.44L85.59 100.56Q86 102 84.74 101.19L73.26 93.81Q72 93 70.74 93.81L59.26 101.19Q58 102 58.41 100.56L62.09 87.44Q62.5 86 61.33 85.06L51.17 76.94Q50 76 51.5 75.91L64.5 75.09Q66 75 66.56 73.61Z" fill="amber"/>
+    <circle cx="72" cy="83" r="4.5" fill="amber.l"/>
+  </g>
+  <circle cx="31" cy="66" r="2.6" fill="amber.d"/>
+  <circle cx="113" cy="66" r="2.6" fill="amber.d"/>
+</svg>

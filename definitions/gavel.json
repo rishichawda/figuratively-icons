@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "a ruling",
+  "use": "Mark a court ruling, a binding decision or an auction that closes. In a process it shows that the matter is settled.",
+  "mustShow": "mallet above a sounding block",
+  "moves": "strike lines",
+  "not": {
+    "hammer": "a block, no claw",
+    "scale": "decides",
+    "auction": "a ruling, not a sale"
+  },
+  "tags": [
+    "law",
+    "judge",
+    "court"
+  ]
+}
