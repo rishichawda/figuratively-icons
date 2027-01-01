@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "a meal or a place to eat",
+  "use": "Point to a restaurant, a canteen or a meal in a schedule. On a travel map it marks where to eat.",
+  "mustShow": "plate between a fork and a knife",
+  "moves": "plate rim",
+  "not": {
+    "scissors": "a plate and two separate tools"
+  },
+  "tags": [
+    "restaurant",
+    "dining",
+    "meal",
+    "food"
+  ]
+}

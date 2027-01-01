@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "cooking a meal",
+  "use": "Show a recipe, a kitchen or food while it is prepared. The finished meal at a table is `cutlery`.",
+  "mustShow": "lidded pot with two handles and steam",
+  "moves": "steam",
+  "not": {
+    "coffee": "two handles and a lid",
+    "cutlery": "the cooking, not the eating"
+  },
+  "tags": [
+    "recipe",
+    "kitchen",
+    "soup",
+    "stove"
+  ]
+}
