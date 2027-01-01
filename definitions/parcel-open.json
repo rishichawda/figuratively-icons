@@ -1,0 +1,15 @@
+{
+  "variantOf": "parcel",
+  "differsBy": "state",
+  "standsFor": "an order being unpacked",
+  "use": "Show a delivery that has arrived, the contents of a package or an unboxing. For an order on its way, use `parcel`.",
+  "mustShow": "open box with its flaps up",
+  "moves": "the contents",
+  "not": {},
+  "tags": [
+    "unbox",
+    "unpack",
+    "contents of a package",
+    "delivered goods"
+  ]
+}

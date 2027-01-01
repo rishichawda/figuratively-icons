@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="6" y="28" width="96" height="86" rx="4" fill="blue" stroke="blue" stroke-width="2.5"/>
+  <path d="M14 38v66M22 38v66M30 38v66" stroke="blue.s" stroke-width="3"/>
+  <rect x="38" y="36" width="64" height="70" rx="2" fill="slate" stroke="slate" stroke-width="2.5"/>
+  <g class="act">
+    <rect x="44" y="70" width="28" height="34" rx="3" fill="cocoa" stroke="cocoa" stroke-width="2.5"/>
+    <rect x="72" y="58" width="28" height="46" rx="3" fill="rose.s" stroke="rose.s" stroke-width="2.5"/>
+    <rect x="52" y="50" width="20" height="20" rx="3" fill="amber" stroke="amber" stroke-width="2.5"/>
+  </g>
+  <path d="M102 28l34-10v106l-34-10z" fill="blue.s" stroke="blue.s" stroke-width="2.5"/>
+  <path d="M119 26v92" stroke="steel.l" stroke-width="3"/>
+  <rect x="108" y="68" width="6" height="9" rx="2" fill="slate" stroke="slate" stroke-width="2.5"/>
+  <rect x="6" y="24" width="14" height="8" rx="2" fill="slate" stroke="slate" stroke-width="2.5"/>
+  <rect x="6" y="110" width="14" height="8" rx="2" fill="slate" stroke="slate" stroke-width="2.5"/>
+  <path d="M54 71.5H62V82.5H54V71.5Z" fill="cocoa.d"/>
+  <path d="M82 57.5H90V69.5H82V57.5Z" fill="rose.d"/>
+  <path d="M58 49.5H66V57.5H58V49.5Z" fill="amber.d"/>
+</svg>

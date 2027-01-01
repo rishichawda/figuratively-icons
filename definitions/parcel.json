@@ -1,0 +1,25 @@
+{
+  "area": "transport",
+  "standsFor": "a physical item or order on its way",
+  "use": "Follow an order through packing, shipping and delivery with it. In software it can stand for a package that is published or installed.",
+  "mustShow": "taped box seen from a corner, with a label",
+  "moves": "label",
+  "not": {
+    "container": "cardboard and tape, not ribbed steel"
+  },
+  "tags": [
+    "package",
+    "box",
+    "order",
+    "shipment"
+  ],
+  "slots": [
+    {
+      "x": 45,
+      "y": 92,
+      "max": 38,
+      "anchor": "middle",
+      "fill": "ink"
+    }
+  ]
+}

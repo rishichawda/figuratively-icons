@@ -1,0 +1,24 @@
+{
+  "variantOf": "parcel",
+  "differsBy": "state",
+  "standsFor": "an order sent back",
+  "use": "Use it for goods sent back, a refund in progress or an order somebody withdrew. For a delivery on its way or one that failed, use `parcel`, the second with a mark that says so.",
+  "mustShow": "box with an arrow that turns back",
+  "moves": "the arrow",
+  "not": {},
+  "tags": [
+    "delivery failed",
+    "return",
+    "order cancelled",
+    "bad buy"
+  ],
+  "slots": [
+    {
+      "x": 45,
+      "y": 92,
+      "max": 38,
+      "anchor": "middle",
+      "fill": "ink"
+    }
+  ]
+}

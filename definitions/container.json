@@ -1,0 +1,26 @@
+{
+  "area": "transport",
+  "standsFor": "a sealed standard unit moved whole: freight or software",
+  "use": "Show cargo in a standard box, or software packed with everything it needs to run. It works in port logistics and in deployment diagrams.",
+  "mustShow": "ribbed steel box with door bars",
+  "moves": "the door bars",
+  "not": {
+    "parcel": "ribs and bars, not tape",
+    "server": "no drives"
+  },
+  "tags": [
+    "shipping container",
+    "docker image",
+    "freight",
+    "unit"
+  ],
+  "slots": [
+    {
+      "x": 45,
+      "y": 75,
+      "max": 50,
+      "anchor": "middle",
+      "fill": "ink"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M16 62l56 22v52l-56-24z" fill="cocoa.s" stroke="cocoa.s" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 -5.48)"/>
+  <path d="M128 62L72 84v52l56-24z" fill="cocoa" stroke="cocoa" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 -5.48)"/>
+  <path d="M16 62l56-22 56 22-56 22z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 -5.48)"/>
+  <path d="M34 69l38-15 38 15-38 15z" fill="cocoa.d" transform="matrix(0.9565 0 0 0.9565 3.13 -5.48)"/>
+  <path d="M16 62L4 82l56 23 12-21zM128 62l12 20-56 23-12-21z" fill="cocoa.l" stroke="cocoa.l" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 -5.48)"/>
+  <g transform="translate(3.13 -5.48) scale(0.95652)">
+    <g class="act">
+      <circle cx="53" cy="50" r="19" fill="rose.s"/>
+      <path d="M37 56C46 60 60 57 69 46" stroke="paper" stroke-width="3.4" data-area=""/>
+      <path d="M76 26H102Q106 26 106 30V76Q106 80 102 80H76Q72 80 72 76V30Q72 26 76 26Z" fill="blue"/>
+    </g>
+    <path d="M76 26H79V80H76Q72 80 72 76V30Q72 26 76 26Z" fill="blue.d"/>
+    <path d="M86 38H98M86 47H94" stroke="paper" stroke-width="4" data-area=""/>
+    <path d="M16 62L4 82L60 105L72 84ZM128 62L140 82L84 105L72 84Z" fill="cocoa.l"/>
+    <path d="M17 62.400L72 84L127 62.400" stroke="cocoa.s" stroke-width="2" data-area=""/>
+  </g>
+</svg>

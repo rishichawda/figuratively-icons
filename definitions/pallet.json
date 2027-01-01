@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "goods ready to be moved by machine",
+  "use": "Use it for storage by the pallet, a bulk order or a space in a lorry. For the vehicle that lifts it, use `forklift`.",
+  "mustShow": "wooden deck of boards on blocks",
+  "moves": "the deck",
+  "not": {
+    "parcel": "it carries many boxes",
+    "conveyor": "it is lifted, it does not run"
+  },
+  "tags": [
+    "bulk order",
+    "skid",
+    "palletised",
+    "storage space"
+  ]
+}

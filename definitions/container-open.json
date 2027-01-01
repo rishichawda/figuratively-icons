@@ -1,0 +1,15 @@
+{
+  "variantOf": "container",
+  "differsBy": "state",
+  "standsFor": "a sealed unit being filled or emptied",
+  "use": "Use it for loading, customs checks or a look inside an image. For the sealed unit, use `container`.",
+  "mustShow": "container with open doors and boxes inside",
+  "moves": "the boxes",
+  "not": {},
+  "tags": [
+    "unsealed",
+    "loading a container",
+    "customs check",
+    "unpack image"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "container",
+  "differsBy": "addition",
+  "standsFor": "many units handled as one load",
+  "use": "Use it for a port, a full load or several services shipped the same way. For one unit, use `container`.",
+  "mustShow": "three containers stacked",
+  "moves": "the top container",
+  "not": {},
+  "tags": [
+    "terminal yard",
+    "many containers",
+    "cargo stack",
+    "container fleet"
+  ]
+}

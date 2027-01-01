@@ -1,0 +1,15 @@
+{
+  "variantOf": "parcel",
+  "differsBy": "state",
+  "mark": "check",
+  "standsFor": "an order that has arrived",
+  "use": "Use it for a completed delivery, goods that were received or an order without faults. For one on its way, use `parcel`.",
+  "mustShow": "box with the check mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "delivery complete",
+    "received",
+    "order fulfilled"
+  ]
+}
