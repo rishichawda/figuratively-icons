@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "a light powered two-wheeler",
+  "use": "Show a food courier, a moped rental or a short city trip with a motor. It fills the gap between `bicycle` and `car`.",
+  "mustShow": "step-through body with a seat and handlebar",
+  "moves": "headlamp",
+  "not": {
+    "bicycle": "a body and no pedals"
+  },
+  "tags": [
+    "moped",
+    "motorbike",
+    "delivery",
+    "ride"
+  ]
+}

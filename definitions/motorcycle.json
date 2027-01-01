@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "fast transport for one",
+  "use": "Show a courier, a ride alone or getting through where cars cannot. For a light two-wheeler in town, use `scooter`.",
+  "mustShow": "heavy two-wheeler with a tank and an engine",
+  "moves": "the engine",
+  "not": {
+    "scooter": "heavy, with an engine between the knees",
+    "bicycle": "it has an engine"
+  },
+  "tags": [
+    "motorbike",
+    "biker",
+    "courier ride",
+    "vehicle"
+  ]
+}

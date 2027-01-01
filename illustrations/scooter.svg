@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10 98c0-24 12-34 32-34h22v26h28l4 14H18a8 8 0 0 1-8-6z" fill="green" stroke="green" stroke-width="2.5"/>
+  <rect x="22" y="52" width="48" height="13" rx="6.5" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5"/>
+  <path d="M96 32h13l19 60-12 10-24 2-4-14h14z" fill="green" stroke="green" stroke-width="2.5"/>
+  <path d="M84 26h18l5 12" stroke="slate" stroke-width="6.5"/>
+  <circle cx="114" cy="44" r="8" fill="amber.l" stroke="amber.l" stroke-width="2.5" class="act"/>
+  <circle cx="34" cy="110" r="17" fill="slate" stroke="slate" stroke-width="2.5"/>
+  <circle cx="34" cy="110" r="7" fill="steel.l" stroke="steel.l" stroke-width="2.5"/>
+  <circle cx="116" cy="110" r="17" fill="slate" stroke="slate" stroke-width="2.5"/>
+  <circle cx="116" cy="110" r="7" fill="steel.l" stroke="steel.l" stroke-width="2.5"/>
+  <circle cx="114" cy="44" r="6.8" stroke="amber" stroke-width="2.4"/>
+  <path d="M22 84C27 76 36 73 48 73H58" stroke="green.d" stroke-width="2.6" data-area=""/>
+  <path d="M10.5 82H11.5Q14 82 14 84.5V88.5Q14 91 11.5 91H10.5Q8 91 8 88.5V84.5Q8 82 10.5 82Z" fill="rose.d"/>
+  <path d="M66 92H92" stroke="steel" stroke-width="3"/>
+  <circle cx="34" cy="110" r="2.4" fill="steel.d"/>
+  <circle cx="116" cy="110" r="2.4" fill="steel.d"/>
+</svg>

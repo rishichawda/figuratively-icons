@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "transport under a person's own power",
+  "use": "Show a commute, a courier or a cycle route. It is the choice for travel without an engine in a comparison of transport modes.",
+  "mustShow": "diamond frame with two wheels, a saddle and handlebars",
+  "moves": "the wheels",
+  "not": {
+    "scooter": "an open frame and thin wheels"
+  },
+  "tags": [
+    "bike",
+    "cycling",
+    "ride",
+    "courier"
+  ]
+}
