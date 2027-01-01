@@ -87,6 +87,8 @@ test('a drawing whose contrast line passes the edge of the canvas is moved or ma
   assert.equal(fitted(inside, 24), inside);
   // there is room on the other side
   assert.equal(fitted('<rect x="-1" y="4" width="10" height="16" fill="blue"/>', 24), '<g transform="translate(1 0)"><rect x="-1" y="4" width="10" height="16" fill="blue"/></g>');
+  const wide = fitted('<rect x="-1.5" y="4" width="147.006" height="16" fill="blue"/>', 144);
+  assert.equal(fitted(wide, 144), wide, 'once is enough, whatever the size rounds to');
   // a line counts with its width: this one reaches from -1 to 25
   assert.equal(fitted('<rect x="0" y="0" width="24" height="24" fill="blue" stroke="blue.d" stroke-width="2"/>', 24), '<g transform="translate(0.923 0.923) scale(0.923)"><rect x="0" y="0" width="24" height="24" fill="blue" stroke="blue.d" stroke-width="2"/></g>');
 });

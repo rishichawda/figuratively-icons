@@ -174,7 +174,8 @@ export function fitted(drawing: string, canvas: number): string {
   const right = Math.max(...boxes.map(box => box.fRight)), bottom = Math.max(...boxes.map(box => box.fBottom));
   // less than this cannot be seen
   if (Math.min(left, top) > -0.05 && Math.max(right, bottom) < canvas + 0.05) return drawing;
-  const size = Math.min(1, canvas / (right - left), canvas / (bottom - top));
+  // rounded down, so that the rounding cannot push an edge out again
+  const size = Math.min(1, Math.floor(1000 * Math.min(canvas / (right - left), canvas / (bottom - top))) / 1000);
   /** The smallest move that brings both ends inside. */
   const move = (from: number, to: number): number => Math.max(-from * size, Math.min(0, canvas - to * size));
   const round = (n: number): number => +n.toFixed(3);
