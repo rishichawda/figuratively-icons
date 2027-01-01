@@ -3,7 +3,23 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { iconDrawing, readIcons, readMarks, type Entry, type MarkEntry } from './data.ts';
-import { cut, fitted, strong } from './shapes.ts';
+
+const main = import.meta.url === pathToFileURL(process.argv[1] ?? '').href;
+const src = new URL('../src/', import.meta.url);
+const out = new URL('gen/', src);
+/** Only what differs is touched, because the dev server or a test may be reading these files. */
+const put = (path: string, text: string): void => {
+  const file = new URL(path, out);
+  if (!existsSync(file) || readFileSync(file, 'utf8') !== text) writeFileSync(file, text);
+};
+const theme = readFileSync(new URL('theme.json', src), 'utf8');
+const themeModule = (json: string): string => `export default ${json.trim()} as const;\n`;
+// the geometry paints with the theme's module, so that one is written before the geometry is loaded
+if (main) {
+  for (const set of ['icons/', 'illustrations/']) mkdirSync(new URL(set, out), { recursive: true });
+  put('theme.ts', themeModule(theme));
+}
+const { cut, fitted, strong } = await import('./shapes.ts');
 
 /** The text of each module, by its path under src/gen/. */
 export function modules(icons: Record<string, Entry>, marks: Record<string, MarkEntry>, theme: string): Record<string, string> {
@@ -29,7 +45,7 @@ export function modules(icons: Record<string, Entry>, marks: Record<string, Mark
   };
   const sets = Object.keys(drawn) as (keyof typeof drawn)[];
   return {
-    'theme.ts': `export default ${theme.trim()} as const;\n`,
+    'theme.ts': themeModule(theme),
     'marks.ts': `/** A small state that goes over any icon. */\nexport type Mark = ${union(Object.keys(marks))};\n\n/** Each mark for both canvases. */\nexport const marks: Record<Mark, Record<24 | 144, string> & { strong?: string; corner?: true }> = ${JSON.stringify(Object.fromEntries(Object.entries(marks).map(([name, mark]) => [name, from(`marks/${name}`, () => marked(mark))])))};\n`,
     ...Object.fromEntries(sets.flatMap(set => [
       ...names.map(name => [`${set}/${name}.ts`, `import type { Drawing } from '../../draw.ts';\n\nconst drawing: Drawing = ${JSON.stringify(from(`${set}/${name}`, () => drawn[set](icons[name]!)))};\nexport default drawing;\n`]),
@@ -57,17 +73,10 @@ ${names.map((name, i) => `  '${name}': { ...${'ab'[s]}${i}, ...definitions['${na
   };
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
-  const src = new URL('../src/', import.meta.url);
-  const out = new URL('gen/', src);
-  for (const set of ['icons/', 'illustrations/']) mkdirSync(new URL(set, out), { recursive: true });
-  const written = modules(readIcons(), readMarks(), readFileSync(new URL('theme.json', src), 'utf8'));
-  // only what differs is touched, because the dev server or a test may be reading these files
+if (main) {
+  const written = modules(readIcons(), readMarks(), theme);
   for (const path of readdirSync(out, { recursive: true, encoding: 'utf8' }).map(file => file.replaceAll('\\', '/'))) {
     if (path.endsWith('.ts') && !(path in written)) rmSync(new URL(path, out));
   }
-  for (const [path, text] of Object.entries(written)) {
-    const file = new URL(path, out);
-    if (!existsSync(file) || readFileSync(file, 'utf8') !== text) writeFileSync(file, text);
-  }
+  for (const [path, text] of Object.entries(written)) put(path, text);
 }

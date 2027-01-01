@@ -1,6 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { areas, files, iconDrawing, incomplete, readIcons, readMarks, resolve, type Entry } from '../scripts/data.ts';
 import { barPlaces } from '../scripts/slots.ts';
 import { cut, fitted, strong } from '../scripts/shapes.ts';
@@ -106,6 +109,18 @@ test('an old name is not the name of another icon, now or before', () => {
   const old = entries.flatMap(([, icon]) => icon.formerly ?? []);
   assert.equal(new Set(old).size, old.length);
   for (const was of old) assert.ok(!(was in icons), was);
+});
+
+test('the modules can be written without the old ones', () => {
+  const build = new URL('../build/', import.meta.url);
+  mkdirSync(build, { recursive: true });
+  const copy = mkdtempSync(fileURLToPath(new URL('gen-', build)));
+  try {
+    for (const part of ['scripts', 'src', 'definitions', 'icons', 'illustrations', 'marks', 'areas.json', 'package.json']) cpSync(new URL(`../${part}`, import.meta.url), join(copy, part), { recursive: true });
+    rmSync(join(copy, 'src/gen'), { recursive: true });
+    execFileSync('node', ['scripts/generate.ts'], { cwd: copy, stdio: 'pipe' });
+    for (const file of ['theme.ts', 'icons.ts', 'marks.ts', 'icons/bell.ts']) assert.equal(readFileSync(join(copy, 'src/gen', file), 'utf8'), readFileSync(new URL(`../src/gen/${file}`, import.meta.url), 'utf8'), file);
+  } finally { rmSync(copy, { recursive: true, force: true }); }
 });
 
 test('the record of released names belongs to this version', () => {
