@@ -1,0 +1,15 @@
+{
+  "variantOf": "photo",
+  "differsBy": "addition",
+  "standsFor": "many pictures together",
+  "use": "Use it for an album, a gallery or several shots of the same thing. For one picture, use `photo`.",
+  "mustShow": "pictures lying on each other",
+  "moves": "the front picture",
+  "not": {},
+  "tags": [
+    "album of photos",
+    "gallery view",
+    "picture collection",
+    "prints"
+  ]
+}

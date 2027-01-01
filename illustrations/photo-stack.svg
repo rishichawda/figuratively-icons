@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(10 96 60)">
+    <path d="M50 19H128Q136 19 136 27V85Q136 93 128 93H50Q42 93 42 85V27Q42 19 50 19Z" fill="orange"/>
+    <circle cx="127" cy="29" r="5" fill="orange.l"/>
+  </g>
+  <g transform="rotate(-6 60 60)">
+    <path d="M32 27H116Q124 27 124 35V97Q124 105 116 105H32Q24 105 24 97V35Q24 27 32 27Z" fill="page" stroke="page" stroke-width="5"/>
+    <path d="M32 27H116Q124 27 124 35V97Q124 105 116 105H32Q24 105 24 97V35Q24 27 32 27Z" fill="amber"/>
+    <circle cx="40" cy="34.5" r="4.8" fill="lemon.l"/>
+  </g>
+  <path d="M15.4 46.2H106.6Q114.7 46.2 114.7 54.3V121.8Q114.7 129.9 106.6 129.9H15.4Q7.3 129.9 7.3 121.8V54.3Q7.3 46.2 15.4 46.2Z" fill="page" stroke="page" stroke-width="5"/>
+  <g class="act">
+    <path d="M15.4 46.2H106.6Q114.7 46.2 114.7 54.3V121.8Q114.7 129.9 106.6 129.9H15.4Q7.3 129.9 7.3 121.8V54.3Q7.3 46.2 15.4 46.2Z" fill="blue"/>
+    <g transform="translate(0.25 27.3) scale(0.84375)">
+      <path d="M18 22H126Q136 22 136 32V112H8V32Q8 22 18 22Z" fill="blue"/>
+      <circle cx="42" cy="48" r="11" fill="lemon"/>
+      <path d="M88 54a6 6 0 0 1 .6-12 9.600 9.600 0 0 1 18-1.800 7 7 0 0 1 5.400 13.800z" fill="white.l"/>
+      <path d="M8 98L38 67.500a6 6 0 0 1 8.600 0L100 122H18a10 10 0 0 1-10-10z" fill="green"/>
+      <path d="M56 122L92 78.500a6 6 0 0 1 9.300 0L136 112a10 10 0 0 1-10 10z" fill="green.d"/>
+    </g>
+  </g>
+</svg>

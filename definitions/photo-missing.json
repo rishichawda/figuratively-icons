@@ -1,0 +1,15 @@
+{
+  "variantOf": "photo",
+  "differsBy": "state",
+  "standsFor": "a picture that is not there",
+  "use": "Use it for a broken image, a placeholder or a profile without a photo. For a picture, use `photo`.",
+  "mustShow": "dashed frame around a pale sun and hills",
+  "moves": "the sun",
+  "not": {},
+  "tags": [
+    "broken image",
+    "placeholder",
+    "no image",
+    "image not found"
+  ]
+}

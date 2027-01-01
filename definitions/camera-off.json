@@ -1,0 +1,15 @@
+{
+  "variantOf": "camera",
+  "differsBy": "state",
+  "mark": "off",
+  "standsFor": "no pictures taken here",
+  "use": "Use it for a ban on photographs, a camera without permission or a lens that is covered. For taking pictures, use `camera`.",
+  "mustShow": "camera with the off mark",
+  "moves": "the line",
+  "not": {},
+  "tags": [
+    "no photos",
+    "camera disabled",
+    "photography banned"
+  ]
+}

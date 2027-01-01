@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0.87 2.09) scale(0.97778)">
+    <g transform="rotate(12 90 60)">
+      <path d="M52 12H124Q128 12 128 16V102Q128 106 124 106H52Q48 106 48 102V16Q48 12 52 12Z" fill="white"/>
+      <path d="M58 20H118Q120 20 120 22V80Q120 82 118 82H58Q56 82 56 80V22Q56 20 58 20Z" fill="blue"/>
+      <circle cx="104" cy="38" r="8" fill="blue.l"/>
+      <path d="M56 82V66l18-16 16 14 10-8 20 18v6a2 2 0 0 1-2 2H58a2 2 0 0 1-2-2z" fill="blue.d"/>
+    </g>
+    <g transform="rotate(-9 60 82)">
+      <path d="M19.5 31H96.5Q101.5 31 101.5 36V129Q101.5 134 96.5 134H19.5Q14.5 134 14.5 129V36Q14.5 31 19.5 31Z" fill="steel" class="act"/>
+      <path d="M20 32H96Q100 32 100 36V128Q100 132 96 132H20Q16 132 16 128V36Q16 32 20 32Z" fill="white"/>
+      <path d="M26 40H90Q92 40 92 42V104Q92 106 90 106H26Q24 106 24 104V42Q24 40 26 40Z" fill="orange"/>
+      <circle cx="73" cy="57" r="9" fill="lemon"/>
+      <path d="M24 106V94l22-26 17 19 11-11 18 21v9z" fill="rose.d"/>
+      <path d="M34 119C40 112 43 125 49 118S59 125 66 118 76 120 82 118" stroke="slate" stroke-width="4" data-area=""/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "area": "media",
+  "standsFor": "a picture",
+  "use": "Stand for an image file, a gallery or the picture area of a layout. The act of taking it is `camera`.",
+  "mustShow": "framed landscape with a hill and a sun",
+  "moves": "sun",
+  "not": {
+    "map": "a view, no route"
+  },
+  "tags": [
+    "image",
+    "picture",
+    "gallery",
+    "thumbnail"
+  ]
+}

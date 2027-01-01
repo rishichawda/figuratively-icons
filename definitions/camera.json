@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "taking a photograph",
+  "use": "Mark the step where a still picture is taken, or the photo permission of an app. It also suits a photographer or a press kit.",
+  "mustShow": "body with a round lens and a shutter button",
+  "moves": "lens",
+  "not": {
+    "video": "a round lens facing you",
+    "security-camera": "hand-held"
+  },
+  "tags": [
+    "shutter",
+    "photography",
+    "capture",
+    "snapshot"
+  ]
+}

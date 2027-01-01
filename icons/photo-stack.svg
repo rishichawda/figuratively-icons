@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(12 15 9)">
+    <path d="M9.1 2.3H19.4Q21 2.3 21 3.9V12.7Q21 14.3 19.4 14.3H9.1Q7.5 14.3 7.5 12.7V3.9Q7.5 2.3 9.1 2.3Z" fill="orange"/>
+  </g>
+  <g transform="rotate(5 13 11)">
+    <path d="M6.8 4.6H18.6Q20.2 4.6 20.2 6.2V15.5Q20.2 17.1 18.6 17.1H6.8Q5.2 17.1 5.2 15.5V6.2Q5.2 4.6 6.8 4.6Z" fill="page" stroke="page" stroke-width="2.2"/>
+    <path d="M6.8 4.6H18.6Q20.2 4.6 20.2 6.2V15.5Q20.2 17.1 18.6 17.1H6.8Q5.2 17.1 5.2 15.5V6.2Q5.2 4.6 6.8 4.6Z" fill="amber"/>
+  </g>
+  <path d="M3 8.45H16.9Q18.45 8.45 18.45 10V20.6Q18.45 22.15 16.9 22.15H3Q1.45 22.15 1.45 20.6V10Q1.45 8.45 3 8.45Z" fill="page" stroke="page" stroke-width="2.2"/>
+  <g class="act">
+    <path d="M3 8.45H16.9Q18.45 8.45 18.45 10V20.6Q18.45 22.15 16.9 22.15H3Q1.45 22.15 1.45 20.6V10Q1.45 8.45 3 8.45Z" fill="blue"/>
+    <g transform="translate(-0.23 5.16) scale(0.848)">
+      <path d="M3.8 3.7H20.2Q22.2 3.7 22.2 5.7V18.3H1.8V5.7Q1.8 3.7 3.8 3.7Z" fill="blue"/>
+      <circle cx="7.3" cy="8.3" r="2" fill="lemon"/>
+      <path d="M1.800 16.400L6.900 11.500a1.300 1.300 0 0 1 1.800 0L17.500 20.300H3.800a2 2 0 0 1-2-2z" fill="green"/>
+      <path d="M9.500 20.300L15.300 13.200a1.200 1.200 0 0 1 1.900 0L22.200 18.300a2 2 0 0 1-2 2z" fill="green.d"/>
+    </g>
+  </g>
+</svg>

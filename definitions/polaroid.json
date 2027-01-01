@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "a picture you can hold at once",
+  "use": "Use it for a memory, a snapshot or a photo wall. For any picture, use `photo`. For taking pictures, use `camera`.",
+  "mustShow": "two instant photos with a wide white edge",
+  "moves": "the photo in front",
+  "not": {
+    "photo": "on paper, in the hand",
+    "camera": "the picture, not the device"
+  },
+  "tags": [
+    "instant photo",
+    "snapshot",
+    "memory",
+    "printed photo"
+  ]
+}
