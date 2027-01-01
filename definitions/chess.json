@@ -1,0 +1,16 @@
+{
+  "area": "sport",
+  "standsFor": "strategy",
+  "use": "Head a section on planning against competitors, or a step where moves are weighed several turns ahead. It also labels the game itself.",
+  "mustShow": "knight piece on a base with board squares",
+  "moves": "the square it stands on",
+  "not": {
+    "puzzle": "an opponent, not a fit"
+  },
+  "tags": [
+    "strategy",
+    "tactics",
+    "game",
+    "move"
+  ]
+}

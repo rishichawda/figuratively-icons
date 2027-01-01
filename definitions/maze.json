@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "a way that is hard to find",
+  "use": "Use it for a confusing menu, red tape or a problem with many dead ends. For a choice between clear ways, use `signpost`.",
+  "mustShow": "square of walls with a path through it",
+  "moves": "the path",
+  "not": {
+    "puzzle": "a way, not a part",
+    "signpost": "nobody shows the way"
+  },
+  "tags": [
+    "labyrinth",
+    "complexity",
+    "dead end",
+    "bureaucracy"
+  ]
+}

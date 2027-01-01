@@ -1,0 +1,15 @@
+{
+  "variantOf": "chess",
+  "differsBy": "view",
+  "standsFor": "the piece with the most freedom",
+  "use": "Use it for the strongest option, a versatile person or a move with wide reach. For the piece to protect, use `chess-king`.",
+  "mustShow": "queen with a pointed crown",
+  "moves": "the crown",
+  "not": {},
+  "tags": [
+    "strongest piece",
+    "most powerful",
+    "versatile",
+    "best move"
+  ]
+}

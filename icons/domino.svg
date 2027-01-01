@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1.7 19.8H22.3Q23.3 19.8 23.3 20.8V21.6Q23.3 22.6 22.3 22.6H1.7Q0.7 22.6 0.7 21.6V20.8Q0.7 19.8 1.7 19.8Z" fill="cocoa.d"/>
+  <g transform="rotate(0 23.78 19.8)">
+    <path d="M20.38 7.2H22.88Q23.78 7.2 23.78 8.1V18.9Q23.78 19.8 22.88 19.8H20.38Q19.48 19.8 19.48 18.9V8.1Q19.48 7.2 20.38 7.2Z" fill="white.s"/>
+    <path d="M20.38 13.5H22.88" stroke="steel.d" stroke-width="0.8"/>
+    <circle cx="21.63" cy="10.3" r="1" fill="ink"/>
+    <circle cx="21.63" cy="16.7" r="1" fill="ink"/>
+  </g>
+  <g transform="rotate(20 14.87 19.8)">
+    <path d="M11.47 7.2H13.97Q14.87 7.2 14.87 8.1V18.9Q14.87 19.8 13.97 19.8H11.47Q10.57 19.8 10.57 18.9V8.1Q10.57 7.2 11.47 7.2Z" fill="white.s"/>
+    <path d="M11.47 13.5H13.97" stroke="steel.d" stroke-width="0.8"/>
+    <circle cx="12.72" cy="10.3" r="1" fill="ink"/>
+    <circle cx="12.72" cy="16.7" r="1" fill="ink"/>
+  </g>
+  <g transform="rotate(48 3.7 19.8)">
+    <path d="M0.3 7.2H2.8Q3.7 7.2 3.7 8.1V18.9Q3.7 19.8 2.8 19.8H0.3Q-0.6 19.8 -0.6 18.9V8.1Q-0.6 7.2 0.3 7.2Z" fill="black" class="act"/>
+    <path d="M0.3 13.5H2.8" stroke="paper" stroke-width="0.8"/>
+    <circle cx="1.55" cy="10.3" r="1" fill="paper"/>
+    <circle cx="1.55" cy="16.7" r="1" fill="paper"/>
+  </g>
+</svg>

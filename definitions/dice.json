@@ -1,0 +1,16 @@
+{
+  "area": "sport",
+  "standsFor": "chance",
+  "use": "Mark a random choice, a chance event or a simulation with drawn numbers. It also suits board games and explanations of probability.",
+  "mustShow": "two dice seen from the front with pips",
+  "moves": "pips",
+  "not": {
+    "puzzle": "pips, luck not fit"
+  },
+  "tags": [
+    "random",
+    "probability",
+    "luck",
+    "game"
+  ]
+}

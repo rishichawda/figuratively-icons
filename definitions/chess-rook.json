@@ -1,0 +1,14 @@
+{
+  "variantOf": "chess",
+  "differsBy": "view",
+  "standsFor": "the rook in chess",
+  "use": "Use it for a lesson, a rule or a puzzle about this piece. For strategy, use `chess`. For a place that is well defended, use `castle`.",
+  "mustShow": "rook with battlements",
+  "moves": "the battlements",
+  "not": {},
+  "tags": [
+    "tower piece",
+    "castling",
+    "straight lines"
+  ]
+}

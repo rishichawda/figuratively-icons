@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "one fall that causes the next",
+  "use": "Use it for a cascading failure, a chain of effects or one decision that settles many. For all at once, use `bowling`.",
+  "mustShow": "row of tiles, each falling onto the next",
+  "moves": "the first tile",
+  "not": {
+    "bowling": "one after another",
+    "bricks": "they fall, they do not hold"
+  },
+  "tags": [
+    "cascade",
+    "chain reaction",
+    "domino effect",
+    "knock-on"
+  ]
+}

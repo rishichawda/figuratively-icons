@@ -1,0 +1,14 @@
+{
+  "variantOf": "chess",
+  "differsBy": "view",
+  "standsFor": "the king in chess",
+  "use": "Use it for the end of a game, a rule or the piece that must not fall. For strategy, use `chess`. For one part that everything hangs on, use `single-point-of-failure`.",
+  "mustShow": "king with a cross on the crown",
+  "moves": "the cross",
+  "not": {},
+  "tags": [
+    "checkmate",
+    "king piece",
+    "end of the game"
+  ]
+}

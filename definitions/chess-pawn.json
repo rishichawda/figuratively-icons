@@ -1,0 +1,15 @@
+{
+  "variantOf": "chess",
+  "differsBy": "view",
+  "standsFor": "a small piece that opens the game",
+  "use": "Use it for a first step, a junior role or a minor cost for a larger aim. For strategy, use `chess`.",
+  "mustShow": "pawn with a round head and a collar",
+  "moves": "the head",
+  "not": {},
+  "tags": [
+    "first move",
+    "junior",
+    "sacrifice",
+    "smallest piece"
+  ]
+}

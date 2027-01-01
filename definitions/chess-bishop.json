@@ -1,0 +1,14 @@
+{
+  "variantOf": "chess",
+  "differsBy": "view",
+  "standsFor": "the bishop in chess",
+  "use": "Use it for a lesson, a rule or a puzzle about this piece. For strategy, use `chess`. For a person who advises, use `adviser`.",
+  "mustShow": "bishop with a slit in its tall head",
+  "moves": "the slit",
+  "not": {},
+  "tags": [
+    "diagonal",
+    "chess piece",
+    "chess lesson"
+  ]
+}
