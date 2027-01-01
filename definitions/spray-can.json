@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "colour from a can",
+  "use": "Use it for street art, a quick coat of colour or something wild and young. For paint with a brush, use `paint-brush`. For a cleaning spray, use `cleaner`.",
+  "mustShow": "can with a cap and a cloud of colour",
+  "moves": "the cloud",
+  "not": {
+    "paint-brush": "sprayed, not brushed",
+    "fire-extinguisher": "holds colour, not foam"
+  },
+  "tags": [
+    "graffiti",
+    "street art",
+    "aerosol",
+    "spray paint"
+  ]
+}

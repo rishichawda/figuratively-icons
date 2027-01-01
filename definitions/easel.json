@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "a work in progress that others may see",
+  "use": "Use it for a painting, a draft or a creative class. For the finished picture, use `photo`.",
+  "mustShow": "wooden stand with a canvas",
+  "moves": "the picture",
+  "not": {
+    "whiteboard": "art, not work",
+    "palette": "the picture, not the colours"
+  },
+  "tags": [
+    "canvas",
+    "painting",
+    "draft",
+    "art class"
+  ]
+}

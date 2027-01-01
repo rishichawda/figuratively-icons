@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "putting colour on a surface",
+  "use": "Show decorating, an art class or the step that gives a design its finish. Choosing the colours comes first, and that is `palette`.",
+  "mustShow": "bristles in a metal band on a long handle, with a stroke of paint",
+  "moves": "the stroke of paint",
+  "not": {
+    "palette": "applies the colour, does not choose it",
+    "pen": "bristles and a metal band"
+  },
+  "tags": [
+    "paint",
+    "brush",
+    "artwork",
+    "decorate"
+  ]
+}

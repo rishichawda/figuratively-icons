@@ -1,0 +1,16 @@
+{
+  "area": "media",
+  "standsFor": "choosing colours, or visual design",
+  "use": "Mark the choice of colours, a design system or a visual style. The act of painting has its own icon, `paint-brush`.",
+  "mustShow": "kidney-shaped board with paint dabs and a thumb hole",
+  "moves": "one dab",
+  "not": {
+    "flower": "a thumb hole"
+  },
+  "tags": [
+    "design",
+    "colour",
+    "art",
+    "theme"
+  ]
+}

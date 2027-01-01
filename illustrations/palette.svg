@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 4.5) scale(1)">
+    <path d="M74 14c36 0 63 23 63 52 0 21-16 31-33 29-13-2-20 5-16 15 5 12-4 22-20 20C32 126 7 104 7 72 7 40 36 14 74 14z" fill="cocoa.d"/>
+  </g>
+  <path d="M74 14c36 0 63 23 63 52 0 21-16 31-33 29-13-2-20 5-16 15 5 12-4 22-20 20C32 126 7 104 7 72 7 40 36 14 74 14z" fill="cocoa" stroke="cocoa" stroke-width="2.5"/>
+  <circle cx="62" cy="106" r="9" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5"/>
+  <circle cx="34" cy="58" r="11" fill="rose.d"/>
+  <circle cx="60" cy="37" r="11" fill="amber"/>
+  <circle cx="92" cy="37" r="11" fill="green"/>
+  <circle cx="115" cy="60" r="11" fill="blue" class="act"/>
+  <circle cx="33" cy="87" r="10" fill="violet"/>
+  <circle cx="62" cy="107.5" r="7.6" fill="paper"/>
+  <path d="M52 72C66 62 84 62 98 70M58 84C66 78 76 77 84 80" stroke="cocoa.s" stroke-width="2.4" data-area=""/>
+  <circle cx="30.5" cy="54.5" r="3.4" fill="rose"/>
+  <circle cx="56.5" cy="33.5" r="3.4" fill="amber.l"/>
+  <circle cx="88.5" cy="33.5" r="3.4" fill="green.l"/>
+  <circle cx="111.5" cy="56.5" r="3.4" fill="blue.l"/>
+  <circle cx="30" cy="84" r="3" fill="violet.l"/>
+</svg>
