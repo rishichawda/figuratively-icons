@@ -136,7 +136,7 @@ The Iconify sets for small sizes are `iconify/icons-light.json`, `icons-dusk.jso
 
 ### draw.io
 
-Go to "File", then "Open library from", then "Device", and pick `figuratively-light.xml`, `figuratively-dusk.xml` or `figuratively-mono.xml` from `node_modules/figuratively-icons/dist/drawio/`. The search in draw.io then finds the icons by their tags.
+Go to "File", then "Libraries", then "Open library from", then "Device", and pick `figuratively-light.xml`, `figuratively-dusk.xml` or `figuratively-mono.xml` from `node_modules/figuratively-icons/dist/drawio/`. In the classic interface, "Open library from" is in the "File" menu itself. The search in draw.io then finds the icons by their tags.
 
 ## Use it with an agent
 
