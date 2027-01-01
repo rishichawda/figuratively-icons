@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "music blown on brass and reed",
+  "use": "Use it for jazz, a live band or an evening out. For a loud announcement, use `megaphone`. For one voice, use `microphone`.",
+  "mustShow": "golden horn with a wide bell and round keys",
+  "moves": "the keys",
+  "not": {
+    "trumpet": "curved, with keys",
+    "megaphone": "music, not a message"
+  },
+  "tags": [
+    "jazz",
+    "sax",
+    "brass",
+    "live band"
+  ]
+}

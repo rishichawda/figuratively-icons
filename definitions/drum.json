@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "a beat that keeps everyone in step",
+  "use": "Use it for rhythm, a concert or an announcement with some drama. For a tune, use `music`. For a steady pace, use `metronome`.",
+  "mustShow": "drum with sticks and zigzag cords",
+  "moves": "the sticks",
+  "not": {
+    "music": "rhythm, not melody",
+    "megaphone": "a build-up, not a message"
+  },
+  "tags": [
+    "beat",
+    "rhythm",
+    "drummer",
+    "percussion"
+  ]
+}

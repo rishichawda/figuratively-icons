@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 60h120v50c0 14-26 24-60 24s-60-10-60-24z" fill="rose.d"/>
+  <path d="M12 60h96v68.500c-10 3.500-22 5.500-36 5.500-34 0-60-10-60-24z" fill="rose.s"/>
+  <path d="M15 74l19 45 20-34 18 38 18-38 20 34 19-45" stroke="paper" stroke-width="4" data-area=""/>
+  <path d="M9 104v7c0 14 28 25 63 25s63-11 63-25v-7c0 14-28 25-63 25S9 118 9 104z" fill="amber"/>
+  <path d="M9 109v3c0 14 28 25 63 25s63-11 63-25v-3c0 14-28 25-63 25S9 123 9 109z" fill="amber.d"/>
+  <ellipse cx="72" cy="63" rx="63" ry="21" fill="amber.d"/>
+  <ellipse cx="72" cy="57" rx="63" ry="21" fill="amber"/>
+  <ellipse cx="72" cy="56.5" rx="52" ry="15.5" fill="white"/>
+  <ellipse cx="72" cy="58.5" rx="50" ry="13.2" fill="paper"/>
+  <g class="act">
+    <path d="M56 56L20 14M88 56L124 14" stroke="cocoa" stroke-width="6" data-area=""/>
+    <ellipse cx="58" cy="58" rx="6.4" ry="4.8" transform="rotate(49 58 58)" fill="cocoa.d"/>
+    <ellipse cx="86" cy="58" rx="6.4" ry="4.8" transform="rotate(-49 86 58)" fill="cocoa.d"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "a light, high tune",
+  "use": "Use it for a quiet melody, a lesson for beginners or folk music. For strings, use `violin`. For sound in general, use `music`.",
+  "mustShow": "long flute with holes, and notes above it",
+  "moves": "the notes",
+  "not": {
+    "violin": "blown, not bowed",
+    "trumpet": "soft, not loud"
+  },
+  "tags": [
+    "recorder",
+    "woodwind",
+    "piccolo",
+    "pan pipe"
+  ]
+}

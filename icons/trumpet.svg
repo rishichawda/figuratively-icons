@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8.300 11H14.800A3 3 0 0 1 14.800 17H8.300A3 3 0 0 1 8.300 11Z" stroke="amber.d" stroke-width="1.6" data-area=""/>
+  <path d="M4 11H16" stroke="amber" stroke-width="2.3"/>
+  <path d="M1.100 8.900a.5.5 0 0 1 .9-.3C2.600 9.500 3.300 9.900 4.600 9.900v2.200C3.300 12.100 2.600 12.500 2 13.400a.5.5 0 0 1-.9-.3z" fill="steel"/>
+  <path d="M14.500 9.900c3.100 0 5.300-1.800 6.600-4.700a.8.800 0 0 1 1.500.3v11a.8.800 0 0 1-1.500.3c-1.300-2.900-3.500-4.700-6.600-4.700z" fill="amber"/>
+  <g class="act">
+    <path d="M8.700 5.700V8.500M11.700 5.700V8.500M14.700 5.700V8.500" stroke="steel.d" stroke-width="1.9" data-area=""/>
+    <path d="M8.4 7.6H9Q9.8 7.6 9.8 8.4V17.5Q9.8 18.3 9 18.3H8.4Q7.6 18.3 7.6 17.5V8.4Q7.6 7.6 8.4 7.6Z" fill="amber.d"/>
+    <path d="M11.4 7.6H12Q12.8 7.6 12.8 8.4V17.5Q12.8 18.3 12 18.3H11.4Q10.6 18.3 10.6 17.5V8.4Q10.6 7.6 11.4 7.6Z" fill="amber.d"/>
+    <path d="M14.4 7.6H15Q15.8 7.6 15.8 8.4V17.5Q15.8 18.3 15 18.3H14.4Q13.6 18.3 13.6 17.5V8.4Q13.6 7.6 14.4 7.6Z" fill="amber.d"/>
+  </g>
+</svg>

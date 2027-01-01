@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "a fanfare",
+  "use": "Use it for good news, a festive opening or jazz. For an announcement to many, use `megaphone`.",
+  "mustShow": "brass horn with valves",
+  "moves": "the valves",
+  "not": {
+    "megaphone": "a celebration, not a message",
+    "speaker": "an instrument"
+  },
+  "tags": [
+    "fanfare",
+    "brass",
+    "jazz",
+    "herald"
+  ]
+}
