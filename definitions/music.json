@@ -1,0 +1,16 @@
+{
+  "area": "media",
+  "standsFor": "a tune or song",
+  "use": "Label a song, a playlist or background sound in a video. The device that plays it is `speaker`, and making it is `piano`.",
+  "mustShow": "two joined notes",
+  "moves": "notes",
+  "not": {
+    "speaker": "the tune, not the device"
+  },
+  "tags": [
+    "song",
+    "audio",
+    "melody",
+    "playlist"
+  ]
+}

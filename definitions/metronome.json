@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "a pace that is kept",
+  "use": "Use it for a cadence, a fixed interval or practice with discipline. For a beat with drama, use `drum`.",
+  "mustShow": "wooden pyramid with a swinging arm",
+  "moves": "the arm",
+  "not": {
+    "timer": "a pace, not a duration",
+    "drum": "even, not exciting"
+  },
+  "tags": [
+    "tempo",
+    "pace",
+    "cadence timer",
+    "interval"
+  ]
+}
