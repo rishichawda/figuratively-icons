@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "where most of it happens",
+  "use": "Show activity by hour, errors by service or any two scales with colour for the amount. For one value per category, use `chart`.",
+  "mustShow": "grid of squares from pale to dark",
+  "moves": "the darkest square",
+  "not": {
+    "chart": "colour for the amount, not height",
+    "data-table": "colours, not entries"
+  },
+  "tags": [
+    "activity grid",
+    "density",
+    "correlation matrix",
+    "hotspot"
+  ]
+}

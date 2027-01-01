@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "one thing measured on several scales",
+  "use": "Compare products, players or teams on five or more points at once. For one value for each thing, use `chart`. For a search with radio waves, use `radar`.",
+  "mustShow": "web with five corners and a filled shape on it",
+  "moves": "the filled shape",
+  "not": {
+    "chart": "many scales for one thing",
+    "radar": "a diagram, not a search"
+  },
+  "tags": [
+    "spider chart",
+    "skill profile",
+    "strengths and weaknesses",
+    "comparison"
+  ]
+}

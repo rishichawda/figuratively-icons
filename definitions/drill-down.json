@@ -1,0 +1,18 @@
+{
+  "area": "work",
+  "standsFor": "from one figure into what it is made of",
+  "use": "Use it when a reader opens a total to see its parts, for example sales of a year by month. For the first chart alone, use `chart`.",
+  "mustShow": "bar chart under a magnifier that shows the parts of one bar",
+  "moves": "the magnifier",
+  "markAt": "top-right",
+  "not": {
+    "chart": "a magnifier shows what one bar is made of",
+    "database-search": "a chart under the magnifier, not a database"
+  },
+  "tags": [
+    "breakdown",
+    "details view",
+    "explore report",
+    "zoom into data"
+  ]
+}

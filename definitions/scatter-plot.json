@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "many single cases seen together",
+  "use": "Use it to show how two measures relate, or which case lies far from the rest. For change over time, use `line-chart`.",
+  "mustShow": "dots around a slanted line, one far off",
+  "moves": "the dot far off",
+  "not": {
+    "line-chart": "single cases, not one course",
+    "vector-store": "two measures, not nearness"
+  },
+  "tags": [
+    "correlation",
+    "outlier",
+    "regression",
+    "distribution"
+  ]
+}
