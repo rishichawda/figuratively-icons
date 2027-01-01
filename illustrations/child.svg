@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(-4 0)">
+    <path d="M92 78C97 68 100 60 101 52" stroke="white.d" stroke-width="2.2"/>
+    <g class="act">
+      <ellipse cx="104" cy="30" rx="17" ry="20" fill="rose"/>
+      <path d="M100 48H108L106 54H102Z" fill="rose.d"/>
+    </g>
+    <path d="M96 20C98 16 101 14 105 14" stroke="rose.l" stroke-width="3.2"/>
+    <path d="M52 104H55Q58 104 58 107V123Q58 126 55 126H52Q49 126 49 123V107Q49 104 52 104Z" fill="blue.d"/>
+    <path d="M65 104H68Q71 104 71 107V123Q71 126 68 126H65Q62 126 62 123V107Q62 104 65 104Z" fill="blue.d"/>
+    <path d="M49 122H55Q59 122 59 126V126Q59 130 55 130H49Q45 130 45 126V126Q45 122 49 122Z" fill="black"/>
+    <path d="M65 122H71Q75 122 75 126V126Q75 130 71 130H65Q61 130 61 126V126Q61 122 65 122Z" fill="black"/>
+    <path d="M48 80L38 96" stroke="skin5.s" stroke-width="7.5" data-area=""/>
+    <path d="M72 80L90 74" stroke="skin5.s" stroke-width="7.5" data-area=""/>
+    <path d="M47.99 76.9Q49 72 54 72L66 72Q71 72 72.01 76.9L76.99 101.1Q78 106 73 106L47 106Q42 106 43.01 101.1Z" fill="amber"/>
+    <path d="M59 62H61Q64 62 64 65V71Q64 74 61 74H59Q56 74 56 71V65Q56 62 59 62Z" fill="skin5.s"/>
+    <circle cx="42.5" cy="52" r="3.4" fill="skin5.s"/>
+    <circle cx="77.5" cy="52" r="3.4" fill="skin5.s"/>
+    <circle cx="60" cy="50" r="17.5" fill="skin5"/>
+    <circle cx="46" cy="43" r="7" fill="black-hair"/>
+    <circle cx="52" cy="35.5" r="7.5" fill="black-hair"/>
+    <circle cx="61" cy="32.5" r="8" fill="black-hair"/>
+    <circle cx="70" cy="36" r="7.5" fill="black-hair"/>
+    <circle cx="75" cy="43.5" r="6.5" fill="black-hair"/>
+    <circle cx="54" cy="53" r="2" fill="ink.d"/>
+    <circle cx="66" cy="53" r="2" fill="ink.d"/>
+    <path d="M56.5 60Q60 63 63.5 60" stroke="skin5.d" stroke-width="1.9"/>
+  </g>
+</svg>

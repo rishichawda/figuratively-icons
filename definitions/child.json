@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "a young person",
+  "use": "Use it for school children, a family product or rules that protect the young. For a newborn, use `baby`. For anyone, use `person`.",
+  "mustShow": "small figure with a balloon in its hand",
+  "moves": "the balloon",
+  "not": {
+    "baby": "it walks and plays",
+    "person": "young, not any age"
+  },
+  "tags": [
+    "kid",
+    "minor",
+    "youth",
+    "childhood"
+  ]
+}

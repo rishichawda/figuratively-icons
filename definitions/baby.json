@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "a new life, or the youngest member",
+  "use": "Show a birth, care for newborns or the youngest age group. For care on the move or parental leave, use `stroller`.",
+  "mustShow": "large head with a curl and a dummy",
+  "moves": "the dummy",
+  "not": {
+    "person": "large head, curl and dummy",
+    "stroller": "the child, not the pram"
+  },
+  "tags": [
+    "infant",
+    "birth",
+    "toddler",
+    "paediatrics"
+  ]
+}

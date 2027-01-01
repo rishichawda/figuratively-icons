@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "a small child, or a young family",
+  "use": "Show parental leave, a family offer or a place where prams are welcome. For the newborn, use `baby`. For an older one, use `child`. For something new that needs care, use `sprout`.",
+  "mustShow": "pram with a hood, a handle and two wheels",
+  "moves": "the hood",
+  "not": {
+    "wheelchair": "for a small child",
+    "cart": "for a child, not goods",
+    "baby": "the pram, not the child"
+  },
+  "tags": [
+    "pram",
+    "family",
+    "parental leave"
+  ]
+}
