@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "a bet against the odds",
+  "use": "Use it for a casino, a reward that comes at random or a gamble with money. For a fair throw, use `dice`. For a prize that was earned, use `trophy`.",
+  "mustShow": "machine with three reels and a lever",
+  "moves": "the lever",
+  "not": {
+    "dice": "the house wins",
+    "vending-machine": "gives nothing for certain"
+  },
+  "tags": [
+    "casino",
+    "jackpot",
+    "gambling",
+    "one-armed bandit"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "a hand someone has to play",
+  "use": "Use it for a game, a tactic or options that are not shown to the others. For chance, use `dice`.",
+  "mustShow": "fan of cards with an ace on top",
+  "moves": "the top card",
+  "not": {
+    "dice": "skill as well as luck",
+    "card": "to play, not to pay"
+  },
+  "tags": [
+    "card game",
+    "poker",
+    "ace",
+    "hand of cards"
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(34 16) scale(0.98)">
+    <path d="M0 0C9 0 14 7 14 16C14 26 9 32 10 42C11 54 19 62 19 82C19 96 15 106 12 114H-12C-15 106 -19 96 -19 82C-19 62 -11 54 -10 42C-9 32 -14 26 -14 16C-14 7 -9 0 0 0Z" fill="white"/>
+    <path d="M5 1C11 3 14 9 14 16C14 26 9 32 10 42C11 54 19 62 19 82C19 96 15 106 12 114H3C9 100 11 90 10 78C9 62 3 52 3 40C3 28 8 14 5 1Z" fill="white.s"/>
+    <path d="M-10.300 33H10.300L9.900 38.500H-9.900Z" fill="rose.d"/>
+    <path d="M-10.200 43H10.200L11.500 49H-11.500Z" fill="rose.d"/>
+  </g>
+  <g transform="translate(110 16) scale(0.98)">
+    <path d="M0 0C9 0 14 7 14 16C14 26 9 32 10 42C11 54 19 62 19 82C19 96 15 106 12 114H-12C-15 106 -19 96 -19 82C-19 62 -11 54 -10 42C-9 32 -14 26 -14 16C-14 7 -9 0 0 0Z" fill="white"/>
+    <path d="M5 1C11 3 14 9 14 16C14 26 9 32 10 42C11 54 19 62 19 82C19 96 15 106 12 114H3C9 100 11 90 10 78C9 62 3 52 3 40C3 28 8 14 5 1Z" fill="white.s"/>
+    <path d="M-10.300 33H10.300L9.900 38.500H-9.900Z" fill="rose.d"/>
+    <path d="M-10.200 43H10.200L11.500 49H-11.500Z" fill="rose.d"/>
+  </g>
+  <g transform="translate(72 4) scale(0.98)">
+    <path d="M0 0C9 0 14 7 14 16C14 26 9 32 10 42C11 54 19 62 19 82C19 96 15 106 12 114H-12C-15 106 -19 96 -19 82C-19 62 -11 54 -10 42C-9 32 -14 26 -14 16C-14 7 -9 0 0 0Z" fill="page" stroke="page" stroke-width="5.1"/>
+    <path d="M0 0C9 0 14 7 14 16C14 26 9 32 10 42C11 54 19 62 19 82C19 96 15 106 12 114H-12C-15 106 -19 96 -19 82C-19 62 -11 54 -10 42C-9 32 -14 26 -14 16C-14 7 -9 0 0 0Z" fill="white"/>
+    <path d="M5 1C11 3 14 9 14 16C14 26 9 32 10 42C11 54 19 62 19 82C19 96 15 106 12 114H3C9 100 11 90 10 78C9 62 3 52 3 40C3 28 8 14 5 1Z" fill="white.s"/>
+    <path d="M-10.300 33H10.300L9.900 38.500H-9.900Z" fill="rose.d"/>
+    <path d="M-10.200 43H10.200L11.500 49H-11.500Z" fill="rose.d"/>
+  </g>
+  <circle cx="72" cy="94" r="47.5" fill="page"/>
+  <circle cx="72" cy="94" r="45" fill="blue" class="act"/>
+  <path d="M108.9 68.2A45 45 0 0 1 46.2 130.9A56.3 56.3 0 0 0 108.9 68.2Z" fill="blue.s"/>
+  <path d="M37.2 84.7A36 36 0 0 1 49.8 65.6" stroke="blue.l" stroke-width="4.5" data-area=""/>
+  <ellipse cx="62" cy="76" rx="5.4" ry="6" transform="rotate(-20 62 76)" fill="ink.d"/>
+  <ellipse cx="80" cy="73" rx="5.4" ry="6" transform="rotate(10 80 73)" fill="ink.d"/>
+  <circle cx="76" cy="90" r="6.2" fill="ink.d"/>
+</svg>

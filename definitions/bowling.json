@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "everything knocked down at once",
+  "use": "Use it for a team evening, a complete success or a game indoors. For one fall that starts the next, use `domino`.",
+  "mustShow": "ball with finger holes in front of a pin",
+  "moves": "the ball",
+  "not": {
+    "domino": "all at once",
+    "target": "many, not one"
+  },
+  "tags": [
+    "strike",
+    "team event",
+    "pins",
+    "ten-pin"
+  ]
+}

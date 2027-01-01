@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g class="act">
+    <path d="M115 80H121Q124 80 124 83V91Q124 94 121 94H115Q112 94 112 91V83Q112 80 115 80Z" fill="steel.d"/>
+    <path d="M122 87H126Q131 87 131 82V46" stroke="steel" stroke-width="6" data-area=""/>
+    <circle cx="131" cy="38" r="10" fill="rose.d"/>
+  </g>
+  <circle cx="128" cy="35" r="3" fill="rose"/>
+  <path d="M30 30C30 0 92 0 92 30Z" fill="rose.d"/>
+  <path d="M16 26H106Q116 26 116 36V120Q116 130 106 130H16Q6 130 6 120V36Q6 26 16 26Z" fill="amber"/>
+  <path d="M106 26H106Q116 26 116 36V120Q116 130 106 130H106V26Z" fill="amber.s"/>
+  <path d="M6 128H116Q120 128 120 132V134Q120 138 116 138H6Q2 138 2 134V132Q2 128 6 128Z" fill="amber.d"/>
+  <circle cx="36" cy="21" r="3" fill="lemon"/>
+  <circle cx="49" cy="13.5" r="3" fill="lemon"/>
+  <circle cx="61" cy="11" r="3" fill="lemon"/>
+  <circle cx="73" cy="13.5" r="3" fill="lemon"/>
+  <circle cx="86" cy="21" r="3" fill="lemon"/>
+  <path d="M20 42H102Q108 42 108 48V90Q108 96 102 96H20Q14 96 14 90V48Q14 42 20 42Z" fill="slate"/>
+  <path d="M23 50H42Q45 50 45 53V85Q45 88 42 88H23Q20 88 20 85V53Q20 50 23 50Z" fill="white"/>
+  <path d="M23 50H42Q45 50 45 53V56H20V53Q20 50 23 50Z" fill="white.s"/>
+  <path d="M20 82H45V85Q45 88 42 88H23Q20 88 20 85V82Z" fill="white.s"/>
+  <path d="M26.5 61.2H38.5L31 77.4" stroke="rose.d" stroke-width="5" data-area=""/>
+  <path d="M51.5 50H70.5Q73.5 50 73.5 53V85Q73.5 88 70.5 88H51.5Q48.5 88 48.5 85V53Q48.5 50 51.5 50Z" fill="white"/>
+  <path d="M51.5 50H70.5Q73.5 50 73.5 53V56H48.5V53Q48.5 50 51.5 50Z" fill="white.s"/>
+  <path d="M48.5 82H73.5V85Q73.5 88 70.5 88H51.5Q48.5 88 48.5 85V82Z" fill="white.s"/>
+  <path d="M55 61.2H67L59.5 77.4" stroke="rose.d" stroke-width="5" data-area=""/>
+  <path d="M80 50H99Q102 50 102 53V85Q102 88 99 88H80Q77 88 77 85V53Q77 50 80 50Z" fill="white"/>
+  <path d="M80 50H99Q102 50 102 53V56H77V53Q77 50 80 50Z" fill="white.s"/>
+  <path d="M77 82H102V85Q102 88 99 88H80Q77 88 77 85V82Z" fill="white.s"/>
+  <path d="M83.5 61.2H95.5L88 77.4" stroke="rose.d" stroke-width="5" data-area=""/>
+  <path d="M14 64.5Q14 64 14.35 64.35L18.65 68.65Q19 69 18.65 69.35L14.35 73.65Q14 74 14 73.5Z" fill="rose.d"/>
+  <path d="M108 64.5Q108 64 107.65 64.35L103.35 68.65Q103 69 103.35 69.35L107.65 73.65Q108 74 108 73.5Z" fill="rose.d"/>
+  <path d="M36 34H86" stroke="lemon" stroke-width="2.6"/>
+  <path d="M33 104H89Q94 104 94 109V117Q94 122 89 122H33Q28 122 28 117V109Q28 104 33 104Z" fill="ink"/>
+  <circle cx="46" cy="116" r="5" fill="lemon"/>
+  <circle cx="57" cy="117" r="5" fill="lemon"/>
+  <circle cx="72" cy="116" r="5" fill="lemon"/>
+</svg>
