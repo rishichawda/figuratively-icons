@@ -1,0 +1,16 @@
+{
+  "variantOf": "shield",
+  "differsBy": "state",
+  "standsFor": "protection that has failed",
+  "use": "Use it for a weakness that was found, a lapsed policy or a guarantee that no longer holds. For protection in place, use `shield`.",
+  "mustShow": "shield with a crack through it",
+  "moves": "the crack",
+  "not": {},
+  "tags": [
+    "vulnerable",
+    "vulnerability",
+    "unprotected system",
+    "cracked",
+    "weak point"
+  ]
+}

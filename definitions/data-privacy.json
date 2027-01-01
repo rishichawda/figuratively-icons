@@ -1,0 +1,18 @@
+{
+  "area": "security",
+  "standsFor": "personal data that is kept from others",
+  "use": "Use it for names, addresses and health records that only a few may read. For a rule on who may do what, use `role`. For asking visitors first, use `cookie-consent`.",
+  "mustShow": "personal file with its face and lines blacked out",
+  "moves": "the bar over the face",
+  "not": {
+    "id-card": "what is on it cannot be read",
+    "document-locked": "parts are hidden, the file is open"
+  },
+  "tags": [
+    "personal data",
+    "anonymised",
+    "redacted",
+    "confidential",
+    "gdpr"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "protection from harm",
+  "use": "Mark a protective measure, a security feature or a safe default. For network traffic, use `firewall`.",
+  "mustShow": "shield with a tick",
+  "moves": "tick",
+  "not": {
+    "check-seal": "protects",
+    "umbrella": "blocks harm",
+    "safe": "protection in general, not a locked store"
+  },
+  "tags": [
+    "security",
+    "defence",
+    "antivirus"
+  ]
+}

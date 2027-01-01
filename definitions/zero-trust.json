@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "everyone is checked at every door",
+  "use": "Use it for a network in which each request must prove itself, even from inside. For one wall around everything, use `firewall`. For one place where all are checked, use `checkpoint`.",
+  "mustShow": "three doors in a row, each with a lock of its own",
+  "moves": "the locks",
+  "not": {
+    "checkpoint": "every door checks again",
+    "firewall": "checked inside too, not only at the edge"
+  },
+  "tags": [
+    "never trust",
+    "always verify",
+    "least privilege",
+    "verify every request"
+  ]
+}

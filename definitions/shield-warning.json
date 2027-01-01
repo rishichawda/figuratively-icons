@@ -1,0 +1,14 @@
+{
+  "variantOf": "shield",
+  "differsBy": "state",
+  "standsFor": "protection with a weak spot",
+  "use": "Use it for a policy with gaps, an update that is due or a risk that was found. For full protection, use `shield`.",
+  "mustShow": "amber shield with an exclamation mark in place of the tick",
+  "moves": "the exclamation mark",
+  "not": {},
+  "tags": [
+    "at-risk system",
+    "security alert",
+    "policy gap"
+  ]
+}
