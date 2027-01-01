@@ -1,0 +1,16 @@
+{
+  "area": "time",
+  "standsFor": "a win against others",
+  "use": "Announce the winner of a contest, a sales record or first place. For an honour that several people receive, use `medal`.",
+  "mustShow": "two-handled cup on a plinth",
+  "moves": "shine on the cup",
+  "not": {
+    "check-seal": "won, not verified"
+  },
+  "tags": [
+    "award",
+    "winner",
+    "prize",
+    "achievement"
+  ]
+}

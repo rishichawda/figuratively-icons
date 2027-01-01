@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M42 25H22c0 24 8 36 26 40M102 25h20c0 24-8 36-26 40" stroke="amber.d" stroke-width="6.5"/>
+  <path d="M65 80h14v24H65z" fill="amber.d" stroke="amber.d" stroke-width="2.5"/>
+  <path d="M40 13h64v36c0 25-15 38-32 38S40 74 40 49z" fill="amber" stroke="amber" stroke-width="2.5"/>
+  <path d="M52 26v22c0 7 2 12 5 16" stroke="amber.l" stroke-width="5.5" class="act"/>
+  <rect x="42" y="102" width="60" height="28" rx="7" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5"/>
+  <rect x="54" y="112" width="36" height="8" rx="4" fill="amber"/>
+  <path d="M96 16H104V52C104 72 93 85 78 88C90 80 96 68 96 52Z" fill="amber.s"/>
+  <path d="M71.44 35.39Q72 34 72.56 35.39L75.44 42.61Q76 44 77.5 44.1L85.5 44.6Q87 44.7 85.84 45.65L79.66 50.75Q78.5 51.7 78.89 53.15L80.91 60.55Q81.3 62 80.03 61.21L73.27 56.99Q72 56.2 70.73 56.99L63.97 61.21Q62.7 62 63.09 60.55L65.11 53.15Q65.5 51.7 64.34 50.75L58.16 45.65Q57 44.7 58.5 44.6L66.5 44.1Q68 44 68.56 42.61Z" fill="amber.d"/>
+  <path d="M40.5 12H103.5Q107 12 107 15.5V15.5Q107 19 103.5 19H40.5Q37 19 37 15.5V15.5Q37 12 40.5 12Z" fill="amber.d"/>
+</svg>

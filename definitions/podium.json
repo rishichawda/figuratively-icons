@@ -1,0 +1,17 @@
+{
+  "area": "time",
+  "standsFor": "first, second and third place",
+  "use": "Use it for a ranking, a comparison of three or an award ceremony. For the prize itself, use `trophy`.",
+  "mustShow": "three steps of different height with a star on top",
+  "moves": "the star",
+  "not": {
+    "trophy": "all three places",
+    "stairs": "a rank, not a way"
+  },
+  "tags": [
+    "ranking",
+    "winners",
+    "top three",
+    "leader"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "time",
+  "standsFor": "an achievement that is honoured",
+  "use": "Honour a personal best, long service or a place on the podium. When there is only one winner, `trophy` says so more clearly.",
+  "mustShow": "disc with a star, hanging from a ribbon",
+  "moves": "the disc",
+  "not": {
+    "trophy": "hangs on a ribbon, and many can hold one",
+    "certificate": "worn, not written"
+  },
+  "tags": [
+    "award",
+    "honour",
+    "rank",
+    "badge of merit"
+  ]
+}
