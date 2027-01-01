@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "power made on the spot",
+  "use": "Use it for a backup when the grid fails, or power at a building site. For stored power, use `battery`. For power from the wind, use `wind-turbine`.",
+  "mustShow": "small machine in a frame, with a socket and a pull cord",
+  "moves": "the pull cord",
+  "not": {
+    "battery": "makes power, does not store it",
+    "engine": "makes electricity, not motion"
+  },
+  "tags": [
+    "backup power",
+    "emergency power",
+    "diesel generator",
+    "power supply"
+  ]
+}

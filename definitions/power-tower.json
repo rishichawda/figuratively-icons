@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "electricity carried over distance",
+  "use": "Show electricity on its way from a plant to a city, or the grid operator who carries it. It sits between generation and the customer.",
+  "mustShow": "lattice pylon with arms and insulators",
+  "moves": "insulators",
+  "not": {
+    "antenna": "insulators, no waves"
+  },
+  "tags": [
+    "grid",
+    "electricity",
+    "transmission",
+    "pylon"
+  ]
+}

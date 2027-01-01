@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "use that is counted and paid for",
+  "use": "Use it for electricity, water or a service billed by what someone uses. For a reading against a limit, use `gauge`. For the bill, use `receipt`.",
+  "mustShow": "electricity meter with a row of numbers and a turning disc",
+  "moves": "the turning disc",
+  "not": {
+    "gauge": "adds up over time, not a value now",
+    "thermostat": "counts, does not control"
+  },
+  "tags": [
+    "metered use",
+    "pay per use",
+    "consumption",
+    "usage billing"
+  ]
+}

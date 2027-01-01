@@ -1,0 +1,15 @@
+{
+  "variantOf": "circuit-breaker",
+  "differsBy": "state",
+  "standsFor": "a service cut off to protect the rest",
+  "use": "Use it for calls that are stopped after too many errors, an overload or a fuse that blew. For normal running, use `circuit-breaker`.",
+  "mustShow": "panel with one switch down and a red light",
+  "moves": "the tripped switch",
+  "not": {},
+  "tags": [
+    "tripped",
+    "open circuit",
+    "blown fuse",
+    "overloaded"
+  ]
+}

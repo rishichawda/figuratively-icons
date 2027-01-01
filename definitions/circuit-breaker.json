@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "a switch that cuts power before harm is done",
+  "use": "Use it for the pattern that stops calls to a failing service, or for protection against overload. For on and off by choice, use `toggle`.",
+  "mustShow": "row of switches with lights in a panel",
+  "moves": "the last switch",
+  "not": {
+    "toggle": "it acts on its own",
+    "firewall": "overload, not intruders"
+  },
+  "tags": [
+    "fuse",
+    "trip",
+    "overload",
+    "failure isolation"
+  ]
+}
