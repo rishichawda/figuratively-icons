@@ -1,0 +1,30 @@
+---
+// What can be changed about a drawing, and the ways to take it. A figure of several icons has only its theme to change.
+import theme from '../../../src/theme.json';
+import themes from '../data/themes.json';
+import tools from '../data/tools.json';
+import { HUES, SKINS, THEMES, sets, type IconSet } from '../lib/pack.ts';
+
+interface Props { base?: string; /** For the page of one icon. */ one?: boolean; /** The sets in which the drawing has skin or hair to change. */ skin?: IconSet[]; /** The choices of one icon, from show.js. The first page fills them in later. */ marks?: string; variants?: string; /** The code that is shown first, so that nothing moves when the script starts. */ code?: string }
+const { base = '', one, skin = [], marks = '', variants = '', code = '' } = Astro.props;
+const tones = SKINS.map(skin => theme.skins[skin]);
+/** A dot in several colours, for the drawing as it is. */
+const many = (paints: readonly string[]): string => `background: conic-gradient(${paints.map((name, i) => `var(--i-${name}) ${(i * 100) / paints.length}% ${((i + 1) * 100) / paints.length}%`).join(', ')})`;
+const coded = tools.flatMap(({ tools: own }) => own).filter(tool => 'code' in tool);
+---
+<form class="take" id="take" autocomplete="off">
+<div class="change"><h2>Change it</h2>
+<nav class="row" id="variants" aria-labelledby="variant" hidden={!variants}><b id="variant">Variant</b><div class="pics" set:html={variants} /></nav>
+<div class="row" id="marks" role="radiogroup" aria-labelledby="marks-name" hidden={!one}><b id="marks-name">Mark</b><div class="pics even" set:html={marks} /></div>
+<div class="row" id="which" role="radiogroup" aria-labelledby="which-name" hidden={!one}><b id="which-name">Size</b><div class="pills">{sets.map(({ id, one, range }) => <label><input type="radio" name="set" value={id} checked={id === 'illustrations'}>{one} <small>{range}</small></label>)}</div></div>
+<div class="row" id="colours" role="radiogroup" aria-labelledby="colours-name"><b id="colours-name">Colours</b><div class="pills">{THEMES.map(theme => <label><input type="radio" name="theme" value={theme} checked={theme === 'light'}>{themes[theme]}</label>)}</div></div>
+<div class="row" id="hues" role="radiogroup" aria-labelledby="hues-name" hidden={!one}><b id="hues-name">One tone</b><div class="dots"><label title="original colours"><input type="radio" name="hue" value="" checked aria-label="original colours"><i style={many(HUES)}></i></label>{HUES.map(hue => <label title={hue}><input type="radio" name="hue" value={hue} aria-label={hue}><i style={`background: var(--i-${hue})`}></i></label>)}</div></div>
+{(skin.length > 0 || !one) && <div class="row" id="skins" role="radiogroup" aria-labelledby="skins-name" data-sets={skin.join(' ')} hidden={!skin.includes('illustrations')}><b id="skins-name">Skin</b><div class="dots"><label title="as drawn"><input type="radio" name="skin" value="" checked aria-label="as drawn"><i style={many(tones)}></i></label>{SKINS.map((value, i) => <label title={value.replace('-', ' ')}><input type="radio" name="skin" value={value} aria-label={value.replace('-', ' ')}><i style={`background: var(--i-${tones[i]})`}></i></label>)}</div></div>}
+<div class="row" id="finishes" role="radiogroup" aria-labelledby="finishes-name" hidden={!one}><b id="finishes-name">Finish</b><div class="pills"><label><input type="radio" name="finish" value="" checked>Flat</label><label><input type="radio" name="finish" value="soft">Soft</label></div></div>
+<div class="row" id="contrasts" role="radiogroup" aria-labelledby="contrasts-name" hidden><b id="contrasts-name">Contrast</b><div class="pills"><label><input type="radio" name="contrast" value="" checked>Normal</label><label><input type="radio" name="contrast" value="more">More</label></div></div></div>
+<div class="get"><h2>Take it</h2>
+<p class="quiet" id="missing" role="alert" hidden>This drawing didn't load. Check your connection, then reload the page.</p>
+<div class="acts"><button class="button main" type="button" id="copy-png">Copy image</button><button class="button" type="button" id="copy-svg">Copy SVG</button><button class="button" type="button" id="save-png">Download PNG</button><button class="button" type="button" id="save-svg">Download SVG</button></div>
+<div class="tool"><label for="for-tool">Code for</label><select id="for-tool">{coded.map(({ id, name }) => <option value={id} selected={id === 'react'}>{name}</option>)}</select><a id="setup" href={`${base}use/#react`}>How to set it up</a></div>
+<div class="code"><pre tabindex="0" aria-label="Code"><code id="lines" set:text={code} /></pre><button class="copy" type="button" aria-label="Copy code">Copy</button></div></div>
+</form>
