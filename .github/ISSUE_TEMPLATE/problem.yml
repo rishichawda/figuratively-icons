@@ -1,0 +1,23 @@
+name: Problem
+description: Tell us about an icon that looks wrong, or code that doesn't work.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: If it's about a drawing, name the icon and the theme, and add a picture.
+    validations:
+      required: true
+  - type: textarea
+    id: repeat
+    attributes:
+      label: How can we see it?
+      description: Paste the smallest code or diagram that shows the problem.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: The version of figuratively-icons, and the browser, framework or diagram tool you use it with.
+    validations:
+      required: true

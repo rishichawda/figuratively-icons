@@ -1,0 +1,32 @@
+name: Icon request
+description: Ask for an icon of a thing that the pack doesn't have.
+title: "Icon: "
+labels: [icon]
+body:
+  - type: input
+    id: thing
+    attributes:
+      label: What does it stand for?
+      description: Name one thing that can be drawn. Arrows, menu symbols, actions and brand marks are outside this pack.
+      placeholder: A letterbox, where post arrives
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Where would you use it?
+      description: Tell us about the figure, page or slide, and the label that would go beside the icon.
+    validations:
+      required: true
+  - type: input
+    id: near
+    attributes:
+      label: Which icon comes closest today?
+      description: Please search the library first. Then say why that icon doesn't fit, or which other state of it you need, such as open or empty.
+    validations:
+      required: true
+  - type: textarea
+    id: show
+    attributes:
+      label: What must the drawing show?
+      description: List the parts it can't lose and still be this thing. A link to a photo helps.
