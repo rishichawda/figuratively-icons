@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "raw data of every kind kept in one place",
+  "use": "Show the store where files, tables and events land before anyone has given them a shape. For tidy records, use `database`.",
+  "mustShow": "lake with different shapes floating in it",
+  "moves": "the shapes",
+  "not": {
+    "storage-bucket": "a whole landscape of data, not one container",
+    "wave": "a store, not movement"
+  },
+  "tags": [
+    "raw storage",
+    "big data",
+    "parquet",
+    "analytics store"
+  ]
+}

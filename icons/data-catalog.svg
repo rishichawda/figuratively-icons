@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5.1 1.2H18.9Q21.5 1.2 21.5 3.8V20.2Q21.5 22.8 18.9 22.8H5.1Q2.5 22.8 2.5 20.2V3.8Q2.5 1.2 5.1 1.2Z" fill="steel.l"/>
+  <path d="M5.1 1.2H18.9Q21.5 1.2 21.5 3.8V6H2.5V3.8Q2.5 1.2 5.1 1.2Z" fill="green"/>
+  <path d="M5.500 3.600H11" stroke="paper" stroke-width="1.5"/>
+  <path d="M3.7 6H20.3V20Q20.3 21.6 18.7 21.6H5.3Q3.7 21.6 3.7 20V6Z" fill="paper"/>
+  <g transform="translate(7.6 8.8) scale(1)">
+    <path d="M-2.200 0A2.200 0.900 0 0 1 2.200 0V2A2.200 0.900 0 0 1 -2.200 2Z" fill="blue" class="act"/>
+    <ellipse cx="0" cy="0" rx="1.5" ry="0.45" fill="blue.l"/>
+  </g>
+  <g transform="translate(7.6 13.3) scale(1)">
+    <path d="M-2.200 0A2.200 0.900 0 0 1 2.200 0V2A2.200 0.900 0 0 1 -2.200 2Z" fill="amber"/>
+    <ellipse cx="0" cy="0" rx="1.5" ry="0.45" fill="amber.l"/>
+  </g>
+  <g transform="translate(7.6 17.8) scale(1)">
+    <path d="M-2.200 0A2.200 0.900 0 0 1 2.200 0V2A2.200 0.900 0 0 1 -2.200 2Z" fill="violet"/>
+    <ellipse cx="0" cy="0" rx="1.5" ry="0.45" fill="violet.l"/>
+  </g>
+  <path d="M12.300 9.800H18M12.300 14.300H16.700M12.300 18.800H18" stroke="steel" stroke-width="1.5" data-area=""/>
+</svg>

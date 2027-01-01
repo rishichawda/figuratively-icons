@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a list of which data exists and where",
+  "use": "Use it for the place where people look up a dataset, its owner and its meaning. For the data itself, use `database`. For the shape of one dataset, use `schema`.",
+  "mustShow": "page with a row for each of three stores",
+  "moves": "the first store",
+  "not": {
+    "database": "the list, not the records",
+    "schema": "many datasets, not the parts of one"
+  },
+  "tags": [
+    "dataset directory",
+    "metadata",
+    "data dictionary",
+    "data inventory"
+  ]
+}

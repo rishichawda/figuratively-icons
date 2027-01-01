@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "tidy records gathered for analysis",
+  "use": "Show the store that reports and analysts query, filled from many systems. For raw files, use `data-lake`. For the records of one app, use `database`.",
+  "mustShow": "storage hall with rows of a table inside",
+  "moves": "the marked cell",
+  "not": {
+    "warehouse": "rows of data inside, no goods",
+    "data-lake": "tidy rows, not raw files"
+  },
+  "tags": [
+    "analytics store",
+    "olap",
+    "reporting database",
+    "business intelligence"
+  ]
+}
