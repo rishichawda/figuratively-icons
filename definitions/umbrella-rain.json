@@ -1,0 +1,17 @@
+{
+  "variantOf": "umbrella",
+  "differsBy": "addition",
+  "standsFor": "cover while the trouble is here",
+  "use": "Show protection at work: a claim that is paid, a reserve that is used or a plan that holds in bad times. It also works as advice for a wet day.",
+  "mustShow": "open canopy with a curved handle and drops",
+  "moves": "drops",
+  "not": {
+    "rain": "the cover, not the weather"
+  },
+  "tags": [
+    "rainy day",
+    "claim",
+    "shelter",
+    "wet"
+  ]
+}

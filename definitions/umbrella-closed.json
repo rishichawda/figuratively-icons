@@ -1,0 +1,15 @@
+{
+  "variantOf": "umbrella",
+  "differsBy": "state",
+  "standsFor": "cover that is ready but not needed",
+  "use": "Use it for insurance without a claim, a dry day or protection in reserve. For cover in use, use `umbrella`.",
+  "mustShow": "furled umbrella with a strap",
+  "moves": "the strap",
+  "not": {},
+  "tags": [
+    "furled",
+    "folded umbrella",
+    "dry",
+    "precaution"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "home",
+  "standsFor": "cover against a risk",
+  "use": "Use it for insurance, a guarantee or cover when something goes wrong. It can also tell people to prepare for rain.",
+  "mustShow": "open canopy with a curved handle",
+  "moves": "handle",
+  "not": {
+    "shield": "covers against loss, does not block an attack"
+  },
+  "tags": [
+    "insurance",
+    "parasol",
+    "protection",
+    "cover"
+  ]
+}

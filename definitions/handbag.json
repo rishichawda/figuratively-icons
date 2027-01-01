@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "what goes with you",
+  "use": "Use it for fashion, a personal item or things carried by hand. For shopping, use `shopping-bag`. For work papers, use `briefcase`.",
+  "mustShow": "leather bag with a round handle and a clasp",
+  "moves": "the clasp",
+  "not": {
+    "briefcase": "personal, not for work",
+    "shopping-bag": "carried every day, not from a shop"
+  },
+  "tags": [
+    "purse",
+    "tote",
+    "accessory",
+    "ladies bag"
+  ]
+}

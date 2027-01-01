@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "everything needed for a day",
+  "use": "Show school, a hike or a set of tools carried along. For a longer trip, use `luggage`.",
+  "mustShow": "bag with straps, a flap and a front pocket",
+  "moves": "the front pocket",
+  "not": {
+    "luggage": "on the back, for a day",
+    "briefcase": "not for business"
+  },
+  "tags": [
+    "rucksack",
+    "school bag",
+    "hiking",
+    "starter kit"
+  ]
+}
