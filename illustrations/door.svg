@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M17 128H127Q130 128 130 131V133Q130 136 127 136H17Q14 136 14 133V131Q14 128 17 128Z" fill="steel.d"/>
+  <path d="M31 7H113Q118 7 118 12V131H26V12Q26 7 31 7Z" fill="cocoa.d"/>
+  <path d="M36 16H108Q109 16 109 17V130Q109 131 108 131H36Q35 131 35 130V17Q35 16 36 16Z" fill="cocoa"/>
+  <path d="M47 26H97Q100 26 100 29V63Q100 66 97 66H47Q44 66 44 63V29Q44 26 47 26Z" fill="cocoa.s"/>
+  <path d="M47 80H97Q100 80 100 83V119Q100 122 97 122H47Q44 122 44 119V83Q44 80 47 80Z" fill="cocoa.s"/>
+  <path d="M44 63V29Q44 26 47 26H97M44 119V83Q44 80 47 80H97" stroke="cocoa.l" stroke-width="2.2" data-area=""/>
+  <path d="M100 29V63Q100 66 97 66H47M100 83V119Q100 122 97 122H47" stroke="cocoa.d" stroke-width="2.2" data-area=""/>
+  <g class="act">
+    <path d="M101 66H103Q106 66 106 69V79Q106 82 103 82H101Q98 82 98 79V69Q98 66 101 66Z" fill="amber.d"/>
+    <circle cx="102" cy="72.5" r="5" fill="amber"/>
+  </g>
+  <circle cx="100.5" cy="71" r="1.5" fill="amber.l"/>
+  <path d="M29.5 30H34.5Q36.5 30 36.5 32V40Q36.5 42 34.5 42H29.5Q27.5 42 27.5 40V32Q27.5 30 29.5 30Z" fill="amber.d"/>
+  <path d="M29.5 100H34.5Q36.5 100 36.5 102V110Q36.5 112 34.5 112H29.5Q27.5 112 27.5 110V102Q27.5 100 29.5 100Z" fill="amber.d"/>
+</svg>

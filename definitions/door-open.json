@@ -1,0 +1,17 @@
+{
+  "variantOf": "door",
+  "differsBy": "state",
+  "standsFor": "access that is free",
+  "use": "Show that people may come in: an open enrolment, a shop in business or a system without a login. A risk left open also fits.",
+  "mustShow": "open door in a frame showing light beyond",
+  "moves": "the light",
+  "not": {
+    "lock-open": "an invitation, not a protection removed"
+  },
+  "tags": [
+    "open",
+    "welcome",
+    "enter",
+    "available"
+  ]
+}

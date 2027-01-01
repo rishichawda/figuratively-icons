@@ -1,0 +1,15 @@
+{
+  "variantOf": "window",
+  "differsBy": "state",
+  "mark": "lock",
+  "standsFor": "a home that is shut for the night",
+  "use": "Use it for a secured house, a holiday away from home or a sensor that reports all closed. For a view, use `window`. For a period without changes, use `calendar-locked`.",
+  "mustShow": "window with the lock mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "home secured",
+    "closed window",
+    "burglary protection"
+  ]
+}

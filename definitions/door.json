@@ -1,0 +1,16 @@
+{
+  "area": "places",
+  "standsFor": "a way in or out",
+  "use": "Show where a person enters or leaves, for example a login page or an exit from a process. It also marks a room on a plan.",
+  "mustShow": "closed door with two panels and a knob in a frame",
+  "moves": "knob",
+  "not": {
+    "checkpoint": "a way through that nobody watches"
+  },
+  "tags": [
+    "entrance",
+    "exit",
+    "login",
+    "access"
+  ]
+}

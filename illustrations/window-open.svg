@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="34" y="14" width="76" height="106" rx="4" fill="cocoa" stroke="cocoa" stroke-width="2.5"/>
+  <rect x="42" y="22" width="60" height="90" fill="blue.l" stroke="blue.l" stroke-width="2.5"/>
+  <circle cx="86" cy="42" r="9" fill="amber" stroke="amber" stroke-width="2.5"/>
+  <path d="M42 112V96c12-10 20-8 30 0s20 2 30-6v22z" fill="green" stroke="green" stroke-width="2.5"/>
+  <g class="act">
+    <path d="M34 14L8 26v92l26 2z" fill="white" stroke="white" stroke-width="2.5"/>
+    <path d="M34 14L8 26v92l26 2z" fill="paper"/>
+    <path d="M34 14L8 26v92l26 2z" stroke="white" stroke-width="5"/>
+    <path d="M29 26l-15 7v32l15-2zM29 72l-15 1v36l15 1z" fill="blue" stroke="blue" stroke-width="2.5"/>
+    <path d="M110 14l26 12v92l-26 2z" fill="white" stroke="white" stroke-width="2.5"/>
+  </g>
+  <path d="M110 14l26 12v92l-26 2z" fill="paper"/>
+  <path d="M110 14l26 12v92l-26 2z" stroke="white" stroke-width="5"/>
+  <path d="M115 26l15 7v32l-15-2zM115 72l15 1v36l-15 1z" fill="blue" stroke="blue" stroke-width="2.5"/>
+  <rect x="24" y="118" width="96" height="14" rx="4" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5"/>
+  <path d="M55 103C46 97 46 86 51 82C57 87 59 95 56 103ZM57 103C56 92 62 84 69 83C70 92 65 101 58 104Z" fill="green"/>
+  <path d="M56 104L52 91M57 104L63 91" stroke="green.d" stroke-width="2.4" data-area=""/>
+  <path d="M46 103H68L65.500 119H48.500Z" fill="orange.d"/>
+  <path d="M45.5 100H68.5Q70 100 70 101.5V103.5Q70 105 68.5 105H45.5Q44 105 44 103.5V101.5Q44 100 45.5 100Z" fill="orange"/>
+</svg>

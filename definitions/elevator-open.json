@@ -1,0 +1,15 @@
+{
+  "variantOf": "elevator",
+  "differsBy": "state",
+  "standsFor": "a lift that is ready to board",
+  "use": "Use it for access without steps, an arrival at a floor or a way up that is free. For a lift in general, use `elevator`.",
+  "mustShow": "lift with its doors apart and a lit cabin",
+  "moves": "the doors",
+  "not": {},
+  "tags": [
+    "lift doors",
+    "step-free access",
+    "arrived",
+    "going up"
+  ]
+}

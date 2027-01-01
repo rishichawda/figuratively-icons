@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "getting higher step by step",
+  "use": "Show progress in steps, levels of skill or a way up without shortcuts. For winners' places, use `podium`.",
+  "mustShow": "flight of steps with a handrail",
+  "moves": "the treads",
+  "not": {
+    "ladder": "a way that is built in",
+    "podium": "a way up, not a rank"
+  },
+  "tags": [
+    "steps",
+    "progress",
+    "levels",
+    "step by step"
+  ]
+}

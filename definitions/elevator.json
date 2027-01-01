@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "going up or down without steps",
+  "use": "Use it for a floor plan, a quick way between levels or access for everyone. For step by step, use `stairs`. For machines added with the load, use `autoscaling`.",
+  "mustShow": "closed doors with a floor display and buttons",
+  "moves": "the doors",
+  "not": {
+    "stairs": "quick and without effort",
+    "crane": "for people"
+  },
+  "tags": [
+    "lift",
+    "floors",
+    "step-free access",
+    "going up"
+  ]
+}

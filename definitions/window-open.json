@@ -1,0 +1,15 @@
+{
+  "variantOf": "window",
+  "differsBy": "state",
+  "standsFor": "fresh air let into a room",
+  "use": "Use it for a chance to act, a room that is aired or a warm day. For the view through glass, use `window`. For the hours when changes are allowed, use `maintenance-window`.",
+  "mustShow": "window with both casements swung outward",
+  "moves": "the casements",
+  "not": {},
+  "tags": [
+    "open window",
+    "window of opportunity",
+    "ventilation",
+    "fresh air"
+  ]
+}

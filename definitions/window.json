@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a view from the inside",
+  "use": "Show a look outside, daylight or a room to rent. For a page on a screen, use `browser`. For a chance that will not last, use `window-open`.",
+  "mustShow": "frame with four panes and curtains",
+  "moves": "the curtains",
+  "not": {
+    "door": "to look through, not to go through",
+    "browser": "glass, not a screen"
+  },
+  "tags": [
+    "glass",
+    "view",
+    "ventilation",
+    "pane"
+  ]
+}
