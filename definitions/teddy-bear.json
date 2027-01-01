@@ -1,0 +1,18 @@
+{
+  "area": "home",
+  "standsFor": "comfort from childhood",
+  "use": "Use it for a toy shop, a children's ward or something soft that comforts. For the wild animal, use `bear`. For a young child, use `baby`.",
+  "mustShow": "sitting toy bear with a bow",
+  "moves": "the bow",
+  "not": {
+    "bear": "a toy, not an animal",
+    "toy-blocks": "to hold, not to build with"
+  },
+  "tags": [
+    "teddy",
+    "soft toy",
+    "stuffed animal",
+    "cuddly toy",
+    "plush"
+  ]
+}

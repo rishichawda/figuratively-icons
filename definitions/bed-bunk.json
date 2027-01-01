@@ -1,0 +1,15 @@
+{
+  "variantOf": "bed",
+  "differsBy": "addition",
+  "standsFor": "two sleeping places in one",
+  "use": "Use it for a hostel, a shared room or a children's bedroom. For sleep, use `bed`. For customers who share a system, use `multi-tenancy`.",
+  "mustShow": "two beds above each other with a ladder",
+  "moves": "the upper bed",
+  "not": {},
+  "tags": [
+    "hostel",
+    "dormitory",
+    "shared room",
+    "double occupancy"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "variantOf": "lamp",
+  "differsBy": "state",
+  "standsFor": "a workplace that is not in use",
+  "use": "Show the end of a working day, an empty desk or a room at night. With somebody at work, take `lamp`.",
+  "mustShow": "jointed desk lamp without a cone of light",
+  "moves": "the lamp opening",
+  "not": {
+    "bulb-unlit": "a place, not the light source"
+  },
+  "tags": [
+    "after hours",
+    "closed",
+    "desk light off",
+    "night"
+  ]
+}

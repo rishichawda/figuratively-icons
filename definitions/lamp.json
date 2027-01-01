@@ -1,0 +1,16 @@
+{
+  "area": "home",
+  "standsFor": "light in a place",
+  "use": "Show a lit workspace, a reading corner or home furnishing. If you mean a new idea, `bulb` is the one readers expect.",
+  "mustShow": "jointed desk lamp with a cone of light",
+  "moves": "cone of light",
+  "not": {
+    "bulb": "a fixture that lights a place",
+    "desk": "the light, not the table"
+  },
+  "tags": [
+    "light",
+    "study",
+    "reading"
+  ]
+}

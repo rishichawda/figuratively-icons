@@ -1,0 +1,16 @@
+{
+  "area": "home",
+  "standsFor": "sleep or a place to stay",
+  "use": "Mark hotels, hospital capacity or sleep in a health guide. On a floor plan or a booking page it stands for the bedroom or the nights stayed.",
+  "mustShow": "bed from the side with a headboard, pillow and blanket",
+  "moves": "blanket",
+  "not": {
+    "sofa": "a pillow and a flat mattress",
+    "hotel": "sleep, not the building"
+  },
+  "tags": [
+    "sleep",
+    "rest",
+    "ward"
+  ]
+}

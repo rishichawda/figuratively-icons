@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "seeing yourself",
+  "use": "Use it for a look back at one's own work, or something that shows an exact likeness. For a second copy that is kept in step, use `database-replica`.",
+  "mustShow": "round mirror on a stand with two lines of light",
+  "moves": "the light in the glass",
+  "not": {
+    "database-replica": "shows a likeness, keeps nothing",
+    "photo": "changes with who looks"
+  },
+  "tags": [
+    "reflection",
+    "self-assessment",
+    "looking glass",
+    "vanity"
+  ]
+}
