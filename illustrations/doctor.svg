@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 -1)">
+    <g transform="translate(-10.08 -10.64) scale(1.14)">
+      <circle cx="72" cy="21.5" r="8" fill="black-hair"/>
+    </g>
+    <path d="M30 128Q24 128 24 122V112C24 98 36 89.5 53 85.5L63 82H81L91 85.5C108 89.5 120 98 120 112V122Q120 128 114 128Z" fill="white"/>
+    <path d="M55 85L63 82H81L89 85L72 111Z" fill="green"/>
+    <path d="M55 85L49.5 87L66 116L72 111Z" fill="white.s"/>
+    <path d="M89 85L94.5 87L78 116L72 111Z" fill="white.s"/>
+    <path d="M72 112V128" stroke="white.d" stroke-width="2.2"/>
+    <path d="M36.5 107H46.5Q49 107 49 109.5V113.5Q49 116 46.5 116H36.5Q34 116 34 113.5V109.5Q34 107 36.5 107Z" fill="green.l"/>
+    <path d="M38.3 110H44.7Q46 110 46 111.3V111.3Q46 112.6 44.7 112.6H38.3Q37 112.6 37 111.3V111.3Q37 110 38.3 110Z" fill="green.d"/>
+    <path d="M69.5 64H74.5Q80.5 64 80.5 70V79Q80.5 85 74.5 85H69.5Q63.5 85 63.5 79V70Q63.5 64 69.5 64Z" fill="skin5.s"/>
+    <path d="M63.5 82H80.5L72 94Z" fill="skin5.s"/>
+    <path d="M60 84C56 95 57 104 63 109" stroke="black" stroke-width="3.4"/>
+    <path d="M84 84C88 92 89 99 88 105" stroke="black" stroke-width="3.4"/>
+    <circle cx="64" cy="110.5" r="3.2" fill="black"/>
+    <circle cx="88" cy="111" r="7" fill="steel.d" class="act"/>
+    <circle cx="88" cy="111" r="3.2" fill="green.l"/>
+    <g transform="translate(-10.08 -10.64) scale(1.14)">
+      <circle cx="51.5" cy="54" r="4" fill="skin5.s"/>
+      <circle cx="92.5" cy="54" r="4" fill="skin5.s"/>
+      <ellipse cx="72" cy="50" rx="20" ry="22" fill="skin5"/>
+      <path d="M52 50C52 35.5 60 24.5 72 24.5C84 24.5 92 35.5 92 50Q86 43 72 38Q58 43 52 50Z" fill="black-hair"/>
+      <circle cx="64.5" cy="53" r="2.2" fill="ink.d"/>
+      <circle cx="79.5" cy="53" r="2.2" fill="ink.d"/>
+      <path d="M67.5 62Q72 65.5 76.5 62" stroke="skin5.d" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

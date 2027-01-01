@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who puts out fires",
+  "use": "Use it for an emergency crew, or for whoever drops everything to solve an urgent problem. For the fire itself, use `fire`. For the tool at hand, use `fire-extinguisher`.",
+  "mustShow": "person with a fire helmet and a coat with bright stripes",
+  "moves": "the badge on the helmet",
+  "not": {
+    "worker": "rescues, does not build",
+    "fire": "the person, not the danger"
+  },
+  "tags": [
+    "fire crew",
+    "rescue worker",
+    "urgent fixes",
+    "first response"
+  ]
+}

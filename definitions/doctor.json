@@ -1,0 +1,16 @@
+{
+  "area": "people",
+  "standsFor": "a clinician or carer",
+  "use": "Show the clinician in a care pathway: the person who examines, prescribes or refers. It also marks a consultation in a booking flow.",
+  "mustShow": "head and shoulders with a coat and stethoscope",
+  "moves": "stethoscope disc",
+  "not": {
+    "worker": "stethoscope, no hat"
+  },
+  "tags": [
+    "nurse",
+    "clinician",
+    "physician",
+    "care"
+  ]
+}

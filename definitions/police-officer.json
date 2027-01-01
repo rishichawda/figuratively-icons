@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who upholds the law",
+  "use": "Use it for a patrol, an incident on site or a person who enforces rules. For the authority itself, use `police-badge`.",
+  "mustShow": "head and shoulders with a peaked cap and a badge",
+  "moves": "the badge",
+  "not": {
+    "police-badge": "a person, not an office",
+    "worker": "law, not building"
+  },
+  "tags": [
+    "officer",
+    "patrol",
+    "enforcement",
+    "guard"
+  ]
+}
