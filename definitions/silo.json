@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a store that shares nothing",
+  "use": "Show data or a team kept apart from the others, or grain in bulk. For goods that move on, use `warehouse`.",
+  "mustShow": "tall domed tower with a ladder, beside a lower one with a pointed roof",
+  "moves": "the ladder",
+  "not": {
+    "warehouse": "it keeps, it does not pass on",
+    "oil-barrel": "a building, not a drum"
+  },
+  "tags": [
+    "data silo",
+    "isolated team",
+    "grain store",
+    "bulk storage"
+  ]
+}

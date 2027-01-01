@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a farm building for hay and animals",
+  "use": "Use it for a farm, a harvest that is stored or life in the country. For goods of a business, use `warehouse`. For grain in a tower, use `silo` in the label.",
+  "mustShow": "red wooden barn with a crossed door",
+  "moves": "the door",
+  "not": {
+    "warehouse": "on a farm, not in a harbour",
+    "home": "for animals, not for people"
+  },
+  "tags": [
+    "farmhouse",
+    "stable",
+    "hayloft",
+    "farm building"
+  ]
+}
