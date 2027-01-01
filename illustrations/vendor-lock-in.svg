@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M32 82C14 82 4 70 4 58c0-13 10-22 23-22 3-19 19-31 38-31 20 0 35 12 39 29 15 0 25 10 25 24s-11 24-27 24z" fill="blue.l" stroke="blue.l" stroke-width="2.451" transform="matrix(1.02 0 0 1.02 4.61 8.56)"/>
+  <path d="M14 66c4 6 10 8 18 8h70c8 0 14-3 17-9" stroke="blue" stroke-width="5.5" transform="matrix(1.02 0 0 1.02 4.61 8.56)"/>
+  <path d="M14 86a8 8 0 0 0-3 11l4 4M22 100l10 6M40 109l11 3M93 112l11-3M112 106l10-6M129 101l4-4a8 8 0 0 0-3-11" stroke="steel.d" stroke-width="5"/>
+  <ellipse cx="17" cy="93" rx="9" ry="6" stroke="steel.d" stroke-width="5"/>
+  <ellipse cx="37" cy="105" rx="9" ry="6" stroke="steel.d" stroke-width="5"/>
+  <ellipse cx="107" cy="105" rx="9" ry="6" stroke="steel.d" stroke-width="5"/>
+  <ellipse cx="127" cy="93" rx="9" ry="6" stroke="steel.d" stroke-width="5"/>
+  <path d="M58 100v-9a14 14 0 0 1 28 0v9" stroke="steel.d" stroke-width="8"/>
+  <rect x="45" y="97" width="54" height="41" rx="8" fill="amber" stroke="amber" stroke-width="2.5" class="act"/>
+  <circle cx="72" cy="113" r="5.500" fill="slate"/>
+  <path d="M72 114v10" stroke="slate" stroke-width="5"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21 7H123Q136 7 136 20V124Q136 137 123 137H21Q8 137 8 124V20Q8 7 21 7Z" fill="violet"/>
+  <path d="M26 17H118Q126 17 126 25V60Q126 68 118 68H26Q18 68 18 60V25Q18 17 26 17Z" fill="paper"/>
+  <path d="M26 76H118Q126 76 126 84V119Q126 127 118 127H26Q18 127 18 119V84Q18 76 26 76Z" fill="paper"/>
+  <path d="M26 68C26 54 34 50 45 50S64 54 64 68Z" fill="blue"/>
+  <path d="M44 44H46Q49 44 49 47V51Q49 54 46 54H44Q41 54 41 51V47Q41 44 44 44Z" fill="skin2.s"/>
+  <ellipse cx="45" cy="36.5" rx="8.5" ry="10" fill="skin2"/>
+  <path d="M35.500 38C33 24 40 21.500 46 22C54 22 57 28 54.500 38C53.500 34 52.500 32.500 50 31C45 34 41 33.500 38.500 33Q36.500 35 35.500 38Z" fill="brown-hair"/>
+  <circle cx="41.8" cy="38" r="1.3" fill="ink"/>
+  <circle cx="48.2" cy="38" r="1.3" fill="ink"/>
+  <path d="M26 127C26 113 34 109 45 109S64 113 64 127Z" fill="amber"/>
+  <path d="M34 106C31 82 38 79.500 45 79.500S59 82 56 106Z" fill="black-hair"/>
+  <path d="M44 103H46Q49 103 49 106V110Q49 113 46 113H44Q41 113 41 110V106Q41 103 44 103Z" fill="skin4.s"/>
+  <ellipse cx="45" cy="95.5" rx="8.5" ry="10" fill="skin4"/>
+  <path d="M36 95C36 86 40 83.500 45 83.500S54 86 54 95C51 92 47 90.500 43 89Q39 92 36 95Z" fill="black-hair"/>
+  <circle cx="41.8" cy="97" r="1.3" fill="ink"/>
+  <circle cx="48.2" cy="97" r="1.3" fill="ink"/>
+  <circle cx="112" cy="57" r="4.5" fill="green"/>
+  <g class="act">
+    <path d="M77.5 31H112.5Q116 31 116 34.5V34.5Q116 38 112.5 38H77.5Q74 38 74 34.5V34.5Q74 31 77.5 31Z" fill="slate"/>
+    <path d="M77.5 45H96.5Q100 45 100 48.5V48.5Q100 52 96.5 52H77.5Q74 52 74 48.5V48.5Q74 45 77.5 45Z" fill="steel"/>
+    <path d="M77.5 90H112.5Q116 90 116 93.5V93.5Q116 97 112.5 97H77.5Q74 97 74 93.5V93.5Q74 90 77.5 90Z" fill="slate"/>
+    <path d="M77.5 104H96.5Q100 104 100 107.5V107.5Q100 111 96.5 111H77.5Q74 111 74 107.5V107.5Q74 104 77.5 104Z" fill="steel"/>
+  </g>
+  <circle cx="112" cy="116" r="4.5" fill="green"/>
+</svg>

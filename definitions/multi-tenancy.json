@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "several customers on one system, kept apart",
+  "use": "Use it for one application or machine that serves many customers whose data must not mix. For one machine of its own, use `server`.",
+  "mustShow": "one server with a separate drawer for each of two people",
+  "moves": "the lines beside each person",
+  "not": {
+    "server": "people inside, each in a drawer",
+    "team": "they share a machine, not a goal"
+  },
+  "tags": [
+    "shared hosting",
+    "tenant isolation",
+    "saas customers",
+    "separate accounts"
+  ]
+}

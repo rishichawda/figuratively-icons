@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "the time a person stays signed in",
+  "use": "Use it for a login that ends after an hour, a visit to a website or a basket kept until the visitor leaves. For the sign-in step, use `browser-login`.",
+  "mustShow": "browser window with a person and a clock",
+  "moves": "the hands of the clock",
+  "markAt": "top-right",
+  "not": {
+    "browser-login": "how long it lasts, not how it starts",
+    "timer": "a person's visit, not a measured task"
+  },
+  "tags": [
+    "signed in",
+    "session timeout",
+    "user visit",
+    "login duration"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a supplier that is hard to leave",
+  "use": "Use it for data that cannot be moved, tools that work with one cloud only or a contract that costs too much to end. For the terms, use `contract`.",
+  "mustShow": "cloud held by a chain and a padlock",
+  "moves": "the padlock",
+  "not": {
+    "cloud": "chained, so nobody gets out",
+    "handcuffs": "a supplier, not a person"
+  },
+  "tags": [
+    "hard to migrate",
+    "switching costs",
+    "tied to one provider",
+    "exit costs"
+  ]
+}
