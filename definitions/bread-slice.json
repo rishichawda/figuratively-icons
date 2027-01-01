@@ -1,0 +1,15 @@
+{
+  "variantOf": "bread",
+  "differsBy": "addition",
+  "standsFor": "one portion of something basic",
+  "use": "Use it for toast, a single portion or a thin cut of something larger. For the loaf, use `bread`.",
+  "mustShow": "single slice with a crust",
+  "moves": "the slice",
+  "not": {},
+  "tags": [
+    "toast",
+    "slice of bread",
+    "portion",
+    "sandwich"
+  ]
+}

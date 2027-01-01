@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "the daily meal of half the world",
+  "use": "Use it for Asian food, a staple or a side dish. For noodles in broth, use `noodles`. For grain in the field, use `wheat`.",
+  "mustShow": "bowl of white rice with chopsticks",
+  "moves": "the chopsticks",
+  "not": {
+    "noodles": "grains, not strands",
+    "wheat": "cooked, not in the field"
+  },
+  "tags": [
+    "bowl of rice",
+    "staple food",
+    "asian food",
+    "grain"
+  ]
+}

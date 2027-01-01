@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "a crop or raw ingredient",
+  "use": "Mark a crop, an ingredient or gluten in an allergen list. At the head of a supply chain it stands for the raw harvest.",
+  "mustShow": "stalk with paired grains",
+  "moves": "grains",
+  "not": {
+    "sprout": "ripe grains, not first leaves"
+  },
+  "tags": [
+    "grain",
+    "harvest",
+    "farm",
+    "gluten"
+  ]
+}

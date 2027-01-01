@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "breakfast from the bakery",
+  "use": "Use it for a bakery, a coffee morning or a trip to France. For a loaf, use `bread`. For something sweet with cream, use `cupcake`.",
+  "mustShow": "curved pastry with folded layers",
+  "moves": "the layers",
+  "not": {
+    "bread": "light and folded, not a loaf",
+    "donut": "baked, not fried"
+  },
+  "tags": [
+    "pastry",
+    "bakery",
+    "french breakfast",
+    "viennoiserie"
+  ]
+}

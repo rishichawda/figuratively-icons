@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "basic food, or baking",
+  "use": "Stand for staple food, a bakery or the grain aisle. In a budget or a supply chain it can represent everyday essentials.",
+  "mustShow": "loaf with a domed crust, score marks and a cut end",
+  "moves": "score marks",
+  "not": {
+    "cake": "a crust, no icing"
+  },
+  "tags": [
+    "bakery",
+    "loaf",
+    "staple",
+    "grain"
+  ]
+}

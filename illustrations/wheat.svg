@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 14V2M98 38L112 20M46 38L32 20M100 62L118 46M44 62L26 46M100 86L118 72M44 86L26 72" stroke="amber.s" stroke-width="2.4" data-area=""/>
+  <path d="M72 136V40" stroke="amber.d" stroke-width="5.5"/>
+  <path d="M72 130c4-15 16-20 31-19-2 13-14 21-31 19z" fill="green" stroke="green" stroke-width="2.5"/>
+  <g class="act">
+    <path d="M72 6c10 10 12 21 0 36-12-15-10-26 0-36z" fill="amber" stroke="amber" stroke-width="2.5"/>
+    <path d="M75 60c0-17 10-25 27-28 1 19-10 28-27 28z" fill="amber" stroke="amber" stroke-width="2.5"/>
+    <path d="M69 60c0-17-10-25-27-28-1 19 10 28 27 28z" fill="amber" stroke="amber" stroke-width="2.5"/>
+    <path d="M75 84c0-17 10-25 27-28 1 19-10 28-27 28z" fill="amber" stroke="amber" stroke-width="2.5"/>
+    <path d="M69 84c0-17-10-25-27-28-1 19 10 28 27 28z" fill="amber" stroke="amber" stroke-width="2.5"/>
+    <path d="M75 108c0-17 10-25 27-28 1 19-10 28-27 28z" fill="amber" stroke="amber" stroke-width="2.5"/>
+    <path d="M69 108c0-17-10-25-27-28-1 19 10 28 27 28z" fill="amber" stroke="amber" stroke-width="2.5"/>
+  </g>
+  <path d="M76 126Q86 116 98 113" stroke="green.d" stroke-width="2.4" data-area=""/>
+  <path d="M72 16V32M80 54Q88 48 95 38M64 54Q56 48 49 38M80 78Q88 72 95 62M64 78Q56 72 49 62M80 102Q88 96 95 86M64 102Q56 96 49 86" stroke="amber.d" stroke-width="2.4" data-area=""/>
+</svg>
