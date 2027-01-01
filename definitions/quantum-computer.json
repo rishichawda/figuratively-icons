@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a computer that calculates with quantum states",
+  "use": "Use it for quantum hardware, or for problems that ordinary computers cannot solve in time. For an ordinary machine, use `server`. For the particle itself, use `atom`.",
+  "mustShow": "hanging golden plates, smaller towards the chip at the end",
+  "moves": "the chip at the end",
+  "not": {
+    "server": "golden plates that hang, no box",
+    "atom": "a machine, not a particle"
+  },
+  "tags": [
+    "quantum",
+    "qubit",
+    "cryostat",
+    "superposition"
+  ]
+}

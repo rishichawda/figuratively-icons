@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "a link read by a camera",
+  "use": "Show a code that a phone scans to open a page, pay or check in. Posters, tickets and packaging are its usual places.",
+  "mustShow": "square code with three finder marks",
+  "moves": "a scan line",
+  "not": {
+    "chip": "finder marks, no pins",
+    "barcode": "a link for a phone, not a price at the till"
+  },
+  "tags": [
+    "scan",
+    "quick response",
+    "mobile payment"
+  ]
+}

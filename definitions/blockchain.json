@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "records linked so that none can be changed unseen",
+  "use": "Show a shared ledger, or any history in which each entry seals the one before. For ordinary records, use `database`.",
+  "mustShow": "three blocks joined in a chain",
+  "moves": "the newest block",
+  "not": {
+    "link": "sealed records, not a reference",
+    "container": "joined by what came before"
+  },
+  "tags": [
+    "ledger",
+    "distributed ledger",
+    "crypto",
+    "immutable"
+  ]
+}

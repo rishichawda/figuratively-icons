@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a copy of a real thing in software",
+  "use": "Use it for a model of a machine or building that follows the real one with live data. For a plan before anything is built, use `blueprint`.",
+  "mustShow": "solid cube and the same cube as lines on a screen",
+  "moves": "the cube of lines",
+  "not": {
+    "blueprint": "follows a thing that exists",
+    "component": "a real thing and its copy"
+  },
+  "tags": [
+    "simulation",
+    "virtual copy",
+    "live model",
+    "virtual replica"
+  ]
+}
