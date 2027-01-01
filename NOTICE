@@ -1,0 +1,10 @@
+figuratively icons
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The licence covers the drawings in icons/, illustrations/ and marks/, and the code.
+
+Fonts
+
+The built documentation site includes Gabarito and Figtree, each under the
+SIL Open Font License 1.1. The build adds each font's licence in fonts/. The npm
+package contains no fonts.
