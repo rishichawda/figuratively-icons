@@ -1,0 +1,17 @@
+{
+  "variantOf": "lock",
+  "differsBy": "state",
+  "standsFor": "protection that has been removed",
+  "use": "Show access that was granted, a file without encryption or a setting anyone can change now. It can be good news or a warning, so say which in the label.",
+  "mustShow": "body with a keyhole and a raised shackle",
+  "moves": "shackle",
+  "not": {
+    "key": "the result, not the thing that opens it"
+  },
+  "tags": [
+    "unlock",
+    "unlocked",
+    "unprotected",
+    "public"
+  ]
+}

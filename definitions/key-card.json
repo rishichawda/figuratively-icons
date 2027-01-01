@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "access given by a card",
+  "use": "Show entry to a building, a hotel room or a gate that opens without a key. For access in general, use `key`. For sign-in without a password, use `passkey`.",
+  "mustShow": "card with a chip held at a reader with a light",
+  "moves": "the light",
+  "not": {
+    "card": "it opens a door, it pays for nothing",
+    "id-card": "it opens, it does not say who"
+  },
+  "tags": [
+    "access card",
+    "badge access",
+    "contactless entry",
+    "hotel key"
+  ]
+}

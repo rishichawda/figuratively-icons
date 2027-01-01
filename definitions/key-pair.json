@@ -1,0 +1,15 @@
+{
+  "variantOf": "key",
+  "differsBy": "addition",
+  "standsFor": "two keys, one to share and one to keep",
+  "use": "Use it for public-key encryption, a signature or a login without a password. For access in general, use `key`.",
+  "mustShow": "two crossed keys of different colour",
+  "moves": "the front key",
+  "not": {},
+  "tags": [
+    "public key",
+    "private key",
+    "encryption",
+    "asymmetric"
+  ]
+}

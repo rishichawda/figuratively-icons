@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "what grants access",
+  "use": "Use it for the thing that opens access: a password, an API token or an encryption key. The closed door itself is `lock`.",
+  "mustShow": "round bow with a hole and a toothed blade",
+  "moves": "teeth",
+  "not": {
+    "lock": "opens",
+    "wrench": "teeth and a round bow"
+  },
+  "tags": [
+    "credential",
+    "secret",
+    "token",
+    "access"
+  ]
+}

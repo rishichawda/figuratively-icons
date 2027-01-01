@@ -1,0 +1,15 @@
+{
+  "variantOf": "key",
+  "differsBy": "state",
+  "mark": "warning",
+  "standsFor": "access that has ended",
+  "use": "Use it for a token past its date, a guest pass that has run out or credentials to renew. For access that works, use `key`.",
+  "mustShow": "key with the warning mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "token expired",
+    "rotate credentials",
+    "session ended"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "security",
+  "standsFor": "authentication, a secret or a boundary check",
+  "use": "Show that something is closed to others: an encrypted connection, a private page or a sign-in step. It also marks a setting nobody may change.",
+  "mustShow": "closed shackle and body with a keyhole",
+  "moves": "keyhole",
+  "not": {
+    "key": "what must be opened, not what opens it"
+  },
+  "tags": [
+    "auth",
+    "tls",
+    "private",
+    "secure"
+  ]
+}
