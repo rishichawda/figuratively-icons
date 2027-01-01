@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "an agreement between two sides",
+  "use": "Show a deal, a partnership or a welcome between two people. For the signed paper, use `contract`. For an encrypted connection, use `lock`.",
+  "mustShow": "two hands clasped",
+  "moves": "the clasped hands",
+  "not": {
+    "contract": "trust, not paper",
+    "hand": "two sides"
+  },
+  "tags": [
+    "deal",
+    "partnership",
+    "agreement",
+    "welcome"
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(13.69 7.82) scale(0.81)">
+    <g transform="rotate(40 24 70)">
+      <path d="M2 52H20Q24 52 24 56V88Q24 92 20 92H2Q-2 92 -2 88V56Q-2 52 2 52Z" fill="blue"/>
+      <path d="M2 46H20Q24 46 24 50V55H-2V50Q-2 46 2 46Z" fill="white"/>
+    </g>
+    <g transform="rotate(-40 120 70)">
+      <path d="M124 52H142Q146 52 146 56V88Q146 92 142 92H124Q120 92 120 88V56Q120 52 124 52Z" fill="violet"/>
+      <path d="M124 46H142Q146 46 146 50V55H120V50Q120 46 124 46Z" fill="white"/>
+    </g>
+    <g class="act">
+      <path d="M116 48L84 38c-6-2-10 0-14 4L50 62c-4 6 2 14 10 10l14-8 34 32 14-8 6-22z" fill="other-skin"/>
+      <path d="M28 48l28-8c6-2 10-2 14 2L50 62c-4 6 2 14 10 10l14-8 32 30c6 6 0 14-7 11 2 8-6 13-12 8 0 8-9 11-14 5-3 5-10 5-14 1L24 88 16 66z" fill="skin2"/>
+      <path d="M88 92l11 13M76 102l11 11M65 110l8 8" stroke="skin2.d" stroke-width="3.2"/>
+    </g>
+  </g>
+</svg>

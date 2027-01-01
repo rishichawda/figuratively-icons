@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "what a person is allowed to do",
+  "use": "Use it for access rights, a job with several duties or the groups of an admin page. For the person alone, use `person`. For proof of identity, use `id-card`.",
+  "mustShow": "person with a list of ticked rights",
+  "moves": "the ticks",
+  "not": {
+    "id-card": "what someone may do, not who it is",
+    "checklist": "rights of a person, not steps"
+  },
+  "tags": [
+    "permissions",
+    "access rights",
+    "user group",
+    "wear many hats"
+  ]
+}

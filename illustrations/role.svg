@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M82 14H122Q132 14 132 24V102Q132 112 122 112H82Q72 112 72 102V24Q72 14 82 14Z" fill="violet.l"/>
+  <path d="M83.5 26H120.5Q125.5 26 125.5 31V100Q125.5 105 120.5 105H83.5Q78.5 105 78.5 100V31Q78.5 26 83.5 26Z" fill="paper"/>
+  <path d="M95 8H109Q114 8 114 13V17Q114 22 109 22H95Q90 22 90 17V13Q90 8 95 8Z" fill="violet.d"/>
+  <path d="M85 46L89.5 51L97 41" stroke="green.d" stroke-width="4.2" class="act"/>
+  <path d="M105.5 44H117.5Q120 44 120 46.5V46.5Q120 49 117.5 49H105.5Q103 49 103 46.5V46.5Q103 44 105.5 44Z" fill="violet"/>
+  <path d="M85 66L89.5 71L97 61" stroke="green.d" stroke-width="4.2"/>
+  <path d="M105.5 64H117.5Q120 64 120 66.5V66.5Q120 69 117.5 69H105.5Q103 69 103 66.5V66.5Q103 64 105.5 64Z" fill="violet"/>
+  <path d="M88 80H93Q96.5 80 96.5 83.5V88.5Q96.5 92 93 92H88Q84.5 92 84.5 88.5V83.5Q84.5 80 88 80Z" fill="violet.l"/>
+  <path d="M105.5 83.5H113.5Q116 83.5 116 86V86Q116 88.5 113.5 88.5H105.5Q103 88.5 103 86V86Q103 83.5 105.5 83.5Z" fill="violet.l"/>
+  <g transform="translate(-16 24) scale(0.82)">
+    <g transform="translate(0 -1)">
+      <path d="M30 128Q24 128 24 122V112C24 98 36 89.5 53 85.5L63 82H81L91 85.5C108 89.5 120 98 120 112V122Q120 128 114 128Z" fill="violet"/>
+      <path d="M69.5 64H74.5Q80.5 64 80.5 70V79Q80.5 85 74.5 85H69.5Q63.5 85 63.5 79V70Q63.5 64 69.5 64Z" fill="skin2.s"/>
+      <g transform="translate(-10.08 -10.64) scale(1.14)">
+        <circle cx="51.5" cy="54" r="4" fill="skin2.s"/>
+        <circle cx="92.5" cy="54" r="4" fill="skin2.s"/>
+        <path d="M52 47C52 35 60 27.5 72 27.5S92 35 92 47V56C92 60 90.5 63.5 87.5 66.5C83.5 70.5 78 73 72 73S60.5 70.5 56.5 66.5C53.5 63.5 52 60 52 56Z" fill="skin2"/>
+        <path d="M50.5 52C47.5 42 48.5 31 55 25C61 19 70 17.5 78 19.5C88 21 95.5 29 95.5 39C95.5 44 94.5 48 93.5 52L90 51.5C90.5 48.5 90 46 89 44L83.5 45.5L81 41L74.5 45L71 41L64.5 45L61.5 41.5L55.5 45.5C54.2 47.5 53.8 49.5 54 51.5Z" fill="black-hair"/>
+        <circle cx="64.5" cy="53" r="2.2" fill="ink.d"/>
+        <circle cx="79.5" cy="53" r="2.2" fill="ink.d"/>
+        <path d="M67.5 62Q72 65.5 76.5 62" stroke="skin2.d" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>

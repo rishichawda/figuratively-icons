@@ -1,0 +1,24 @@
+{
+  "area": "people",
+  "standsFor": "proof of who someone is",
+  "use": "Show a passport check, a staff badge or the account details that prove identity. It fits onboarding steps that ask for official papers.",
+  "mustShow": "landscape card with a small portrait, lines and a lanyard slot",
+  "moves": "portrait",
+  "not": {
+    "card": "a portrait and no payment chip"
+  },
+  "tags": [
+    "badge",
+    "identity",
+    "credential"
+  ],
+  "slots": [
+    {
+      "x": 72,
+      "y": 70,
+      "max": 56,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}

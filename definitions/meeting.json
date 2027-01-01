@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "people deciding something together",
+  "use": "Mark a workshop, a board session or the step where people settle something face to face. The agenda or the topic belongs in the label.",
+  "mustShow": "long table seen from above with a person on every side",
+  "moves": "the person whose turn it is",
+  "not": {
+    "team": "people at a table, not a group portrait"
+  },
+  "tags": [
+    "conference",
+    "discussion",
+    "workshop",
+    "council",
+    "retrospective"
+  ]
+}
