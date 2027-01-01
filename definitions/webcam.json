@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "being seen on a video call",
+  "use": "Show remote meetings, a live picture from a desk or a check by camera. For watching a place, use `security-camera`.",
+  "mustShow": "round camera on a stand",
+  "moves": "the light",
+  "not": {
+    "camera": "live, not a photograph",
+    "security-camera": "a person takes part"
+  },
+  "tags": [
+    "video call",
+    "conference camera",
+    "live video",
+    "remote interview"
+  ]
+}

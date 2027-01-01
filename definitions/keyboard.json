@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "typing",
+  "use": "Mark text entry, keyboard shortcuts or an accessibility note about working without a mouse. It also lists the hardware on a desk.",
+  "mustShow": "wide board with rows of keys",
+  "moves": "one key",
+  "not": {
+    "calculator": "wide, no display"
+  },
+  "tags": [
+    "type",
+    "input",
+    "shortcut",
+    "keys"
+  ]
+}

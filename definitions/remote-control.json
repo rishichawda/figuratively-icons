@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "control from a distance",
+  "use": "Use it for running something without going there, such as a television, a home or a remote session. For full hands-on control in a game, use `game-controller`.",
+  "mustShow": "long handset with a round pad and rows of buttons",
+  "moves": "the round pad",
+  "not": {
+    "phone": "buttons only, no screen",
+    "call": "it sends orders, not a voice"
+  },
+  "tags": [
+    "clicker",
+    "channel",
+    "infrared",
+    "operate remotely"
+  ]
+}

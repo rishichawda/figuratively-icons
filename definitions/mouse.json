@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "pointing and clicking",
+  "use": "Mark an action done by pointing and clicking, or the device in a hardware list. It helps in tutorials that compare ways to control a screen.",
+  "mustShow": "oval body with two buttons, a wheel and a cable",
+  "moves": "wheel",
+  "not": {
+    "keyboard": "an oval on a cable"
+  },
+  "tags": [
+    "pointer",
+    "click",
+    "input",
+    "cursor"
+  ]
+}
