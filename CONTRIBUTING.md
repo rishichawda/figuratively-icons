@@ -75,7 +75,7 @@ The Figma plugin is in `figma/`. To try it, run `npm run figma`. Then, in the Fi
 ## Release
 
 1. Move the entries under "Unreleased" in `CHANGELOG.md` to the new version.
-2. Run `npm version <version> --no-git-tag-version`, then `npm run released`, which records the names that later versions must keep.
+2. Run `npm version <version> --no-git-tag-version`, then `npm run released`, which records the names that later versions must keep. An alpha or another prerelease records none, so its names can still change.
 3. Run `npm run check`. If it names drawings that are still missing in `icons/`, draw them first, because a release needs all of them. Then commit.
 4. Publish a GitHub release with the tag `v<version>`. The `publish` workflow then tests the package and sends it to npm's staging area.
 5. A maintainer approves the staged package on npm with 2FA, and only then can people install it.
