@@ -1,5 +1,6 @@
 {
-  "width": 0.9,
+  "canvas": { "24": { "line": 0.9, "thin": 2.05 }, "144": { "line": 3, "thin": 7.6 } },
+  "finer": { "firework": 0.45 },
   "need": 3,
   "white": ["paper", "white"],
   "whiteLine": "steel.d",

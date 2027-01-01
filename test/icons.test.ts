@@ -6,8 +6,9 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { areas, files, iconDrawing, incomplete, readIcons, readMarks, resolve, type Entry } from '../scripts/data.ts';
 import { barPlaces } from '../scripts/slots.ts';
-import { cut, fitted, strong } from '../scripts/shapes.ts';
-import { icons as small, svg } from '../src/index.ts';
+import rules from '../scripts/contrast.json' with { type: 'json' };
+import { cut, fitted } from '../scripts/shapes.ts';
+import * as packed from '../src/index.ts';
 import { PAINTS, THEMES, applyPaint, paint } from '../src/paint.ts';
 import { contrast } from '../src/color.ts';
 import { CORNERS } from '../src/place.ts';
@@ -15,6 +16,7 @@ import { CORNERS } from '../src/place.ts';
 const icons = readIcons();
 const entries = Object.entries(icons);
 const marks = readMarks();
+const { SETS, svg } = packed;
 const words = (text: string): string => text.toLowerCase().replace(/[^a-z ]/g, '').replace(/\b(a|an|the)\b/g, '').replace(/\s+/g, ' ').trim();
 
 test('every drawing has a definition, and every definition an illustration or a mark that makes one', () => {
@@ -166,7 +168,7 @@ test('drawings hold paint names only: no colours, scripts, text, images or refer
 });
 
 test('every gap cuts something, and the drawing that comes out has none left to paint', () => {
-  for (const [name, icon] of entries) for (const drawing of [icon.drawing, iconDrawing(icon), strong(iconDrawing(icon))]) assert.doesNotMatch(cut(drawing, icon.mark !== undefined), /"page"/, name);
+  for (const [name, icon] of entries) for (const drawing of [icon.drawing, iconDrawing(icon)]) assert.doesNotMatch(cut(drawing, icon.mark !== undefined), /"page"/, name);
 });
 
 test('each text slot has its bar, at its place on the canvas', () => {
@@ -193,11 +195,21 @@ test('a mark says what it means, and stands clear of any drawing', () => {
   }
 });
 
-test('the lines of the contrast option reach 3:1 on a white page', () => {
-  for (const [name, icon] of entries) for (const [shape, line] of strong(iconDrawing(icon)).matchAll(/<\w+[^>]*? stroke="([^"]*)" stroke-width="[^"]*" stroke-linejoin="round"\/>/g)) {
-    assert.ok(contrast(paint(line!), '#FFFFFF') >= 3, `${name}: ${line}`);
-    assert.match(shape, / data-line=/, `${name}: soft would shade the line`);
+test('the lines of the contrast option reach 3:1 on a white page, and the moving part stays one element', () => {
+  for (const set of SETS) for (const [name, { drawing, strong }] of Object.entries(packed[set])) if (strong) {
+    const plain = new Set(drawing.match(/<[^>]*>/g));
+    for (const [shape] of strong.matchAll(/<[^>]* data-line=""[^>]*>/g)) if (!plain.has(shape)) for (const [, line] of shape.matchAll(/ (?:fill|stroke)="(?!none)([^"]*)"/g)) assert.ok(contrast(paint(line!), '#FFFFFF') >= 3, `${set}/${name}: ${shape}`);
+    assert.equal(strong.match(/class="act"/g)?.length, 1, `${set}/${name}`);
+    assert.doesNotMatch(strong, /"page"/, `${set}/${name}`);
   }
+});
+
+test('contrast changes every icon that has a pale part at its edge', () => {
+  for (const set of ['icons'] as const) for (const name of ['bell', 'cloud', 'star-empty', 'tooth', 'firework'] as const) assert.ok(packed[set][name].strong, `${set}/${name}`);
+});
+
+test('a finer line is asked for by the name of an icon', () => {
+  for (const name of Object.keys(rules.finer)) assert.ok(Object.hasOwn(icons, name), name);
 });
 
 test('the medical cross is white on green, never red', () => {
@@ -214,7 +226,7 @@ test('the README images match the drawings', { skip: !existsSync(new URL('../ass
 });
 
 test('no line of the contrast option is cut by the edge of the canvas', () => {
-  for (const [name, { strong }] of Object.entries(small)) if (strong) assert.ok(fitted(strong, 24) === strong, name);
+  for (const set of SETS) for (const [name, { canvas, strong }] of Object.entries(packed[set])) if (strong) assert.ok(fitted(strong, canvas) === strong, `${set}/${name}`);
 });
 
 test('contrast with the soft finish leaves every colour of an icon at least as dark as it is flat', () => {
