@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M44 54h92v14l-88 30-4-4z" fill="steel" stroke="steel" stroke-width="2.5" transform="matrix(0.8829 -0.4695 0.4695 0.8829 -19.6242 39.2297)" class="act"/>
+  <path d="M54 94l2 6 5-9 3 7 5-10 3 7 5-10 3 7 5-10 3 7 5-10 3 7 5-10 3 7 5-10 3 6 5-9 3 6 4-9" stroke="steel.d" stroke-width="2.5" transform="matrix(0.8829 -0.4695 0.4695 0.8829 -19.6242 39.2297)"/>
+  <path d="M44 46c-20-4-36 2-40 14-6 20 4 40 18 44 14 2 24-6 28-14zM20 66c4-6 12-6 18-4v20c-6 6-12 8-16 2-4-6-4-12-2-18z" fill="cocoa.s" stroke="cocoa.s" stroke-width="2.5" transform="matrix(0.8829 -0.4695 0.4695 0.8829 -19.6242 39.2297)"/>
+  <path d="M56 62h40" stroke="steel.l" stroke-width="5" transform="matrix(0.8829 -0.4695 0.4695 0.8829 -19.6242 39.2297)"/>
+  <circle cx="49" cy="73" r="2.6" fill="amber"/>
+  <circle cx="56" cy="92" r="2.6" fill="amber"/>
+</svg>

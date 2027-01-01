@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "a hole to be made",
+  "use": "Use it for assembly, a home improvement shop or a wall that needs a hook. For turning a screw by hand, use `screwdriver`. For going from a figure into its parts, use `drill-down`.",
+  "mustShow": "cordless tool with a long bit and a battery at the foot",
+  "moves": "the bit",
+  "not": {
+    "screwdriver": "it has a motor",
+    "barcode-scanner": "a bit at the front and a battery below"
+  },
+  "tags": [
+    "power tool",
+    "cordless",
+    "home improvement",
+    "drilling"
+  ]
+}

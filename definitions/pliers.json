@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "gripping and bending by hand",
+  "use": "Use it for a repair, wiring or anything that needs a firm grip. For cutting paper, use `scissors`. For nuts and bolts, use `wrench`.",
+  "mustShow": "open pliers with two coated handles",
+  "moves": "one half, with its jaw and handle",
+  "not": {
+    "scissors": "grips, does not cut paper",
+    "wrench": "holds any shape"
+  },
+  "tags": [
+    "pincers",
+    "grip",
+    "wire tool",
+    "tongs"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "making a hard cut",
+  "use": "Use it for firewood, forestry or a tool shed. For exact cutting, use `saw`. For a project that is stopped, use `stop-sign`.",
+  "mustShow": "handle with a broad blade",
+  "moves": "the head",
+  "not": {
+    "saw": "a hard cut, not a clean one",
+    "hammer": "it parts, it does not join"
+  },
+  "tags": [
+    "chop",
+    "lumber",
+    "cut down",
+    "firewood"
+  ]
+}

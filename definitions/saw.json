@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "cutting to size",
+  "use": "Use it for carpentry, timber or taking something apart for good. For cutting paper, cloth or costs, use `scissors`.",
+  "mustShow": "hand saw with teeth",
+  "moves": "the blade",
+  "not": {
+    "scissors": "wood, not paper",
+    "axe": "a clean cut"
+  },
+  "tags": [
+    "carpentry",
+    "handsaw",
+    "wood",
+    "joinery"
+  ]
+}
