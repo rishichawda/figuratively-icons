@@ -1,0 +1,15 @@
+{
+  "variantOf": "balloon",
+  "differsBy": "addition",
+  "standsFor": "a big party",
+  "use": "Use it for an anniversary, a launch event or a festival. For a small one, use `balloon`.",
+  "mustShow": "three balloons on strings",
+  "moves": "the front balloon",
+  "not": {},
+  "tags": [
+    "balloons",
+    "anniversary party",
+    "festivities",
+    "launch event"
+  ]
+}

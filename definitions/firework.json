@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "a celebration in the sky",
+  "use": "Use it for New Year, a national day or a launch that went well. For a small party, use `balloon`. For a rocket into space, use `rocket`.",
+  "mustShow": "bursts of coloured light above a dark skyline",
+  "moves": "the large burst",
+  "not": {
+    "balloon": "for a whole town, not one party",
+    "rocket": "ends in light"
+  },
+  "tags": [
+    "fireworks",
+    "new year",
+    "festival",
+    "grand finale"
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M42.700 83L72 118M101.300 83L72 118M72 96V118M72 118C68 124 76 130 71 140M72 118C78 126 82 130 81 138M72 118C66 126 62 128 63 136" stroke="steel.d" stroke-width="2.4" data-area=""/>
+  <g transform="rotate(-14 34 48)">
+    <g transform="translate(34 48) scale(0.63)">
+      <path d="M-1.2 49.6Q0 48 1.2 49.6L7.8 58.4Q9 60 7 60L-7 60Q-9 60 -7.8 58.4Z" fill="blue.d"/>
+      <path d="M0 -52C28 -52 45 -31 45 -5C45 24 20 46 0 51C-20 46 -45 24 -45 -5C-45 -31 -28 -52 0 -52Z" fill="blue"/>
+      <path d="M45 -5C45 24 20 46 0 51C-6 49.500 -12 46.500 -18 42.500C14 38 34 12 30 -39C40 -30 45 -18 45 -5Z" fill="blue.s"/>
+      <path d="M-31 -14C-29 -26 -23 -34 -13 -38" stroke="blue.l" stroke-width="6" data-area=""/>
+    </g>
+  </g>
+  <g transform="rotate(14 110 48)">
+    <g transform="translate(110 48) scale(0.63)">
+      <path d="M-1.2 49.6Q0 48 1.2 49.6L7.8 58.4Q9 60 7 60L-7 60Q-9 60 -7.8 58.4Z" fill="amber.d"/>
+      <path d="M0 -52C28 -52 45 -31 45 -5C45 24 20 46 0 51C-20 46 -45 24 -45 -5C-45 -31 -28 -52 0 -52Z" fill="amber"/>
+      <path d="M45 -5C45 24 20 46 0 51C-6 49.500 -12 46.500 -18 42.500C14 38 34 12 30 -39C40 -30 45 -18 45 -5Z" fill="amber.s"/>
+      <path d="M-31 -14C-29 -26 -23 -34 -13 -38" stroke="amber.l" stroke-width="6" data-area=""/>
+    </g>
+  </g>
+  <g transform="translate(72 49) scale(0.8)">
+    <g class="act">
+      <path d="M-1.2 49.6Q0 48 1.2 49.6L7.8 58.4Q9 60 7 60L-7 60Q-9 60 -7.8 58.4Z" fill="rose.d"/>
+      <path d="M0 -52C28 -52 45 -31 45 -5C45 24 20 46 0 51C-20 46 -45 24 -45 -5C-45 -31 -28 -52 0 -52Z" fill="page" stroke="page" stroke-width="6.25"/>
+      <path d="M0 -52C28 -52 45 -31 45 -5C45 24 20 46 0 51C-20 46 -45 24 -45 -5C-45 -31 -28 -52 0 -52Z" fill="rose"/>
+    </g>
+    <path d="M45 -5C45 24 20 46 0 51C-6 49.500 -12 46.500 -18 42.500C14 38 34 12 30 -39C40 -30 45 -18 45 -5Z" fill="rose.s"/>
+    <path d="M-31 -14C-29 -26 -23 -34 -13 -38" stroke="rose.l" stroke-width="6" data-area=""/>
+  </g>
+  <path d="M70.7 118.76Q72 118 70.7 117.24L61.3 111.76Q60 111 60 112.5L60 123.5Q60 125 61.3 124.24Z" fill="violet.d"/>
+  <path d="M73.3 118.76Q72 118 73.3 117.24L82.7 111.76Q84 111 84 112.5L84 123.5Q84 125 82.7 124.24Z" fill="violet.d"/>
+  <circle cx="72" cy="118" r="3.6" fill="violet"/>
+</svg>

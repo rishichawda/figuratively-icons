@@ -1,0 +1,18 @@
+{
+  "area": "sport",
+  "standsFor": "up and down at speed",
+  "use": "Use it for a theme park, a wild ride or prices and moods that rise and fall. For a calm ride, use `ferris-wheel`. For a line on a chart, use `chart`.",
+  "mustShow": "wagon with two people on a track with a steep hill",
+  "moves": "the wagon",
+  "not": {
+    "ferris-wheel": "fast, not calm",
+    "chart": "a feeling, not a measure"
+  },
+  "tags": [
+    "theme park",
+    "amusement park",
+    "ups and downs",
+    "thrill ride",
+    "volatile"
+  ]
+}

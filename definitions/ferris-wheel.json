@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "up and down in turn",
+  "use": "Use it for a fair, a city sight or a ride with a wide view. For a cycle without end, use `infinity`. For duties taken in turn, use `rota`.",
+  "mustShow": "large wheel with cabins on a stand",
+  "moves": "the cabins",
+  "not": {
+    "bicycle": "it turns in place",
+    "infinity": "a ride that ends"
+  },
+  "tags": [
+    "fairground",
+    "amusement park",
+    "funfair",
+    "big wheel"
+  ]
+}

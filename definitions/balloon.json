@@ -1,0 +1,16 @@
+{
+  "area": "sport",
+  "standsFor": "a party",
+  "use": "Announce a party, a release celebration or a team event. It also suits a birthday reminder.",
+  "mustShow": "one balloon with a knot and string",
+  "moves": "string",
+  "not": {
+    "map-pin": "a knot and string"
+  },
+  "tags": [
+    "celebration",
+    "party",
+    "birthday",
+    "festival"
+  ]
+}
