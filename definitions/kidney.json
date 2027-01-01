@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "cleans the blood",
+  "use": "Use it for the organ, dialysis or a donation. For breathing, use `lungs`. For the heartbeat, use `vital-signs`.",
+  "mustShow": "two bean-shaped organs with tubes between them",
+  "moves": "the tubes",
+  "not": {
+    "lungs": "cleans the blood, does not breathe",
+    "stomach": "a pair, shaped like beans"
+  },
+  "tags": [
+    "renal",
+    "dialysis",
+    "organ",
+    "nephrology"
+  ]
+}

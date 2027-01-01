@@ -1,0 +1,16 @@
+{
+  "area": "health",
+  "standsFor": "care, or the organ",
+  "use": "Express care, wellbeing or a thank-you to supporters. In a health setting it stands for the organ; for a pulse reading, use `vital-signs`.",
+  "mustShow": "heart with a highlight",
+  "moves": "highlight",
+  "not": {
+    "vital-signs": "care, not a reading"
+  },
+  "tags": [
+    "care",
+    "love",
+    "like",
+    "organ"
+  ]
+}

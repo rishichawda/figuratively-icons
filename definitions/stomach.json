@@ -1,0 +1,18 @@
+{
+  "area": "health",
+  "standsFor": "where food goes",
+  "use": "Use it for digestion, an upset belly or a gut feeling. For a meal, use `cutlery`. For the brain's side of a decision, use `brain`.",
+  "mustShow": "stomach with its tube in and out, partly filled",
+  "moves": "what is in it",
+  "not": {
+    "kidney": "takes food, not blood",
+    "brain": "a feeling, not a thought"
+  },
+  "tags": [
+    "digestion",
+    "gut feeling",
+    "belly",
+    "tummy",
+    "gastric"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "breathing",
+  "use": "Show breath, air quality or an illness of the airways. For the heart or care, use `heart`.",
+  "mustShow": "two lobes on a windpipe",
+  "moves": "the windpipe",
+  "not": {
+    "heart": "air, not blood",
+    "brain": "breath, not thought"
+  },
+  "tags": [
+    "respiratory",
+    "breath",
+    "pulmonology",
+    "air quality"
+  ]
+}
