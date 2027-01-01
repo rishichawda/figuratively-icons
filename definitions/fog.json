@@ -1,0 +1,18 @@
+{
+  "area": "nature",
+  "standsFor": "you cannot see far",
+  "use": "Use it for poor visibility, a weather report or a plan whose end nobody knows. For rain, use `rain`. For a clear outlook, use `binoculars`.",
+  "mustShow": "hills that disappear behind bands of mist",
+  "moves": "the bands of mist",
+  "not": {
+    "cloud": "lies on the ground",
+    "wind": "stands still"
+  },
+  "tags": [
+    "mist",
+    "haze",
+    "low visibility",
+    "unclear",
+    "uncertainty"
+  ]
+}

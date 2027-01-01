@@ -1,0 +1,16 @@
+{
+  "area": "nature",
+  "standsFor": "cold or freezing",
+  "use": "Mark winter, frozen goods or a cold chain that must not warm up. For a period in which nothing may change, use `calendar-locked`.",
+  "mustShow": "six-armed crystal",
+  "moves": "arm tips",
+  "not": {
+    "gear": "open branches, no hole"
+  },
+  "tags": [
+    "snow",
+    "cold",
+    "winter",
+    "frozen"
+  ]
+}

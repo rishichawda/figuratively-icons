@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "rain, or a steady shower",
+  "use": "Show wet weather in a forecast, rainfall data or a day when outdoor plans change. Violent weather has its own icon, `storm`.",
+  "mustShow": "cloud with falling drops",
+  "moves": "drops",
+  "not": {
+    "storm": "drops, no bolt",
+    "cloud": "drops, so weather and not hosting"
+  },
+  "tags": [
+    "weather",
+    "shower",
+    "precipitation",
+    "forecast"
+  ]
+}
