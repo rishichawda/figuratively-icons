@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "a place where someone is checked before going on",
+  "use": "Show a border, a site entrance or a review step that holds things until they are cleared. If everything passes and is only sent on, use `gateway`.",
+  "mustShow": "post with a light and a raised striped barrier",
+  "moves": "barrier",
+  "not": {
+    "gateway": "stops and checks, does not route",
+    "traffic-light": "a barrier, not three lamps"
+  },
+  "tags": [
+    "border",
+    "barrier",
+    "inspection",
+    "access control"
+  ]
+}

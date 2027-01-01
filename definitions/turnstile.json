@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "letting people through one at a time",
+  "use": "Use it for a paid entrance, a station or a queue that is let in at a steady pace. For a check of who someone is, use `checkpoint`. For a limit on requests, use `gauge`.",
+  "mustShow": "post with a card reader and three arms",
+  "moves": "the arms",
+  "not": {
+    "checkpoint": "it counts, it does not question",
+    "gateway": "it slows, it does not route"
+  },
+  "tags": [
+    "entry gate",
+    "metered access",
+    "ticket barrier",
+    "admission"
+  ]
+}
