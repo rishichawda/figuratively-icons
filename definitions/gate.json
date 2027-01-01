@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "the way through a fence",
+  "use": "Use it for the entrance to a farm, a garden or an area that is closed at night. For a rule that lets things through or not, use `firewall`. For a door in a house, use `door`.",
+  "mustShow": "wooden field gate between two posts",
+  "moves": "the latch",
+  "not": {
+    "door": "stands outside, in a fence",
+    "fence": "this part opens"
+  },
+  "tags": [
+    "entrance",
+    "farm gate",
+    "garden gate",
+    "way in"
+  ]
+}

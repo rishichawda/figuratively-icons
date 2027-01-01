@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M2.6 8H21.4V23H2.6V8Z" fill="amber.l"/>
+  <path d="M1.700 10.600Q0.600 10.600 0.800 9.500L1 8.500L11.200 1.800Q12 1.300 12.800 1.800L23 8.500L23.200 9.500Q23.400 10.600 22.300 10.600Z" fill="rose.d"/>
+  <path d="M4.8 11.8H19.2V23H4.8V11.8Z" fill="black"/>
+  <g class="act">
+    <path d="M4.8 11.8H19.2V15.4H4.8V11.8Z" fill="steel.l"/>
+    <path d="M4.800 13.600H19.200" stroke="steel" stroke-width="0.9"/>
+  </g>
+  <path d="M7.3 20.6H8.7Q9 20.6 9 20.9V22.7Q9 23 8.7 23H7.3Q7 23 7 22.7V20.9Q7 20.6 7.3 20.6Z" fill="slate"/>
+  <path d="M15.3 20.6H16.7Q17 20.6 17 20.9V22.7Q17 23 16.7 23H15.3Q15 23 15 22.7V20.9Q15 20.6 15.3 20.6Z" fill="slate"/>
+  <path d="M8.200 18.800L9.200 16.600H14.800L15.800 18.800Z" fill="blue.s"/>
+  <path d="M7.4 18.4H16.6Q17.6 18.4 17.6 19.4V21Q17.6 22 16.6 22H7.4Q6.4 22 6.4 21V19.4Q6.4 18.4 7.4 18.4Z" fill="blue"/>
+  <circle cx="8.2" cy="20.2" r="0.8" fill="paper"/>
+  <circle cx="15.8" cy="20.2" r="0.8" fill="paper"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "where a car is kept or repaired",
+  "use": "Use it for a repair shop, a home garage or a visit for service. For fuel, use `fuel-pump`. For the car itself, use `car`.",
+  "mustShow": "building with a wide door half open and a car inside",
+  "moves": "the door",
+  "not": {
+    "warehouse": "for a car, not for goods",
+    "barn": "for cars, not for hay"
+  },
+  "tags": [
+    "car repair",
+    "workshop",
+    "service centre",
+    "body shop"
+  ]
+}

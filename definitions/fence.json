@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a line around what is yours",
+  "use": "Use it for a boundary, a private garden or the edge of a property. For one that blocks traffic, use `firewall`. For what is part of the work, use `scope`.",
+  "mustShow": "row of pointed boards with two rails",
+  "moves": "the middle board",
+  "not": {
+    "bricks": "seen through, a mark more than a block",
+    "guardrail": "around a place, not along a way"
+  },
+  "tags": [
+    "boundary",
+    "property line",
+    "perimeter",
+    "garden fence"
+  ]
+}
