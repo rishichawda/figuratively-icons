@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "many people around one interest",
+  "use": "Use it for a user forum, an open-source project or a neighbourhood group. For people who work together, use `team`.",
+  "mustShow": "ring of people around a heart",
+  "moves": "the heart in the middle",
+  "not": {
+    "team": "many and open, not a few with one task",
+    "meeting": "something shared, not a table"
+  },
+  "tags": [
+    "user community",
+    "members",
+    "forum",
+    "co-working"
+  ]
+}

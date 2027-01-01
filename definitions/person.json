@@ -1,0 +1,16 @@
+{
+  "area": "people",
+  "standsFor": "one human actor: user, customer, reviewer",
+  "use": "Use it for one actor in a flow, such as a customer, an approver or a reader. Name the role in the label, because the figure is neutral.",
+  "mustShow": "head and shoulders of one person",
+  "moves": "the head",
+  "not": {
+    "id-card": "a person acting, not the proof of who they are"
+  },
+  "tags": [
+    "user",
+    "account",
+    "customer",
+    "profile"
+  ]
+}

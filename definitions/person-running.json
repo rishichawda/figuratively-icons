@@ -1,0 +1,15 @@
+{
+  "variantOf": "person",
+  "differsBy": "state",
+  "standsFor": "someone in a hurry or in sport",
+  "use": "Use it for exercise, a rush or a person who moves on to the next place. For someone on foot, use `person-walking`.",
+  "mustShow": "figure leaning forward with bent arms and legs",
+  "moves": "the legs",
+  "not": {},
+  "tags": [
+    "runner",
+    "jogging",
+    "rush",
+    "sprint"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "person",
+  "differsBy": "state",
+  "mark": "check",
+  "standsFor": "someone whose identity is proven",
+  "use": "Use it for a checked account, a guest who has arrived or a member who was accepted. For someone in general, use `person`.",
+  "mustShow": "person with the check mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "verified user",
+    "checked in",
+    "identity confirmed"
+  ]
+}

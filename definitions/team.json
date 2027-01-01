@@ -1,0 +1,16 @@
+{
+  "area": "people",
+  "standsFor": "a group that acts together",
+  "use": "Use it for a department, a project group or the owners of a service. If the moment they meet is the point, use `meeting`.",
+  "mustShow": "three heads and shoulders, the middle one in front",
+  "moves": "the front figure",
+  "not": {
+    "meeting": "people as one unit, no table"
+  },
+  "tags": [
+    "group",
+    "people",
+    "organisation",
+    "staff"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "person",
+  "differsBy": "state",
+  "standsFor": "someone on foot",
+  "use": "Use it for a footpath, a short distance or a visitor who walks in. For someone in a hurry, use `person-running`.",
+  "mustShow": "upright figure taking a step",
+  "moves": "the legs",
+  "not": {},
+  "tags": [
+    "pedestrian",
+    "on foot",
+    "walk",
+    "footpath"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "person",
+  "differsBy": "state",
+  "mark": "cross",
+  "standsFor": "someone without access",
+  "use": "Use it for a blocked account, a member who was removed or a request that was refused. For someone in general, use `person`.",
+  "mustShow": "person with the cross mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "banned",
+    "removed user",
+    "account suspended"
+  ]
+}

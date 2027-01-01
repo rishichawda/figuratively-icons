@@ -1,0 +1,15 @@
+{
+  "variantOf": "person",
+  "differsBy": "state",
+  "mark": "clock",
+  "standsFor": "someone who is not here now",
+  "use": "Use it for a colleague on a break, a member who is idle or a guest on the waiting list. For someone present, use `person`.",
+  "mustShow": "person with the clock mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "idle user",
+    "out of office",
+    "on leave"
+  ]
+}

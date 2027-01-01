@@ -1,0 +1,18 @@
+{
+  "area": "people",
+  "standsFor": "very many people",
+  "use": "Use it for an audience, heavy use at one moment or the wisdom of many. For a few who work together, use `team`. For people who help each other, use `community`.",
+  "mustShow": "rows of heads that go on to the edges",
+  "moves": "the front row",
+  "not": {
+    "team": "too many to know by name",
+    "community": "many, not close to each other"
+  },
+  "tags": [
+    "audience",
+    "masses",
+    "mass market",
+    "spectators",
+    "public"
+  ]
+}
