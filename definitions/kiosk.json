@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "a screen where people serve themselves",
+  "use": "Use it for check-in at an airport, ordering food or tickets without a queue. For getting cash, use `atm`. For a shop on the street, use `market-stall`.",
+  "mustShow": "standing screen with a large button and a slot for the ticket",
+  "moves": "the ticket",
+  "not": {
+    "atm": "gives tickets, not cash",
+    "payment-terminal": "orders first, then pays"
+  },
+  "tags": [
+    "self-service",
+    "check-in terminal",
+    "ordering screen",
+    "ticket machine"
+  ]
+}

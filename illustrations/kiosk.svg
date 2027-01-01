@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M28 128H116Q122 128 122 134V134Q122 140 116 140H28Q22 140 22 134V134Q22 128 28 128Z" fill="slate"/>
+  <path d="M22 135H122V135Q122 140 117 140H27Q22 140 22 135V135Z" fill="black"/>
+  <path d="M43.49 98.96Q44 96 47 96L97 96Q100 96 100.51 98.96L105.49 128.04Q106 131 103 131L41 131Q38 131 38.51 128.04Z" fill="steel.d"/>
+  <path d="M37 4H107Q118 4 118 15V91Q118 102 107 102H37Q26 102 26 91V15Q26 4 37 4Z" fill="orange"/>
+  <path d="M26 90H118V91Q118 102 107 102H37Q26 102 26 91V90Z" fill="orange.s"/>
+  <path d="M41 12H103Q109 12 109 18V66Q109 72 103 72H41Q35 72 35 66V18Q35 12 41 12Z" fill="slate"/>
+  <path d="M43 17H101Q104 17 104 20V64Q104 67 101 67H43Q40 67 40 64V20Q40 17 43 17Z" fill="paper"/>
+  <path d="M43 17H101Q104 17 104 20V26H40V20Q40 17 43 17Z" fill="blue.l"/>
+  <path d="M46 21.500H64" stroke="blue.d" stroke-width="3"/>
+  <path d="M48 30H58Q61 30 61 33V43Q61 46 58 46H48Q45 46 45 43V33Q45 30 48 30Z" fill="amber.l"/>
+  <path d="M50.52 38Q47.5 38 48.75 35.25L48.76 35.23Q50 32.5 53 32.5L53 32.5Q56 32.5 57.24 35.23L57.25 35.25Q58.5 38 55.48 38Z" fill="amber"/>
+  <path d="M48.500 40.500H57.500" stroke="cocoa.d" stroke-width="2.5"/>
+  <path d="M49 43H57" stroke="amber" stroke-width="2.5"/>
+  <path d="M67 30H77Q80 30 80 33V43Q80 46 77 46H67Q64 46 64 43V33Q64 30 67 30Z" fill="green.l"/>
+  <circle cx="72" cy="38" r="4.5" fill="green"/>
+  <path d="M86 30H96Q99 30 99 33V43Q99 46 96 46H86Q83 46 83 43V33Q83 30 86 30Z" fill="blue.l"/>
+  <path d="M87.66 34.99Q87.5 34 88.5 34L93.5 34Q94.5 34 94.34 34.99L93.16 42.51Q93 43.5 92 43.5L90 43.5Q89 43.5 88.84 42.51Z" fill="blue.d"/>
+  <path d="M91 34L93 30.500" stroke="steel.d" stroke-width="1.6" data-area=""/>
+  <path d="M50 51H94Q99 51 99 56V57Q99 62 94 62H50Q45 62 45 57V56Q45 51 50 51Z" fill="green.d"/>
+  <path d="M60 56.500H84" stroke="paper" stroke-width="3"/>
+  <path d="M37 78H77Q80 78 80 81V82Q80 85 77 85H37Q34 85 34 82V81Q34 78 37 78Z" fill="slate"/>
+  <path d="M40 81H74V116Q74 119 71 119H43Q40 119 40 116V81Z" fill="steel.l"/>
+  <path d="M43 82H71V115Q71 116 70 116H44Q43 116 43 115V82Z" fill="paper" class="act"/>
+  <path d="M48 92H66M48 100H66M48 108H58" stroke="steel" stroke-width="3" data-area=""/>
+  <path d="M90 76H106Q110 76 110 80V96Q110 100 106 100H90Q86 100 86 96V80Q86 76 90 76Z" fill="slate"/>
+  <path d="M91 80H105Q106 80 106 81V84Q106 85 105 85H91Q90 85 90 84V81Q90 80 91 80Z" fill="ink"/>
+  <circle cx="98" cy="92" r="3.5" fill="green"/>
+</svg>

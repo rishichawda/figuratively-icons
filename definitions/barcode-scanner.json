@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "reading a label at the point where goods pass",
+  "use": "Show a checkout, a stock count or a parcel scanned at each stop. For the label itself, use `barcode`.",
+  "mustShow": "hand scanner with a beam on a barcode",
+  "moves": "the beam",
+  "not": {
+    "barcode": "the reader, not the label",
+    "sensor": "aimed by a person"
+  },
+  "tags": [
+    "scan goods",
+    "stocktake",
+    "point of sale scan",
+    "handheld reader"
+  ]
+}
