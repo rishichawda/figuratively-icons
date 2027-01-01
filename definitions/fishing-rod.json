@@ -1,0 +1,18 @@
+{
+  "area": "sport",
+  "standsFor": "waiting for someone to bite",
+  "use": "Use it for phishing, a teaser or patience at the water. For a signal between systems, use `webhook`.",
+  "mustShow": "rod with a line, a float and a hook",
+  "moves": "the hook",
+  "markAt": "top-left",
+  "not": {
+    "webhook": "a catch, not a call",
+    "honey-pot": "it goes out to them"
+  },
+  "tags": [
+    "phishing",
+    "angling",
+    "lure",
+    "patience"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "held on a line and lifted by the wind",
+  "use": "Use it for free play, a windy day or time outdoors with children. For transport by wind, use `sailboat`. For a trial, use `flask`.",
+  "mustShow": "diamond with a tail of bows",
+  "moves": "the tail",
+  "not": {
+    "balloon": "it is held on a line",
+    "hot-air-balloon": "a toy"
+  },
+  "tags": [
+    "play outdoors",
+    "kite flying",
+    "wind sport",
+    "string"
+  ]
+}

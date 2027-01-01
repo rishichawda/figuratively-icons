@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "built from simple parts",
+  "use": "Use it for a component library, a modular offer or a child at play. For parts that fit only one way, use `puzzle`.",
+  "mustShow": "three blocks with studs, stacked",
+  "moves": "the top block",
+  "not": {
+    "puzzle": "any block fits",
+    "bricks": "play, not a wall"
+  },
+  "tags": [
+    "building blocks",
+    "components",
+    "modular",
+    "lego"
+  ]
+}
