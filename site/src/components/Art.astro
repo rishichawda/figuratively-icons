@@ -1,0 +1,7 @@
+---
+import { art, type ArtOptions, type IconName } from '../lib/pack.ts';
+
+interface Props extends ArtOptions { name: IconName }
+const { name, ...options } = Astro.props;
+---
+<Fragment set:html={art(name, options)} />

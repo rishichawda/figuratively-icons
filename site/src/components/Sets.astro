@@ -1,0 +1,6 @@
+---
+// The switch between the two sets, with what the chosen one is for.
+import { sets } from '../lib/pack.ts';
+---
+<form class="sets" id="sets" autocomplete="off"><fieldset class="tabs"><legend class="quiet">Set of drawings</legend>{sets.map(({ id, name }) => <label><input type="radio" name="set" value={id} checked={id === 'illustrations'}>{name}</label>)}</fieldset>{sets.map(set => <p data-set={set.id}>{set.for}</p>)}<slot /></form>
+<script is:inline>if (new URLSearchParams(location.search).get('set') === 'icons') document.getElementById('sets').elements.set.value = 'icons';</script>
