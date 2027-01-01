@@ -1,0 +1,16 @@
+{
+  "area": "work",
+  "standsFor": "a place saved to come back to",
+  "use": "Mark an item a reader keeps for later, or the place where a long document was left. It suits saved searches and reading lists.",
+  "mustShow": "ribbon hanging over a page edge",
+  "moves": "ribbon",
+  "not": {
+    "flag": "marks a page, not a point on a path"
+  },
+  "tags": [
+    "save",
+    "favourite",
+    "later",
+    "reading"
+  ]
+}

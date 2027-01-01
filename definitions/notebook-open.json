@@ -1,0 +1,15 @@
+{
+  "variantOf": "notebook",
+  "differsBy": "view",
+  "standsFor": "notes being read or written",
+  "use": "Use it for a diary, a lab record or someone who writes things down now. For notes put away, use `notebook`.",
+  "mustShow": "open notebook with rings and a pen line",
+  "moves": "the note on the right page",
+  "not": {},
+  "tags": [
+    "open diary",
+    "writing notes",
+    "lab record",
+    "minutes"
+  ]
+}

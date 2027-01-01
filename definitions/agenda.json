@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "the points of a meeting in order",
+  "use": "Use it for the plan of a meeting or a day at a conference, one point after another. For tasks to tick off, use `checklist`. For the date, use `calendar`.",
+  "mustShow": "page with points on one line from top to bottom, and an entry at each",
+  "moves": "the first point",
+  "not": {
+    "checklist": "in the order they are spoken about",
+    "calendar": "one meeting, not a month"
+  },
+  "tags": [
+    "meeting plan",
+    "programme",
+    "talking points",
+    "order of the day"
+  ]
+}

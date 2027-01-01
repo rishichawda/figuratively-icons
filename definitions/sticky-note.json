@@ -1,0 +1,18 @@
+{
+  "area": "work",
+  "standsFor": "a short note to oneself or the next person",
+  "use": "Show a reminder, a comment on a plan or one idea in a workshop. For notes kept over time, use `notebook`.",
+  "mustShow": "square note with a curled corner",
+  "moves": "the curled corner",
+  "markAt": "top-right",
+  "not": {
+    "notebook": "one thought, not a record",
+    "document": "informal and short"
+  },
+  "tags": [
+    "post-it",
+    "memo",
+    "brainstorm",
+    "annotation"
+  ]
+}

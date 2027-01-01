@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M27.75 5.75H120.25Q131.25 5.75 131.25 16.75V127.25Q131.25 138.25 120.25 138.25H27.75Q16.75 138.25 16.75 127.25V16.75Q16.75 5.75 27.75 5.75Z" fill="steel.l"/>
+  <path d="M27.75 10.75H120.25Q126.25 10.75 126.25 16.75V127.25Q126.25 133.25 120.25 133.25H27.75Q21.75 133.25 21.75 127.25V16.75Q21.75 10.75 27.75 10.75Z" fill="paper"/>
+  <path d="M27.75 5.75H37.75V138.25H27.75Q16.75 138.25 16.75 127.25V16.75Q16.75 5.75 27.75 5.75Z" fill="slate"/>
+  <path d="M11 30H25M11 51H25M11 72H25M11 93H25M11 114H25" stroke="steel" stroke-width="4.5"/>
+  <path d="M52 19H94Q97 19 97 22V22Q97 25 94 25H52Q49 25 49 22V22Q49 19 52 19Z" fill="slate"/>
+  <path d="M55 33H114Q120 33 120 39V67Q120 73 114 73H55Q49 73 49 67V39Q49 33 55 33Z" fill="slate"/>
+  <path d="M58 44L64 49.500L58 55" stroke="green" stroke-width="4.5"/>
+  <path d="M75.5 43H88.5Q91 43 91 45.5V45.5Q91 48 88.5 48H75.5Q73 48 73 45.5V45.5Q73 43 75.5 43Z" fill="amber"/>
+  <path d="M97.5 43H107.5Q110 43 110 45.5V45.5Q110 48 107.5 48H97.5Q95 48 95 45.5V45.5Q95 43 97.5 43Z" fill="blue"/>
+  <path d="M75.5 53H82.5Q85 53 85 55.5V55.5Q85 58 82.5 58H75.5Q73 58 73 55.5V55.5Q73 53 75.5 53Z" fill="rose"/>
+  <path d="M91.5 53H105.5Q108 53 108 55.5V55.5Q108 58 105.5 58H91.5Q89 58 89 55.5V55.5Q89 53 91.5 53Z" fill="steel.l"/>
+  <path d="M60 63H84Q86 63 86 65V65Q86 67 84 67H60Q58 67 58 65V65Q58 63 60 63Z" fill="steel"/>
+  <g class="act">
+    <path d="M61.2 106H67.8Q70 106 70 108.2V124H59V108.2Q59 106 61.2 106Z" fill="blue"/>
+    <path d="M76.2 96H82.8Q85 96 85 98.2V124H74V98.2Q74 96 76.2 96Z" fill="amber"/>
+    <path d="M91.2 86H97.8Q100 86 100 88.2V124H89V88.2Q89 86 91.2 86Z" fill="green"/>
+    <path d="M106.2 100H112.8Q115 100 115 102.2V124H104V102.2Q104 100 106.2 100Z" fill="rose"/>
+    <path d="M50 83V126H119" stroke="steel.d" stroke-width="3.5"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "variantOf": "notebook",
+  "differsBy": "addition",
+  "standsFor": "text, code and results on one page",
+  "use": "Use it for data analysis, a tutorial that runs or a report others can repeat. For plain notes, use `notebook`.",
+  "mustShow": "page with a code cell and a small bar chart",
+  "moves": "the chart",
+  "not": {},
+  "tags": [
+    "jupyter",
+    "computational notebook",
+    "data science",
+    "reproducible"
+  ]
+}

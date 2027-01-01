@@ -1,0 +1,25 @@
+{
+  "area": "work",
+  "standsFor": "personal notes kept over time",
+  "use": "Mark meeting notes, a lab diary or a journal kept over months. For notes with code that runs, use `notebook-code`.",
+  "mustShow": "spiral-bound cover with a label and an edge band",
+  "moves": "band",
+  "not": {
+    "book": "spiral and band, a blank to write in"
+  },
+  "tags": [
+    "notes",
+    "journal",
+    "diary",
+    "log"
+  ],
+  "slots": [
+    {
+      "x": 54,
+      "y": 46,
+      "max": 34,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}
