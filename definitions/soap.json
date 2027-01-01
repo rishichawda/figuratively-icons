@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "clean hands",
+  "use": "Use it for hygiene, a wash before the next step or a clean start. For washing the whole body, use `bath`. For cleaning a room, use `broom`.",
+  "mustShow": "soap dispenser with a pump and bubbles",
+  "moves": "the bubbles",
+  "not": {
+    "cleaner": "for hands, not for rooms",
+    "bath": "only the hands"
+  },
+  "tags": [
+    "hand wash",
+    "hygiene",
+    "sanitizer",
+    "wash your hands"
+  ]
+}

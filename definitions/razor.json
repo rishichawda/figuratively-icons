@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "a smooth shave",
+  "use": "Use it for a barber, a morning routine or cutting very close. For cutting hair, use `scissors`. For the wash before it, use `soap`.",
+  "mustShow": "wet razor with a wide head and a ribbed handle",
+  "moves": "the blades",
+  "not": {
+    "scissors": "takes it off at the skin",
+    "needle": "glides over the skin, does not prick"
+  },
+  "tags": [
+    "shaving",
+    "shave",
+    "barber",
+    "grooming"
+  ]
+}

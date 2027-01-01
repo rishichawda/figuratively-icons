@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "clean teeth",
+  "use": "Use it for a morning routine, an overnight bag or care that works only when repeated. For the tooth, use `tooth`. For cleaning a room, use `broom`.",
+  "mustShow": "toothbrush with paste on it",
+  "moves": "the paste",
+  "not": {
+    "tooth": "the care, not the tooth",
+    "paint-brush": "for teeth, not for paint"
+  },
+  "tags": [
+    "dental care",
+    "brush teeth",
+    "oral hygiene",
+    "daily routine"
+  ]
+}
