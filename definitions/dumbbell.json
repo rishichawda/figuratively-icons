@@ -1,0 +1,16 @@
+{
+  "area": "sport",
+  "standsFor": "strength or exercise",
+  "use": "Label a gym, a workout plan or strength training. In a learning guide it can mark the exercises a reader does alone.",
+  "mustShow": "bar with two weights at each end",
+  "moves": "outer weights",
+  "not": {
+    "wrench": "weights on both ends"
+  },
+  "tags": [
+    "gym",
+    "fitness",
+    "training",
+    "strength"
+  ]
+}

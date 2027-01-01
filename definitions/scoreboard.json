@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "how the sides stand right now",
+  "use": "Use it for a ranking, a live result or two options with points. For many readings, use `dashboard`.",
+  "mustShow": "board with two numbers and a clock",
+  "moves": "the numbers",
+  "not": {
+    "dashboard": "two sides, not many readings",
+    "trophy": "not decided yet"
+  },
+  "tags": [
+    "score",
+    "leaderboard",
+    "result",
+    "points"
+  ]
+}

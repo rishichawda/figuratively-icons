@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "a fight on fair terms",
+  "use": "Use it for competition head to head, training or standing up for something. For a win, use `trophy`.",
+  "mustShow": "padded glove with a cuff",
+  "moves": "the glove",
+  "not": {
+    "trophy": "the fight, not the win",
+    "hand": "closed, not open"
+  },
+  "tags": [
+    "fight",
+    "competition",
+    "versus",
+    "sparring"
+  ]
+}

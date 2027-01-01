@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "stop, somebody broke a rule",
+  "use": "Use it for a referee, a report of wrongdoing or the start of a race. For an emergency, use `siren`.",
+  "mustShow": "whistle with a cord and sound lines",
+  "moves": "the sound",
+  "not": {
+    "siren": "a rule, not an emergency",
+    "gavel": "at once, on the field"
+  },
+  "tags": [
+    "referee",
+    "whistleblower",
+    "foul",
+    "kick-off"
+  ]
+}

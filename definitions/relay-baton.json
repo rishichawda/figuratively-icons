@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "handing over to the next",
+  "use": "Use it for a handover, a change of shift or a step that passes its result on. For an agreement, use `handshake`.",
+  "mustShow": "a fist that holds a striped stick and an open hand that reaches for its end",
+  "moves": "the stick",
+  "not": {
+    "handshake": "something is passed on",
+    "pipeline": "people, not steps"
+  },
+  "tags": [
+    "handover",
+    "handoff",
+    "relay race",
+    "shift change"
+  ]
+}
