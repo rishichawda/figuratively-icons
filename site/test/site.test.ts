@@ -196,6 +196,20 @@ test('every page has the tab icon as SVG and as PNG, and the icon for a home scr
   assert.deepEqual([size(local['favicon.png']!), size(local['apple-touch-icon.png']!)], [[96, 96], [180, 180]]);
 });
 
+test('a link to any page shows the banner, in the size and the type that the page names', () => {
+  const { homepage } = JSON.parse(readFileSync(new URL('../../package.json', import.meta.url), 'utf8')) as { homepage: string };
+  for (const [path, html] of Object.entries(local)) if (path.endsWith('.html')) {
+    const tag = (name: string): string | undefined => new RegExp(`<meta (?:property|name)="${name}" content="([^"]+)">`).exec(html)?.[1];
+    assert.deepEqual([tag('og:type'), tag('og:image'), tag('og:image:type'), tag('twitter:card')], ['website', `${homepage}/banner.png`, 'image/png', 'summary_large_image'], path);
+    assert.deepEqual([Number(tag('og:image:width')), Number(tag('og:image:height'))], size(local['banner.png']!), path);
+    assert.ok(tag('og:image:alt'), path);
+    for (const name of ['title', 'description', 'image', 'image:alt']) assert.equal(tag(`twitter:${name}`), tag(`og:${name}`), `${path}: ${name}`);
+    assert.equal(tag('og:url'), /<link rel="canonical" href="([^"]+)">/.exec(html)?.[1], path);
+  }
+  // GitHub takes a picture below 1 MB for the links to the repository
+  assert.ok(local['banner.png']!.length < 1_000_000);
+});
+
 test('titles and descriptions differ between pages', () => {
   for (const tag of [/<title>(.*?)<\/title>/, /<meta name="description" content="(.*?)">/]) {
     const found = Object.entries(local).filter(([p]) => p.endsWith('.html')).map(([, html]) => tag.exec(html)![1]);
@@ -227,6 +241,7 @@ test('the site also works below a folder', () => {
     const online = files(folder);
     assert.ok(online['icons/truck/index.html']!.includes('<link rel="canonical" href="https://icons.example/pack/icons/truck/">'));
     assert.ok(online['index.html']!.includes('<link rel="canonical" href="https://icons.example/pack/">'));
+    assert.ok(online['index.html']!.includes('<meta property="og:image" content="https://icons.example/pack/banner.png">'));
     assert.match(online['index.html']!, /<link rel="stylesheet" href="\/pack\/_astro\//);
     const listed = [...online['sitemap.xml']!.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
     assert.equal(listed.length, names.length + Object.keys(areas).length + 2);
