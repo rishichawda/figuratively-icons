@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "walking, running or a first step",
+  "use": "Use it for sport, a pace that can be kept or going there on foot. For the trail of an animal, use `paw`.",
+  "mustShow": "running shoe with laces and a thick sole",
+  "moves": "the laces",
+  "not": {
+    "bicycle": "on foot",
+    "shirt": "worn to move"
+  },
+  "tags": [
+    "sneaker",
+    "running",
+    "walk",
+    "first step"
+  ]
+}

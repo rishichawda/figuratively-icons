@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "warm feet",
+  "use": "Use it for clothes, washing day or something that is easily lost. For what goes over it, use `shoe`. For warm hands, use `glove`.",
+  "mustShow": "two long socks with stripes",
+  "moves": "the stripes",
+  "not": {
+    "shoe": "worn inside it",
+    "glove": "for feet, not for hands"
+  },
+  "tags": [
+    "socks",
+    "stocking",
+    "hosiery",
+    "odd pair"
+  ]
+}

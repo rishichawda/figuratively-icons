@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "clothes for a special day",
+  "use": "Use it for a wedding, a party or fashion for women. For everyday clothes, use `shirt`. For a formal evening in a suit, use `bow-tie`.",
+  "mustShow": "sleeveless dress with a belt and a wide skirt",
+  "moves": "the belt",
+  "not": {
+    "shirt": "for a special day",
+    "bow-tie": "a whole outfit, not one piece"
+  },
+  "tags": [
+    "gown",
+    "womenswear",
+    "fashion",
+    "evening wear"
+  ]
+}

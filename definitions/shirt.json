@@ -1,0 +1,16 @@
+{
+  "area": "home",
+  "standsFor": "clothing",
+  "use": "Use it for clothing in a shop, a dress code or team merchandise. In a warehouse example it makes a clear sample product.",
+  "mustShow": "short-sleeved shirt with a round neck and a chest pocket",
+  "moves": "pocket",
+  "not": {
+    "shield": "a round neck and sleeves"
+  },
+  "tags": [
+    "clothes",
+    "apparel",
+    "fashion",
+    "uniform"
+  ]
+}
