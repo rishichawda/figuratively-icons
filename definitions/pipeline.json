@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "steps that run one after another",
+  "use": "Show stages that each change the work, such as build, test and deploy, or the steps that clean data. The stages run in a fixed order.",
+  "mustShow": "three stages joined by pipe, the middle one running",
+  "moves": "running stage",
+  "not": {
+    "conveyor": "stages that change the work, not a carrier",
+    "git-branch": "one path"
+  },
+  "tags": [
+    "ci",
+    "workflow",
+    "etl",
+    "stages"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "pipeline",
+  "differsBy": "state",
+  "standsFor": "a step that went wrong and stopped the rest",
+  "use": "Use it for a broken build, a failed check or a job that has to run again. For steps that run, use `pipeline`.",
+  "mustShow": "three steps with a cross on the middle one",
+  "moves": "the cross",
+  "not": {},
+  "tags": [
+    "build failed",
+    "broken build",
+    "failed job",
+    "red build"
+  ]
+}

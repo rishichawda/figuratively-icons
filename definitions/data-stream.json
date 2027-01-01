@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "data that keeps arriving",
+  "use": "Use it for readings, clicks or prices that are handled one by one the moment they come in. For a pile of work that waits, use `queue`.",
+  "mustShow": "wide ribbon flowing past with packets in it",
+  "moves": "the packets",
+  "not": {
+    "queue": "it flows and does not wait",
+    "pipeline": "the data itself, not the steps"
+  },
+  "tags": [
+    "real time",
+    "streaming",
+    "kafka",
+    "continuous"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "variantOf": "data-stream",
+  "differsBy": "state",
+  "standsFor": "data that no longer arrives",
+  "use": "Use it for a paused feed, a sensor that went silent or an export that was switched off. For data that keeps coming, use `data-stream`.",
+  "mustShow": "data stream that ends at a closed gate",
+  "moves": "the gate",
+  "not": {},
+  "tags": [
+    "paused feed",
+    "no new events",
+    "stream halted"
+  ]
+}
