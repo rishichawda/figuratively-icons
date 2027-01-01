@@ -8,7 +8,7 @@
 
 - 700 icons in 19 areas, such as people, work, transport, food, health, nature, energy and software
 - Every name is drawn twice, as a simple **icon** for 16 to 47 px and as a detailed **illustration** for 48 px and up
-- 199 variants that show an icon in another state, such as `door-open`, and 7 marks that you can put over any icon
+- 199 variants that show an icon in another state, such as `door-open`, and 7 marks that you can put over any drawing
 - Three themes, `light`, `dusk` and `mono`, each of them flat or with a soft shading
 - People in five skin tones, mixed as drawn unless you pick one tone for everyone
 - Plain SVG with no runtime dependency, and a component each for React, Vue and Svelte
@@ -96,14 +96,14 @@ Every drawing also has one part with the class `act`, which is the part that wou
 
 <p align="center"><a href="assets/variants.dusk.svg#gh-dark-mode-only"><img src="assets/variants.dusk.svg#gh-dark-mode-only" alt="First row: the adviser, the person and the bell, each followed by its variants. Second row: the truck and the database, plain and with each mark." width="880"></a><a href="assets/variants.light.svg#gh-light-mode-only"><img src="assets/variants.light.svg#gh-light-mode-only" alt="First row: the adviser, the person and the bell, each followed by its variants. Second row: the truck and the database, plain and with each mark." width="880"></a></p>
 
-An icon shows the plain thing. A **variant** shows the same thing in another state, from another side or with something added. It has a name and a drawing of its own, and you use it like any other icon:
+An icon shows the plain thing. A **variant** shows the same thing in another state, from another side or with something added. It has a name and a drawing of its own, and you use it like any other:
 
 ```js
 svg('bell-ringing');
 icons['bell-ringing'].variantOf;                           // 'bell'
 ```
 
-A **mark** is a small state that your code puts over any icon:
+A **mark** is a small state that your code puts over any drawing:
 
 ```js
 svg('truck', { mark: 'check' });                           // check, clock, cross, dot, lock, off or warning
