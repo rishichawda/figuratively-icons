@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 1.5) scale(1)">
+    <path d="M3.333 13.333A8.667 2.667 0 0 1 20.667 13.333V16A8.667 2.667 0 0 1 3.333 16Z" fill="rose"/>
+    <path d="M3.333 9.167A8.667 2.667 0 0 1 20.667 9.167V11.800A8.667 2.667 0 0 1 3.333 11.800Z" fill="page" stroke="page" stroke-width="2.2"/>
+    <path d="M3.333 9.167A8.667 2.667 0 0 1 20.667 9.167V11.800A8.667 2.667 0 0 1 3.333 11.800Z" fill="rose"/>
+    <path d="M3.333 5A8.667 2.667 0 0 1 20.667 5V7.700A8.667 2.667 0 0 1 3.333 7.700Z" fill="page" stroke="page" stroke-width="2.2"/>
+    <path d="M3.333 5A8.667 2.667 0 0 1 20.667 5V7.700A8.667 2.667 0 0 1 3.333 7.700Z" fill="rose"/>
+    <ellipse cx="12" cy="5" rx="7" ry="1.42" fill="rose.l"/>
+  </g>
+  <path d="M14.57 6.68Q14.7 6.2 14.36 6.57L7.14 14.33Q6.8 14.7 7.3 14.7L10.6 14.7Q11.1 14.7 10.98 15.18L9.42 21.22Q9.3 21.7 9.62 21.32L17.18 12.38Q17.5 12 17 12L13.6 12Q13.1 12 13.23 11.52Z" fill="page" stroke="page" stroke-width="2.2"/>
+  <path d="M14.57 6.68Q14.7 6.2 14.36 6.57L7.14 14.33Q6.8 14.7 7.3 14.7L10.6 14.7Q11.1 14.7 10.98 15.18L9.42 21.22Q9.3 21.7 9.62 21.32L17.18 12.38Q17.5 12 17 12L13.6 12Q13.1 12 13.23 11.52Z" fill="amber" class="act"/>
+</svg>

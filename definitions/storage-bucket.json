@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "files and objects kept as they are",
+  "use": "Use it for object storage that holds images, backups or exports as files. If the data is rows you query, `database` is the better choice. For a bucket of water, use `bucket`.",
+  "mustShow": "open tapered tub with a file and a picture inside and a cloud on its front",
+  "moves": "the file and the picture",
+  "not": {
+    "database": "open and tapered",
+    "bucket": "files inside, not water"
+  },
+  "tags": [
+    "object storage",
+    "s3",
+    "blob",
+    "files"
+  ]
+}

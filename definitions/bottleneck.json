@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "the narrow place where everything slows down",
+  "use": "Use it for the slow step in a process, a weak connection or the one desk that signs everything. For a queue that is full, use `queue-full`.",
+  "mustShow": "wide pipe that turns narrow, with a crowd in front",
+  "moves": "the one that gets through",
+  "not": {
+    "funnel": "it slows down, it does not select",
+    "queue-full": "the way is narrow, the store is not full"
+  },
+  "tags": [
+    "slowest step",
+    "constraint",
+    "throughput limit",
+    "choke point"
+  ]
+}

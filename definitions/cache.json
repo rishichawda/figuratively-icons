@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a copy kept close so that the next answer is fast",
+  "use": "Draw it in front of a slow store: an in-memory store, a browser cache or results kept for a few minutes. For the store itself, use `database`.",
+  "mustShow": "cylinder with a flash in front",
+  "moves": "the flash",
+  "not": {
+    "database": "the flash says fast and temporary",
+    "chip": "a store, not a processor"
+  },
+  "tags": [
+    "in-memory store",
+    "redis",
+    "fast lookup",
+    "stored result"
+  ]
+}
