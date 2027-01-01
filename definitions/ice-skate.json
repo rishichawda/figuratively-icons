@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "gliding on a thin edge",
+  "use": "Use it for a rink, a dance on ice or a winter afternoon. For the team game, use `hockey`. For wheels under the shoe, use `skateboard`.",
+  "mustShow": "white boot with laces on a steel blade",
+  "moves": "the blade",
+  "not": {
+    "hockey": "a dance, not a game",
+    "ski": "on ice, not on snow"
+  },
+  "tags": [
+    "ice skating",
+    "figure skating",
+    "ice rink",
+    "skates"
+  ]
+}

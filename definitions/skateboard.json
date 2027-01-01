@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "skating, or a sport on the street",
+  "use": "Use it for youth culture, a skate park or practice that takes courage. For transport over a distance, use `bicycle`.",
+  "mustShow": "board with a curved deck and wheels at both ends",
+  "moves": "the wheels",
+  "not": {
+    "scooter": "no engine",
+    "bicycle": "a sport, not transport"
+  },
+  "tags": [
+    "skating",
+    "trick",
+    "youth",
+    "skate park"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "downhill on snow",
+  "use": "Use it for a winter holiday, a resort or a fast way down. For the way up, use `cable-car`. For skating, use `ice-skate`.",
+  "mustShow": "two crossed skis with poles in front of a snowy hill",
+  "moves": "the skis",
+  "not": {
+    "ice-skate": "on snow, not on ice",
+    "mountain": "the sport, not the place"
+  },
+  "tags": [
+    "skiing",
+    "alpine",
+    "winter sport",
+    "ski resort"
+  ]
+}
