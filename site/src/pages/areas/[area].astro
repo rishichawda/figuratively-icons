@@ -1,0 +1,21 @@
+---
+import Art from '../../components/Art.astro';
+import Sets from '../../components/Sets.astro';
+import Shell from '../../layouts/Shell.astro';
+import { above, areas, data, defaults, icons, names, sentence, type IconName } from '../../lib/pack.ts';
+import * as show from '../../scripts/show.js';
+
+export const getStaticPaths = () => Object.entries(areas).map(([area, title]) => ({ params: { area }, props: { area, title } }));
+const { area, title } = Astro.props as { area: string; title: string };
+const own = defaults.filter(name => icons[name].area === area), variants = names.filter(name => above(name) && icons[name].area === area);
+const count = `${own.length} icons, plus ${variants.length} ${variants.length === 1 ? 'variant' : 'variants'} of them`;
+---
+<Shell title={`${title}: ${own.length} icons`} description={`${count}: ${own.slice(0, 12).join(', ')} and more. See what each one stands for, and take it as a free SVG or PNG.`} depth={2}>
+<main id="top">
+<div class="about"><h1>{title}</h1><p>{count}. Under each one you can read what it stands for.</p></div>
+<Sets />
+<ul role="list" class="shelf">{own.map(name => { const rest = (show.family(data.icons, name) as IconName[]).filter(other => other !== name); return <li><a href={`../../icons/${name}/`}><Art name={name} /><Art name={name} set="icons" /><strong>{name}</strong><span>{sentence(icons[name].standsFor)}</span></a>{rest.length > 0 && <div class="kin">{rest.map(other => <a href={`../../icons/${other}/`} title={sentence(icons[other].standsFor)}><Art name={other} /><Art name={other} set="icons" />{other}</a>)}</div>}</li>; })}</ul>
+<nav class="areas" aria-label="Categories">{Object.entries(areas).map(([other, name]) => <a href={`../${other}/`} aria-current={other === area ? 'page' : undefined}>{name}</a>)}</nav>
+</main>
+</Shell>
+<script>import '../../scripts/area.js';</script>
