@@ -1,0 +1,18 @@
+{
+  "area": "nature",
+  "standsFor": "calm above, busy below",
+  "use": "Use it for a pond, a park or work that looks easy from outside. For a bath toy, or for finding a fault by explaining it, use `rubber-duck`. For a bird in the air, use `bird`.",
+  "mustShow": "yellow duck that swims, seen from the side",
+  "moves": "the wing",
+  "not": {
+    "rubber-duck": "an animal, not a toy",
+    "chicken": "swims",
+    "bird": "on the water, not in the air"
+  },
+  "tags": [
+    "duckling",
+    "pond",
+    "mallard",
+    "waterfowl"
+  ]
+}

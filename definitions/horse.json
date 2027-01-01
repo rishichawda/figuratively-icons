@@ -1,0 +1,18 @@
+{
+  "area": "nature",
+  "standsFor": "strength you can ride",
+  "use": "Use it for riding, a race or power as in horsepower. For a hidden attack, use `trojan-horse`. For the lucky sign, use `horseshoe`.",
+  "mustShow": "horse's head from the side with a dark mane",
+  "moves": "the mane",
+  "not": {
+    "trojan-horse": "a living animal",
+    "cow": "carries people, gives no milk"
+  },
+  "tags": [
+    "pony",
+    "riding",
+    "equestrian",
+    "horsepower",
+    "stallion"
+  ]
+}

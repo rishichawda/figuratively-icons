@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "takes more than its share",
+  "use": "Use it for a farm, pork or greed told with a smile. For money put aside, use `piggy-bank`. For the place it lives, use `barn`.",
+  "mustShow": "pink pig's head with a round snout",
+  "moves": "the snout",
+  "not": {
+    "piggy-bank": "the animal, not savings",
+    "cow": "a snout, not horns"
+  },
+  "tags": [
+    "hog",
+    "swine",
+    "pork",
+    "greedy"
+  ]
+}

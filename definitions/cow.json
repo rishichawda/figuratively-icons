@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "milk and pasture",
+  "use": "Use it for a farm, dairy or a product that earns money every day, as in cash cow. For the drink, use `milk`. For what is made of it, use `cheese`.",
+  "mustShow": "cow's head with horns, a dark patch and a pink muzzle",
+  "moves": "the muzzle",
+  "not": {
+    "milk": "the animal, not the drink",
+    "horse": "horns, and no rider"
+  },
+  "tags": [
+    "cattle",
+    "cash cow",
+    "dairy farm",
+    "livestock"
+  ]
+}

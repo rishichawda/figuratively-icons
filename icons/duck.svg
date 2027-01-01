@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M14.7 2c3 0 5 2.2 5 5 0 2-1 3-1.3 4.3 3 1.7 3.7 3.7 2.7 6.5-.7 2-2.7 2.7-5 2.7H7.7C3.7 20.5 1.5 17.5 1.8 12c2 1.5 4.3 1.5 6.7.7 2.3-.7 3-2 2.3-4.3-1-3.7 1.3-6.4 3.9-6.4z" fill="lemon" stroke="lemon" stroke-width="1.294" transform="matrix(0.966 0 0 0.966 0.41 0)"/>
+  <path d="M19 5.7c1.5 0 2.5.3 3.2 1-.3 1.3-1.7 2-3.2 1.7z" fill="orange" stroke="orange" stroke-width="1.294" transform="matrix(0.966 0 0 0.966 0.41 0)"/>
+  <circle cx="16" cy="6.2" r="1" fill="ink" transform="matrix(0.966 0 0 0.966 0.41 0)"/>
+  <path d="M7.5 14.3c3-.7 6-.7 8.7.3 0 2.7-2 4-4.7 4s-4-1.6-4-4.3z" fill="lemon.s" stroke="lemon.s" stroke-width="1.294" transform="matrix(0.966 0 0 0.966 0.41 0)" class="act"/>
+  <path d="M2 22c1.7-1 3.3-1 5 0s3.3 1 5 0 3.3-1 5 0 3.3 1 5 0" stroke="blue" stroke-width="1.5" transform="matrix(0.966 0 0 0.966 0.41 0)"/>
+</svg>

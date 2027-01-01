@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "farm life, and fresh eggs",
+  "use": "Use it for a farm, poultry or a choice between chicken and egg. For the egg itself, use `egg`. For a bird in the wild, use `bird`.",
+  "mustShow": "white hen from the side with a red comb and a yellow beak",
+  "moves": "the comb",
+  "not": {
+    "bird": "lives on a farm, does not fly far",
+    "duck": "a comb, and no water"
+  },
+  "tags": [
+    "hen",
+    "rooster",
+    "poultry",
+    "farm bird"
+  ]
+}
