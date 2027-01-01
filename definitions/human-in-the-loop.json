@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a person who decides before the machine goes on",
+  "use": "Use it where a step waits for a person: a payment above a limit, or an answer that somebody reads first. For the machine that does the work, use `agent`.",
+  "mustShow": "person inside a loop that starts and ends at a machine",
+  "moves": "the person",
+  "not": {
+    "agent": "a person has the last word",
+    "person": "inside a loop, not an actor on their own"
+  },
+  "tags": [
+    "human approval",
+    "manual check",
+    "supervised automation",
+    "person in control"
+  ]
+}

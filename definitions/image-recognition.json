@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a model that says what is in a picture",
+  "use": "Use it for an image classifier, a camera that finds faces or goods, or tags made for a photo library. For the picture alone, use `photo`.",
+  "mustShow": "photo of a cat inside a frame with a label",
+  "moves": "the label",
+  "not": {
+    "photo": "the frame and label say it was understood",
+    "security-camera": "names what it sees, does not record it"
+  },
+  "tags": [
+    "computer vision",
+    "object detection",
+    "image classifier",
+    "auto-tagging"
+  ]
+}
