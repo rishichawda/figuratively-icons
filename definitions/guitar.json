@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "music played live",
+  "use": "Use it for a band, a song around the fire or a hobby. For playing in general, use `piano`.",
+  "mustShow": "acoustic guitar with a neck and strings",
+  "moves": "the strings",
+  "not": {
+    "piano": "strings by hand",
+    "music": "the instrument, not the tune"
+  },
+  "tags": [
+    "acoustic",
+    "band",
+    "strings",
+    "live music"
+  ]
+}

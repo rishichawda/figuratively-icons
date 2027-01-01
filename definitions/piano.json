@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "playing an instrument",
+  "use": "Mark a music lesson, a concert or a person who plays. For a track that is only listened to, use `music`.",
+  "mustShow": "upright cabinet with a row of black and white keys",
+  "moves": "keys",
+  "not": {
+    "music": "the instrument, not the tune",
+    "keyboard": "black and white keys, for music"
+  },
+  "tags": [
+    "instrument",
+    "concert",
+    "lesson",
+    "pianist"
+  ]
+}

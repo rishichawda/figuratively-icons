@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "music played with a bow",
+  "use": "Use it for a concert, classical music or a fine art that takes years. For rock or folk songs, use `guitar`. For a tune as such, use `music`.",
+  "mustShow": "violin with a bow beside it",
+  "moves": "the bow",
+  "not": {
+    "guitar": "played with a bow",
+    "music": "an instrument, not a tune"
+  },
+  "tags": [
+    "fiddle",
+    "classical music",
+    "orchestra",
+    "strings"
+  ]
+}
