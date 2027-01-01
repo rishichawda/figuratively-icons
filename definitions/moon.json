@@ -1,0 +1,16 @@
+{
+  "area": "nature",
+  "standsFor": "night",
+  "use": "Show night hours, a night shift or a dark theme. In a day plan it closes the evening and sits opposite `sun`.",
+  "mustShow": "crescent with craters and two stars",
+  "moves": "stars",
+  "not": {
+    "sun": "a crescent"
+  },
+  "tags": [
+    "night",
+    "dark theme",
+    "sleep",
+    "lunar"
+  ]
+}

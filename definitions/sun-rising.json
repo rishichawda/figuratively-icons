@@ -1,0 +1,15 @@
+{
+  "variantOf": "sun",
+  "differsBy": "state",
+  "standsFor": "a day that begins",
+  "use": "Use it for a morning, a fresh start or the hour to get up. For full daylight, use `sun`. For a feature that comes soon, use `roadmap`.",
+  "mustShow": "half sun above the horizon",
+  "moves": "the sun",
+  "not": {},
+  "tags": [
+    "sunrise",
+    "dawn",
+    "morning",
+    "horizon"
+  ]
+}

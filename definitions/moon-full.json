@@ -1,0 +1,15 @@
+{
+  "variantOf": "moon",
+  "differsBy": "state",
+  "standsFor": "the whole moon",
+  "use": "Use it for a full cycle, a clear night or the tides. For night in general, use `moon`.",
+  "mustShow": "round disc with craters",
+  "moves": "the disc",
+  "not": {},
+  "tags": [
+    "full moon",
+    "monthly cycle",
+    "peak phase",
+    "lunar phase"
+  ]
+}

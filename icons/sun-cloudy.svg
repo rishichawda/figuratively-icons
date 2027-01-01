@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="9" cy="9.5" r="4.9" fill="amber" stroke="amber" stroke-width="1.313" transform="matrix(0.952 0 0 0.952 0.24 0.91)"/>
+  <path d="M9 1.9v1M1.9 9.5h1M3.9 4.4l.7.7M14.1 4.4l-.7.7M3.9 14.6l.7-.7M16.1 9.5h-1" stroke="orange" stroke-width="2" transform="matrix(0.952 0 0 0.952 0.24 0.91)"/>
+  <path d="M10 21.7a3.9 3.9 0 0 1-.4-7.8 5 5 0 0 1 9.7-.2 4 4 0 0 1-.4 8z" fill="white.s" stroke="white.s" stroke-width="1.313" transform="matrix(0.952 0 0 0.952 0.24 0.91)" class="act"/>
+</svg>

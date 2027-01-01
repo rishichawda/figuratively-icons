@@ -1,0 +1,15 @@
+{
+  "variantOf": "sun",
+  "differsBy": "addition",
+  "standsFor": "weather that is neither good nor bad",
+  "use": "Use it for a forecast with clouds, mixed results or a mood that could go either way. For a clear sky, use `sun`.",
+  "mustShow": "sun half behind a cloud",
+  "moves": "the cloud",
+  "not": {},
+  "tags": [
+    "partly cloudy",
+    "mixed",
+    "fair weather",
+    "overcast"
+  ]
+}

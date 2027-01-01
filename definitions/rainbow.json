@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "hope after a hard time",
+  "use": "Use it for diversity, good news or fair weather after the rain. For light split on purpose, use `prism`.",
+  "mustShow": "arch of colours between two clouds",
+  "moves": "the clouds",
+  "not": {
+    "prism": "nature, not a test",
+    "sun": "after the rain"
+  },
+  "tags": [
+    "diversity",
+    "pride",
+    "hope",
+    "spectrum of colours"
+  ]
+}

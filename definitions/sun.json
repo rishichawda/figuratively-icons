@@ -1,0 +1,16 @@
+{
+  "area": "nature",
+  "standsFor": "daylight or clear weather",
+  "use": "Show daytime, fair weather or a light theme. It also stands for summer opening hours or heat that people should protect themselves from.",
+  "mustShow": "disc with rays",
+  "moves": "rays",
+  "not": {
+    "bulb": "a disc with rays, no base"
+  },
+  "tags": [
+    "day",
+    "clear",
+    "light theme",
+    "summer"
+  ]
+}
