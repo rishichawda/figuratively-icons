@@ -1,0 +1,16 @@
+{
+  "area": "communication",
+  "standsFor": "a voice call",
+  "use": "Show people speaking by voice, for example a sales call or a phone line for customers. For the mobile device itself, take `phone`.",
+  "mustShow": "telephone handset with sound arcs",
+  "moves": "arcs",
+  "not": {
+    "phone": "a handset for voice, not a screen device",
+    "telephone": "the talk, not the device"
+  },
+  "tags": [
+    "voice",
+    "ring",
+    "contact"
+  ]
+}

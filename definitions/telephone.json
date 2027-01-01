@@ -1,0 +1,17 @@
+{
+  "area": "communication",
+  "standsFor": "a call to a fixed line",
+  "use": "Show a reception desk, a hotline or a number that belongs to a place. For a voice call in general, use `call`.",
+  "mustShow": "desk telephone with a receiver and keys",
+  "moves": "the receiver",
+  "not": {
+    "call": "the device on the desk, not the act",
+    "phone": "fixed, not carried"
+  },
+  "tags": [
+    "landline",
+    "hotline",
+    "reception",
+    "office phone"
+  ]
+}

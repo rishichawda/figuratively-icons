@@ -1,0 +1,16 @@
+{
+  "area": "communication",
+  "standsFor": "live human support",
+  "use": "Use it for the support team, a live helpline or a person who takes calls all day. It marks where automation hands over to a human.",
+  "mustShow": "headband with ear cups and a mouth boom",
+  "moves": "the boom's tip",
+  "not": {
+    "call": "worn by a helper, not the call itself"
+  },
+  "tags": [
+    "support",
+    "helpdesk",
+    "operator",
+    "customer service"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "communication",
+  "standsFor": "short messages between people on site",
+  "use": "Use it for a crew that stays in touch, event staff or rescue workers. For a call to one person, use `call`.",
+  "mustShow": "handset with an aerial and a talk key",
+  "moves": "the talk key",
+  "not": {
+    "radio": "both sides speak",
+    "phone": "one key and everyone hears"
+  },
+  "tags": [
+    "two-way radio",
+    "crew",
+    "dispatch",
+    "push to talk"
+  ]
+}
