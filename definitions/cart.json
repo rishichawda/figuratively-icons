@@ -1,0 +1,16 @@
+{
+  "area": "money",
+  "standsFor": "shopping before anything is bought",
+  "use": "Mark an online shop, a supermarket or the start of a purchase, before the buyer has chosen anything. After payment, switch to `shopping-bag`.",
+  "mustShow": "empty wire basket on wheels",
+  "moves": "wheels",
+  "not": {
+    "shopping-bag": "before paying, on wheels"
+  },
+  "tags": [
+    "basket",
+    "checkout",
+    "purchase",
+    "shop"
+  ]
+}

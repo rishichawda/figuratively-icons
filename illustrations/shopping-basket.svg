@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M22.93 49.7Q27 44 34 44L110 44Q117 44 121.07 49.7L132.93 66.3Q137 72 130 72L14 72Q7 72 11.07 66.3Z" fill="amber.s"/>
+  <path d="M31.71 53.28Q34 50 38 50L106 50Q110 50 112.29 53.28L121.71 66.72Q124 70 120 70L24 70Q20 70 22.29 66.72Z" fill="amber.d"/>
+  <path d="M52 55V65M65.300 55V65M78.700 55V65M92 55V65" stroke="amber" stroke-width="3.4" data-area=""/>
+  <g class="act">
+    <path d="M17 68C17 48 22 21 48 18H96C122 21 127 48 127 68" stroke="slate" stroke-width="6.5" data-area=""/>
+    <path d="M56 18H88" stroke="slate.d" stroke-width="11"/>
+  </g>
+  <path d="M13.98 80.78Q12 72 21 72L123 72Q132 72 130.02 80.78L119.98 125.22Q118 134 109 134L35 134Q26 134 24.02 125.22Z" fill="amber"/>
+  <path d="M26.96 126.87Q25.7 121 31.7 121L112.3 121Q118.3 121 117.04 126.87L116.76 128.13Q115.5 134 109.5 134L34.5 134Q28.5 134 27.24 128.13Z" fill="amber.s"/>
+  <path d="M36 90L38.500 111M54 90L55 111M72 90V111M90 90L89 111M108 90L105.500 111" stroke="amber.d" stroke-width="4.6" data-area=""/>
+  <path d="M11.5 65H132.5Q139 65 139 71.5V71.5Q139 78 132.5 78H11.5Q5 78 5 71.5V71.5Q5 65 11.5 65Z" fill="page" stroke="page" stroke-width="5"/>
+  <path d="M11.5 65H132.5Q139 65 139 71.5V71.5Q139 78 132.5 78H11.5Q5 78 5 71.5V71.5Q5 65 11.5 65Z" fill="amber"/>
+  <path d="M13 70H60" stroke="paper" stroke-width="3"/>
+  <circle cx="17" cy="71.5" r="4.6" fill="slate"/>
+  <circle cx="127" cy="71.5" r="4.6" fill="slate"/>
+</svg>

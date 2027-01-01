@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "goods just bought",
+  "use": "Show an order that has been paid for, or retail in general. It follows `cart` in a purchase flow.",
+  "mustShow": "paper bag with a handle and a tag",
+  "moves": "handle tag",
+  "not": {
+    "cart": "carried away, after paying",
+    "gift": "a handle and a tag, no bow"
+  },
+  "tags": [
+    "purchase",
+    "retail",
+    "order",
+    "bag"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "a small shop, before anything is picked",
+  "use": "Mark a shop where people pick up a few things, or an order that is still empty. With things in it, use `shopping-basket-full`. For a large shop, use `cart`.",
+  "mustShow": "empty hand basket with a folding handle",
+  "moves": "the handle",
+  "not": {
+    "cart": "carried by hand",
+    "shopping-bag": "not paid for yet"
+  },
+  "tags": [
+    "hand basket",
+    "small shop",
+    "empty order",
+    "grocery"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "variantOf": "cart",
+  "differsBy": "state",
+  "standsFor": "items chosen but not yet bought",
+  "use": "Show what a shopper has picked before paying, or the step where orders are abandoned. After payment, switch to `shopping-bag`.",
+  "mustShow": "wheeled wire basket with items in it",
+  "moves": "items",
+  "not": {
+    "shopping-bag": "before paying, on wheels"
+  },
+  "tags": [
+    "checkout",
+    "basket full",
+    "abandoned cart",
+    "order"
+  ]
+}

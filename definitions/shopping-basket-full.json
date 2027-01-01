@@ -1,0 +1,18 @@
+{
+  "variantOf": "shopping-basket",
+  "differsBy": "state",
+  "standsFor": "a few things picked up while shopping",
+  "use": "Show a small order, a selection of items or a set of goods that is measured over time. For a large order, use `cart-full`.",
+  "mustShow": "hand basket with groceries in it",
+  "moves": "groceries",
+  "not": {
+    "cart-full": "carried by hand",
+    "shopping-bag": "not paid for yet"
+  },
+  "tags": [
+    "basket of goods",
+    "small order",
+    "selection",
+    "groceries"
+  ]
+}
