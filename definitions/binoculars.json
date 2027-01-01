@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "watching something from afar",
+  "use": "Use it for scouting, bird watching or keeping an eye on a rival. For a look at small details, use `magnifier`. For the stars, or for years to come, use `telescope`.",
+  "mustShow": "binoculars with two large lenses",
+  "moves": "the lenses",
+  "not": {
+    "telescope": "watches the land, not the stars",
+    "magnifier": "far away, not small"
+  },
+  "tags": [
+    "field glasses",
+    "lookout",
+    "scouting",
+    "observation"
+  ]
+}

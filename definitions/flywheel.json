@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "something that keeps itself going",
+  "use": "Use it for growth that feeds the next round, or for energy kept in a turning mass. For one part that drives another, use `gear`.",
+  "mustShow": "heavy wheel with spokes on a stand",
+  "moves": "the wheel",
+  "not": {
+    "gear": "it turns by its own weight, not by a neighbour",
+    "steering-wheel": "nobody holds it"
+  },
+  "tags": [
+    "growth loop",
+    "momentum",
+    "self-reinforcing",
+    "virtuous circle"
+  ]
+}

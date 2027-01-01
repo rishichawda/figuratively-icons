@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "many going in and few coming out",
+  "use": "Use it for sales stages, a filter or candidates who drop out along the way. For steps that lose nobody, use `pipeline`.",
+  "mustShow": "wide funnel in bands with dots falling in and one out",
+  "moves": "the drop that comes out",
+  "not": {
+    "pipeline": "most are lost on the way",
+    "hourglass": "a selection, not a wait"
+  },
+  "tags": [
+    "filter",
+    "conversion",
+    "sales funnel",
+    "sieve"
+  ]
+}
