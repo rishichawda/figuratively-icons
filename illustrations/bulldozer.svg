@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="40" y="22" width="46" height="46" rx="5" fill="amber" stroke="amber" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+  <path d="M50 32h28v24H50z" fill="blue.l" stroke="blue.l" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+  <rect x="34" y="16" width="58" height="9" rx="4" fill="slate" stroke="slate" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+  <path d="M14 64h84a6 6 0 0 1 6 6v24H10V68a4 4 0 0 1 4-4z" fill="amber" stroke="amber" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+  <rect x="18" y="40" width="10" height="25" rx="3" fill="black" stroke="black" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+  <rect x="6" y="90" width="98" height="40" rx="20" fill="slate" stroke="slate" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+  <circle cx="26" cy="110" r="10" fill="steel" stroke="steel" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+  <circle cx="55" cy="110" r="10" fill="steel" stroke="steel" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+  <circle cx="84" cy="110" r="10" fill="steel" stroke="steel" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+  <g class="act">
+    <path d="M80 98h36M92 78l26 12" stroke="steel.d" stroke-width="9" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+    <path d="M114 58h12c-4 20-2 46 12 66a5 5 0 0 1-4 8h-16c-6-20-8-50-4-74z" fill="steel" stroke="steel" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.11 -0.36)"/>
+  </g>
+  <path d="M14 63H94Q96 63 96 65V67Q96 69 94 69H14Q12 69 12 67V65Q12 63 14 63Z" fill="amber.s"/>
+  <path d="M126 58C120 78 122 98 132 118" stroke="steel.d" stroke-width="3" data-area=""/>
+</svg>

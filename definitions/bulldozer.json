@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "clearing the ground by force",
+  "use": "Use it for a demolished site, a fresh start or work that pushes everything aside. For digging a hole, use `excavator`. For lifting, use `crane`.",
+  "mustShow": "tracked machine with a wide blade at the front",
+  "moves": "the blade",
+  "not": {
+    "excavator": "pushes, does not dig",
+    "tractor": "on tracks, with a blade"
+  },
+  "tags": [
+    "earth moving",
+    "clearing",
+    "site work",
+    "levelling"
+  ]
+}

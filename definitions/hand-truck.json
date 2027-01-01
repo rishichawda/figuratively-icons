@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "a few heavy things moved by hand",
+  "use": "Use it for a small move, a delivery to the door or goods in a stockroom. For machine lifting, use `forklift`. For work by hand, use `worker`.",
+  "mustShow": "two-wheeled trolley with boxes",
+  "moves": "the boxes",
+  "not": {
+    "forklift": "by hand",
+    "cart": "for boxes, not shopping"
+  },
+  "tags": [
+    "trolley",
+    "dolly",
+    "manual handling",
+    "moving house"
+  ]
+}

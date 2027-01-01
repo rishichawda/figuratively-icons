@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "heavy goods moved inside a place",
+  "use": "Show loading, stock handling or work in a warehouse. For goods on the road, use `truck`.",
+  "mustShow": "truck with a mast and a raised load",
+  "moves": "the load",
+  "not": {
+    "truck": "inside a place, not on the road",
+    "crane": "it drives with the load"
+  },
+  "tags": [
+    "stock handling",
+    "loading",
+    "lift truck",
+    "intralogistics"
+  ]
+}

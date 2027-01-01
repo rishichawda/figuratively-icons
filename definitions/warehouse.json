@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "where goods are kept between moves",
+  "use": "Mark stock between the factory and the customer, a depot or a fulfilment centre. For the store that analysts query, use `data-warehouse`.",
+  "mustShow": "wide shed with a shutter and stacked boxes",
+  "moves": "shutter",
+  "not": {
+    "store": "a shutter and boxes, not an awning",
+    "factory": "no chimney"
+  },
+  "tags": [
+    "storage",
+    "depot",
+    "inventory",
+    "fulfilment"
+  ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M66 72L58 56M52 58L63 53" stroke="slate" stroke-width="3.5" data-area=""/>
+  <path d="M80 92H90V102H80V92Z" fill="slate"/>
+  <path d="M8 72h26l8 0 8 0h34v36a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z" fill="amber" stroke="amber" stroke-width="2.5" transform="matrix(1 0 0 1 -1.25 1)"/>
+  <path d="M34 72V26h32l16 46" stroke="slate" stroke-width="6.5" transform="matrix(1 0 0 1 -1.25 1)"/>
+  <path d="M22 58h20v14H22z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5" transform="matrix(1 0 0 1 -1.25 1)"/>
+  <path d="M92 14v106" stroke="steel.d" stroke-width="8" transform="matrix(1 0 0 1 -1.25 1)"/>
+  <g class="act">
+    <path d="M92 84h44" stroke="slate" stroke-width="7" transform="matrix(1 0 0 1 -1.25 1)"/>
+    <rect x="100" y="44" width="34" height="37" rx="3" fill="cocoa" stroke="cocoa" stroke-width="2.5" transform="matrix(1 0 0 1 -1.25 1)"/>
+  </g>
+  <rect x="112" y="44" width="10" height="14" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5" transform="matrix(1 0 0 1 -1.25 1)"/>
+  <circle cx="26" cy="116" r="15" fill="slate" stroke="slate" stroke-width="2.5" transform="matrix(1 0 0 1 -1.25 1)"/>
+  <circle cx="26" cy="116" r="6" fill="steel.l" stroke="steel.l" stroke-width="2.5" transform="matrix(1 0 0 1 -1.25 1)"/>
+  <circle cx="74" cy="118" r="13" fill="slate" stroke="slate" stroke-width="2.5" transform="matrix(1 0 0 1 -1.25 1)"/>
+  <circle cx="74" cy="118" r="5.2" fill="steel.l" stroke="steel.l" stroke-width="2.5" transform="matrix(1 0 0 1 -1.25 1)"/>
+  <path d="M18 84h20" stroke="amber.d" stroke-width="5" transform="matrix(1 0 0 1 -1.25 1)"/>
+  <path d="M18 73.2H44V78.2H18V73.2Z" fill="amber"/>
+  <circle cx="24.75" cy="117" r="2.2" fill="steel.d"/>
+  <circle cx="72.75" cy="119" r="2" fill="steel.d"/>
+  <path d="M18.800 93H36" stroke="amber.d" stroke-width="4"/>
+  <path d="M7 80H8Q10 80 10 82V87Q10 89 8 89H7Q5 89 5 87V82Q5 80 7 80Z" fill="rose.d"/>
+  <path d="M120.5 66H126.5Q128 66 128 67.5V71.5Q128 73 126.5 73H120.5Q119 73 119 71.5V67.5Q119 66 120.5 66Z" fill="paper"/>
+</svg>
