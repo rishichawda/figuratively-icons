@@ -1,0 +1,17 @@
+{
+  "variantOf": "stamp",
+  "differsBy": "state",
+  "standsFor": "an approval given",
+  "use": "Show the moment somebody signs off a document, a visa or a budget. The lasting status afterwards is `check-seal`.",
+  "mustShow": "stamp above a sheet with a tick",
+  "moves": "the tick",
+  "not": {
+    "check-seal": "the act of approving, not the lasting status"
+  },
+  "tags": [
+    "approved",
+    "signed off",
+    "granted",
+    "passed"
+  ]
+}

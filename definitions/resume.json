@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "what a person has done and can do",
+  "use": "Use it for an application, a list of candidates or a profile of skills. For proof of who someone is, use `id-card`. For the agreement that follows, use `contract`.",
+  "mustShow": "page with a portrait, lines and dots for skills",
+  "moves": "the dots",
+  "not": {
+    "id-card": "a history, not a proof",
+    "contract": "comes before the job"
+  },
+  "tags": [
+    "cv",
+    "curriculum vitae",
+    "job application",
+    "candidate"
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="20" y="10" width="92" height="124" rx="9" fill="violet.l" stroke="violet.l" stroke-width="2.5"/>
+  <rect x="20" y="10" width="92" height="124" rx="9" fill="paper"/>
+  <rect x="20" y="10" width="92" height="124" rx="9" stroke="violet.l" stroke-width="5"/>
+  <rect x="40" y="23" width="52" height="8" rx="4" fill="violet"/>
+  <rect x="34" y="42" width="64" height="5" rx="2.5" fill="violet.l"/>
+  <rect x="34" y="54" width="64" height="5" rx="2.5" fill="violet.l"/>
+  <rect x="34" y="66" width="64" height="5" rx="2.5" fill="violet.l"/>
+  <rect x="34" y="78" width="40" height="5" rx="2.5" fill="violet.l"/>
+  <path d="M34 111c8-18 14-18 11-6s8 6 12-1 6 5 14 1" stroke="violet.d" stroke-width="3.5" class="act"/>
+  <path d="M32 119h42" stroke="violet.e" stroke-width="2.5"/>
+  <path d="M90 104l-5 30 13-7 13 7-5-30z" fill="page" stroke="page" stroke-width="7.5" data-line=""/>
+  <circle cx="98" cy="98" r="17" fill="page" stroke="page" stroke-width="7.5" data-line=""/>
+  <path d="M90 104l-5 30 13-7 13 7-5-30z" fill="violet.d" stroke="violet.d" stroke-width="2.5"/>
+  <circle cx="98" cy="98" r="17" fill="violet" stroke="violet" stroke-width="2.5"/>
+  <circle cx="98" cy="98" r="9" fill="paper"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "data someone must fill in",
+  "use": "Show the step where a person enters details, such as a sign-up or an insurance claim. For things to do, use `checklist`.",
+  "mustShow": "page with labelled fields and a button",
+  "moves": "the field being filled",
+  "not": {
+    "checklist": "fields, not ticks",
+    "document": "fields, not running lines"
+  },
+  "tags": [
+    "input",
+    "survey",
+    "application",
+    "questionnaire"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "work",
+  "standsFor": "an official act of approval",
+  "use": "Show the office or step that signs things off, such as a permit desk or a budget round. Afterwards, `check-seal` can show that the approval stands.",
+  "mustShow": "stamp with a round handle and a rubber base",
+  "moves": "rubber base",
+  "not": {
+    "check-seal": "the act of approving, not the lasting status"
+  },
+  "tags": [
+    "approve",
+    "authorise",
+    "seal",
+    "sign-off"
+  ]
+}

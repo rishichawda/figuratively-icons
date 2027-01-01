@@ -1,0 +1,18 @@
+{
+  "area": "work",
+  "standsFor": "an agreement two sides are bound by",
+  "use": "Put it where two parties sign, such as a supplier agreement or an employment offer. It also stands for the terms that a service promises to keep.",
+  "mustShow": "page with a signature line and a ribboned seal",
+  "moves": "signature",
+  "markAt": "top-right",
+  "not": {
+    "certificate": "signed terms, not an award",
+    "document": "signature and seal"
+  },
+  "tags": [
+    "agreement",
+    "signature",
+    "terms",
+    "deal"
+  ]
+}
