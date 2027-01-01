@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="4" y="46" width="136" height="52" rx="26" fill="fawn" stroke="fawn" stroke-width="2.336" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <rect x="48" y="46" width="48" height="52" fill="tan.l" stroke="tan.l" stroke-width="2.336" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)" class="act"/>
+  <circle cx="60" cy="60" r="3.500" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="72" cy="60" r="3.500" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="84" cy="60" r="3.500" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="60" cy="72" r="3.500" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="72" cy="72" r="3.500" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="84" cy="72" r="3.500" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="60" cy="84" r="3.500" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="72" cy="84" r="3.500" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="84" cy="84" r="3.500" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="24" cy="64" r="3" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="34" cy="72" r="3" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="24" cy="80" r="3" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="120" cy="64" r="3" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="110" cy="72" r="3" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <circle cx="120" cy="80" r="3" fill="fawn.d" transform="matrix(0.7567 -0.7567 0.7567 0.7567 -36.9664 72.003)"/>
+  <g transform="rotate(-45 72 72)">
+    <path d="M45.300 45V99" stroke="fawn.d" stroke-width="2.4"/>
+    <path d="M98.700 45V99" stroke="fawn.d" stroke-width="2.4"/>
+  </g>
+</svg>

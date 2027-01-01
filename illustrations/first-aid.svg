@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M50 38v-9a9 9 0 0 1 9-9h26a9 9 0 0 1 9 9v9" stroke="slate" stroke-width="8"/>
+  <rect x="8" y="36" width="128" height="92" rx="14" fill="green" stroke="green" stroke-width="2.5"/>
+  <rect x="22" y="36.9" width="9" height="90.2" fill="green.d"/>
+  <rect x="113" y="36.9" width="9" height="90.2" fill="green.d"/>
+  <circle cx="72" cy="82" r="34" fill="green.d"/>
+  <g class="act">
+    <rect x="64.5" y="61" width="15" height="42" rx="3" fill="paper"/>
+    <rect x="51" y="74.5" width="42" height="15" rx="3" fill="paper"/>
+  </g>
+  <path d="M22 50H31Q34 50 34 53V57Q34 60 31 60H22Q19 60 19 57V53Q19 50 22 50Z" fill="steel.l"/>
+  <path d="M113 50H122Q125 50 125 53V57Q125 60 122 60H113Q110 60 110 57V53Q110 50 113 50Z" fill="steel.l"/>
+  <path d="M25.5 53H27.5Q28.5 53 28.5 54V56Q28.5 57 27.5 57H25.5Q24.5 57 24.5 56V54Q24.5 53 25.5 53Z" fill="steel.d"/>
+  <path d="M116.5 53H118.5Q119.5 53 119.5 54V56Q119.5 57 118.5 57H116.5Q115.5 57 115.5 56V54Q115.5 53 116.5 53Z" fill="steel.d"/>
+</svg>

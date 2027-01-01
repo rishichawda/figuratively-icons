@@ -1,0 +1,18 @@
+{
+  "area": "health",
+  "standsFor": "immediate help kept at hand",
+  "use": "Show the kit on the wall, a quick treatment or help for common problems. A troubleshooting page can use it for the first things to try.",
+  "mustShow": "case with a handle and a cross",
+  "moves": "cross",
+  "not": {
+    "hospital": "a case",
+    "briefcase": "the cross"
+  },
+  "tags": [
+    "medical kit",
+    "emergency",
+    "treatment",
+    "help",
+    "mitigation"
+  ]
+}

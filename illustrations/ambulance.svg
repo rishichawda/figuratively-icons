@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M65 15H73Q80 15 80 22V31Q80 32 79 32H59Q58 32 58 31V22Q58 15 65 15Z" fill="rose.d" class="act"/>
+  <path d="M55 27H83Q85 27 85 29V30Q85 32 83 32H55Q53 32 53 30V29Q53 27 55 27Z" fill="steel.s"/>
+  <path d="M6 99H139Q142 99 142 102V103Q142 106 139 106H6Q3 106 3 103V102Q3 99 6 99Z" fill="steel.d"/>
+  <path d="M14 31H92Q94 31 94 33V100Q94 102 92 102H11Q5 102 5 96V40Q5 31 14 31Z" fill="white"/>
+  <path d="M94 47H112Q118 47 121 52L137 78Q139 81 139 85V102H94Z" fill="white.s"/>
+  <path d="M101 55.500H110Q113 55.500 115 58.500L127 78H101Z" fill="blue.l"/>
+  <path d="M101 70L108 55.500H110Q113 55.500 115 58.500L118.500 64L112 78H101Z" fill="blue"/>
+  <path d="M76 42H84Q87 42 87 45V61Q87 64 84 64H76Q73 64 73 61V45Q73 42 76 42Z" fill="blue.l"/>
+  <path d="M73 58L82 42H84Q87 42 87 45V50L79.500 64H76Q73 64 73 61Z" fill="blue"/>
+  <path d="M5 84H139V94H5V84Z" fill="rose.s"/>
+  <path d="M94 48V100" stroke="white.d" stroke-width="2.2"/>
+  <path d="M134 84H139V94H134Q132 94 132 92V86Q132 84 134 84Z" fill="amber"/>
+  <path d="M5 84H11V94H5V84Z" fill="rose.d"/>
+  <path d="M35 41H57Q65 41 65 49V71Q65 79 57 79H35Q27 79 27 71V49Q27 41 35 41Z" fill="green.d"/>
+  <path d="M44.5 47.5H47.5Q49.5 47.5 49.5 49.5V70.5Q49.5 72.5 47.5 72.5H44.5Q42.5 72.5 42.5 70.5V49.5Q42.5 47.5 44.5 47.5Z" fill="paper"/>
+  <path d="M35.5 56.5H56.5Q58.5 56.5 58.5 58.5V61.5Q58.5 63.5 56.5 63.5H35.5Q33.5 63.5 33.5 61.5V58.5Q33.5 56.5 35.5 56.5Z" fill="paper"/>
+  <circle cx="36" cy="108" r="18.5" fill="page"/>
+  <circle cx="36" cy="108" r="16" fill="slate"/>
+  <circle cx="36" cy="108" r="7.5" fill="steel.l"/>
+  <circle cx="36" cy="108" r="2.6" fill="steel.d"/>
+  <circle cx="108" cy="108" r="18.5" fill="page"/>
+  <circle cx="108" cy="108" r="16" fill="slate"/>
+  <circle cx="108" cy="108" r="7.5" fill="steel.l"/>
+  <circle cx="108" cy="108" r="2.6" fill="steel.d"/>
+</svg>

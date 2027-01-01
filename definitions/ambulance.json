@@ -1,0 +1,16 @@
+{
+  "area": "health",
+  "standsFor": "emergency transport",
+  "use": "Show patients being moved or a team that comes out to an emergency. In an incident process it can mark the moment outside help is called in.",
+  "mustShow": "van with a cross, a stripe and a roof light",
+  "moves": "roof light",
+  "not": {
+    "truck": "a cross and a roof light"
+  },
+  "tags": [
+    "emergency",
+    "paramedic",
+    "rescue",
+    "medic"
+  ]
+}

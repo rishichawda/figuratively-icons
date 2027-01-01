@@ -1,0 +1,18 @@
+{
+  "area": "health",
+  "standsFor": "a quick fix on a small wound",
+  "use": "Use it for a patch, first care or a repair that will not last. For full help, use `first-aid`.",
+  "mustShow": "plaster with a pad and holes",
+  "moves": "the pad",
+  "not": {
+    "first-aid": "one patch, not the whole kit",
+    "wrench": "it covers, it does not mend"
+  },
+  "tags": [
+    "plaster",
+    "patch",
+    "hotfix",
+    "quick fix",
+    "workaround"
+  ]
+}
