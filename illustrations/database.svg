@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 4)">
+    <path d="M22 84A50 15 0 0 1 122 84V104A50 15 0 0 1 22 104Z" fill="blue"/>
+    <path d="M22 58A50 15 0 0 1 122 58V78A50 15 0 0 1 22 78Z" fill="page" stroke="page" stroke-width="5" data-line=""/>
+    <path d="M22 58A50 15 0 0 1 122 58V78A50 15 0 0 1 22 78Z" fill="blue"/>
+    <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="page" stroke="page" stroke-width="5" data-line=""/>
+    <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="blue"/>
+    <ellipse cx="72" cy="32" rx="45.5" ry="11.5" fill="blue.l" class="act"/>
+    <path d="M48 55.2A50 15 0 0 0 78 56.9" stroke="blue.d" stroke-width="3.5"/>
+    <circle cx="108" cy="52.4" r="3" fill="green.l"/>
+    <circle cx="98" cy="54.8" r="3" fill="blue.l"/>
+    <path data-slot="1" d="M48 79.45A50 15 0 0 0 78 81.15" stroke="blue.d" stroke-width="3.5"/>
+    <circle cx="108" cy="76.65" r="3" fill="blue.l"/>
+    <circle cx="98" cy="79.05" r="3" fill="blue.l"/>
+    <path d="M48 105.45A50 15 0 0 0 78 107.15" stroke="blue.d" stroke-width="3.5"/>
+    <circle cx="108" cy="102.65" r="3" fill="blue.l"/>
+    <circle cx="98" cy="105.05" r="3" fill="blue.l"/>
+  </g>
+</svg>

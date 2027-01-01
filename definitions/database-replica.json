@@ -1,0 +1,15 @@
+{
+  "variantOf": "database",
+  "differsBy": "addition",
+  "standsFor": "a second copy of the same records",
+  "use": "Use it for a standby, reads served from a copy or a backup kept ready. For the only store, use `database`.",
+  "mustShow": "two cylinders, one behind the other",
+  "moves": "the copy",
+  "not": {},
+  "tags": [
+    "backup",
+    "replication",
+    "standby database",
+    "read replica"
+  ]
+}

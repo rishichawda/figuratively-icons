@@ -1,0 +1,15 @@
+{
+  "variantOf": "database",
+  "differsBy": "state",
+  "mark": "lock",
+  "standsFor": "records nobody can change now",
+  "use": "Use it for encrypted data, a table held by another task or a store with strict access. For normal use, use `database`.",
+  "mustShow": "cylinder with the lock mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "encrypted at rest",
+    "table lock",
+    "secure data"
+  ]
+}

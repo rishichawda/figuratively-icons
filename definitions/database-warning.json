@@ -1,0 +1,15 @@
+{
+  "variantOf": "database",
+  "differsBy": "state",
+  "mark": "warning",
+  "standsFor": "records that need attention",
+  "use": "Use it for a store that is almost full, slow answers or a copy that lags behind. For normal use, use `database`.",
+  "mustShow": "cylinder with the warning mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "slow query",
+    "disk full",
+    "replication lag"
+  ]
+}

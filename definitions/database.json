@@ -1,0 +1,26 @@
+{
+  "area": "software",
+  "standsFor": "stored records",
+  "use": "Use it for structured records that a program queries, such as customers or orders. Write the product or the table name in its text place.",
+  "mustShow": "cylinder with bands and a lit lid",
+  "moves": "lid",
+  "not": {
+    "storage-bucket": "closed with bands",
+    "vector-store": "no card with arrows"
+  },
+  "tags": [
+    "sql",
+    "records",
+    "postgres",
+    "storage"
+  ],
+  "slots": [
+    {
+      "x": 46.25,
+      "y": 88.7,
+      "max": 46,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}

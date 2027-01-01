@@ -1,0 +1,15 @@
+{
+  "variantOf": "database",
+  "differsBy": "state",
+  "mark": "check",
+  "standsFor": "records that are sound",
+  "use": "Use it for a backup that was tested, a finished import or data that passed its checks. For normal use, use `database`.",
+  "mustShow": "cylinder with the check mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "import done",
+    "backup verified",
+    "data quality"
+  ]
+}

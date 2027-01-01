@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "records laid out in rows and columns",
+  "use": "Use it for one table, a data frame or a result set. For the store that holds many tables, use `database`.",
+  "mustShow": "grid with a header row and one marked row",
+  "moves": "the marked row",
+  "not": {
+    "spreadsheet": "records, not formulas",
+    "database": "one table, not the store"
+  },
+  "tags": [
+    "rows",
+    "columns",
+    "dataframe",
+    "result set"
+  ]
+}

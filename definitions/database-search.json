@@ -1,0 +1,17 @@
+{
+  "variantOf": "database",
+  "differsBy": "addition",
+  "standsFor": "looking for a record",
+  "use": "Use it for a query, a lookup by key or a report that reads many rows. For search in general, use `magnifier`.",
+  "mustShow": "cylinder with a magnifying glass",
+  "moves": "the magnifying glass",
+  "markAt": "top-right",
+  "not": {},
+  "tags": [
+    "query",
+    "select",
+    "find records",
+    "explore data",
+    "data mining"
+  ]
+}

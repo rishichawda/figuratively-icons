@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "how records are shaped and joined",
+  "use": "Show the tables of a data model, their fields and the key that joins them. For the records themselves, use `data-table`.",
+  "mustShow": "one field list joined by lines to two others",
+  "moves": "the joining lines",
+  "not": {
+    "data-table": "the shape, not the contents"
+  },
+  "tags": [
+    "data model",
+    "erd",
+    "entity",
+    "foreign key"
+  ]
+}
