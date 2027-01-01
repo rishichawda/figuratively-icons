@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 78L20 45C22 37 28 33 34 33M132 78L124 45C122 37 116 33 110 33" stroke="cocoa.d" stroke-width="7" data-area=""/>
+  <path d="M58 82C63 73 81 73 86 82" stroke="cocoa.d" stroke-width="7" data-area=""/>
+  <circle cx="36" cy="88" r="26" fill="blue.l"/>
+  <circle cx="108" cy="88" r="26" fill="blue.l"/>
+  <path d="M17.600 106.400A26 26 0 0 0 54.400 69.600ZM89.600 106.400A26 26 0 0 0 126.400 69.600Z" fill="blue"/>
+  <path d="M24 88A12.500 12.500 0 0 1 35 75.500M96 88A12.500 12.500 0 0 1 107 75.500" stroke="paper" stroke-width="5" data-area="" class="act"/>
+  <circle cx="36" cy="88" r="26" stroke="cocoa.d" stroke-width="8"/>
+  <circle cx="108" cy="88" r="26" stroke="cocoa.d" stroke-width="8"/>
+  <path d="M14 76A25 25 0 0 1 32 62.500M86 76A25 25 0 0 1 104 62.500" stroke="cocoa" stroke-width="2.5" data-area=""/>
+  <path d="M11 73H14Q16 73 16 75V77Q16 79 14 79H11Q9 79 9 77V75Q9 73 11 73Z" fill="amber"/>
+  <path d="M130 73H133Q135 73 135 75V77Q135 79 133 79H130Q128 79 128 77V75Q128 73 130 73Z" fill="amber"/>
+</svg>

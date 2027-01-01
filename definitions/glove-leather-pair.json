@@ -1,0 +1,14 @@
+{
+  "variantOf": "glove-leather",
+  "differsBy": "addition",
+  "standsFor": "leather gloves as an article of clothing",
+  "use": "Use it for gloves in a shop, or for protective gear that is given out in twos. For one glove, use `glove-leather`. For wool, use `glove-pair`.",
+  "mustShow": "two leather gloves, one over the other",
+  "moves": "the front glove",
+  "not": {},
+  "tags": [
+    "pair of leather gloves",
+    "work gloves",
+    "protective gloves"
+  ]
+}

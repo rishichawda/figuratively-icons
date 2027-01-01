@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "a formal evening",
+  "use": "Use it for a gala, a waiter or an event with a dress code. For everyday clothes, use `shirt`. For a wrapped present, use `gift`.",
+  "mustShow": "wide bow tie with a knot",
+  "moves": "the knot",
+  "not": {
+    "shirt": "for the evening, not every day",
+    "gift": "worn at the neck, not tied round a box"
+  },
+  "tags": [
+    "black tie",
+    "dress code",
+    "formal wear",
+    "gala"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "seeing something more clearly",
+  "use": "Use it for reading, a second look or a view made easier to read. For looking at all, use `eye`.",
+  "mustShow": "two lenses in a frame",
+  "moves": "the shine on the lenses",
+  "not": {
+    "vr-headset": "lenses to see better, no screen",
+    "magnifier": "worn, not used to search"
+  },
+  "tags": [
+    "spectacles",
+    "reading aid",
+    "clarity",
+    "optician"
+  ]
+}

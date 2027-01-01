@@ -1,0 +1,15 @@
+{
+  "variantOf": "glove",
+  "differsBy": "addition",
+  "standsFor": "warm clothes for a cold day",
+  "use": "Use it for winter wear as a whole, or for clothes that are sold or packed in twos. For one glove, use `glove`. For leather, use `glove-leather-pair`.",
+  "mustShow": "two knitted gloves, one over the other",
+  "moves": "the front glove",
+  "not": {},
+  "tags": [
+    "pair of gloves",
+    "woollen gloves",
+    "cold weather",
+    "winter clothes"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "hands kept warm or safe",
+  "use": "Use it for winter clothes, or for a job in which the hands need cover. For two, use `glove-pair`; for leather, use `glove-leather`. For a hand with nothing on it, use `hand`. For a fight in the ring, use `boxing-glove`.",
+  "mustShow": "knitted glove with a wide cuff",
+  "moves": "the cuff",
+  "not": {
+    "boxing-glove": "keeps warm, does not hit",
+    "hand": "covered"
+  },
+  "tags": [
+    "gloves",
+    "mitten",
+    "winter wear",
+    "hand protection"
+  ]
+}

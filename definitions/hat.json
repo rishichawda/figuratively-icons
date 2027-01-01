@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "formal clothing, or style",
+  "use": "Show a dress code, a costume or good manners. For the highest rank, use `crown`. For what a person is allowed to do, use `role`.",
+  "mustShow": "tall hat with a band",
+  "moves": "the band",
+  "not": {
+    "crown": "clothing, not a rank",
+    "graduation-cap": "style, not a degree"
+  },
+  "tags": [
+    "top hat",
+    "style",
+    "gentleman",
+    "dress code"
+  ]
+}

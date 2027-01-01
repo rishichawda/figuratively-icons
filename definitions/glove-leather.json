@@ -1,0 +1,15 @@
+{
+  "variantOf": "glove",
+  "differsBy": "state",
+  "standsFor": "a glove for work, driving or a smart coat",
+  "use": "Use it for leather goods, driving, riding or work with rough things. For a knitted winter glove, use `glove`. For two, use `glove-leather-pair`.",
+  "mustShow": "leather glove with seams on its back and a plain cuff",
+  "moves": "the cuff",
+  "not": {},
+  "tags": [
+    "leather glove",
+    "work glove",
+    "driving glove",
+    "leather goods"
+  ]
+}
