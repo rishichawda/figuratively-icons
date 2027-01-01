@@ -1,0 +1,16 @@
+{
+  "area": "science",
+  "standsFor": "measuring a length",
+  "use": "Mark a size limit, a measurement or a specification with exact dimensions. It also stands for a standard that work is held against.",
+  "mustShow": "slanted ruler with long and short marks",
+  "moves": "the marks",
+  "not": {
+    "gauge": "a length, not a rate"
+  },
+  "tags": [
+    "measure",
+    "length",
+    "size",
+    "dimension"
+  ]
+}

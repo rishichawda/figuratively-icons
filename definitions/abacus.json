@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "counting by hand",
+  "use": "Use it for basic arithmetic, a manual tally or how sums were done before computers. For working a number out, use `calculator`.",
+  "mustShow": "frame with rows of beads",
+  "moves": "the beads being moved",
+  "not": {
+    "calculator": "by hand",
+    "sliders": "to count, not to adjust"
+  },
+  "tags": [
+    "arithmetic",
+    "counting",
+    "tally",
+    "manual calculation"
+  ]
+}

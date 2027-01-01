@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "drawing angles and shapes exactly",
+  "use": "Show geometry, exact design or work done to a rule. For a length, use `ruler`.",
+  "mustShow": "triangle with a cut-out beside a protractor arc",
+  "moves": "the arc",
+  "not": {
+    "ruler": "angles, not lengths",
+    "blueprint": "the tool, not the plan"
+  },
+  "tags": [
+    "geometry",
+    "angle",
+    "protractor",
+    "drafting"
+  ]
+}

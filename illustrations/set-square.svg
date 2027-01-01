@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10 14Q10 6 16 12L132 128Q138 134 130 134H16Q10 134 10 128Z" fill="rose"/>
+  <path d="M10 128Q10 134 16 134H130Q138 134 132 128L127 123H21V17L16 12Q10 6 10 14Z" fill="rose.s"/>
+  <path d="M42 76Q42 72 44.83 74.83L75.17 105.17Q78 108 74 108L46 108Q42 108 42 104Z" fill="page"/>
+  <path d="M13.500 40H22M13.500 54H27M13.500 68H22M13.500 82H27M13.500 96H22" stroke="paper" stroke-width="3" data-area=""/>
+  <path d="M50 130.500V122M64 130.500V117M78 130.500V122M92 130.500V117M106 130.500V122" stroke="paper" stroke-width="3" data-area=""/>
+  <g transform="rotate(45 92 52)">
+    <path d="M48 56V52A44 44 0 0 1 136 52V56Q136 59 133 59H51Q48 59 48 56Z" fill="blue" class="act"/>
+    <path d="M72 48A20 20 0 0 1 112 48Z" fill="page"/>
+    <path d="M62.555 35L57.359 32M75 22.555L72 17.359M109 22.555L112 17.359M121.445 35L126.641 32" stroke="blue.d" stroke-width="2.8" data-area=""/>
+    <path d="M62.056 43.977L53.363 41.647M70.08 30.08L63.716 23.716M92 21L92 12M113.92 30.08L120.284 23.716M121.944 43.977L130.637 41.647" stroke="blue.d" stroke-width="2.8" data-area=""/>
+    <circle cx="92" cy="54" r="1.8" fill="blue.d"/>
+  </g>
+</svg>
