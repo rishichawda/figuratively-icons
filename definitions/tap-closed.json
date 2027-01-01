@@ -1,0 +1,15 @@
+{
+  "variantOf": "tap",
+  "differsBy": "state",
+  "standsFor": "water that is not running",
+  "use": "Use it for saving water, a supply that is cut or work on the pipes. For running water, use `tap`. For data that no longer arrives, use `data-stream-stopped`.",
+  "mustShow": "tap with nothing under it",
+  "moves": "the handle",
+  "not": {},
+  "tags": [
+    "save water",
+    "shut off",
+    "supply cut",
+    "no water"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "area": "home",
+  "standsFor": "something supplied on demand",
+  "use": "Use it for drinking water, a bathroom or a supply that can be turned off. For how much flows through a pipe, use `valve`. For use that is counted, use `meter`.",
+  "mustShow": "tap with a handle and a drop",
+  "moves": "the drop",
+  "markAt": "bottom-left",
+  "not": {
+    "valve": "where it comes out",
+    "drop": "the source, not the liquid"
+  },
+  "tags": [
+    "faucet",
+    "utility",
+    "supply",
+    "running water"
+  ]
+}

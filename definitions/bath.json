@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "time to wash or to relax",
+  "use": "Use it for hygiene, a bathroom or a break that does good. For washing clothes, use `washing-machine`.",
+  "mustShow": "tub on feet with foam and a tap",
+  "moves": "the foam",
+  "not": {
+    "washing-machine": "for people",
+    "tap": "a tub, not running water"
+  },
+  "tags": [
+    "bathtub",
+    "bathroom",
+    "hygiene",
+    "relax"
+  ]
+}

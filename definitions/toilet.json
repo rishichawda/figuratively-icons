@@ -1,0 +1,18 @@
+{
+  "area": "home",
+  "standsFor": "the smallest room",
+  "use": "Use it for a rest room on a plan, a break or a comfort stop. For washing the whole body, use `bath`. For washing hands, use `soap`.",
+  "mustShow": "toilet seen from the side, with a cistern and an open lid",
+  "moves": "the lid",
+  "not": {
+    "bath": "for the call of nature, not for washing",
+    "bucket": "fixed, with a cistern"
+  },
+  "tags": [
+    "restroom",
+    "wc",
+    "lavatory",
+    "bathroom",
+    "comfort stop"
+  ]
+}
