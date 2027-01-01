@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a taste of the tropics",
+  "use": "Use it for a holiday in the sun, a cocktail bar or a warm welcome. For summer in general, use `watermelon`. For a tree on the beach, use `palm-tree`.",
+  "mustShow": "oval fruit with small angled marks and a crown of leaves",
+  "moves": "the leaves",
+  "not": {
+    "watermelon": "from the tropics",
+    "palm-tree": "the fruit, not the tree"
+  },
+  "tags": [
+    "tropical fruit",
+    "exotic",
+    "hospitality",
+    "ananas"
+  ]
+}

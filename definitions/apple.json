@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "fresh food or nutrition",
+  "use": "Mark healthy eating, a school lunch or the produce section of a shop. It also works for nutrition facts beside a recipe.",
+  "mustShow": "round fruit with a stalk and a leaf",
+  "moves": "leaf",
+  "not": {
+    "balloon": "a stalk and leaf, no string"
+  },
+  "tags": [
+    "fruit",
+    "nutrition",
+    "healthy",
+    "grocery"
+  ]
+}

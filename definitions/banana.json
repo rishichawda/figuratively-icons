@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a quick source of energy",
+  "use": "Show fruit, a snack or food for sport. For healthy food in general, use `apple`. For the skin someone slips on, use `banana-peel`.",
+  "mustShow": "one curved banana with its stem",
+  "moves": "the stem",
+  "not": {
+    "apple": "quick energy, not diet",
+    "moon": "fruit"
+  },
+  "tags": [
+    "snack fruit",
+    "potassium",
+    "tropical fruit",
+    "ripe"
+  ]
+}

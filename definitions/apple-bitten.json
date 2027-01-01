@@ -1,0 +1,15 @@
+{
+  "variantOf": "apple",
+  "differsBy": "state",
+  "standsFor": "a snack that was started",
+  "use": "Use it for a break, a healthy bite on the way or fruit that somebody left. For the whole fruit, use `apple`. For something partly done, use `progress-bar`.",
+  "mustShow": "apple with a large bite in its side that shows the flesh",
+  "moves": "the bitten place",
+  "not": {},
+  "tags": [
+    "bite",
+    "eaten apple",
+    "half eaten",
+    "snack started"
+  ]
+}

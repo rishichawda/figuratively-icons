@@ -1,0 +1,15 @@
+{
+  "variantOf": "banana",
+  "differsBy": "state",
+  "standsFor": "something that makes people slip",
+  "use": "Use it for an easy mistake, a trap in the details or a wet floor drawn with a smile. For the fruit, use `banana`. For a real danger, use `warning`.",
+  "mustShow": "empty banana skin on the floor",
+  "moves": "the stem",
+  "not": {},
+  "tags": [
+    "slip",
+    "slippery",
+    "easy mistake",
+    "fruit peel"
+  ]
+}
