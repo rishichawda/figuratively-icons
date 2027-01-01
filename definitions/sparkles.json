@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "something new or made better",
+  "use": "Use it for a fresh feature, a clean result or work done with AI. For a rating, use `star`.",
+  "mustShow": "one large spark and two small ones",
+  "moves": "the large spark",
+  "not": {
+    "star": "a sign of newness, not of rank",
+    "sun": "a glint, not light"
+  },
+  "tags": [
+    "new feature",
+    "ai generated",
+    "shiny",
+    "clean result"
+  ]
+}

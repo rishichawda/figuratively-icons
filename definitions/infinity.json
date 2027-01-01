@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "without an end",
+  "use": "Use it for no limit, a loop that keeps running or the cycle of building and operating. For items that come back into use, use `recycle`.",
+  "mustShow": "figure eight lying on its side",
+  "moves": "the crossing",
+  "not": {
+    "recycle": "no end, not a new use",
+    "link": "one line, not two parts"
+  },
+  "tags": [
+    "unlimited",
+    "endless loop",
+    "devops",
+    "forever"
+  ]
+}

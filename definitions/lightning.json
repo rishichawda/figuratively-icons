@@ -1,0 +1,18 @@
+{
+  "area": "signs",
+  "standsFor": "energy or speed in an instant",
+  "use": "Use it for a quick action, high voltage or something set off at once. For bad weather, use `storm`.",
+  "mustShow": "jagged bolt",
+  "moves": "the bolt",
+  "not": {
+    "storm": "power, not weather",
+    "rocket": "speed, not a start"
+  },
+  "tags": [
+    "instant",
+    "fast",
+    "high voltage",
+    "energy burst",
+    "quick win"
+  ]
+}
