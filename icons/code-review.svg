@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 1.2H15.4Q17.9 1.2 17.9 3.7V18.3Q17.9 20.8 15.4 20.8H4Q1.5 20.8 1.5 18.3V3.7Q1.5 1.2 4 1.2Z" fill="steel.l"/>
+  <path d="M4.2 2.4H15.2Q16.7 2.4 16.7 3.9V18.1Q16.7 19.6 15.2 19.6H4.2Q2.7 19.6 2.7 18.1V3.9Q2.7 2.4 4.2 2.4Z" fill="paper"/>
+  <path d="M7.300 5L4.900 7.400L7.300 9.800M12.900 5L15.300 7.400L12.900 9.800" stroke="green" stroke-width="1.9" data-area=""/>
+  <path d="M11 4.800L9.200 10" stroke="slate" stroke-width="1.7" data-area=""/>
+  <path d="M5.55 12.3H7.85Q8.7 12.3 8.7 13.15V13.15Q8.7 14 7.85 14H5.55Q4.7 14 4.7 13.15V13.15Q4.7 12.3 5.55 12.3Z" fill="violet"/>
+  <path d="M5.55 15.5H7.85Q8.7 15.5 8.7 16.35V16.35Q8.7 17.2 7.85 17.2H5.55Q4.7 17.2 4.7 16.35V16.35Q4.7 15.5 5.55 15.5Z" fill="amber"/>
+  <path d="M12 11.500H20.800Q22.700 11.500 22.700 13.400V17.600Q22.700 19.500 20.800 19.500H17.700L15 22.500V19.500H12Q10.100 19.500 10.100 17.600V13.400Q10.100 11.500 12 11.500Z" fill="page" stroke="page" stroke-width="2.2"/>
+  <path d="M12 11.500H20.800Q22.700 11.500 22.700 13.400V17.600Q22.700 19.500 20.800 19.500H17.700L15 22.500V19.500H12Q10.100 19.500 10.100 17.600V13.400Q10.100 11.500 12 11.500Z" fill="blue" class="act"/>
+  <path d="M13 14.300H19.800M13 16.900H17" stroke="paper" stroke-width="1.5" data-area=""/>
+</svg>

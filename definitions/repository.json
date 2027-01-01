@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "code together with its whole history",
+  "use": "Use it for the place a team keeps and shares its source. For one file of code, use `code`.",
+  "mustShow": "folder with a sheet of code in it and a branch on the front",
+  "moves": "the sheet of code",
+  "not": {
+    "archive": "in daily use, not put away",
+    "folder": "with history, not only files"
+  },
+  "tags": [
+    "repo",
+    "monorepo",
+    "codebase",
+    "git repository"
+  ]
+}

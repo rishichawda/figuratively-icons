@@ -1,0 +1,15 @@
+{
+  "variantOf": "repository",
+  "differsBy": "state",
+  "mark": "lock",
+  "standsFor": "source code that is not public",
+  "use": "Use it for private code, a branch with rules or a project in read-only mode. For code in general, use `repository`.",
+  "mustShow": "repository with the lock mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "private repository",
+    "archived code",
+    "protected branch"
+  ]
+}

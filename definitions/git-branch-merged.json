@@ -1,0 +1,17 @@
+{
+  "variantOf": "git-branch",
+  "differsBy": "state",
+  "standsFor": "work brought back into the main line",
+  "use": "Show that separate work has been accepted and joined again, such as a merged pull request or agreed changes to a contract.",
+  "mustShow": "a trunk with dots and a line that leaves and returns",
+  "moves": "branch dot",
+  "not": {
+    "pipeline": "two lines that join, not steps in a row"
+  },
+  "tags": [
+    "merge",
+    "merged",
+    "pull request",
+    "integrate"
+  ]
+}

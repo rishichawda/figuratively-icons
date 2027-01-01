@@ -1,0 +1,15 @@
+{
+  "variantOf": "git-branch",
+  "differsBy": "state",
+  "standsFor": "two changes that contradict each other",
+  "use": "Use it for a merge that needs a decision, or two people who changed the same thing. For a clean one, use `git-branch-merged`.",
+  "mustShow": "two lines that meet at a spark",
+  "moves": "the spark",
+  "not": {},
+  "tags": [
+    "merge conflict",
+    "clash",
+    "diverged",
+    "contradiction"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "someone reads code before it is used",
+  "use": "Use it for the step where a colleague comments on a change and agrees to it. For the code itself, use `code`. For a check by a machine, use `pipeline`.",
+  "mustShow": "page of code with a written comment in front",
+  "moves": "the comment",
+  "markAt": "top-right",
+  "not": {
+    "code": "with the comment of a reader",
+    "checklist": "one change is read, not points ticked off"
+  },
+  "tags": [
+    "peer review",
+    "review comments",
+    "second reader",
+    "change approval"
+  ]
+}

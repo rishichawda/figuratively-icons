@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "one saved step in the history of the code",
+  "use": "Show a single change that was recorded with a message. For a separate line of work, use `git-branch`.",
+  "mustShow": "line with one ring on it and a message beside it",
+  "moves": "the ring",
+  "not": {
+    "git-branch": "one point, not a line of work"
+  },
+  "tags": [
+    "revision",
+    "save point",
+    "changeset",
+    "checkpoint in history"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "a separate line of work",
+  "use": "Show work that splits from the main line and goes its own way, such as a feature branch or a trial version of a document.",
+  "mustShow": "a trunk with dots and one line that leaves it",
+  "moves": "branch dot",
+  "not": {
+    "pipeline": "versions, not steps"
+  },
+  "tags": [
+    "git",
+    "branch",
+    "fork",
+    "version control"
+  ]
+}
