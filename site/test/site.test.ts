@@ -81,6 +81,7 @@ test('the first page carries the illustrations of its wall and the marks, and fi
   assert.deepEqual(ids(local['drawings/variants.svg']!), variants.map(name => `d-${name}`).sort());
   assert.deepEqual(ids(local['drawings/icons.svg']!), names.map(name => `s-${name}`).sort());
   assert.deepEqual(ids(local['drawings/contrast.svg']!), [...names.map(name => `x-${name}`), ...MARKS.map(mark => `o-${mark}`)].sort());
+  assert.deepEqual(ids(local['drawings/contrast-illustrations.svg']!), [...names.map(name => `y-${name}`), ...MARKS.map(mark => `p-${mark}`)].sort());
 });
 
 test('the wall has a switch for the two sets, which says what each is for and starts with the illustrations', () => {
@@ -91,6 +92,19 @@ test('the wall has a switch for the two sets, which says what each is for and st
   assert.match(form, /48 px/);
   assert.equal(wall.match(/<svg class="art" viewBox="0 0 144 144"/g)?.length, defaults.length);
   assert.equal(wall.match(/<svg class="art small" viewBox="0 0 24 24"/g)?.length, defaults.length);
+});
+
+test('the page of an icon offers the contrast for both sets, and carries the drawings with it', () => {
+  for (const name of ['bell', 'music', 'server-warning'] as const) {
+    const html = local[`icons/${name}/index.html`]!;
+    assert.match(html, /<div class="row" id="contrasts"(?![^>]*hidden)/, name);
+    for (const [id, set] of [['x', 'icons'], ['y', 'illustrations']] as const) {
+      const drawn = new RegExp(`<g id="${id}-${name}">(.*?)</g>(?=<g id=|</svg>)`, 's').exec(html)![1]!;
+      const own = { icons, illustrations }[set][name];
+      assert.equal(drawn.match(/<(path|rect|circle|ellipse)/g)?.length, (own.strong ?? own.drawing).match(/<(path|rect|circle|ellipse)/g)?.length, `${set}/${name}`);
+    }
+    for (const mark of MARKS) for (const id of ['o', 'p']) assert.ok(html.includes(`<g id="${id}-${mark}">`), `${name}: ${id}-${mark}`);
+  }
 });
 
 /** The sets in which the option `skin` changes something. Hair gets darker with it as well. */

@@ -57,16 +57,17 @@ export const art = (name: IconName, { hue, mark, set = 'illustrations', size }: 
 export const again = (name: IconName, mark?: Mark, set: IconSet = 'illustrations'): string => show.again(name, mark, set, markAt(name, mark));
 /** The marks for both sets. */
 export const markStore = MARKS.flatMap(mark => [`<g id="m-${mark}">${markShapes(mark)}</g>`, `<g id="n-${mark}">${markShapes(mark, 'icons')}</g>`]).join('');
-const strongMarks = MARKS.map(mark => `<g id="o-${mark}">${themed(drawnMarks[mark].strong?.[24] ?? drawnMarks[mark][24])}</g>`).join('');
+const strongMarks = (set: IconSet): string => MARKS.map(mark => `<g id="${show.SETS[set].over}-${mark}">${themed(drawnMarks[mark].strong?.[CANVAS[set]] ?? drawnMarks[mark][CANVAS[set]])}</g>`).join('');
 const smallOf = (name: IconName): string => `<g id="s-${name}">${drawingOf(name, undefined, 'icons')}</g>`;
-const strongOf = (name: IconName): string => `<g id="x-${name}">${themed(icons[name].strong ?? icons[name].drawing)}</g>`;
+const strongOf = (name: IconName, set: IconSet): string => `<g id="${show.SETS[set].strong}-${name}">${themed(drawings[set][name].strong ?? drawings[set][name].drawing)}</g>`;
 /** The shapes that the page of an icon keeps: its small drawing for the marks, and what `contrast` needs. */
-export const storeOf = (name: IconName): string => smallOf(name) + strongOf(name) + markStore + strongMarks;
+export const storeOf = (name: IconName): string => smallOf(name) + markStore + SETS.map(set => strongOf(name, set) + strongMarks(set)).join('');
 /** What the first page needs beside the illustrations on its wall comes in these files. */
 export const files = {
   icons: (): string => names.map(smallOf).join(''),
   variants: (): string => names.filter(above).map(name => `<g id="d-${name}">${drawingOf(name)}</g>`).join(''),
-  contrast: (): string => names.map(strongOf).join('') + strongMarks,
+  contrast: (): string => names.map(name => strongOf(name, 'icons')).join('') + strongMarks('icons'),
+  'contrast-illustrations': (): string => names.map(name => strongOf(name, 'illustrations')).join('') + strongMarks('illustrations'),
 };
 
 /** What the first page knows about the icons, beside their drawings. */

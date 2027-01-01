@@ -20,14 +20,13 @@ const set = () => panel.elements.set.value;
 const shapes = id => document.getElementById(id).innerHTML;
 
 function update() {
-  $('#contrasts').hidden = set() !== 'icons';
   const skins = $('#skins');
   if (skins) skins.hidden = !skins.dataset.sets.split(' ').includes(set());
   const { mark, contrast, ...options } = look(), { at } = $('#marks :checked').dataset;
   for (const stage of stages) {
     stage.dataset.theme = theme();
-    const { mark: id, canvas } = SETS[stage.dataset.set], shown = stage.dataset.set === set();
-    const drawing = (shown && contrast ? shapes(`x-${name}`) : plain.get(stage)) + (mark ? placed(shapes(`${shown && contrast ? 'o' : id}-${mark}`), canvas, at) : '');
+    const { mark: under, strong, over, canvas } = SETS[stage.dataset.set], shown = stage.dataset.set === set();
+    const drawing = (shown && contrast ? shapes(`${strong}-${name}`) : plain.get(stage)) + (mark ? placed(shapes(`${shown && contrast ? over : under}-${mark}`), canvas, at) : '');
     // the hidden stage stays as it is, because Chrome does not find a gradient whose first owner is hidden
     for (const svg of stage.querySelectorAll('svg')) svg.innerHTML = shown ? dressed(drawing, { theme: theme(), contrast, ...options }) : drawing;
   }

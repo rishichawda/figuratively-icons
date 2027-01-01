@@ -5,8 +5,8 @@ import { placed } from '../../../src/place.ts';
 const escape = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const capital = text => text.charAt(0).toUpperCase() + text.slice(1);
 const root = (icons, name) => (icons[name].variantOf ? root(icons, icons[name].variantOf) : name);
-/** The two sets: the canvas, the size in code, and the ids of the shapes on the first page. */
-const SETS = { icons: { canvas: 24, size: 24, name: 's', mark: 'n' }, illustrations: { canvas: 144, size: 96, name: 'd', mark: 'm' } };
+/** The two sets: the canvas, the size in code, and what the ids of their shapes start with. `strong` is for a drawing with more contrast, `over` for a mark on it. */
+const SETS = { icons: { canvas: 24, size: 24, name: 's', mark: 'n', strong: 'x', over: 'o' }, illustrations: { canvas: 144, size: 96, name: 'd', mark: 'm', strong: 'y', over: 'p' } };
 /** The set that an address asks for. */
 const setOf = address => (new URL(address).searchParams.get('set') === 'icons' ? 'icons' : 'illustrations');
 /** The same address with the set in it. The illustrations come first, so they are not named. */

@@ -13,7 +13,7 @@ const corner = (name, mark) => (data.corners.includes(mark) ? data.icons[name].m
 const art = (name, mark, set) => show.again(name, mark, set, corner(name, mark));
 
 /** Only the illustrations of the wall and the marks are in the page. The rest comes in files, by the first letter of its ids. */
-const FILES = { s: 'icons', d: 'variants', x: 'contrast', o: 'contrast' }, asked = {};
+const FILES = { s: 'icons', d: 'variants', x: 'contrast', o: 'contrast', y: 'contrast-illustrations', p: 'contrast-illustrations' }, asked = {};
 /** Gets a file once. A <use> that waits for one of its drawings shows it by itself. */
 const load = file => (asked[file] ??= fetch(`drawings/${file}.svg`).then(async answer => {
   if (!answer.ok) throw new Error(`${file}: ${answer.status}`);
@@ -31,8 +31,8 @@ function shapes(id) {
   }
   return found?.innerHTML ?? '';
 }
-const drawing = (name, mark, set = 'illustrations', strong = false) => shapes(`${strong ? 'x' : show.SETS[set].name}-${name}`)
-  + (mark ? placed(shapes(`${strong ? 'o' : show.SETS[set].mark}-${mark}`), show.SETS[set].canvas, corner(name, mark)) : '');
+const drawing = (name, mark, set = 'illustrations', strong = false) => shapes(`${show.SETS[set][strong ? 'strong' : 'name']}-${name}`)
+  + (mark ? placed(shapes(`${show.SETS[set][strong ? 'over' : 'mark']}-${mark}`), show.SETS[set].canvas, corner(name, mark)) : '');
 
 /** What the visitor chose for a found word, by its place: another icon, or null to leave it out. */
 let picks = new Map(), hits = [], steps = [], before = new Set();
@@ -115,9 +115,8 @@ function draw() {
     : left.length ? show.start([]) + show.leftOut(left) : text.trim() ? show.nothing(text) : show.start(data.tries);
   $('#zone').dataset.view = steps.length > 1 ? 'row' : only ? 'one' : 'none';
   panel.panel.hidden = !steps.length;
-  for (const row of ['#marks', '#which', '#hues', '#finishes']) $(row).hidden = !only;
+  for (const row of ['#marks', '#which', '#hues', '#finishes', '#contrasts']) $(row).hidden = !only;
   $('#skins').hidden = !only || !data.icons[only].skin?.includes(set());
-  $('#contrasts').hidden = !only || set() !== 'icons';
   $('#variants').hidden = !$('#variants a');
   panel.panel.elements.set.value = sets.set.value;
   carry(sets.set.value, $('#zone'));
