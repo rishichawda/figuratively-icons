@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "a vote",
+  "use": "Show an election, a poll or a decision taken by counting. For a decision one person makes, use `question`.",
+  "mustShow": "box with a slot and a marked paper going in",
+  "moves": "the paper",
+  "not": {
+    "inbox": "a choice, not work",
+    "checklist": "one mark, counted with others"
+  },
+  "tags": [
+    "vote",
+    "election",
+    "poll",
+    "democracy"
+  ]
+}

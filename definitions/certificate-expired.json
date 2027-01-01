@@ -1,0 +1,15 @@
+{
+  "variantOf": "certificate",
+  "differsBy": "state",
+  "mark": "warning",
+  "standsFor": "proof that is no longer valid",
+  "use": "Use it for a certificate to renew, a lapsed licence or a site with an untrusted connection. For valid proof, use `certificate`.",
+  "mustShow": "certificate with the warning mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "tls expired",
+    "renew certificate",
+    "lapsed"
+  ]
+}

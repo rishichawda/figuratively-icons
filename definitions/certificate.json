@@ -1,0 +1,27 @@
+{
+  "area": "security",
+  "standsFor": "proof of something earned or valid",
+  "use": "Use it for a course diploma, a safety certification or a TLS certificate. Someone with authority has vouched for the holder.",
+  "mustShow": "landscape sheet with a border and a rosette",
+  "moves": "rosette",
+  "markAt": "top-right",
+  "not": {
+    "contract": "awarded, no signature line",
+    "check-seal": "the paper"
+  },
+  "tags": [
+    "diploma",
+    "credential",
+    "ssl certificate",
+    "award"
+  ],
+  "slots": [
+    {
+      "x": 31.7,
+      "y": 64.7,
+      "max": 80,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}
