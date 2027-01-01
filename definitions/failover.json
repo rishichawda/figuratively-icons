@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a second system that takes over",
+  "use": "Use it for a standby server, a fallback provider or the spare region that answers when the first one is gone. For a machine that is down with no spare, use `server-down`.",
+  "mustShow": "dark server beside a lit one that holds the plug",
+  "moves": "the plug",
+  "not": {
+    "server-down": "a second machine carries on",
+    "database-replica": "takes over the work, not only a copy of the data"
+  },
+  "tags": [
+    "fallback",
+    "standby",
+    "redundancy",
+    "disaster recovery"
+  ]
+}

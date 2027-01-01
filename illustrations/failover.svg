@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="7" y="8" width="58" height="84" rx="8" fill="slate" stroke="slate" stroke-width="2.528" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <rect x="17" y="21" width="38" height="6" rx="3" fill="slate.l" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <rect x="17" y="33" width="38" height="6" rx="3" fill="slate.l" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <circle cx="21" cy="76" r="6" fill="rose" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <rect x="79" y="8" width="58" height="84" rx="8" fill="steel" stroke="steel" stroke-width="2.528" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <rect x="89" y="21" width="38" height="6" rx="3" fill="slate" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <rect x="89" y="33" width="38" height="6" rx="3" fill="slate" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <circle cx="93" cy="76" r="6" fill="green" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <circle cx="109" cy="76" r="6" fill="amber" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <rect x="25" y="92" width="22" height="9" rx="3" fill="steel.d" stroke="steel.d" stroke-width="2.528" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <path d="M36 108v5M36 121v5" stroke="steel" stroke-width="4.5" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <path d="M8 133h82a18 18 0 0 0 18-18v-6" stroke="blue.d" stroke-width="7" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  <g class="act">
+    <path d="M102 92v8M114 92v8" stroke="steel.d" stroke-width="5" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+    <rect x="95" y="97" width="26" height="19" rx="5" fill="amber" stroke="amber" stroke-width="2.528" transform="matrix(0.9888 0 0 0.9888 1.55 1.06)"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "one part that everything hangs on",
+  "use": "Mark the only server, the only supplier or the only person who knows how it works. Everything stops when it stops. For a chain where one fault leads to the next, use `domino`.",
+  "mustShow": "four boxes that hang on one cracked box",
+  "moves": "the crack",
+  "not": {
+    "cluster": "one part holds all the others",
+    "domino": "one part carries all, not one after another"
+  },
+  "tags": [
+    "critical dependency",
+    "key person",
+    "weakest link",
+    "no redundancy"
+  ]
+}
