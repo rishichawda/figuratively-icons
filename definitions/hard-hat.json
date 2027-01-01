@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "safety at work",
+  "use": "Use it for a construction site, protective gear or rules for people who do dangerous work. For the person, use `worker`.",
+  "mustShow": "helmet with a ridge and a brim",
+  "moves": "the ridge",
+  "not": {
+    "worker": "the gear, not the person",
+    "shield": "worn at work"
+  },
+  "tags": [
+    "helmet",
+    "site safety",
+    "protective gear",
+    "construction site"
+  ]
+}

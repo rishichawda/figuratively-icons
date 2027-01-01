@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 53H136Q139 53 139 56V135Q139 138 136 138H8Q5 138 5 135V56Q5 53 8 53Z" fill="steel.l"/>
+  <path d="M10.5 56H46.5Q49 56 49 58.5V77.5Q49 80 46.5 80H10.5Q8 80 8 77.5V58.5Q8 56 10.5 56Z" fill="orange.s"/>
+  <path d="M54.5 56H90.5Q93 56 93 58.5V77.5Q93 80 90.5 80H54.5Q52 80 52 77.5V58.5Q52 56 54.5 56Z" fill="orange.d"/>
+  <path d="M98.5 56H133.5Q136 56 136 58.5V77.5Q136 80 133.5 80H98.5Q96 80 96 77.5V58.5Q96 56 98.5 56Z" fill="orange.s"/>
+  <path d="M10.5 83H24.5Q27 83 27 85.5V104.5Q27 107 24.5 107H10.5Q8 107 8 104.5V85.5Q8 83 10.5 83Z" fill="orange.d"/>
+  <path d="M32.5 83H68.5Q71 83 71 85.5V104.5Q71 107 68.5 107H32.5Q30 107 30 104.5V85.5Q30 83 32.5 83Z" fill="orange.s"/>
+  <path d="M76.5 83H112.5Q115 83 115 85.5V104.5Q115 107 112.5 107H76.5Q74 107 74 104.5V85.5Q74 83 76.5 83Z" fill="orange.s"/>
+  <path d="M120.5 83H133.5Q136 83 136 85.5V104.5Q136 107 133.5 107H120.5Q118 107 118 104.5V85.5Q118 83 120.5 83Z" fill="orange.d"/>
+  <path d="M10.5 110H46.5Q49 110 49 112.5V132.5Q49 135 46.5 135H10.5Q8 135 8 132.5V112.5Q8 110 10.5 110Z" fill="orange.s"/>
+  <path d="M54.5 110H90.5Q93 110 93 112.5V132.5Q93 135 90.5 135H54.5Q52 135 52 132.5V112.5Q52 110 54.5 110Z" fill="orange.s"/>
+  <path d="M98.5 110H133.5Q136 110 136 112.5V132.5Q136 135 133.5 135H98.5Q96 135 96 132.5V112.5Q96 110 98.5 110Z" fill="orange.d"/>
+  <path d="M72 49H115Q117 49 117 51V53Q117 55 115 55H72Q70 55 70 53V51Q70 49 72 49Z" fill="steel.l"/>
+  <path d="M75.5 28H112.5Q115 28 115 30.5V47.5Q115 50 112.5 50H75.5Q73 50 73 47.5V30.5Q73 28 75.5 28Z" fill="orange.d"/>
+  <g transform="rotate(-11 45 27)">
+    <path d="M26.5 13H63.5Q66 13 66 15.5V33.5Q66 36 63.5 36H26.5Q24 36 24 33.5V15.5Q24 13 26.5 13Z" fill="orange.s" class="act"/>
+    <circle cx="35" cy="24.5" r="3" fill="orange.d"/>
+    <circle cx="45" cy="24.5" r="3" fill="orange.d"/>
+    <circle cx="55" cy="24.5" r="3" fill="orange.d"/>
+  </g>
+</svg>

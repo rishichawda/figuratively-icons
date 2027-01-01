@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "a new coat on what is there",
+  "use": "Use it for a renovation, a fresh theme or a wall being painted. For art, use `paint-brush`.",
+  "mustShow": "roller with a strip of paint",
+  "moves": "the strip of paint",
+  "not": {
+    "paint-brush": "a wall, not a picture",
+    "broom": "it covers, it does not clean"
+  },
+  "tags": [
+    "renovate",
+    "repaint",
+    "facelift",
+    "decorating"
+  ]
+}

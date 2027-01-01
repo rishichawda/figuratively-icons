@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "a wall, or work built piece by piece",
+  "use": "Show building work, a wall that blocks the way or something built up piece by piece. For the base that other services stand on, use `platform`.",
+  "mustShow": "courses of offset bricks with the last one going in",
+  "moves": "last brick",
+  "not": {
+    "firewall": "no flame"
+  },
+  "tags": [
+    "wall",
+    "masonry",
+    "block",
+    "building material"
+  ]
+}
