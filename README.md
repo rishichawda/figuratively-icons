@@ -115,7 +115,7 @@ You can pass `mark` to the components in the same way. Mermaid, draw.io and the 
 
 ### Mermaid
 
-Register the icons once, then name them in the chart. If you're on Mermaid 13, you also need its own `@mermaid-js/plugin-icons`, and you have to register that one first.
+Register the icons once, then name them in the chart. If you're on Mermaid 13, you also need its own `@mermaid-js/plugin-icons`. Import its `icons` under another name, such as `plugin`, and call `await mermaid.registerPlugins([plugin])` before `registerIconPacks`.
 
 ```js
 import mermaid from 'mermaid';

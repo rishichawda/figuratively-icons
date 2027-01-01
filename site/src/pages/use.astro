@@ -99,7 +99,7 @@ const drawing = \`<svg viewBox="0 0 144 144" fill="none"
 </tbody></table></div></section>
 <section class="part" id="mermaid"><h2>Mermaid</h2><ol>
 <li><h3>Install the package</h3><Code title="Terminal" code="npm install figuratively-icons" /></li>
-<li><h3>Register the icons once</h3><p>If you're on Mermaid 13, you also need its own <code>@mermaid-js/plugin-icons</code>, and you have to register that one first.</p><Code title="JavaScript" code={`import mermaid from 'mermaid';
+<li><h3>Register the icons once</h3><p>If you're on Mermaid 13, you also need its own <code>@mermaid-js/plugin-icons</code>. Import its <code>icons</code> under another name, such as <code>plugin</code>, and call <code>await mermaid.registerPlugins([plugin])</code> before <code>registerIconPacks</code>.</p><Code title="JavaScript" code={`import mermaid from 'mermaid';
 import icons from 'figuratively-icons/iconify/illustrations-light.json';
 
 mermaid.registerIconPacks([{ name: 'figuratively', icons }]);
