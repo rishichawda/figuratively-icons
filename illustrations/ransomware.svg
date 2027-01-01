@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M22 5H84L112 33V129Q112 138 103 138H22Q13 138 13 129V14Q13 5 22 5Z" fill="blue.l"/>
+  <path d="M23 10H82L107 35V128Q107 133 102 133H23Q18 133 18 128V15Q18 10 23 10Z" fill="paper"/>
+  <path d="M82 5L112 35H89Q82 35 82 28Z" fill="blue"/>
+  <path d="M30 26H62" stroke="blue" stroke-width="5"/>
+  <path d="M30 40H54" stroke="steel" stroke-width="5"/>
+  <path d="M14 60L111 124" stroke="steel.d" stroke-width="8.5" data-area=""/>
+  <path d="M22 65.300L29 69.900M38 75.800L45 80.400" stroke="steel.l" stroke-width="3" data-area=""/>
+  <path d="M82 104.800L89 109.400M98 115.400L104 119.400" stroke="steel.l" stroke-width="3" data-area=""/>
+  <path d="M14 124L111 60" stroke="steel.d" stroke-width="8.5" data-area=""/>
+  <path d="M22 118.700L29 114.100M38 108.200L45 103.600" stroke="steel.l" stroke-width="3" data-area=""/>
+  <path d="M80 80.500L87 75.900M96 69.900L103 65.300" stroke="steel.l" stroke-width="3" data-area=""/>
+  <g class="act">
+    <path d="M50 86V77A12.500 12.500 0 0 1 75 77V86" stroke="slate" stroke-width="7.5" data-area=""/>
+    <path d="M45 84H80Q87 84 87 91V114Q87 121 80 121H45Q38 121 38 114V91Q38 84 45 84Z" fill="rose.d"/>
+  </g>
+  <circle cx="62.5" cy="99" r="5" fill="ink"/>
+  <path d="M62.500 99V109" stroke="ink" stroke-width="4.4"/>
+  <circle cx="112" cy="112" r="27" fill="page"/>
+  <circle cx="112" cy="112" r="24" fill="amber.d"/>
+  <circle cx="112" cy="112" r="20.5" fill="amber"/>
+  <path d="M112 103V121" stroke="amber.l" stroke-width="5"/>
+</svg>

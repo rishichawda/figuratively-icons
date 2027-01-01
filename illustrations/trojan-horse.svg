@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M104 58c14 2 22 16 18 40-8-4-14-12-18-20z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5"/>
+  <path d="M20 40l20-26 8-6v12c14 6 20 18 22 32h36a14 14 0 0 1 14 14v32l-4 22H100l-6-22H60l-4 22H40l-2-46c-2-8-2-16 2-24l-8 0a10 10 0 0 1-10-4z" fill="cocoa" stroke="cocoa" stroke-width="2.5"/>
+  <path d="M48 8c20 4 34 20 38 44H70c-2-14-8-26-22-32z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5"/>
+  <circle cx="42" cy="30" r="3.500" fill="ink"/>
+  <rect x="64" y="62" width="32" height="28" rx="3" fill="ink" stroke="ink" stroke-width="2.5" class="act"/>
+  <rect x="26" y="116" width="96" height="9" rx="4" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5"/>
+  <circle cx="42" cy="126" r="11" fill="cocoa.s" stroke="cocoa.s" stroke-width="2.5"/>
+  <circle cx="42" cy="126" r="3.500" fill="amber"/>
+  <circle cx="106" cy="126" r="11" fill="cocoa.s" stroke="cocoa.s" stroke-width="2.5"/>
+  <circle cx="106" cy="126" r="3.500" fill="amber"/>
+  <path d="M42 66H60M42 79H60M42 92H61M100 92H119M112 66H120M112 79H121" stroke="cocoa.s" stroke-width="2.6" data-area=""/>
+  <path d="M47 104H57M103 104H116" stroke="cocoa.s" stroke-width="2.6"/>
+  <path d="M62 59H98Q99 59 99 60V62Q99 63 98 63H62Q61 63 61 62V60Q61 59 62 59Z" fill="cocoa.d"/>
+  <path d="M62 89H98Q99 89 99 90V92Q99 93 98 93H62Q61 93 61 92V90Q61 89 62 89Z" fill="cocoa.d"/>
+  <path d="M62 59H64Q65 59 65 60V92Q65 93 64 93H62Q61 93 61 92V60Q61 59 62 59Z" fill="cocoa.d"/>
+  <ellipse cx="75" cy="74" rx="3.6" ry="4.6" fill="lemon"/>
+  <ellipse cx="86" cy="74" rx="3.6" ry="4.6" fill="lemon"/>
+  <circle cx="76" cy="75" r="1.8" fill="ink"/>
+  <circle cx="87" cy="75" r="1.8" fill="ink"/>
+  <path d="M97 59L110 54V97L97 93Z" fill="cocoa.l"/>
+  <circle cx="106" cy="76" r="2.2" fill="amber.d"/>
+  <circle cx="25" cy="35" r="1.8" fill="cocoa.d"/>
+  <path d="M22 42H31" stroke="cocoa.d" stroke-width="2.6"/>
+</svg>

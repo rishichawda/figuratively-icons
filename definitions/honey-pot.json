@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "bait set out to attract",
+  "use": "Show a decoy that draws attackers in, or something sweet that is hard to resist. For a real store of data, use `storage-bucket`.",
+  "mustShow": "jar of honey running over with a dipper",
+  "moves": "the dipper",
+  "not": {
+    "cooking-pot": "bait, not a meal",
+    "storage-bucket": "made to be found"
+  },
+  "tags": [
+    "decoy",
+    "trap",
+    "honeypot",
+    "sweet"
+  ]
+}

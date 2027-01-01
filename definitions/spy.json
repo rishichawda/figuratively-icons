@@ -1,0 +1,18 @@
+{
+  "area": "security",
+  "standsFor": "someone who watches in secret",
+  "use": "Use it for spying, a hidden listener or a person who looks around unseen. For a program that hides in a gift, use `trojan-horse`. For open watching, use `security-camera`.",
+  "mustShow": "person with a wide hat, dark glasses and a turned-up collar",
+  "moves": "the glasses",
+  "not": {
+    "security-camera": "watches unseen",
+    "police-officer": "hides who they are"
+  },
+  "tags": [
+    "secret agent",
+    "undercover",
+    "espionage",
+    "eavesdropping",
+    "snooping"
+  ]
+}

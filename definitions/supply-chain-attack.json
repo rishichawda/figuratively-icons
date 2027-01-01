@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "harm hidden in a part from outside",
+  "use": "Use it for a poisoned package, a changed build tool or a supplier who was broken into. For harm someone lets in by mistake, use `trojan-horse`.",
+  "mustShow": "open parcel with a bug among its parts",
+  "moves": "the bug",
+  "not": {
+    "trojan-horse": "comes with a delivery you trust",
+    "bug": "put there on purpose"
+  },
+  "tags": [
+    "poisoned dependency",
+    "malicious package",
+    "compromised supplier",
+    "tampered build"
+  ]
+}

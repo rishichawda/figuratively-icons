@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "harm hidden in something welcome",
+  "use": "Use it for malware in a download, a mail that is not what it says or a gift nobody should accept. For a plain infection, use `virus`. For harm hidden in a dependency, use `supply-chain-attack`.",
+  "mustShow": "wooden horse on wheels with a hatch",
+  "moves": "the hatch",
+  "not": {
+    "virus": "someone lets it in",
+    "chess": "hollow and on wheels"
+  },
+  "tags": [
+    "malware",
+    "backdoor",
+    "disguise",
+    "greek myth"
+  ]
+}

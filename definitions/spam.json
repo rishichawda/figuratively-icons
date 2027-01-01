@@ -1,0 +1,18 @@
+{
+  "area": "security",
+  "standsFor": "messages nobody asked for",
+  "use": "Use it for junk mail, unwanted adverts and the filter that sorts them out. For ordinary post, use `mail`.",
+  "mustShow": "pile of letters with a stop sign on it",
+  "moves": "the stop sign",
+  "markAt": "top-right",
+  "not": {
+    "mail": "many, and unwanted",
+    "inbox": "what should not get in"
+  },
+  "tags": [
+    "junk mail",
+    "unwanted email",
+    "bulk mail",
+    "mail filter"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "area": "security",
+  "standsFor": "files locked until someone pays",
+  "use": "Use it for an attack that makes data unreadable and asks for money. For a file that its owner locked, use `document-locked`. For a hidden attack, use `trojan-horse`.",
+  "mustShow": "file in chains with a lock, and a coin beside it",
+  "moves": "the lock",
+  "markAt": "top-right",
+  "not": {
+    "document-locked": "locked by an attacker",
+    "trojan-horse": "it shows itself and asks for money"
+  },
+  "tags": [
+    "extortion",
+    "encrypted files",
+    "cyber attack",
+    "blackmail"
+  ]
+}
