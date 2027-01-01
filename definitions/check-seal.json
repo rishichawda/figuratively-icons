@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "checked and found good",
+  "use": "Put it on something that has passed, such as an approved supplier or a verified account. It shows the result; `stamp` shows someone giving it.",
+  "mustShow": "scalloped seal with a tick",
+  "moves": "tick",
+  "not": {
+    "shield": "a verdict, not protection",
+    "stamp": "the lasting status"
+  },
+  "tags": [
+    "verified",
+    "success",
+    "approved",
+    "quality"
+  ]
+}

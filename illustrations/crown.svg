@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M23 104V76Q30 45 72 42Q114 45 121 76V104Z" fill="violet.d"/>
+  <path d="M36 74Q41 60 50 53" stroke="violet" stroke-width="3" data-area=""/>
+  <path d="M108 74Q103 60 94 53" stroke="violet" stroke-width="3" data-area=""/>
+  <path d="M20 112L9 48Q26 80 42 86Q62 78 72 28Q82 78 102 86Q118 80 135 48L124 112Q72 128 20 112Z" fill="amber"/>
+  <circle cx="9" cy="45" r="7.5" fill="amber.s"/>
+  <circle cx="135" cy="45" r="7.5" fill="amber.s"/>
+  <circle cx="72" cy="23" r="9.5" fill="amber.s"/>
+  <circle cx="6.8" cy="42.8" r="2.3" fill="lemon"/>
+  <circle cx="132.8" cy="42.8" r="2.3" fill="lemon"/>
+  <circle cx="69" cy="20" r="3" fill="lemon"/>
+  <path d="M18 104Q72 122 126 104V124Q72 142 18 124Z" fill="amber.s"/>
+  <path d="M20 105Q72 122 124 105" stroke="lemon" stroke-width="4.5" data-area=""/>
+  <path d="M20 124.500Q72 141.500 124 124.500" stroke="lemon" stroke-width="4.5" data-area=""/>
+  <g class="act">
+    <ellipse cx="72" cy="124" rx="7.5" ry="6.5" fill="rose.d"/>
+    <ellipse cx="45" cy="121.5" rx="6" ry="5" transform="rotate(6 45 121.5)" fill="blue.d"/>
+    <ellipse cx="99" cy="121.5" rx="6" ry="5" transform="rotate(-6 99 121.5)" fill="blue.d"/>
+    <circle cx="26" cy="116.5" r="3.5" fill="green.d"/>
+    <circle cx="118" cy="116.5" r="3.5" fill="green.d"/>
+    <path d="M71.18 83.26Q72 82 72.82 83.26L77.68 90.74Q78.5 92 77.68 93.26L72.82 100.74Q72 102 71.18 100.74L66.32 93.26Q65.5 92 66.32 90.74Z" fill="rose.d"/>
+  </g>
+</svg>

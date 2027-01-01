@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "something rare and valuable",
+  "use": "Mark a premium plan, a rare find or an asset worth protecting. For ratings, use `star`. In the rose hue it is a ruby.",
+  "mustShow": "cut stone with facets",
+  "moves": "a facet",
+  "not": {
+    "star": "worth, not a rating"
+  },
+  "tags": [
+    "diamond",
+    "premium",
+    "value",
+    "ruby",
+    "red gem"
+  ]
+}

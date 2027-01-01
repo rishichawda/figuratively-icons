@@ -1,0 +1,15 @@
+{
+  "variantOf": "star",
+  "differsBy": "state",
+  "standsFor": "a rating not given",
+  "use": "Use it for the missing points in a rating, or a favourite nobody has marked yet. For a full point, use `star`.",
+  "mustShow": "outline of a star",
+  "moves": "the outline",
+  "not": {},
+  "tags": [
+    "unrated",
+    "not favourite",
+    "zero rating",
+    "blank"
+  ]
+}

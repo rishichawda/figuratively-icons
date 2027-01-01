@@ -1,0 +1,18 @@
+{
+  "area": "signs",
+  "standsFor": "the highest rank",
+  "use": "Mark the top tier, a market leader or a royal subject. It shows a position that is held; a contest that was won is `trophy`.",
+  "mustShow": "band with three points, each with a ball, and jewels",
+  "moves": "jewels",
+  "not": {
+    "trophy": "a rank held, not a win",
+    "gem": "rank, not worth"
+  },
+  "tags": [
+    "king",
+    "queen",
+    "leader",
+    "royal",
+    "market leader"
+  ]
+}

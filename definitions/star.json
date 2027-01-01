@@ -1,0 +1,16 @@
+{
+  "area": "signs",
+  "standsFor": "a rating or a favourite",
+  "use": "Mark a rating, a featured item or a favourite. Several in a row read as a score, so use one for a highlight.",
+  "mustShow": "five-pointed star with a highlight",
+  "moves": "highlight",
+  "not": {
+    "sun": "five points"
+  },
+  "tags": [
+    "rating",
+    "favourite",
+    "review",
+    "featured"
+  ]
+}

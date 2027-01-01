@@ -1,0 +1,15 @@
+{
+  "variantOf": "star",
+  "differsBy": "state",
+  "standsFor": "half a point in a rating",
+  "use": "Use it for a rating between two full stars. For no rating at all, use `star-empty`.",
+  "mustShow": "star with only its left half filled",
+  "moves": "the filled half",
+  "not": {},
+  "tags": [
+    "half rating",
+    "partial",
+    "four and a half",
+    "score"
+  ]
+}
