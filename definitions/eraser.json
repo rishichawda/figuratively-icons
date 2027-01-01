@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "taking something away again",
+  "use": "Show that a line, a mistake or a whole draft is rubbed out. For throwing a file away, use `trash`. For destroying paper, use `shredder`.",
+  "mustShow": "eraser that has rubbed a gap into a line",
+  "moves": "the eraser",
+  "not": {
+    "trash": "part of it goes, not the whole",
+    "shredder": "the page stays"
+  },
+  "tags": [
+    "rubber",
+    "rub out",
+    "undo a mistake",
+    "clear"
+  ]
+}

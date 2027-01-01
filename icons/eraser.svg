@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1.9 21.3h7M19 21.3h3.1" stroke="steel.d" stroke-width="1.8"/>
+  <circle cx="12.3" cy="21" r=".8" fill="rose"/>
+  <circle cx="15.3" cy="20.3" r=".8" fill="rose"/>
+  <rect x="2" y="6.2" width="20" height="8.6" rx="1.9" fill="blue" stroke="blue" stroke-width="1.25" transform="matrix(0.788 -0.6157 0.6157 0.788 -3.9206 9.6138)" class="act"/>
+  <path d="M3.9 6.2h3.7v8.6H3.9A1.9 1.9 0 0 1 2 12.9V8.1a1.9 1.9 0 0 1 1.9-1.9z" fill="rose" stroke="rose" stroke-width="1.25" transform="matrix(0.788 -0.6157 0.6157 0.788 -3.9206 9.6138)"/>
+  <rect x="9.7" y="6.9" width="2.3" height="7.2" rx=".1" fill="paper" transform="matrix(0.788 -0.6157 0.6157 0.788 -3.9206 9.6138)"/>
+</svg>

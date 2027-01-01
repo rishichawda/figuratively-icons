@@ -1,0 +1,16 @@
+{
+  "area": "work",
+  "standsFor": "writing or editing",
+  "use": "Mark drafting, editing or the step where an author writes. For signing an agreement, `contract` shows the result more clearly.",
+  "mustShow": "slanted pen with a nib and a line being drawn",
+  "moves": "the line",
+  "not": {
+    "palette": "writes, does not paint"
+  },
+  "tags": [
+    "write",
+    "edit",
+    "author",
+    "pencil"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "design work and sketches",
+  "use": "Use it for a design phase, a sketch or a drawing made to size. For writing, use `pen`. For a finished plan of a building or machine, use `blueprint`.",
+  "mustShow": "pencil and ruler that cross each other",
+  "moves": "the pencil",
+  "not": {
+    "pen": "drawn and measured, not written",
+    "ruler": "making something, not only measuring"
+  },
+  "tags": [
+    "design",
+    "sketching",
+    "drafting",
+    "layout work"
+  ]
+}

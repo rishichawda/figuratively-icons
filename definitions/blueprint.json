@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "the plan of something to be built",
+  "use": "Show an architecture, a building plan or a design agreed before work starts. For the rough plan of a screen, use `wireframe`.",
+  "mustShow": "blue sheet with a floor plan in white lines",
+  "moves": "the floor plan",
+  "not": {
+    "map": "a thing to build, not a place to go",
+    "wireframe": "a building, not a screen"
+  },
+  "tags": [
+    "floor plan",
+    "architecture plan",
+    "technical drawing",
+    "specification"
+  ]
+}
