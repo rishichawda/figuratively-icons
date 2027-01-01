@@ -1,0 +1,18 @@
+{
+  "area": "food",
+  "standsFor": "fresh every day",
+  "use": "Use it for dairy, a shopping list or goods that spoil soon. For a baby's drink, use `baby-bottle`. For what milk becomes, use `cheese`.",
+  "mustShow": "milk carton with a folded top and a glass",
+  "moves": "the glass",
+  "markAt": "top-right",
+  "not": {
+    "baby-bottle": "for everyone",
+    "cheese": "fresh, not aged"
+  },
+  "tags": [
+    "dairy",
+    "carton",
+    "lactose",
+    "fresh goods"
+  ]
+}

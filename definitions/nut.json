@@ -1,0 +1,18 @@
+{
+  "area": "food",
+  "standsFor": "hard outside, good inside",
+  "use": "Use it for a problem that is hard to crack, an allergy notice or a small snack. For a metal nut with a thread, use `bolt`. For something that begins to grow, use `sprout`.",
+  "mustShow": "whole walnut with a seam beside an open half with its kernel",
+  "moves": "the kernel",
+  "not": {
+    "bolt": "food, not a fastener",
+    "puzzle": "hard to open, not to put together"
+  },
+  "tags": [
+    "walnut",
+    "tree nut",
+    "allergen",
+    "hard to crack",
+    "snack"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a boiled egg for breakfast",
+  "use": "Show breakfast, a hotel buffet or food made from eggs. For something that is just starting, use `sprout`.",
+  "mustShow": "whole egg in a cup",
+  "moves": "the egg",
+  "not": {
+    "sprout": "food, not growth",
+    "bird": "the egg, not the animal"
+  },
+  "tags": [
+    "breakfast",
+    "boiled egg",
+    "soft-boiled",
+    "egg cup"
+  ]
+}

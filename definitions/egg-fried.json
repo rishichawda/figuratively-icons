@@ -1,0 +1,15 @@
+{
+  "variantOf": "egg",
+  "differsBy": "view",
+  "standsFor": "a simple meal made quickly",
+  "use": "Use it for breakfast, a diner or a recipe for beginners. For the boiled egg, use `egg`.",
+  "mustShow": "fried egg with a round yolk",
+  "moves": "the yolk",
+  "not": {},
+  "tags": [
+    "breakfast",
+    "sunny side up",
+    "omelette",
+    "simple meal"
+  ]
+}

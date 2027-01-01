@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "cheese and other dairy food",
+  "use": "Show dairy food, a snack plate or a shop with fresh goods. For a lure, use `fishing-rod`. For a decoy in a network, use `honey-pot`.",
+  "mustShow": "wedge with holes",
+  "moves": "the holes",
+  "not": {
+    "pizza": "a wedge with holes",
+    "honey-pot": "food, not a decoy"
+  },
+  "tags": [
+    "dairy",
+    "cheddar",
+    "snack plate",
+    "delicatessen"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "egg",
+  "differsBy": "state",
+  "standsFor": "something new breaking out",
+  "use": "Use it for a first release, the start of a life or an idea that is hatching. For something still fragile, use `egg`.",
+  "mustShow": "egg split by a jagged gap with a beak and eyes looking out",
+  "moves": "the upper shell",
+  "not": {},
+  "tags": [
+    "hatch",
+    "hatching",
+    "chick",
+    "newborn"
+  ]
+}

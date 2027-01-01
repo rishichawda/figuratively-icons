@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M50 8C82 16.28 90 40.2 90 59.52C90 84.36 72.4 100 50 100C27.6 100 10 84.36 10 59.52C10 40.2 18 16.28 50 8z" fill="cocoa" stroke="cocoa" stroke-width="2.5"/>
+  <path d="M46 12v84M54 12v84" stroke="cocoa.d" stroke-width="3"/>
+  <path d="M26 34c5 3 7 8 5 13M22 62c5 1 9 5 9 10M34 84c1-4 4-6 8-6M74 34c-5 3-7 8-5 13M78 62c-5 1-9 5-9 10" stroke="cocoa.d" stroke-width="3.5"/>
+  <path d="M96 50C128 57.92 136 80.8 136 99.28C136 123.04 118.4 138 96 138C73.6 138 56 123.04 56 99.28C56 80.8 64 57.92 96 50z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5"/>
+  <path d="M96 61C120.8 67.12 127 84.8 127 99.08C127 117.44 113.36 129 96 129C78.64 129 65 117.44 65 99.08C65 84.8 71.2 67.12 96 61z" fill="cocoa.l" stroke="cocoa.l" stroke-width="2.5"/>
+  <g class="act">
+    <path d="M94 77C86 72 76 77 77 86C71 90 71 100 77 103C74 111 82 119 89 115C91 118 94 118 94 115z" fill="amber.s" stroke="amber.s" stroke-width="2.5"/>
+    <path d="M98 77C106 72 116 77 115 86C121 90 121 100 115 103C118 111 110 119 103 115C101 118 98 118 98 115z" fill="amber.s" stroke="amber.s" stroke-width="2.5"/>
+  </g>
+  <path d="M84 84c3 2 4 5 3 8M84 102c3 0 5 2 5 5M108 84c-3 2-4 5-3 8M108 102c-3 0-5 2-5 5" stroke="amber.d" stroke-width="3"/>
+  <path d="M88 92Q92 94 92 99M104 92Q100 94 100 99M89 107Q92 109 92 112M103 107Q100 109 100 112" stroke="amber.d" stroke-width="3" data-area=""/>
+  <path d="M34 26C37 28 38 31 37 34M66 26C63 28 62 31 63 34" stroke="cocoa.d" stroke-width="3.5" data-area=""/>
+  <path d="M17 56Q18 42 26 32" stroke="cocoa.l" stroke-width="4" data-area=""/>
+</svg>
