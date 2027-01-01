@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "a machine that handles things by itself",
+  "use": "Use it for a fixed machine that welds, picks or packs in a plant. It shows that a physical task runs without hands.",
+  "mustShow": "jointed arm on a base with a gripper",
+  "moves": "gripper",
+  "not": {
+    "robot": "an arm bolted down, no head"
+  },
+  "tags": [
+    "automation",
+    "manufacturing",
+    "assembly",
+    "industrial"
+  ]
+}

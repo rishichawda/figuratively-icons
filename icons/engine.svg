@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10.6 1.2H14Q14.6 1.2 14.6 1.8V2.5Q14.6 3.1 14 3.1H10.6Q10 3.1 10 2.5V1.8Q10 1.2 10.6 1.2Z" fill="amber"/>
+  <path d="M11.1 2.6H13.5V4.6H11.1V2.6Z" fill="steel.d"/>
+  <path d="M7.3 3.9H17.7Q18.6 3.9 18.6 4.8V6.9Q18.6 7.8 17.7 7.8H7.3Q6.4 7.8 6.4 6.9V4.8Q6.4 3.9 7.3 3.9Z" fill="rose.d"/>
+  <path d="M6.400 7.400H18.600V16.400H17.600L15.900 21.900Q15.700 22.600 15 22.600H9.700Q9 22.600 8.800 21.900L7.200 16.400H6.400Z" fill="steel.s"/>
+  <path d="M19.5 8.3H21.8Q22.8 8.3 22.8 9.3V15.3Q22.8 16.3 21.8 16.3H19.5Q18.5 16.3 18.5 15.3V9.3Q18.5 8.3 19.5 8.3Z" fill="slate"/>
+  <path d="M14.9 9.5H15.7Q16.3 9.5 16.3 10.1V13.9Q16.3 14.5 15.7 14.5H14.9Q14.3 14.5 14.3 13.9V10.1Q14.3 9.5 14.9 9.5Z" fill="steel.l"/>
+  <circle cx="7" cy="13.3" r="5.8" fill="slate" class="act"/>
+  <circle cx="7" cy="13.3" r="4.4" fill="steel"/>
+  <path d="M7 13.300V10.200M7 13.300L9.700 14.900M7 13.300L4.300 14.900" stroke="slate" stroke-width="1.8" data-area=""/>
+  <circle cx="7" cy="13.3" r="1.3" fill="slate"/>
+</svg>

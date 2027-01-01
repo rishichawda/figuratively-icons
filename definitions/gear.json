@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "a setting, or a mechanism at work",
+  "use": "Show settings, a mechanism or an automatic step whose details do not matter to the reader. If a precise icon exists for that step, prefer it.",
+  "mustShow": "toothed wheel with a hole",
+  "moves": "the wheel",
+  "not": {
+    "sun": "square teeth and a hole"
+  },
+  "tags": [
+    "settings",
+    "configuration",
+    "mechanism",
+    "automation"
+  ]
+}

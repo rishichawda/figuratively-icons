@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "items moving through steps at a steady pace",
+  "use": "Show items passing the same stations one after another, such as a packing line or a batch process. Choose it when the steady pace matters.",
+  "mustShow": "belt on rollers carrying boxes",
+  "moves": "boxes",
+  "not": {
+    "queue": "things carried along, not waiting"
+  },
+  "tags": [
+    "belt",
+    "assembly line",
+    "throughput",
+    "sorting"
+  ]
+}

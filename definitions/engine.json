@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "what makes a machine move",
+  "use": "Use it for a motor, the core of a system or whatever drives growth. For one wheel among others, use `gear`. For electric power on its way, use `lightning`.",
+  "mustShow": "block of an engine with a fan wheel",
+  "moves": "the fan wheel",
+  "not": {
+    "gear": "the whole machine, not one part",
+    "battery": "turns power into motion"
+  },
+  "tags": [
+    "motor",
+    "drive",
+    "core system",
+    "powertrain"
+  ]
+}

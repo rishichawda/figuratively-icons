@@ -1,0 +1,15 @@
+{
+  "variantOf": "gear",
+  "differsBy": "addition",
+  "standsFor": "parts that drive each other",
+  "use": "Use it for a mechanism, an integration that runs by itself or parts that depend on each other. For one setting, use `gear`.",
+  "mustShow": "two wheels with teeth that mesh",
+  "moves": "the small wheel",
+  "not": {},
+  "tags": [
+    "gears",
+    "mechanics",
+    "interlocking",
+    "process automation"
+  ]
+}
