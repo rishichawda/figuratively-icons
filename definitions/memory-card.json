@@ -1,0 +1,25 @@
+{
+  "area": "devices",
+  "standsFor": "storage that is carried between devices",
+  "use": "Show removable storage, such as the card in a camera, or data carried by hand. For storage that stays inside a computer, use `hard-drive`. For a mobile number, use `sim-card`.",
+  "mustShow": "card with a cut corner and contacts",
+  "moves": "contacts",
+  "not": {
+    "chip": "a cut corner, contacts on one edge"
+  },
+  "tags": [
+    "sd card",
+    "flash",
+    "storage",
+    "camera card"
+  ],
+  "slots": [
+    {
+      "x": 40.75,
+      "y": 73.75,
+      "max": 64,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}

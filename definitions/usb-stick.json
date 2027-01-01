@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "a few files carried in a pocket",
+  "use": "Show a transfer by hand, a boot drive or a copy that leaves the network. For storage inside a machine, use `hard-drive`.",
+  "mustShow": "short stick with a metal plug",
+  "moves": "the light",
+  "not": {
+    "memory-card": "it has a plug of its own",
+    "hard-drive": "carried, not built in"
+  },
+  "tags": [
+    "flash drive",
+    "thumb drive",
+    "portable storage",
+    "boot drive"
+  ]
+}

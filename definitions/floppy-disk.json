@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "saving work",
+  "use": "Use it for a saved state, a snapshot or an old format that still has to be read. For files carried today, use `usb-stick`.",
+  "mustShow": "square disk with a metal slide and a label",
+  "moves": "the slide",
+  "not": {
+    "memory-card": "a sign for saving, not storage in use"
+  },
+  "tags": [
+    "save",
+    "snapshot",
+    "diskette",
+    "legacy format"
+  ]
+}

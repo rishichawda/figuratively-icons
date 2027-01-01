@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "storage fixed inside a machine",
+  "use": "Show the disk inside a server or a laptop, a storage volume or a backup copy. Records in tables belong to `database`.",
+  "mustShow": "open case with a round platter and a read arm",
+  "moves": "read arm",
+  "not": {
+    "memory-card": "a platter, and it stays in the machine",
+    "database": "the device, not the records"
+  },
+  "tags": [
+    "disk",
+    "hdd",
+    "volume",
+    "backup"
+  ]
+}
