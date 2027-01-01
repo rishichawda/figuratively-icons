@@ -2,6 +2,10 @@
 
 The versions follow [Semantic Versioning](https://semver.org). A new icon, variant or mark comes as a minor version, and an icon that is redrawn but keeps its meaning is a patch. When an icon is renamed, you can still import it under its old name.
 
+## 0.1.0-alpha.2
+
+The pictures in the README now show on npm.
+
 ## 0.1.0-alpha.1
 
 This is the first release. It has 700 icons and illustrations, with 199 variants and 7 marks, in the themes light, dusk and mono. Every name is drawn twice, as an icon for 16 to 47 px and as an illustration for 48 px and up.
