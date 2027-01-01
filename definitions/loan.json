@@ -1,0 +1,18 @@
+{
+  "area": "money",
+  "standsFor": "money that must be paid back",
+  "use": "Use it for credit, a student loan or money lent to a business. For a loan on a house, use `mortgage`. For money given for good, use `gift`.",
+  "mustShow": "bag of money above an arrow that turns back",
+  "moves": "the arrow",
+  "not": {
+    "piggy-bank": "borrowed, not saved",
+    "gift": "it has to come back"
+  },
+  "tags": [
+    "credit",
+    "borrowing",
+    "debt",
+    "lending",
+    "repayment"
+  ]
+}

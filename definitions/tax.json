@@ -1,0 +1,19 @@
+{
+  "area": "money",
+  "standsFor": "the part that goes to the state",
+  "use": "Use it for a tax return, a duty on goods or the share taken from a price. For the whole price, use `price-tag`. For a bill, use `receipt`.",
+  "mustShow": "official form with a percent sign and banknotes",
+  "moves": "the banknotes",
+  "markAt": "top-right",
+  "not": {
+    "receipt": "goes to the state, not to a shop",
+    "form": "about money owed"
+  },
+  "tags": [
+    "taxation",
+    "vat",
+    "tax return",
+    "duty",
+    "levy"
+  ]
+}

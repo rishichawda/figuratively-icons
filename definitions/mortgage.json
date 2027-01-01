@@ -1,0 +1,18 @@
+{
+  "area": "money",
+  "standsFor": "a loan for a house",
+  "use": "Use it for financing a home or the monthly rate that pays for it. For the building alone, use `home`. For money borrowed for anything else, use `loan`.",
+  "mustShow": "house in front of a contract, with banknotes",
+  "moves": "the banknotes",
+  "markAt": "top-right",
+  "not": {
+    "home": "it is not paid yet",
+    "loan": "the house stands for the money"
+  },
+  "tags": [
+    "home loan",
+    "house financing",
+    "property loan",
+    "down payment"
+  ]
+}

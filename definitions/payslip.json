@@ -1,0 +1,18 @@
+{
+  "area": "money",
+  "standsFor": "what someone earned this month",
+  "use": "Use it for wages, payroll or the monthly statement for staff. For money that a customer pays, use `receipt`. For cash itself, use `banknote`.",
+  "mustShow": "slip of paper with rows of numbers and a banknote",
+  "moves": "the banknote",
+  "markAt": "top-right",
+  "not": {
+    "receipt": "earned, not spent",
+    "banknote": "the statement, not the cash"
+  },
+  "tags": [
+    "salary",
+    "wages",
+    "payroll",
+    "pay statement"
+  ]
+}

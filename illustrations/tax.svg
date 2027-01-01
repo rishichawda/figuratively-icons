@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 4H82L110 32V136H12A6 6 0 0 1 6 130V10A6 6 0 0 1 12 4Z" fill="steel.l"/>
+  <path d="M82 4L110 32H86A4 4 0 0 1 82 28Z" fill="steel"/>
+  <path d="M22.5 16H63.5Q68 16 68 20.5V20.5Q68 25 63.5 25H22.5Q18 25 18 20.5V20.5Q18 16 22.5 16Z" fill="blue.d"/>
+  <path d="M20.5 32H49.5Q52 32 52 34.5V34.5Q52 37 49.5 37H20.5Q18 37 18 34.5V34.5Q18 32 20.5 32Z" fill="steel.d"/>
+  <path d="M38 89L74 52" stroke="blue.d" stroke-width="7" data-area=""/>
+  <circle cx="41" cy="58" r="8" stroke="blue.d" stroke-width="6"/>
+  <circle cx="71" cy="84" r="8" stroke="blue.d" stroke-width="6"/>
+  <path d="M20.5 106H49.5Q52 106 52 108.5V108.5Q52 111 49.5 111H20.5Q18 111 18 108.5V108.5Q18 106 20.5 106Z" fill="steel.d"/>
+  <path d="M20.5 117H41.5Q44 117 44 119.5V119.5Q44 122 41.5 122H20.5Q18 122 18 119.5V119.5Q18 117 20.5 117Z" fill="steel.d"/>
+  <g transform="translate(66 88) scale(1.08)">
+    <g class="act">
+      <g transform="rotate(-14 32 20)">
+        <path d="M7 0H56.500Q59.500 0 59.500 3V30Q59.500 33 56.500 33H7Q4 33 4 30V3Q4 0 7 0Z" fill="green.d"/>
+        <path d="M8 2.6H55.500Q56.900 2.6 56.900 4V29Q56.900 30.4 55.500 30.4H8Q6.6 30.4 6.6 29V4Q6.6 2.6 8 2.6Z" fill="green"/>
+        <circle cx="31.8" cy="16.5" r="7.92" fill="green.d"/>
+        <circle cx="14.8" cy="16.5" r="2" fill="green.d"/>
+        <circle cx="48.7" cy="16.5" r="2" fill="green.d"/>
+      </g>
+      <path d="M3 14H59Q62 14 62 17V45Q62 48 59 48H3Q0 48 0 45V17Q0 14 3 14Z" fill="page" stroke="page" stroke-width="4.63"/>
+      <path d="M3 14H59Q62 14 62 17V45Q62 48 59 48H3Q0 48 0 45V17Q0 14 3 14Z" fill="green.l"/>
+    </g>
+    <path d="M4 15H58Q61 15 61 18V44Q61 47 58 47H4Q1 47 1 44V18Q1 15 4 15Z" fill="green.d"/>
+    <path d="M5 17.6H57Q58.4 17.6 58.4 19V43Q58.4 44.4 57 44.4H5Q3.6 44.4 3.6 43V19Q3.6 17.6 5 17.6Z" fill="green"/>
+    <circle cx="31" cy="31" r="7.68" fill="green.d"/>
+    <circle cx="11.8" cy="31" r="2" fill="green.d"/>
+    <circle cx="50.2" cy="31" r="2" fill="green.d"/>
+    <path d="M24 13.5H38V48.5H24V13.5Z" fill="amber"/>
+    <path d="M24 13.500V48.500M38 13.500V48.500" stroke="amber.d" stroke-width="2" data-area=""/>
+  </g>
+</svg>
