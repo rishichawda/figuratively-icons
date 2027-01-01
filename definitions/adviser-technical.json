@@ -1,0 +1,18 @@
+{
+  "variantOf": "adviser",
+  "differsBy": "addition",
+  "standsFor": "someone who advises on technology",
+  "use": "Use it for an IT consultant, a solutions architect or the expert who is asked before a system is chosen. For the writing of software, use `laptop-code`. For help with a fault, use `headset`.",
+  "mustShow": "person with a speech bubble that holds a laptop",
+  "moves": "the laptop",
+  "not": {
+    "laptop-code": "the person who advises, not the work",
+    "headset": "advice before a decision, not help with a fault"
+  },
+  "tags": [
+    "technical consultant",
+    "technology adviser",
+    "solutions architect",
+    "technical advice"
+  ]
+}

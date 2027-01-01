@@ -1,0 +1,19 @@
+{
+  "area": "people",
+  "standsFor": "someone who practises law",
+  "use": "Use it for an attorney, a solicitor or whoever represents a client in a dispute. For a talk in which the law is explained, use `adviser-legal`. For the ruling of a court, use `gavel`.",
+  "mustShow": "person in a dark suit with a tie, beside the scales of justice",
+  "moves": "the beam and the pans of the scales",
+  "not": {
+    "adviser-legal": "the profession, not one talk",
+    "gavel": "argues the case, does not decide it",
+    "scale": "a person of the law, not a comparison"
+  },
+  "tags": [
+    "attorney",
+    "solicitor",
+    "barrister",
+    "legal representative",
+    "law firm"
+  ]
+}

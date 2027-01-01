@@ -1,0 +1,18 @@
+{
+  "variantOf": "adviser",
+  "differsBy": "addition",
+  "standsFor": "someone who advises on the law",
+  "use": "Use it for legal advice, a talk about a contract or the legal desk of a company. For the profession and for whoever represents a client, use `lawyer`. For the ruling of a court, use `gavel`.",
+  "mustShow": "person with a speech bubble that holds the scales of justice",
+  "moves": "the scales",
+  "not": {
+    "lawyer": "one talk in which the law is explained, not the profession",
+    "scale": "the law, not a comparison"
+  },
+  "tags": [
+    "legal advice",
+    "legal adviser",
+    "legal counsel",
+    "legal consultation"
+  ]
+}

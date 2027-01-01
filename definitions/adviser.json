@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who explains and advises",
+  "use": "Use it for a consultant or an expert who goes through a plan with a client; a variant names the subject, such as `adviser-financial`. For help on the phone, use `headset`. For a group that decides, use `meeting`.",
+  "mustShow": "person with a speech bubble that holds two lines",
+  "moves": "the speech bubble",
+  "not": {
+    "meeting": "one person who explains, not a table of people",
+    "headset": "in person, not on a call"
+  },
+  "tags": [
+    "consultant",
+    "expert",
+    "specialist",
+    "consultation"
+  ]
+}

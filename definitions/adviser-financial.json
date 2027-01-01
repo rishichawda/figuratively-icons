@@ -1,0 +1,19 @@
+{
+  "variantOf": "adviser",
+  "differsBy": "addition",
+  "standsFor": "someone who advises on money",
+  "use": "Use it for a bank adviser, a tax adviser or whoever plans savings and a pension with a client. For the institution, use `bank`. For the sum itself, use `banknote`.",
+  "mustShow": "person with a speech bubble that holds a banknote",
+  "moves": "the banknote",
+  "not": {
+    "bank": "the person who advises, not the institution",
+    "banknote": "advice on money, not the money"
+  },
+  "tags": [
+    "financial adviser",
+    "bank adviser",
+    "tax adviser",
+    "wealth manager",
+    "financial planning"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "variantOf": "adviser",
+  "differsBy": "addition",
+  "standsFor": "someone who advises a company",
+  "use": "Use it for a management consultant, a business coach or a mentor who goes through the figures with a founder. For the figures themselves, use `line-chart`.",
+  "mustShow": "person with a speech bubble that holds a rising graph",
+  "moves": "the graph",
+  "not": {
+    "line-chart": "the person who advises, not the measurement"
+  },
+  "tags": [
+    "business consultant",
+    "management consultant",
+    "strategy consultant",
+    "business coach"
+  ]
+}

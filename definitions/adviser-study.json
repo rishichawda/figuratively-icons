@@ -1,0 +1,18 @@
+{
+  "variantOf": "adviser",
+  "differsBy": "addition",
+  "standsFor": "someone who advises on what to study",
+  "use": "Use it for a study counsellor, an academic adviser or career guidance at a school. For whoever learns, use `student`. For whoever stands before a class, use `teacher`.",
+  "mustShow": "person with a speech bubble that holds a graduation cap",
+  "moves": "the graduation cap",
+  "not": {
+    "teacher": "advises one person, does not teach a class",
+    "student": "the one who advises, not the one who learns"
+  },
+  "tags": [
+    "academic adviser",
+    "study counsellor",
+    "career guidance",
+    "course choice"
+  ]
+}
