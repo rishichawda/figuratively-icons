@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "a recording from another time",
+  "use": "Use it for a tape backup, an old format or a mix put together by hand. For stored files today, use `hard-drive`.",
+  "mustShow": "tape with two reels and a label",
+  "moves": "the reels",
+  "not": {
+    "vinyl-record": "it can be recorded over",
+    "floppy-disk": "sound, not files"
+  },
+  "tags": [
+    "tape",
+    "tape backup",
+    "retro",
+    "mixtape"
+  ]
+}

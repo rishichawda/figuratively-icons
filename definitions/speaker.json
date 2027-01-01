@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "sound played out loud",
+  "use": "Show sound coming out, such as an audio setting, a public address system or a music system. Sound going in is `microphone`.",
+  "mustShow": "cabinet with a small and a large cone",
+  "moves": "large cone",
+  "not": {
+    "megaphone": "stands and plays",
+    "microphone": "sound out"
+  },
+  "tags": [
+    "audio",
+    "volume",
+    "sound",
+    "output"
+  ]
+}

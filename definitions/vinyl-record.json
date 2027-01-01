@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "music worth keeping",
+  "use": "Use it for an album, a classic or a collection of recordings. For one tune, use `music`.",
+  "mustShow": "record half out of its sleeve",
+  "moves": "the record",
+  "not": {
+    "music": "a whole album",
+    "cassette": "a disc"
+  },
+  "tags": [
+    "album",
+    "lp",
+    "record player",
+    "classic"
+  ]
+}

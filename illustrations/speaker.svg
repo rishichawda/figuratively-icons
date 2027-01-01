@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M36.5 132H47.5Q50 132 50 134.5V135.5Q50 138 47.5 138H36.5Q34 138 34 135.5V134.5Q34 132 36.5 132Z" fill="slate"/>
+  <path d="M96.5 132H107.5Q110 132 110 134.5V135.5Q110 138 107.5 138H96.5Q94 138 94 135.5V134.5Q94 132 96.5 132Z" fill="slate"/>
+  <path d="M34 7H110Q118 7 118 15V127Q118 135 110 135H34Q26 135 26 127V15Q26 7 34 7Z" fill="cocoa.d"/>
+  <path d="M35.5 11.5H108.5Q113.5 11.5 113.5 16.5V125.5Q113.5 130.5 108.5 130.5H35.5Q30.5 130.5 30.5 125.5V16.5Q30.5 11.5 35.5 11.5Z" fill="cocoa"/>
+  <circle cx="72" cy="37" r="18" fill="slate"/>
+  <circle cx="72" cy="37" r="14.5" fill="ink"/>
+  <circle cx="72" cy="37" r="6.5" fill="steel"/>
+  <circle cx="72" cy="91" r="34.5" fill="slate" class="act"/>
+  <circle cx="72" cy="91" r="30" fill="ink"/>
+  <circle cx="72" cy="91" r="21" stroke="slate" stroke-width="3"/>
+  <circle cx="72" cy="91" r="14.5" stroke="slate" stroke-width="2.4"/>
+  <circle cx="72" cy="91" r="9.5" fill="steel"/>
+  <path d="M67 88.500C68 86.500 69.500 85.500 71.500 85" stroke="paper" stroke-width="2.4" data-area=""/>
+  <circle cx="38.5" cy="20" r="2.6" fill="cocoa.d"/>
+  <circle cx="105.5" cy="20" r="2.6" fill="cocoa.d"/>
+  <circle cx="38.5" cy="123" r="2.6" fill="cocoa.d"/>
+  <circle cx="105.5" cy="123" r="2.6" fill="cocoa.d"/>
+</svg>
