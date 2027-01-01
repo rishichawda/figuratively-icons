@@ -1,0 +1,15 @@
+{
+  "variantOf": "bridge",
+  "differsBy": "state",
+  "standsFor": "a connection that no longer holds",
+  "use": "Use it for a road that is closed, storm damage or a tie between teams that has been lost. For one that holds, use `bridge`. For systems that no longer connect, use `link-broken`.",
+  "mustShow": "bridge with a gap in the middle",
+  "moves": "the falling part",
+  "not": {},
+  "tags": [
+    "collapsed",
+    "gap",
+    "storm damage",
+    "out of service"
+  ]
+}

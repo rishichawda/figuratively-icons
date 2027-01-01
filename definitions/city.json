@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "many people and companies in one place",
+  "use": "Show a region, a market or life in a town. For one company, use `office`.",
+  "mustShow": "skyline of towers of different height",
+  "moves": "the lit windows",
+  "not": {
+    "office": "many buildings, not one",
+    "map": "a place, not a drawing of it"
+  },
+  "tags": [
+    "skyline",
+    "town",
+    "urban",
+    "metropolis"
+  ]
+}

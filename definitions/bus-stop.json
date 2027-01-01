@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "where a bus halts for passengers",
+  "use": "Use it for a stop, a line or a journey by public transport. For the vehicle, use `bus`. For a large station with trains, use `train`.",
+  "mustShow": "stop sign with a bus on it, beside a shelter with a bench",
+  "moves": "the sign",
+  "not": {
+    "bus": "the place, not the vehicle",
+    "signpost": "people wait here"
+  },
+  "tags": [
+    "public transport",
+    "shelter",
+    "waiting for a ride",
+    "timetable"
+  ]
+}

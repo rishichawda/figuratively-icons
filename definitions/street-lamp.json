@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "light in the open at night",
+  "use": "Use it for a safe way home, a lit street or a city at night. For light at a desk, use `lamp`. For the base that other services stand on, use `platform`.",
+  "mustShow": "post with a lantern and a circle of light",
+  "moves": "the light",
+  "not": {
+    "lamp": "outdoors, for all",
+    "bulb": "light, not an idea"
+  },
+  "tags": [
+    "street light",
+    "public lighting",
+    "municipal",
+    "night walk"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "places",
+  "standsFor": "a way across that joins two sides",
+  "use": "Use it for a crossing on a map, a road over water or something that joins two separate sides. For two systems that talk to each other, use `api`.",
+  "mustShow": "two towers with a deck and hanging cables over water",
+  "moves": "cars on the deck",
+  "not": {
+    "gateway": "joins two sides, does not send requests on"
+  },
+  "tags": [
+    "crossing",
+    "overpass",
+    "viaduct",
+    "river crossing"
+  ]
+}
