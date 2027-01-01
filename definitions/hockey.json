@@ -1,0 +1,18 @@
+{
+  "area": "sport",
+  "standsFor": "fast on the ice",
+  "use": "Use it for the sport, winter games or a curve that suddenly climbs like the stick. For skating alone, use `ice-skate`. For a ball on grass, use `golf`.",
+  "mustShow": "curved stick and a flat black puck",
+  "moves": "the puck",
+  "markAt": "top-left",
+  "not": {
+    "ice-skate": "a game, not a dance",
+    "golf": "on ice, with a puck"
+  },
+  "tags": [
+    "ice hockey",
+    "puck",
+    "hockey stick",
+    "hockey-stick growth"
+  ]
+}

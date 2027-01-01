@@ -1,0 +1,18 @@
+{
+  "area": "sport",
+  "standsFor": "one stroke after another towards the hole",
+  "use": "Use it for a precise goal, a game with clients or a leisure offer. For a point reached on the way, use `flag`.",
+  "mustShow": "flag in a hole with a ball beside it",
+  "moves": "the ball",
+  "markAt": "bottom-left",
+  "not": {
+    "flag": "the end, not a stage",
+    "target": "with patience"
+  },
+  "tags": [
+    "hole in one",
+    "precision",
+    "golf course",
+    "green"
+  ]
+}

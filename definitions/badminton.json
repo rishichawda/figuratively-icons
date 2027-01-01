@@ -1,0 +1,18 @@
+{
+  "area": "sport",
+  "standsFor": "light and quick",
+  "use": "Use it for the sport, a hall hour or a reply that comes straight back. For a ball and a racket, use `tennis`. For a small ball on a table, use `table-tennis`.",
+  "mustShow": "racket and a feathered shuttlecock",
+  "moves": "the shuttlecock",
+  "markAt": "top-right",
+  "not": {
+    "tennis": "feathers, not a ball",
+    "volleyball": "with a racket"
+  },
+  "tags": [
+    "shuttlecock",
+    "shuttle",
+    "racket sport",
+    "smash"
+  ]
+}

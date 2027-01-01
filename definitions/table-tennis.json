@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "a quick game over a small net",
+  "use": "Use it for a break room, a youth club or a hobby played by two. For the game on a court, use `tennis`.",
+  "mustShow": "round bat with a small white ball",
+  "moves": "the ball",
+  "not": {
+    "tennis": "a solid bat and a small white ball",
+    "bowling": "a game over a net"
+  },
+  "tags": [
+    "ping-pong",
+    "bat and ball",
+    "game room",
+    "paddle"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "area": "sport",
+  "standsFor": "a match between two players",
+  "use": "Use it for a match, a club or a court to book. For a team sport, use `football`. For the game with a small bat, use `table-tennis`.",
+  "mustShow": "racket with a ball",
+  "moves": "the ball",
+  "markAt": "top-left",
+  "not": {
+    "football": "one against one",
+    "table-tennis": "strings and a felt ball"
+  },
+  "tags": [
+    "racket",
+    "match play",
+    "court",
+    "grand slam"
+  ]
+}

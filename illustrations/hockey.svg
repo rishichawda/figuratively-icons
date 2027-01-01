@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="74" cy="122" rx="66" ry="16" fill="blue.l"/>
+  <path d="M112 9L123 14L74 114Q70 122 61 122H20Q14 122 14 116V111Q14 106 20 105.500L54 104Q61 103.500 64 98Z" fill="cocoa"/>
+  <path d="M119 12L123 14L74 114Q70 122 61 122H54Q64 121 69 112Z" fill="cocoa.s"/>
+  <path d="M111.69 7.7Q113 5 115.7 6.3L122.8 9.7Q125.5 11 124.19 13.7L112.31 38.3Q111 41 108.3 39.7L101.2 36.3Q98.5 35 99.81 32.3Z" fill="slate"/>
+  <path d="M110 14L121 17M106 22L117 25M102.500 30L113 33" stroke="slate.l" stroke-width="2.2" data-area=""/>
+  <path d="M90.500 52L101.500 57.400L96 68.600L85 63.200Z" fill="rose.d"/>
+  <path d="M83.700 66L94.700 71.300L92.700 75.300L81.700 70Z" fill="paper"/>
+  <path d="M42 104.600V122H20Q14 122 14 116V111Q14 106 20 105.500Z" fill="slate"/>
+  <path d="M23 106V121M32 105.500V121" stroke="slate.l" stroke-width="2.2" data-area=""/>
+  <g class="act">
+    <path d="M82 110H134V120C134 126 122 130 108 130S82 126 82 120Z" fill="ink"/>
+    <ellipse cx="108" cy="110" rx="26" ry="9" fill="slate"/>
+    <ellipse cx="108" cy="110" rx="17" ry="5.4" fill="slate.l"/>
+  </g>
+</svg>
