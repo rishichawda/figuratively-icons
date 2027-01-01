@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(-20 70 80)">
+    <path d="M7 80A63 18 0 0 1 133 80A63 18 0 0 1 7 80Z" stroke="cocoa" stroke-width="9" data-area=""/>
+    <path d="M8.500 80A61.500 16.500 0 0 1 131.500 80A61.500 16.500 0 0 1 8.500 80Z" stroke="cocoa.l" stroke-width="2.4" data-area=""/>
+    <circle cx="70" cy="80" r="42" fill="amber"/>
+    <path d="M42.797 48Q70 55 97.203 48A42 42 0 0 1 104.467 56Q70 63 35.533 56A42 42 0 0 1 42.797 48Z" fill="amber.l"/>
+    <path d="M31.167 64Q70 72 108.833 64A42 42 0 0 1 110.792 70Q70 78 29.208 70A42 42 0 0 1 31.167 64Z" fill="orange"/>
+    <path d="M28.769 88Q70 97 111.231 88A42 42 0 0 1 108.406 97Q70 106 31.594 97A42 42 0 0 1 28.769 88Z" fill="amber.s"/>
+    <path d="M35.533 104Q70 111 104.467 104A42 42 0 0 1 100.381 109Q70 116 39.619 109A42 42 0 0 1 35.533 104Z" fill="orange"/>
+    <path d="M7 80A63 18 0 0 0 133 80" stroke="cocoa" stroke-width="9" data-area=""/>
+    <path d="M14.260 73.030A61.500 16.500 0 1 0 125.740 73.030" stroke="cocoa.l" stroke-width="2.4" data-area=""/>
+  </g>
+  <circle cx="122" cy="24" r="11" fill="steel" class="act"/>
+  <circle cx="125" cy="27" r="3" fill="steel.d"/>
+  <circle cx="118.5" cy="20.5" r="2.2" fill="steel.d"/>
+  <path d="M23.68 14.95Q24 14 24.32 14.95L25.68 19.05Q26 20 26.95 20.32L31.05 21.68Q32 22 31.05 22.32L26.95 23.68Q26 24 25.68 24.95L24.32 29.05Q24 30 23.68 29.05L22.32 24.95Q22 24 21.05 23.68L16.95 22.32Q16 22 16.95 21.68L21.05 20.32Q22 20 22.32 19.05Z" fill="amber"/>
+</svg>

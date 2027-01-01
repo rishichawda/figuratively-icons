@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "looking far ahead",
+  "use": "Use it for astronomy, a forecast or a plan for years to come. For something small up close, use `microscope`.",
+  "mustShow": "tube on a tripod pointed at a star",
+  "moves": "the star",
+  "not": {
+    "microscope": "far, not near",
+    "crystal-ball": "seen, not guessed"
+  },
+  "tags": [
+    "astronomy",
+    "vision",
+    "forecast",
+    "observatory"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "billions of stars that belong together",
+  "use": "Use it for the universe, or a world so large that nobody sees all of it. For one star, use `star`. For one world, use `planet`.",
+  "mustShow": "spiral of stars with a bright centre",
+  "moves": "the centre",
+  "not": {
+    "star": "billions, not one",
+    "planet": "the whole, not one world"
+  },
+  "tags": [
+    "milky way",
+    "universe",
+    "cosmos",
+    "spiral of stars"
+  ]
+}

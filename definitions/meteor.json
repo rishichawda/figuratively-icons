@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "a rock that falls from the sky",
+  "use": "Use it for a sudden event with a large effect, or for space itself. For a star that shines, use `star`. For a planet, use `planet`.",
+  "mustShow": "rock with craters and a tail of fire",
+  "moves": "the tail",
+  "not": {
+    "star": "falls, does not shine",
+    "planet": "a rock on its way, not a world"
+  },
+  "tags": [
+    "meteorite",
+    "asteroid",
+    "impact",
+    "sudden event"
+  ]
+}
