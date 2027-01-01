@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1.6 8H15.2V22H1.6V8Z" fill="crust.l"/>
+  <path d="M1.5 6H15.3Q16 6 16 6.7V8.1Q16 8.8 15.3 8.8H1.5Q0.8 8.8 0.8 8.1V6.7Q0.8 6 1.5 6Z" fill="cocoa.d"/>
+  <path d="M3.9 10.6H12.9Q13.4 10.6 13.4 11.1V16.1Q13.4 16.6 12.9 16.6H3.9Q3.4 16.6 3.4 16.1V11.1Q3.4 10.6 3.9 10.6Z" fill="ink"/>
+  <path d="M5.900 10.600V16.600M8.400 10.600V16.600M10.900 10.600V16.600" stroke="steel" stroke-width="1.2" data-area=""/>
+  <path d="M6.7 18.2H10.1Q10.4 18.2 10.4 18.5V21.8H6.4V18.5Q6.4 18.2 6.7 18.2Z" fill="slate"/>
+  <g class="act">
+    <path d="M18 10H21.4V22H18V10Z" fill="steel"/>
+    <path d="M16.800 5.400H22.600L22 9H17.400Z" fill="blue"/>
+    <path d="M16.6 8.6H22.8Q23.4 8.6 23.4 9.2V9.9Q23.4 10.5 22.8 10.5H16.6Q16 10.5 16 9.9V9.2Q16 8.6 16.6 8.6Z" fill="slate"/>
+    <path d="M16.2 5.8Q15.8 5.8 16 5.45L17.4 2.95Q17.6 2.6 18 2.6L21.4 2.6Q21.8 2.6 22 2.95L23.4 5.45Q23.6 5.8 23.2 5.8Z" fill="slate"/>
+  </g>
+  <path d="M2 21.2H22Q23 21.2 23 22.2V22.2Q23 23.2 22 23.2H2Q1 23.2 1 22.2V22.2Q1 21.2 2 21.2Z" fill="steel.d"/>
+</svg>

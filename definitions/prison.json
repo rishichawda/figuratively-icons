@@ -1,0 +1,18 @@
+{
+  "area": "places",
+  "standsFor": "where someone is kept as a punishment",
+  "use": "Use it for a sentence, or for a person who cannot leave. For an account that is closed, use `lock`. For users tied to one supplier, use `handcuffs`.",
+  "mustShow": "block with barred windows beside a guard tower",
+  "moves": "the guard tower",
+  "not": {
+    "handcuffs": "the place, not the arrest",
+    "lock": "holds people, not things"
+  },
+  "tags": [
+    "jail",
+    "cell",
+    "sentence",
+    "behind bars",
+    "detention"
+  ]
+}

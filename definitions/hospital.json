@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a place that treats patients",
+  "use": "Use it for the building where patients are treated, on a map or as an organisation in a care pathway. A single clinician is `doctor`.",
+  "mustShow": "block with a cross sign and an entrance",
+  "moves": "cross",
+  "not": {
+    "first-aid": "a building",
+    "office": "the cross"
+  },
+  "tags": [
+    "clinic",
+    "health centre",
+    "emergency",
+    "care"
+  ]
+}

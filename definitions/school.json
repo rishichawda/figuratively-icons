@@ -1,0 +1,16 @@
+{
+  "area": "places",
+  "standsFor": "a place that teaches",
+  "use": "Use it for the building or the institution where people are taught. For a learner's degree, `graduation-cap` says it better.",
+  "mustShow": "building with a graduation cap on its gable, a flag and wings",
+  "moves": "flag",
+  "not": {
+    "bank": "a graduation cap and flag, no columns"
+  },
+  "tags": [
+    "education",
+    "university",
+    "campus",
+    "class"
+  ]
+}

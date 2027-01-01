@@ -1,0 +1,18 @@
+{
+  "area": "places",
+  "standsFor": "where laws are made",
+  "use": "Use it for a government, politics or a change in the law. For a ruling in court, use `gavel`. For the vote itself, use `ballot`.",
+  "mustShow": "domed building with columns and a flag",
+  "moves": "the flag",
+  "not": {
+    "bank": "a dome and a flag",
+    "office": "for the whole country, not one firm"
+  },
+  "tags": [
+    "government",
+    "congress",
+    "senate",
+    "politics",
+    "legislation"
+  ]
+}
