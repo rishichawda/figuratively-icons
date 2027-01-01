@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "a dog, or a pet that needs walks",
+  "use": "Use it for a pet, a guard dog or a park where dogs are welcome. For animals in general, use `paw`.",
+  "mustShow": "head with hanging ears and a tongue",
+  "moves": "the tongue",
+  "not": {
+    "paw": "one kind of animal",
+    "cat": "floppy ears and a tongue"
+  },
+  "tags": [
+    "loyal",
+    "pet dog",
+    "watchdog",
+    "puppy"
+  ]
+}

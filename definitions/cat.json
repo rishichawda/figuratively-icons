@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "a cat, or a pet at home",
+  "use": "Use it for a pet, a vet or an animal shelter. For animals in general, use `paw`. For a model that says what is in a picture, use `image-recognition`.",
+  "mustShow": "head with pointed ears and whiskers",
+  "moves": "the whiskers",
+  "not": {
+    "dog": "pointed ears and whiskers",
+    "paw": "one kind of animal"
+  },
+  "tags": [
+    "pet cat",
+    "kitten",
+    "feline",
+    "cat food"
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 68c22 0 44 26 44 46 0 15-13 22-25 19-8-2-12-3-19-3s-11 1-19 3c-12 3-25-4-25-19 0-20 22-46 44-46z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5"/>
+  <g class="act">
+    <ellipse cx="22" cy="68" rx="13" ry="18" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5" transform="matrix(0.9135 -0.4067 0.4067 0.9135 -25.7561 14.8271)"/>
+    <ellipse cx="51" cy="32" rx="15" ry="21" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5" transform="matrix(0.9903 -0.1392 0.1392 0.9903 -3.9572 7.4092)"/>
+    <ellipse cx="93" cy="32" rx="15" ry="21" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5" transform="matrix(0.9903 0.1392 -0.1392 0.9903 5.3586 -12.6317)"/>
+    <ellipse cx="122" cy="68" rx="13" ry="18" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.5" transform="matrix(0.9135 0.4067 -0.4067 0.9135 38.2055 -43.743)"/>
+  </g>
+  <path d="M62.83 88.58Q72 78 81.17 88.58L92.4 101.54Q98 108 95 116L95 116Q92 124 83.46 124L60.54 124Q52 124 49 116L49 116Q46 108 51.6 101.54Z" fill="cocoa.s"/>
+  <ellipse cx="22" cy="67" rx="8" ry="11" transform="rotate(-16 22 67)" fill="cocoa.s"/>
+  <ellipse cx="51" cy="32" rx="9" ry="14" transform="rotate(-6 51 32)" fill="cocoa.s"/>
+  <ellipse cx="93" cy="32" rx="9" ry="14" transform="rotate(6 93 32)" fill="cocoa.s"/>
+  <ellipse cx="122" cy="67" rx="8" ry="11" transform="rotate(16 122 67)" fill="cocoa.s"/>
+</svg>

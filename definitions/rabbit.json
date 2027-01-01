@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "quick, and soon many",
+  "use": "Use it for something fast and light, or for numbers that multiply. For slow and steady, use `turtle`. For a trick out of a hat, use `magic-wand`.",
+  "mustShow": "rabbit's head with two long ears and front teeth",
+  "moves": "the ears",
+  "not": {
+    "turtle": "quick, not steady",
+    "cat": "long ears, many young"
+  },
+  "tags": [
+    "bunny",
+    "hare",
+    "fast",
+    "multiply"
+  ]
+}

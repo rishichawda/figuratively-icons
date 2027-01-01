@@ -1,0 +1,16 @@
+{
+  "area": "nature",
+  "standsFor": "an animal, or a pet",
+  "use": "Mark a vet, a pet policy or wildlife in an area. It covers dogs, cats and most other animals.",
+  "mustShow": "one large pad under four toe pads",
+  "moves": "toes",
+  "not": {
+    "fingerprint": "an animal, not a person's identity"
+  },
+  "tags": [
+    "pet",
+    "animal",
+    "vet",
+    "wildlife"
+  ]
+}
