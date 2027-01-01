@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "land with water all around",
+  "use": "Show a holiday far away, a beach or a place only a boat can reach. For data nobody else can reach, use `silo`.",
+  "mustShow": "small island with a palm and sea around it",
+  "moves": "the palm",
+  "not": {
+    "silo": "a place, not a store",
+    "palm-tree": "the place, not the tree"
+  },
+  "tags": [
+    "tropical",
+    "holiday",
+    "beach",
+    "desert island"
+  ]
+}

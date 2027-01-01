@@ -1,0 +1,17 @@
+{
+  "variantOf": "globe",
+  "differsBy": "addition",
+  "standsFor": "places around the world that are connected",
+  "use": "Show offices, data centres or partners in several countries that exchange something. A single worldwide audience needs only `globe`.",
+  "mustShow": "the earth with streaks of light over it and one right round it",
+  "moves": "the streaks of light",
+  "not": {
+    "model": "places, not parts of a computer model"
+  },
+  "tags": [
+    "global network",
+    "cdn",
+    "international",
+    "connections"
+  ]
+}

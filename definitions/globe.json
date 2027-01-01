@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "the public internet, or reach across the world",
+  "use": "Stand for the public internet, users in many countries or a network that delivers content near them. Astronomy has its own icon, `planet`.",
+  "mustShow": "the earth with its lands and seas",
+  "moves": "the lands",
+  "not": {
+    "cloud": "reach, not hosting",
+    "planet": "the earth with its lands, no ring"
+  },
+  "tags": [
+    "world",
+    "internet",
+    "cdn",
+    "global"
+  ]
+}

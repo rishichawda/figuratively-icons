@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "coordination of everything that moves",
+  "use": "Use it for an airport, dispatch or a team that keeps an eye on all traffic. For readings alone, use `dashboard`. For the part of a system that steers the others, use `control-plane`.",
+  "mustShow": "tower with a glazed cabin and a turning radar",
+  "moves": "the radar",
+  "not": {
+    "lighthouse": "it directs, it does not only guide",
+    "antenna": "people work in it"
+  },
+  "tags": [
+    "air traffic control",
+    "coordination",
+    "operations centre",
+    "airport tower"
+  ]
+}
