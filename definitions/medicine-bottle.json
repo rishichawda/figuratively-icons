@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "medicine given on prescription",
+  "use": "Show a treatment that lasts, a pharmacy or a dose per day. For one tablet, use `pill`.",
+  "mustShow": "jar with a cap, a label and tablets",
+  "moves": "the tablets",
+  "not": {
+    "pill": "the supply, not one dose",
+    "bottle": "medicine, not a drink"
+  },
+  "tags": [
+    "prescription",
+    "pharmacy bottle",
+    "tablets",
+    "treatment"
+  ]
+}

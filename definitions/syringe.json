@@ -1,0 +1,16 @@
+{
+  "area": "health",
+  "standsFor": "an injection",
+  "use": "Mark a vaccination, an injection or a blood draw. It fits clinic schedules and guides on how a medicine is given.",
+  "mustShow": "slanted barrel with a plunger, marks and needle",
+  "moves": "the liquid",
+  "not": {
+    "thermometer": "a needle and a plunger",
+    "needle": "medicine, not thread"
+  },
+  "tags": [
+    "vaccine",
+    "injection",
+    "dose"
+  ]
+}

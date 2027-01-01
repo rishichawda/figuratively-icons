@@ -1,0 +1,16 @@
+{
+  "area": "health",
+  "standsFor": "a medicine taken by mouth",
+  "use": "Mark a prescription, a dose taken by mouth or a pharmacy. In a treatment plan it separates tablets from injections.",
+  "mustShow": "two-tone capsule and a round tablet",
+  "moves": "capsule half",
+  "not": {
+    "syringe": "swallowed"
+  },
+  "tags": [
+    "medicine",
+    "drug",
+    "capsule",
+    "pharmacy"
+  ]
+}
