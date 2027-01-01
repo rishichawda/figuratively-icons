@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "machines added or removed with the load",
+  "use": "Use it where capacity follows demand: more servers for a sale, fewer at night. For a fixed number of machines, use `cluster`.",
+  "mustShow": "row of servers, the last one just being added",
+  "moves": "the new server",
+  "markAt": "bottom-left",
+  "not": {
+    "cluster": "the number changes",
+    "server": "a growing row, not one machine"
+  },
+  "tags": [
+    "elastic capacity",
+    "scale out",
+    "scale up",
+    "scale down"
+  ]
+}

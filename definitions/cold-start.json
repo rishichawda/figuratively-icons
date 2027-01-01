@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a first call that is slow because nothing runs yet",
+  "use": "Use it to explain the delay of a function that was asleep, or a model that has to load first. For a function in general, use `function`.",
+  "mustShow": "function tile with icicles and a snow crystal",
+  "moves": "the crystal",
+  "markAt": "bottom-left",
+  "not": {
+    "function": "asleep, so the first call waits",
+    "thermometer-cold": "a slow start, no real temperature"
+  },
+  "tags": [
+    "slow first request",
+    "warm-up",
+    "function asleep"
+  ]
+}

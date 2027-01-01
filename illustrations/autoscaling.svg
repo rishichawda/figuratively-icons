@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(5 40) scale(1)">
+    <path d="M7 0H31Q38 0 38 7V89Q38 96 31 96H7Q0 96 0 89V7Q0 0 7 0Z" fill="steel"/>
+    <path d="M8 7H30Q33 7 33 10V19Q33 22 30 22H8Q5 22 5 19V10Q5 7 8 7Z" fill="slate"/>
+    <path d="M8 26H30Q33 26 33 29V38Q33 41 30 41H8Q5 41 5 38V29Q5 26 8 26Z" fill="slate"/>
+    <path d="M8 45H30Q33 45 33 48V57Q33 60 30 60H8Q5 60 5 57V48Q5 45 8 45Z" fill="slate"/>
+    <circle cx="11" cy="14.5" r="2.7" fill="green"/>
+    <circle cx="11" cy="33.5" r="2.7" fill="green"/>
+    <circle cx="11" cy="52.5" r="2.7" fill="amber"/>
+    <path d="M18 14.500H28M18 33.500H28M18 52.500H28" stroke="steel" stroke-width="2.5" data-area=""/>
+    <path d="M10 72H28M10 80H28" stroke="steel.d" stroke-width="3" data-area=""/>
+  </g>
+  <g transform="translate(49 40) scale(1)">
+    <path d="M7 0H31Q38 0 38 7V89Q38 96 31 96H7Q0 96 0 89V7Q0 0 7 0Z" fill="steel"/>
+    <path d="M8 7H30Q33 7 33 10V19Q33 22 30 22H8Q5 22 5 19V10Q5 7 8 7Z" fill="slate"/>
+    <path d="M8 26H30Q33 26 33 29V38Q33 41 30 41H8Q5 41 5 38V29Q5 26 8 26Z" fill="slate"/>
+    <path d="M8 45H30Q33 45 33 48V57Q33 60 30 60H8Q5 60 5 57V48Q5 45 8 45Z" fill="slate"/>
+    <circle cx="11" cy="14.5" r="2.7" fill="green"/>
+    <circle cx="11" cy="33.5" r="2.7" fill="green"/>
+    <circle cx="11" cy="52.5" r="2.7" fill="amber"/>
+    <path d="M18 14.500H28M18 33.500H28M18 52.500H28" stroke="steel" stroke-width="2.5" data-area=""/>
+    <path d="M10 72H28M10 80H28" stroke="steel.d" stroke-width="3" data-area=""/>
+  </g>
+  <g class="act">
+    <path d="M95 61V53M95 74V87M95 100V113M95 124V127Q95 134 102 134H106M112 134H118M124 134H124.500Q131 134 131 127V124M131 113V100M131 87V74" stroke="green" stroke-width="4" data-area=""/>
+    <circle cx="113" cy="36" r="26.5" fill="page"/>
+    <circle cx="113" cy="36" r="24" fill="green.d"/>
+    <path d="M113 25V47M102 36H124" stroke="paper" stroke-width="7" data-area=""/>
+  </g>
+</svg>

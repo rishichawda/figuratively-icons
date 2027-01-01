@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "a task that starts at a set time",
+  "use": "Show a backup at night, a weekly report or any script that nobody starts by hand. For the queue of work it adds to, use `queue`. For the time itself, use `clock`.",
+  "mustShow": "dark command window with a clock on its corner",
+  "moves": "the hands of the clock",
+  "markAt": "top-right",
+  "not": {
+    "terminal": "it starts by the clock, not by a person",
+    "maintenance-window": "work a machine does, not a closed period"
+  },
+  "tags": [
+    "scheduled task",
+    "nightly job",
+    "timed script",
+    "recurring task"
+  ]
+}
