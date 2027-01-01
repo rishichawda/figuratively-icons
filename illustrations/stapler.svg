@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M16 122H40V125Q40 128 37 128H19Q16 128 16 125V122Z" fill="slate"/>
+  <path d="M104 122H128V125Q128 128 125 128H107Q104 128 104 125V122Z" fill="slate"/>
+  <path d="M11 108H133Q138 108 138 113V118Q138 123 133 123H11Q6 123 6 118V113Q6 108 11 108Z" fill="blue.d"/>
+  <path d="M11 108H133Q138 108 138 113V113H6V113Q6 108 11 108Z" fill="blue"/>
+  <path d="M102 102.5H126Q128 102.5 128 104.5V107.5Q128 109.5 126 109.5H102Q100 109.5 100 107.5V104.5Q100 102.5 102 102.5Z" fill="steel"/>
+  <path d="M108 106H112M116 106H120" stroke="slate" stroke-width="2.4"/>
+  <path d="M46 107L56 102L46 97L56 92L48 87" stroke="steel.d" stroke-width="3.4"/>
+  <g transform="rotate(-15 24 90)">
+    <path d="M28.5 82H133.5Q136 82 136 84.5V92.5Q136 95 133.5 95H28.5Q26 95 26 92.5V84.5Q26 82 28.5 82Z" fill="steel"/>
+    <path d="M26 91H136V93Q136 95 134 95H28Q26 95 26 93V91Z" fill="steel.d"/>
+    <g class="act">
+      <path d="M66 86.500H124" stroke="slate" stroke-width="3"/>
+      <path d="M70 86.500H71M77 86.500H78M84 86.500H85M91 86.500H92M98 86.500H99M105 86.500H106M112 86.500H113M119 86.500H120" stroke="steel.l" stroke-width="2.2"/>
+      <path d="M10 88V74C10 60 20 52 34 52H112C128 52 138 60 138 74V79Q138 83 134 83H44L36 98H16Q10 98 10 92Z" fill="blue"/>
+    </g>
+    <path d="M112 52C128 52 138 60 138 74V79Q138 83 134 83H114Z" fill="blue.s"/>
+    <path d="M34 62H100" stroke="blue.l" stroke-width="5"/>
+    <path d="M59 70H81Q84 70 84 73V73Q84 76 81 76H59Q56 76 56 73V73Q56 70 59 70Z" fill="steel.l"/>
+  </g>
+  <path d="M6 112L11 89.500A13.300 13.300 0 0 1 37 89.500L43 112Z" fill="blue.d"/>
+  <circle cx="24" cy="92" r="5.5" fill="steel"/>
+  <path d="M21.500 92H26.500" stroke="slate" stroke-width="1.8"/>
+</svg>

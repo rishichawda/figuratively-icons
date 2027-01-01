@@ -1,0 +1,16 @@
+{
+  "area": "work",
+  "standsFor": "something attached to something else",
+  "use": "Show a file attached to an email, a ticket or a claim. Something extra comes with the main message.",
+  "mustShow": "bent-wire clip",
+  "moves": "clip",
+  "not": {
+    "link": "holds an attachment, not a reference"
+  },
+  "tags": [
+    "attachment",
+    "attach",
+    "enclosure",
+    "file"
+  ]
+}

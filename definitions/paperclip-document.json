@@ -1,0 +1,17 @@
+{
+  "variantOf": "paperclip",
+  "differsBy": "addition",
+  "standsFor": "a page with an attachment",
+  "use": "Show a form, a report or an application that comes with extra papers. If only the attached file matters, use `paperclip`.",
+  "mustShow": "bent-wire clip over a page",
+  "moves": "clip",
+  "not": {
+    "document": "something is attached to it"
+  },
+  "tags": [
+    "attached document",
+    "supporting file",
+    "appendix",
+    "evidence"
+  ]
+}

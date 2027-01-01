@@ -1,0 +1,16 @@
+{
+  "area": "work",
+  "standsFor": "pages joined into one",
+  "use": "Use it for merging documents or handing in a set of papers. For something attached that can be taken off, use `paperclip`.",
+  "mustShow": "open stapler",
+  "moves": "the upper arm",
+  "not": {
+    "paperclip": "it stays fixed"
+  },
+  "tags": [
+    "merge documents",
+    "combine pages",
+    "fasten",
+    "office supplies"
+  ]
+}

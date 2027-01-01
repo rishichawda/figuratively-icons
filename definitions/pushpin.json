@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "something fixed where all can see it",
+  "use": "Use it for a pinned post, a note on a board or a version held in place. For a place on a map, use `map-pin`.",
+  "mustShow": "thick pin stuck in at an angle",
+  "moves": "the needle",
+  "not": {
+    "map-pin": "it holds a thing, it marks no place",
+    "paperclip": "fixed to a wall, not to a page"
+  },
+  "tags": [
+    "pinned",
+    "pin",
+    "notice board",
+    "fixed version"
+  ]
+}
