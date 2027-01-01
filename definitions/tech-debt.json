@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "shortcuts in the code that cost time later",
+  "use": "Show quick fixes that slow down every later change, such as copied code or a test that was never written. For a plain fault, use `bug`.",
+  "mustShow": "code window chained to a heavy iron ball",
+  "moves": "the ball",
+  "markAt": "top-right",
+  "not": {
+    "bug": "it works, but holds you back",
+    "code-tangled": "a burden, not a knot"
+  },
+  "tags": [
+    "technical debt",
+    "quick fix",
+    "workaround",
+    "refactoring"
+  ]
+}

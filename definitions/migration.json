@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "moving from an old system to a new one",
+  "use": "Use it for data, users or machines that go over to a new place for good. For one that only steps in when the first fails, use `failover`.",
+  "mustShow": "pale old machine, a full new one, and a file on its way between them",
+  "moves": "the file",
+  "not": {
+    "failover": "for good, not only while the first is down",
+    "cloud-synced": "afterwards one of the two is gone"
+  },
+  "tags": [
+    "data move",
+    "switch over",
+    "changeover",
+    "cutover",
+    "transition"
+  ]
+}

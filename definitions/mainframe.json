@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "one large central computer",
+  "use": "Use it for the big machine at a bank or an airline on which the core programs run. For a machine in a rack, use `server`. For an old system of any kind, use `legacy-system`.",
+  "mustShow": "wide dark cabinet with two doors and a control panel",
+  "moves": "the lights of the panel",
+  "not": {
+    "server": "one cabinet as large as a wardrobe",
+    "legacy-system": "large and central, not a relic"
+  },
+  "tags": [
+    "big iron",
+    "central computer",
+    "host system",
+    "batch processing"
+  ]
+}

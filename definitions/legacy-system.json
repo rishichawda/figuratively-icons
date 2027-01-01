@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "an old system that still runs",
+  "use": "Use it for software nobody dares to touch, or a tool whose authors have left. For the large central computer of a bank, use `mainframe`. For records kept but no longer used, use `archive`.",
+  "mustShow": "old computer with a cobweb",
+  "moves": "the text cursor",
+  "not": {
+    "desktop": "an old case with a cobweb",
+    "archive": "still in use, not put away"
+  },
+  "tags": [
+    "legacy",
+    "old software",
+    "abandoned system"
+  ]
+}
