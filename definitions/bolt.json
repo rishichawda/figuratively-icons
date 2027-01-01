@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "a joint that can be opened again",
+  "use": "Use it for assembly, a spare part or a link between two parts that must hold. For wood and plaster, use `screw`. For the tool, use `wrench`.",
+  "mustShow": "hexagonal bolt with a nut on its thread",
+  "moves": "the nut",
+  "not": {
+    "screw": "needs a nut and a wrench",
+    "gear": "holds still"
+  },
+  "tags": [
+    "nut and bolt",
+    "fastening",
+    "machine part",
+    "assembly"
+  ]
+}

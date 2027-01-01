@@ -1,0 +1,15 @@
+{
+  "variantOf": "battery-low",
+  "differsBy": "state",
+  "standsFor": "a nearly empty battery that is being charged",
+  "use": "Show a nearly flat device that has just been connected to power. Later, when more is stored, `battery-charging` fits better.",
+  "mustShow": "cell with a terminal, one bar and a bolt",
+  "moves": "bolt",
+  "not": {},
+  "tags": [
+    "start charging",
+    "plugged in",
+    "nearly flat",
+    "fast charge"
+  ]
+}

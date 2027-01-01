@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "a connection to mains power",
+  "use": "Mark mains power, a charging point or an electrical requirement. In facility plans it shows where equipment is connected.",
+  "mustShow": "two-pin plug with a cable",
+  "moves": "pins",
+  "not": {
+    "api": "mains power, not software"
+  },
+  "tags": [
+    "power",
+    "electricity",
+    "socket",
+    "mains"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "variantOf": "battery",
+  "differsBy": "state",
+  "standsFor": "energy being stored now",
+  "use": "Show a car at a charging point, a phone on its cable or solar power that goes into storage during the day.",
+  "mustShow": "cell with a terminal, bars and a bolt",
+  "moves": "bolt",
+  "not": {
+    "plug": "the filling, not the connection"
+  },
+  "tags": [
+    "charging",
+    "recharge",
+    "ev charging",
+    "refill"
+  ]
+}

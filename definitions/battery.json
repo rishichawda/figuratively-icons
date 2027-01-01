@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "stored energy",
+  "use": "Show how much charge is left or where energy is held for later, from a phone to grid storage. It also marks devices that run without a cable.",
+  "mustShow": "cell with a terminal and charge bars",
+  "moves": "last bar",
+  "not": {
+    "memory-card": "a terminal and charge bars"
+  },
+  "tags": [
+    "charge",
+    "power",
+    "energy",
+    "storage"
+  ]
+}

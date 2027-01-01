@@ -1,0 +1,17 @@
+{
+  "variantOf": "plug",
+  "differsBy": "state",
+  "standsFor": "a device that has power",
+  "use": "Show equipment that is wired up and running, or the step where something is plugged in. For joined software, use `api`.",
+  "mustShow": "plug in a wall socket, with a bolt",
+  "moves": "bolt",
+  "not": {
+    "api": "mains power, not software"
+  },
+  "tags": [
+    "plugged in",
+    "powered",
+    "live",
+    "connected"
+  ]
+}

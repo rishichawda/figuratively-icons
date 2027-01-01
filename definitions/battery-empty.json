@@ -1,0 +1,15 @@
+{
+  "variantOf": "battery",
+  "differsBy": "state",
+  "standsFor": "no energy left",
+  "use": "Show a device that has stopped, a flat car battery or a team that is worn out. There is still time at `battery-low`.",
+  "mustShow": "cell with a terminal, no bars and a thin red line at the end",
+  "moves": "the red line",
+  "not": {},
+  "tags": [
+    "flat",
+    "dead battery",
+    "burnout",
+    "no charge"
+  ]
+}

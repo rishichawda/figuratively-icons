@@ -1,0 +1,17 @@
+{
+  "variantOf": "battery",
+  "differsBy": "state",
+  "standsFor": "energy that is running out",
+  "use": "Show a device that needs charging soon, or a person or team near the end of their strength. When nothing is left, use `battery-empty`.",
+  "mustShow": "cell with a terminal and one bar",
+  "moves": "the bar",
+  "not": {
+    "fuel-pump": "little charge left, not a place to refill"
+  },
+  "tags": [
+    "low power",
+    "low charge",
+    "tired",
+    "recharge soon"
+  ]
+}
