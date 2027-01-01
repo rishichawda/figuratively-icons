@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who keeps a place clean",
+  "use": "Use it for a cleaning service or whoever tidies up after an event. For the tidying itself, use `broom`. For someone who builds or repairs, use `worker`.",
+  "mustShow": "person with a cap, an apron and a spray bottle",
+  "moves": "the spray bottle",
+  "not": {
+    "broom": "the person, not the work",
+    "worker": "cleans, does not build"
+  },
+  "tags": [
+    "cleaning staff",
+    "housekeeping",
+    "janitor",
+    "cleaning service"
+  ]
+}

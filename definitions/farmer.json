@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who grows food",
+  "use": "Use it for agriculture, a supplier of fresh food or life in the country. For the machine in the field, use `tractor`. For the harvest, use `wheat`.",
+  "mustShow": "person with a straw hat, dungarees and an ear of wheat",
+  "moves": "the ear of wheat",
+  "not": {
+    "worker": "in the field, not on a building site",
+    "tractor": "the person, not the machine"
+  },
+  "tags": [
+    "grower",
+    "agriculture",
+    "countryside",
+    "producer"
+  ]
+}

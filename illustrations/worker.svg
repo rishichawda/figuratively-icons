@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 6)">
+    <path d="M30 128Q24 128 24 122V112C24 98 36 89.5 53 85.5L63 82H81L91 85.5C108 89.5 120 98 120 112V122Q120 128 114 128Z" fill="steel"/>
+    <path d="M38 91.5C42 89 47 87 53 85.5L63 82L66 128H38Z" fill="amber"/>
+    <path d="M106 91.5C102 89 97 87 91 85.5L81 82L78 128H106Z" fill="amber"/>
+    <path d="M38 106H64.6L65 113H38Z" fill="paper"/>
+    <path d="M106 106H79.4L79 113H106Z" fill="paper"/>
+    <path d="M69.5 64H74.5Q80.5 64 80.5 70V79Q80.5 85 74.5 85H69.5Q63.5 85 63.5 79V70Q63.5 64 69.5 64Z" fill="skin5.s"/>
+    <path d="M63.5 82H80.5L72 94Z" fill="skin5.s"/>
+    <circle cx="51.5" cy="54" r="4" fill="skin5.s"/>
+    <circle cx="92.5" cy="54" r="4" fill="skin5.s"/>
+    <path d="M52 47C52 35 60 27.5 72 27.5S92 35 92 47V56C92 60 90.5 63.5 87.5 66.5C83.5 70.5 78 73 72 73S60.5 70.5 56.5 66.5C53.5 63.5 52 60 52 56Z" fill="skin5"/>
+    <path d="M50.5 38H58C55.5 42 54.4 47 54.6 53.5L50.6 52Z" fill="black-hair"/>
+    <path d="M93.5 38H86C88.5 42 89.6 47 89.4 53.5L93.4 52Z" fill="black-hair"/>
+    <path d="M50.8 51.5H54.4C54.8 56 56.5 58.6 60 58.8C64 59 67 56.6 72 57.6C77 56.6 80 59 84 58.8C87.5 58.6 89.2 56 89.6 51.5H93.2V57C93.2 69 84 77.5 72 77.5S50.8 69 50.8 57Z" fill="black-hair"/>
+    <path d="M61 47.6Q64.2 45.8 67.6 47M76.4 47Q79.8 45.8 83 47.6" stroke="black-hair.d" stroke-width="2.1"/>
+    <circle cx="64.5" cy="53" r="2.2" fill="ink.d"/>
+    <circle cx="79.5" cy="53" r="2.2" fill="ink.d"/>
+    <path d="M67.5 64.5Q72 68 76.5 64.5" stroke="skin5" stroke-width="2.4"/>
+    <g transform="translate(0 -5)">
+      <g class="act">
+        <path d="M45 44C45 26 57 15 72 15C87 15 99 26 99 44Z" fill="amber"/>
+        <path d="M72 11H72Q76.5 11 76.5 15.5V38.5Q76.5 43 72 43H72Q67.5 43 67.5 38.5V15.5Q67.5 11 72 11Z" fill="amber.s"/>
+        <circle cx="72" cy="29" r="4" fill="paper"/>
+        <path d="M43.2 41H100.8Q105 41 105 45.2V45.3Q105 49.5 100.8 49.5H43.2Q39 49.5 39 45.3V45.2Q39 41 43.2 41Z" fill="amber.d"/>
+      </g>
+    </g>
+  </g>
+</svg>

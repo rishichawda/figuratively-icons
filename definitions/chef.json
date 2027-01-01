@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who cooks for others",
+  "use": "Use it for a kitchen, a recipe author or a restaurant team. For cooking itself, use `cooking-pot`.",
+  "mustShow": "head and shoulders with a tall white hat",
+  "moves": "the hat",
+  "not": {
+    "worker": "in a kitchen",
+    "person": "a trade, not a user"
+  },
+  "tags": [
+    "cook",
+    "kitchen staff",
+    "recipe author",
+    "restaurant worker"
+  ]
+}

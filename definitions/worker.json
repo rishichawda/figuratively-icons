@@ -1,0 +1,19 @@
+{
+  "area": "people",
+  "standsFor": "someone who does hands-on or site work",
+  "use": "Mark the technician, builder or operator who does a job on site. For somebody at a desk, `person` is the neutral choice.",
+  "mustShow": "head and shoulders wearing a hard hat and vest",
+  "moves": "the hard hat",
+  "not": {
+    "person": "the hat and vest",
+    "doctor": "hat, not stethoscope"
+  },
+  "tags": [
+    "builder",
+    "operator",
+    "engineer",
+    "labour",
+    "manual step",
+    "by hand"
+  ]
+}

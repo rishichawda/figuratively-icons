@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who makes art",
+  "use": "Use it for a painter, an illustrator or creative work done by a person. For the colours, use `palette`. For a painting that is on show, use `easel`.",
+  "mustShow": "person with a beret and a paint brush",
+  "moves": "the brush",
+  "not": {
+    "palette": "the person, not the tool",
+    "paint-brush": "who paints, not what with"
+  },
+  "tags": [
+    "painter",
+    "illustrator",
+    "creative person",
+    "maker"
+  ]
+}

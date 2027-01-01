@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 21.5V20.4C3 16.6 7 14.6 12 14.6S21 16.6 21 20.4V21.5Q21 22.5 20 22.5H4Q3 22.5 3 21.5Z" fill="white"/>
+  <path d="M8.6 17.2Q12 19.6 15.4 17.2L14.6 20Q12 21.4 9.4 20Z" fill="rose"/>
+  <g transform="translate(0 2.6)">
+    <path d="M11.5 11.6H12.5Q13.7 11.6 13.7 12.8V14.8Q13.7 16 12.5 16H11.5Q10.3 16 10.3 14.8V12.8Q10.3 11.6 11.5 11.6Z" fill="skin4.s"/>
+    <circle cx="6.9" cy="9.4" r="1.25" fill="skin4.s"/>
+    <circle cx="17.1" cy="9.4" r="1.25" fill="skin4.s"/>
+    <circle cx="12" cy="8.3" r="5" fill="skin4"/>
+    <path d="M6.9 6.3H9C8.2 7.2 7.8 8.2 7.5 9.8L6.5 9Z" fill="black-hair"/>
+    <path d="M17.1 6.3H15C15.8 7.2 16.2 8.2 16.5 9.8L17.5 9Z" fill="black-hair"/>
+    <path d="M12 9.9C12.8 9.1 14.2 9.3 15 10C15.5 10.4 16.1 10.5 16.7 10.3C16.3 11.7 14.8 12.2 13.5 11.8C12.8 11.6 12.3 11.4 12 11.1C11.7 11.4 11.2 11.6 10.5 11.8C9.2 12.2 7.7 11.7 7.3 10.3C7.9 10.5 8.5 10.4 9 10C9.8 9.3 11.2 9.1 12 9.9Z" fill="black-hair"/>
+    <g class="act">
+      <path d="M7 5.4C3.6 5 3.4 0.4 6.8 -0.2C8 -2.9 16 -2.9 17.2 -0.2C20.6 0.4 20.4 5 17 5.4Z" fill="white"/>
+      <path d="M7 5.4C5.2 5.2 4.4 3.6 5 2.2C6.4 3.6 9 4.2 12 4.2S17.6 3.6 19 2.2C19.6 3.6 18.8 5.2 17 5.4Z" fill="white.s"/>
+      <path d="M7.7 4.3H16.3Q17.2 4.3 17.2 5.2V6.1Q17.2 7 16.3 7H7.7Q6.8 7 6.8 6.1V5.2Q6.8 4.3 7.7 4.3Z" fill="rose"/>
+    </g>
+  </g>
+</svg>
