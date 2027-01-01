@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "baking or heating at a set temperature",
+  "use": "Use it for a recipe, a kitchen or a bakery. For cooking on a flame, use `cooking-pot`. For something not ready yet, use `hourglass`.",
+  "mustShow": "cooker with knobs and a glowing window",
+  "moves": "the glow",
+  "not": {
+    "washing-machine": "heat, not water",
+    "cooking-pot": "inside, not on top"
+  },
+  "tags": [
+    "stove",
+    "cooker",
+    "bake",
+    "kitchen appliance"
+  ]
+}

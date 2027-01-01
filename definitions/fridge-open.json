@@ -1,0 +1,15 @@
+{
+  "variantOf": "fridge",
+  "differsBy": "state",
+  "standsFor": "a look at what is in stock",
+  "use": "Use it for a shopping list, leftovers or supplies someone checks. For cooling in general, use `fridge`.",
+  "mustShow": "fridge with its door open and food on the shelves",
+  "moves": "the food",
+  "not": {},
+  "tags": [
+    "food stock",
+    "groceries at home",
+    "leftovers",
+    "pantry check"
+  ]
+}

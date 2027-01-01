@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "mixed until it is smooth",
+  "use": "Use it for a recipe, or for putting several sources into one. For cooking in a pot, use `cooking-pot`. For parts put side by side, use `layers`.",
+  "mustShow": "glass jug on a motor, with fruit inside",
+  "moves": "the fruit",
+  "not": {
+    "cooking-pot": "mixes, does not heat",
+    "funnel": "all goes in, all stays"
+  },
+  "tags": [
+    "mixer",
+    "smoothie",
+    "puree",
+    "mix together"
+  ]
+}

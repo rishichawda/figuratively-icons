@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "hot in a minute",
+  "use": "Use it for a quick meal, a staff kitchen or something warmed up again. For baking, use `oven`. For cooking in a pot, use `cooking-pot`.",
+  "mustShow": "flat oven with a window, a dial and a cup inside",
+  "moves": "the cup",
+  "not": {
+    "oven": "warms, does not bake",
+    "toaster": "for a cup, not for bread"
+  },
+  "tags": [
+    "reheat",
+    "quick meal",
+    "ready meal",
+    "warm up"
+  ]
+}

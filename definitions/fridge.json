@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "keeping things fresh and cold",
+  "use": "Show food at home, a kitchen or goods that must stay cool. For freezing, use `snowflake`. For data that is rarely used, use `archive`.",
+  "mustShow": "tall cabinet with two doors and notes on it",
+  "moves": "the note on the door",
+  "not": {
+    "washing-machine": "cold, not water",
+    "archive": "kept cold, ready to use"
+  },
+  "tags": [
+    "refrigerator",
+    "chilled goods",
+    "kitchen",
+    "preserve"
+  ]
+}

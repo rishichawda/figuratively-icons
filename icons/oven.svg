@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4.5 21H6.8Q7.3 21 7.3 21.5V22.5Q7.3 23 6.8 23H4.5Q4 23 4 22.5V21.5Q4 21 4.5 21Z" fill="slate"/>
+  <path d="M17.2 21H19.5Q20 21 20 21.5V22.5Q20 23 19.5 23H17.2Q16.7 23 16.7 22.5V21.5Q16.7 21 17.2 21Z" fill="slate"/>
+  <path d="M3.7 1.5H20.3Q22 1.5 22 3.2V20.1Q22 21.8 20.3 21.8H3.7Q2 21.8 2 20.1V3.2Q2 1.5 3.7 1.5Z" fill="white"/>
+  <path d="M2 6.900V3.200A1.700 1.700 0 0 1 3.700 1.500H20.300A1.700 1.700 0 0 1 22 3.200V6.900Z" fill="steel"/>
+  <circle cx="5.2" cy="4.2" r="1.2" fill="slate"/>
+  <circle cx="8.7" cy="4.2" r="1.2" fill="slate"/>
+  <path d="M13.2 3H19.3Q20 3 20 3.7V4.7Q20 5.4 19.3 5.4H13.2Q12.5 5.4 12.5 4.7V3.7Q12.5 3 13.2 3Z" fill="ink"/>
+  <path d="M5 8.5H19Q20.2 8.5 20.2 9.7V18.9Q20.2 20.1 19 20.1H5Q3.8 20.1 3.8 18.9V9.7Q3.8 8.5 5 8.5Z" fill="slate"/>
+  <path d="M6.300 10.300H17.700" stroke="steel" stroke-width="1.2"/>
+  <path d="M6.4 12.2H17.6Q18.3 12.2 18.3 12.9V17.8Q18.3 18.5 17.6 18.5H6.4Q5.7 18.5 5.7 17.8V12.9Q5.7 12.2 6.4 12.2Z" fill="amber" class="act"/>
+  <path d="M8 17.200C7.300 14.600 9.300 13.800 10.500 14.300C11.300 13.500 12.700 13.500 13.500 14.300C14.700 13.800 16.700 14.600 16 17.200Z" fill="cocoa.d"/>
+</svg>
