@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "blood given to someone who needs it",
+  "use": "Show a donation, a transfusion or steady supply through a line. For a single drop, use `drop`.",
+  "mustShow": "bag with a drop on it and a tube",
+  "moves": "the drop on the bag",
+  "not": {
+    "drop": "given to a person",
+    "syringe": "slow and steady, not one shot"
+  },
+  "tags": [
+    "transfusion",
+    "blood donation",
+    "infusion",
+    "drip"
+  ]
+}

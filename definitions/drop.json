@@ -1,0 +1,16 @@
+{
+  "area": "health",
+  "standsFor": "a liquid or one drop of it",
+  "use": "Mark water use, a blood donation or a liquid ingredient. The hue tells which: blue reads as water, rose as blood.",
+  "mustShow": "single drop with a highlight",
+  "moves": "highlight",
+  "not": {
+    "fire": "smooth and closed, one point"
+  },
+  "tags": [
+    "water",
+    "blood",
+    "oil",
+    "liquid"
+  ]
+}
