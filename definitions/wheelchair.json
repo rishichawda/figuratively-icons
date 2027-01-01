@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "getting around without walking",
+  "use": "Use it for accessible places, care or support in moving about. For healing after an injury, use `crutches`.",
+  "mustShow": "chair with a large wheel and a small one",
+  "moves": "the large wheel",
+  "not": {
+    "crutches": "for the long term too",
+    "bicycle": "to sit in, not to ride"
+  },
+  "tags": [
+    "accessibility",
+    "accessible",
+    "mobility",
+    "step-free"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "help to hear",
+  "use": "Use it for hard of hearing, an assistive device or access for everybody. For music in the ear, use `earbuds`. For hearing itself, use `ear`.",
+  "mustShow": "small device that sits behind an ear",
+  "moves": "the device",
+  "not": {
+    "earbuds": "to hear better, not for music",
+    "ear": "with help"
+  },
+  "tags": [
+    "hard of hearing",
+    "assistive device",
+    "hearing loss",
+    "deaf"
+  ]
+}

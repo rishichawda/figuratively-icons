@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "care around the clock",
+  "use": "Use it for a stay in hospital, a ward or the number of free places. For the building, use `hospital`. For sleep at home, use `bed`.",
+  "mustShow": "bed on wheels with a raised back, a patient and a drip",
+  "moves": "the drip",
+  "not": {
+    "bed": "for the ill, not for sleep",
+    "ambulance": "stays in the room"
+  },
+  "tags": [
+    "inpatient",
+    "ward",
+    "patient care",
+    "intensive care"
+  ]
+}

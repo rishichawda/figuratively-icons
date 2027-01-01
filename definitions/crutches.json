@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "support while something heals",
+  "use": "Use it for recovery after an injury, a ward for broken bones or help that is meant to end. For getting around in the long term, use `wheelchair`. For a quick fix, use `bandage`.",
+  "mustShow": "pair of crutches standing side by side",
+  "moves": "the grips",
+  "not": {
+    "wheelchair": "for a time",
+    "ladder": "to lean on, not to climb"
+  },
+  "tags": [
+    "recovery",
+    "injury",
+    "temporary support",
+    "broken leg"
+  ]
+}
