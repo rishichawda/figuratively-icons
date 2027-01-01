@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "putting out a fire",
+  "use": "Mark fire safety equipment on a plan, a fire drill or the first thing to reach for when something burns. The danger itself is `fire`. For limiting damage in an incident, use `first-aid`.",
+  "mustShow": "upright cylinder with a lever and a hose",
+  "moves": "hose",
+  "not": {
+    "fire": "puts it out",
+    "first-aid": "for the fire, not the person"
+  },
+  "tags": [
+    "fire safety",
+    "suppression",
+    "emergency",
+    "extinguish"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "the way out when things go wrong",
+  "use": "Show an escape route, a safety plan or a right to leave a contract. For a normal way in or out, use `door`. For going back to an earlier version, use `rollback`.",
+  "mustShow": "running person beside an open door on a sign",
+  "moves": "the person",
+  "not": {
+    "door": "for trouble, not daily use",
+    "signpost": "one way, no choice"
+  },
+  "tags": [
+    "escape route",
+    "evacuation",
+    "fire exit",
+    "way out"
+  ]
+}

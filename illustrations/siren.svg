@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 5V17" stroke="amber" stroke-width="6.5"/>
+  <path d="M33.500 17L41 26.500" stroke="amber" stroke-width="6.5" data-area=""/>
+  <path d="M110.500 17L103 26.500" stroke="amber" stroke-width="6.5" data-area=""/>
+  <path d="M9 47L20 52" stroke="amber" stroke-width="6.5" data-area=""/>
+  <path d="M135 47L124 52" stroke="amber" stroke-width="6.5" data-area=""/>
+  <g class="act">
+    <path d="M34 112V70A38 38 0 0 1 110 70V112Z" fill="rose.d"/>
+    <path d="M42 112V71A30 30 0 0 1 72 41V112Z" fill="rose"/>
+    <path d="M72 112V41A30 30 0 0 1 102 71V112Z" fill="rose.s"/>
+  </g>
+  <circle cx="72" cy="80" r="17" fill="amber"/>
+  <circle cx="72" cy="80" r="10" fill="lemon.l"/>
+  <path d="M67 95H77V112H67V95Z" fill="slate"/>
+  <path d="M50 72A22 22 0 0 1 56 56" stroke="steel.l" stroke-width="4.5" data-area=""/>
+  <path d="M29 104H115Q118 104 118 107V108Q118 111 115 111H29Q26 111 26 108V107Q26 104 29 104Z" fill="steel.l"/>
+  <path d="M28 109H116Q120 109 120 113V119Q120 123 116 123H28Q24 123 24 119V113Q24 109 28 109Z" fill="steel"/>
+  <path d="M18 122H126Q132 122 132 128V132Q132 138 126 138H18Q12 138 12 132V128Q12 122 18 122Z" fill="slate"/>
+  <circle cx="24" cy="130" r="2.6" fill="steel.d"/>
+  <circle cx="120" cy="130" r="2.6" fill="steel.d"/>
+</svg>

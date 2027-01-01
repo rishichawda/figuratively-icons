@@ -1,0 +1,17 @@
+{
+  "variantOf": "siren",
+  "differsBy": "state",
+  "standsFor": "an alarm that is quiet",
+  "use": "Show standby, an incident that is over or an alarm that failed to go off. While the emergency lasts, use `siren`.",
+  "mustShow": "pale dome lamp on a base, without rays",
+  "moves": "the lamp inside the dome",
+  "not": {
+    "bell-off": "nothing is wrong, not muted"
+  },
+  "tags": [
+    "standby",
+    "all clear",
+    "resolved",
+    "no alarm"
+  ]
+}

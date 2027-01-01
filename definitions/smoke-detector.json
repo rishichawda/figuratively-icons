@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "a warning that smoke is in the air",
+  "use": "Use it for fire safety at home, a rule for rented rooms or a device to test each year. For the emergency itself, use `siren`. For a value far from normal, use `anomaly`.",
+  "mustShow": "round ceiling unit with a light and rising smoke",
+  "moves": "the light",
+  "not": {
+    "siren": "it warns of smoke in a room",
+    "sensor": "it watches for one danger"
+  },
+  "tags": [
+    "smoke alarm",
+    "fire alarm",
+    "fire safety at home",
+    "ceiling alarm"
+  ]
+}

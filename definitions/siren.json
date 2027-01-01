@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "an emergency now",
+  "use": "Use it for an outage, a security breach or an alarm that calls people in at once. Routine notices belong to `bell`.",
+  "mustShow": "dome lamp on a base with rays",
+  "moves": "dome",
+  "not": {
+    "bell": "urgent",
+    "bulb": "a dome on a flat base"
+  },
+  "tags": [
+    "incident",
+    "emergency",
+    "on-call",
+    "beacon"
+  ]
+}
