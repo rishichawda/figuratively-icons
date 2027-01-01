@@ -1,0 +1,16 @@
+{
+  "area": "science",
+  "standsFor": "knowledge set down to be read",
+  "use": "Point to a manual, a course text or a reference someone reads from start to end. On a documentation home page it marks the guides.",
+  "mustShow": "open book with text lines and a ribbon",
+  "moves": "a page line",
+  "not": {
+    "notebook": "printed pages, open"
+  },
+  "tags": [
+    "read",
+    "manual",
+    "guide",
+    "library"
+  ]
+}

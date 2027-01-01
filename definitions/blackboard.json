@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "a lesson",
+  "use": "Show teaching, a class or something worked out step by step in front of others. For work together with colleagues, use `whiteboard`.",
+  "mustShow": "dark board with a formula and chalk",
+  "moves": "the chalk",
+  "not": {
+    "whiteboard": "a lesson, not a workshop",
+    "presentation": "written, not shown"
+  },
+  "tags": [
+    "teaching",
+    "classroom",
+    "lecture hall",
+    "formula"
+  ]
+}

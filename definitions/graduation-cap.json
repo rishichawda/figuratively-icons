@@ -1,0 +1,16 @@
+{
+  "area": "science",
+  "standsFor": "learning finished, or a student",
+  "use": "Mark the end of a course, a student or an academic degree. On a careers page it labels the education requirement.",
+  "mustShow": "flat square cap with a tassel",
+  "moves": "tassel",
+  "not": {
+    "school": "the person's result, not the place",
+    "student": "the degree, not the learner"
+  },
+  "tags": [
+    "degree",
+    "course",
+    "education"
+  ]
+}

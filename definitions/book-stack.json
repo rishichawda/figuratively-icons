@@ -1,0 +1,15 @@
+{
+  "variantOf": "book",
+  "differsBy": "addition",
+  "standsFor": "many books on one subject",
+  "use": "Show a library, a curriculum or sources read for a report. For one text, use `book`.",
+  "mustShow": "three books lying on each other",
+  "moves": "the top book",
+  "not": {},
+  "tags": [
+    "library",
+    "sources",
+    "curriculum",
+    "literature"
+  ]
+}

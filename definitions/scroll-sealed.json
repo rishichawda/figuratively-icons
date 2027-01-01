@@ -1,0 +1,15 @@
+{
+  "variantOf": "scroll",
+  "differsBy": "state",
+  "standsFor": "a message meant for one reader only",
+  "use": "Use it for a decree, an invitation or a result nobody knows yet. For a text to read, use `scroll`.",
+  "mustShow": "rolled paper tied with a wax seal",
+  "moves": "the seal",
+  "not": {},
+  "tags": [
+    "sealed letter",
+    "decree",
+    "secret message",
+    "invitation card"
+  ]
+}

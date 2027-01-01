@@ -1,0 +1,18 @@
+{
+  "area": "science",
+  "standsFor": "an old text, or a rule from the past",
+  "use": "Use it for history, a founding document or a licence. For a written agreement, use `contract`.",
+  "mustShow": "rolled parchment with lines and a seal",
+  "moves": "the seal",
+  "markAt": "top-right",
+  "not": {
+    "event-log": "old and kept",
+    "document": "it has weight and age"
+  },
+  "tags": [
+    "parchment",
+    "history",
+    "licence text",
+    "decree"
+  ]
+}

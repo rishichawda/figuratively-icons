@@ -1,0 +1,15 @@
+{
+  "variantOf": "book",
+  "differsBy": "state",
+  "standsFor": "a text nobody has opened yet",
+  "use": "Use it for a title on a shelf, a reading list or a chapter that is finished. For reading itself, use `book`.",
+  "mustShow": "closed book with a spine and a ribbon",
+  "moves": "the ribbon",
+  "not": {},
+  "tags": [
+    "unread",
+    "title",
+    "reading list",
+    "finished"
+  ]
+}
