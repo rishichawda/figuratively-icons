@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 36L46 9M72 36l26-27" stroke="steel.d" stroke-width="4" data-area=""/>
+  <circle cx="46" cy="9" r="4" fill="steel.d"/>
+  <circle cx="98" cy="9" r="4" fill="steel.d"/>
+  <path d="M57 36a15 11 0 0 1 30 0z" fill="slate"/>
+  <path d="M34 118l-6 14M110 118l6 14" stroke="cocoa.d" stroke-width="7" data-area=""/>
+  <path d="M19 34H125Q137 34 137 46V110Q137 122 125 122H19Q7 122 7 110V46Q7 34 19 34Z" fill="cocoa"/>
+  <path d="M111 43H124Q129 43 129 48V108Q129 113 124 113H111Q106 113 106 108V48Q106 43 111 43Z" fill="cocoa.d"/>
+  <path d="M27.5 41H88.5Q101.5 41 101.5 54V102Q101.5 115 88.5 115H27.5Q14.5 115 14.5 102V54Q14.5 41 27.5 41Z" fill="slate" class="act"/>
+  <path d="M29 46.5H87Q96 46.5 96 55.5V100.5Q96 109.5 87 109.5H29Q20 109.5 20 100.5V55.5Q20 46.5 29 46.5Z" fill="blue.l"/>
+  <circle cx="82" cy="60" r="6" fill="amber"/>
+  <path d="M20 93l22-17 15 12 12-7 27 15v5a9 9 0 0 1-9 9H29a9 9 0 0 1-9-9z" fill="green"/>
+  <circle cx="58" cy="78" r="15" fill="ink"/>
+  <path d="M53.500 71v14l12-7z" fill="paper"/>
+  <circle cx="117.5" cy="57" r="6.8" fill="steel.l"/>
+  <path d="M117.500 52.500V57" stroke="slate" stroke-width="2.6"/>
+  <circle cx="117.5" cy="76" r="6.8" fill="steel.l"/>
+  <path d="M117.500 76L121 73" stroke="slate" stroke-width="2.6" data-area=""/>
+  <path d="M112 91H123M112 98H123M112 105H123" stroke="amber" stroke-width="3" data-area=""/>
+</svg>

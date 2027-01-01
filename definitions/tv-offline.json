@@ -1,0 +1,15 @@
+{
+  "variantOf": "tv",
+  "differsBy": "state",
+  "standsFor": "a broadcast that does not arrive",
+  "use": "Use it for a lost connection, a channel that has closed or a picture that failed. For a programme, use `tv`.",
+  "mustShow": "screen with test bars",
+  "moves": "the bars",
+  "not": {},
+  "tags": [
+    "static",
+    "test card",
+    "off air",
+    "connection lost"
+  ]
+}

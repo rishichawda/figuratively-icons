@@ -1,0 +1,16 @@
+{
+  "area": "media",
+  "standsFor": "watching a broadcast",
+  "use": "Mark a broadcast, a streaming service or a screen in the living room. For the screen on a desk, use `desktop`.",
+  "mustShow": "wide screen with rabbit-ear aerials and controls",
+  "moves": "picture",
+  "not": {
+    "desktop": "aerials and dials"
+  },
+  "tags": [
+    "television",
+    "broadcast",
+    "watch",
+    "channel"
+  ]
+}

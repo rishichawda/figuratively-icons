@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M34 38a8 8 0 0 1 8-8h16a8 8 0 0 1 8 8v8H34zM78 38a8 8 0 0 1 8-8h16a8 8 0 0 1 8 8v8H78z" fill="slate"/>
+  <path d="M42 40h60c22 0 31 18 35 50 2 17-4 28-15 28-13 0-17-17-28-24H50c-11 7-15 24-28 24-11 0-17-11-15-28 4-32 13-50 35-50z" fill="steel"/>
+  <path d="M7 90C7.800 83.600 8.800 77.800 10.100 72.500C24 74 38 86 40.300 103.900C35.100 110.800 30.450 118 22 118C11 118 5 107 7 90z" fill="slate"/>
+  <g transform="translate(144 0) scale(-1 1)">
+    <path d="M7 90C7.800 83.600 8.800 77.800 10.100 72.500C24 74 38 86 40.300 103.900C35.100 110.800 30.450 118 22 118C11 118 5 107 7 90z" fill="slate"/>
+  </g>
+  <path d="M35.5 52H40.5Q43 52 43 54.5V77.5Q43 80 40.5 80H35.5Q33 80 33 77.5V54.5Q33 52 35.5 52Z" fill="slate"/>
+  <path d="M26.5 61H49.5Q52 61 52 63.5V68.5Q52 71 49.5 71H26.5Q24 71 24 68.5V63.5Q24 61 26.5 61Z" fill="slate"/>
+  <circle cx="38" cy="66" r="2.6" fill="slate.l"/>
+  <circle cx="107" cy="55.5" r="5.8" fill="rose.d" class="act"/>
+  <circle cx="118" cy="66" r="5.8" fill="lemon"/>
+  <circle cx="107" cy="76.5" r="5.8" fill="blue.d"/>
+  <circle cx="96" cy="66" r="5.8" fill="green.d"/>
+  <circle cx="57" cy="85" r="9.5" fill="slate"/>
+  <circle cx="57" cy="85" r="6" fill="slate.l"/>
+  <circle cx="87" cy="85" r="9.5" fill="slate"/>
+  <circle cx="87" cy="85" r="6" fill="slate.l"/>
+  <path d="M67 52H77Q80 52 80 55V55Q80 58 77 58H67Q64 58 64 55V55Q64 52 67 52Z" fill="steel.d"/>
+  <circle cx="72" cy="66" r="3.2" fill="paper"/>
+</svg>

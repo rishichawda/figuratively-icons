@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "everyone looks at one thing",
+  "use": "Use it for a featured item, a star of the week or a stage. For finding something in the dark, use `flashlight`.",
+  "mustShow": "stage lamp with a cone of light on the floor",
+  "moves": "the light",
+  "not": {
+    "flashlight": "to show, not to find",
+    "star": "attention, not a rating"
+  },
+  "tags": [
+    "featured",
+    "stage light",
+    "highlight",
+    "focus on"
+  ]
+}

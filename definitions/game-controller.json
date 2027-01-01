@@ -1,0 +1,16 @@
+{
+  "area": "media",
+  "standsFor": "playing a video game",
+  "use": "Label video games, a console or a playful feature. In an app store or a hobby list it tells gaming from board games and sport.",
+  "mustShow": "two grips with a cross pad and buttons",
+  "moves": "a button",
+  "not": {
+    "keyboard": "two grips"
+  },
+  "tags": [
+    "gaming",
+    "play",
+    "joystick",
+    "console"
+  ]
+}
