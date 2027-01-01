@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "the states a thing can be in and the moves between them",
+  "use": "Use it for an order, a ticket or a connection that is always in exactly one state. For steps with choices, use `flowchart`.",
+  "mustShow": "three round states joined by curved arrows, one of them a double ring",
+  "moves": "the double ring",
+  "not": {
+    "flowchart": "states a thing rests in, not steps someone takes",
+    "cluster": "one is active at a time"
+  },
+  "tags": [
+    "finite automaton",
+    "transition",
+    "lifecycle",
+    "status flow"
+  ]
+}

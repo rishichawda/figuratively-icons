@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a rough plan of a screen",
+  "use": "Use it before a design exists: where things go, without colours or real text. For a page people can already use, use `browser`.",
+  "mustShow": "plain screen with crossed boxes and a pencil",
+  "moves": "the pencil",
+  "not": {
+    "browser": "a plan, not a page",
+    "blueprint": "a screen, not a building"
+  },
+  "tags": [
+    "mockup",
+    "layout",
+    "prototype",
+    "ux"
+  ]
+}

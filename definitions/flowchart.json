@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "steps with a choice between them",
+  "use": "Show a process or an algorithm in which a question decides what happens next. For steps without choices, use `pipeline`.",
+  "mustShow": "box, diamond and two outcomes joined by lines",
+  "moves": "the diamond",
+  "not": {
+    "state-machine": "steps, not states",
+    "pipeline": "it can go two ways"
+  },
+  "tags": [
+    "decision tree",
+    "process",
+    "algorithm",
+    "logic"
+  ]
+}

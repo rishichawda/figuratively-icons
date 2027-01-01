@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="6" y="12" width="120" height="108" rx="10" fill="blue.l" stroke="blue.l" stroke-width="2.5"/>
+  <rect x="6" y="12" width="120" height="108" rx="10" fill="paper"/>
+  <rect x="6" y="12" width="120" height="108" rx="10" stroke="blue.l" stroke-width="5"/>
+  <path d="M6 34h120" stroke="steel" stroke-width="2.5"/>
+  <circle cx="18" cy="23" r="3.500" fill="steel"/>
+  <circle cx="29" cy="23" r="3.500" fill="steel"/>
+  <rect x="18" y="46" width="44" height="34" rx="3" fill="blue.l" stroke="blue.l" stroke-width="2.5"/>
+  <path d="M18 46l44 34M62 46l-44 34" stroke="blue" stroke-width="2.5"/>
+  <path d="M74 50h40M74 63h40M74 76h24" stroke="steel" stroke-width="5"/>
+  <rect x="18" y="90" width="28" height="20" rx="3" fill="blue.l" stroke="blue.l" stroke-width="2.5"/>
+  <rect x="54" y="90" width="28" height="20" rx="3" fill="blue.l" stroke="blue.l" stroke-width="2.5"/>
+  <path d="M18 90l28 20M46 90l-28 20M54 90l28 20M82 90l-28 20" stroke="blue" stroke-width="2.5"/>
+  <g class="act">
+    <rect x="4" y="14" width="38" height="15" fill="amber" stroke="amber" stroke-width="2.5" transform="matrix(0.7071 -0.7071 0.7071 0.7071 74.8873 104)"/>
+    <path d="M4 14v15l-15-7.500z" fill="cocoa.l" stroke="cocoa.l" stroke-width="2.5" transform="matrix(0.7071 -0.7071 0.7071 0.7071 74.8873 104)"/>
+    <path d="M-5 19v5l-6-2.500z" fill="slate" transform="matrix(0.7071 -0.7071 0.7071 0.7071 74.8873 104)"/>
+    <rect x="40" y="14" width="11" height="15" rx="4" fill="rose" stroke="rose" stroke-width="2.5" transform="matrix(0.7071 -0.7071 0.7071 0.7071 74.8873 104)"/>
+  </g>
+</svg>

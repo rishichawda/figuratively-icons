@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "something that is not finished yet",
+  "use": "Put it on a page, a feature or a document that people can see before it is done. For roadworks and planned maintenance, use `traffic-cone`. For how far something has come, use `progress-bar`.",
+  "mustShow": "striped barrier with two lamps on top",
+  "moves": "the lamps",
+  "not": {
+    "traffic-cone": "an unfinished thing, not a place to keep clear of",
+    "progress-bar": "does not say how far"
+  },
+  "tags": [
+    "wip",
+    "under construction",
+    "unfinished",
+    "coming soon"
+  ]
+}
