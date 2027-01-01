@@ -1,0 +1,16 @@
+{
+  "area": "nature",
+  "standsFor": "high ground, or a hard goal",
+  "use": "Stand for a hard goal, a hiking area or high ground on a map. In a presentation it can open the part about the challenge ahead.",
+  "mustShow": "two peaks with snow caps",
+  "moves": "snow cap",
+  "not": {
+    "photo": "the peaks alone, no frame"
+  },
+  "tags": [
+    "landscape",
+    "summit",
+    "challenge",
+    "terrain"
+  ]
+}

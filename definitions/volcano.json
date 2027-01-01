@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "pressure that breaks out",
+  "use": "Use it for a conflict about to erupt, a natural hazard or heat from the earth. For something burning, use `fire`.",
+  "mustShow": "mountain with lava and a cloud",
+  "moves": "the lava",
+  "not": {
+    "mountain": "active, not calm",
+    "fire": "from below, not on top"
+  },
+  "tags": [
+    "eruption",
+    "natural hazard",
+    "lava",
+    "outburst"
+  ]
+}

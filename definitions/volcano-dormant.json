@@ -1,0 +1,15 @@
+{
+  "variantOf": "volcano",
+  "differsBy": "state",
+  "standsFor": "a danger that is quiet for now",
+  "use": "Use it for a risk nobody notices, a conflict that rests or an old problem that can return. For an outbreak, use `volcano`.",
+  "mustShow": "mountain with an empty crater and a thin wisp",
+  "moves": "the wisp",
+  "not": {},
+  "tags": [
+    "sleeping volcano",
+    "latent risk",
+    "inactive",
+    "extinct"
+  ]
+}

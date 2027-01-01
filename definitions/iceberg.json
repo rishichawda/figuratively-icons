@@ -1,0 +1,19 @@
+{
+  "area": "nature",
+  "standsFor": "far more hidden than seen",
+  "use": "Use it for hidden cost, legacy below the surface or a small sign of a large problem. For work below the surface, use `submarine`.",
+  "mustShow": "small tip above the water and a large mass below",
+  "moves": "the part below",
+  "not": {
+    "mountain": "most of it is hidden",
+    "snowflake": "a warning, not the weather"
+  },
+  "tags": [
+    "hidden complexity",
+    "tip of the iceberg",
+    "hidden cost",
+    "below the surface",
+    "shadow it",
+    "hidden work"
+  ]
+}

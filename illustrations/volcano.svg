@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="56" cy="24" r="13" fill="steel.s" stroke="steel.s" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.6 4.04)"/>
+  <circle cx="78" cy="18" r="15" fill="steel" stroke="steel" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.6 4.04)"/>
+  <circle cx="94" cy="30" r="10" fill="steel.s" stroke="steel.s" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.6 4.04)"/>
+  <path d="M50 50h44l42 78a6 6 0 0 1-5 8H13a6 6 0 0 1-5-8z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.6 4.04)"/>
+  <g class="act">
+    <path d="M50 50h44l14 26c-4 8-10 6-12 0-2 14 0 34-8 36s-8-14-10-22c-4 8-8 6-10-2-4 14-8 18-14 14s-2-18-6-22c-4 4-8 2-10-4z" fill="flame.d" stroke="flame.d" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.6 4.04)"/>
+    <ellipse cx="72" cy="50" rx="22" ry="6" fill="amber" stroke="amber" stroke-width="2.557" transform="matrix(0.9778 0 0 0.9778 1.6 4.04)"/>
+  </g>
+  <path d="M44 36l-8-10M102 40l8-8" stroke="amber" stroke-width="6" transform="matrix(0.9778 0 0 0.9778 1.6 4.04)"/>
+</svg>

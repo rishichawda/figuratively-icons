@@ -1,0 +1,15 @@
+{
+  "variantOf": "mountain",
+  "differsBy": "addition",
+  "standsFor": "a hard goal that was reached",
+  "use": "Use it for a summit, a big achievement or the vision a team climbs towards. For the height alone, use `mountain`.",
+  "mustShow": "flag on the highest peak",
+  "moves": "the flag",
+  "not": {},
+  "tags": [
+    "summit",
+    "peak reached",
+    "achievement",
+    "vision"
+  ]
+}

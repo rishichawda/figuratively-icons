@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 132L52 44h40l44 88z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 5.04)"/>
+  <ellipse cx="72" cy="44" rx="21" ry="8" fill="black" stroke="black" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 5.04)"/>
+  <path d="M50 62l9 22 9-14 10 22 8-18 8 8-10-22z" fill="cocoa" transform="matrix(0.9565 0 0 0.9565 3.13 5.04)"/>
+  <path d="M72 38c-10-8 10-14 0-24s6-8 4-6" stroke="steel" stroke-width="6" transform="matrix(0.9565 0 0 0.9565 3.13 5.04)" class="act"/>
+  <rect x="4" y="126" width="136" height="10" rx="5" fill="green" stroke="green" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 5.04)"/>
+</svg>
