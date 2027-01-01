@@ -1,0 +1,18 @@
+{
+  "area": "work",
+  "standsFor": "hours written down",
+  "use": "Use it for time spent on a project, a shift that is recorded or the hours behind an invoice. For who works when, use `rota`. For measuring one run, use `timer`.",
+  "mustShow": "table of days with bars for the hours, and a clock",
+  "moves": "the bars",
+  "markAt": "top-right",
+  "not": {
+    "rota": "time already worked",
+    "timer": "many days, not one run"
+  },
+  "tags": [
+    "hours worked",
+    "time tracking",
+    "billable hours",
+    "clocking in"
+  ]
+}

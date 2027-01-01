@@ -1,0 +1,39 @@
+{
+  "area": "work",
+  "standsFor": "steps to be done",
+  "use": "List what must be done before a launch, a flight or a handover. It fits a runbook, a to-do page or the acceptance criteria of a task.",
+  "mustShow": "clipboard with a clip and tick boxes",
+  "moves": "a tick drawing",
+  "not": {
+    "form": "things to do, not data to give"
+  },
+  "tags": [
+    "tasks",
+    "todo",
+    "steps",
+    "clipboard"
+  ],
+  "slots": [
+    {
+      "x": 59.25,
+      "y": 55.25,
+      "max": 66,
+      "anchor": "start",
+      "fill": "ink"
+    },
+    {
+      "x": 59.25,
+      "y": 87.25,
+      "max": 66,
+      "anchor": "start",
+      "fill": "ink"
+    },
+    {
+      "x": 59.25,
+      "y": 119.25,
+      "max": 66,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}

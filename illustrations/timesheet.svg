@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="8" y="8" width="112" height="118" rx="9" fill="blue.l" stroke="blue.l" stroke-width="2.5" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  <rect x="8" y="8" width="112" height="118" rx="9" fill="paper" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  <rect x="8" y="8" width="112" height="118" rx="9" stroke="blue.l" stroke-width="5" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  <rect x="8" y="8" width="112" height="22" rx="9" fill="blue" stroke="blue" stroke-width="5" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  <rect x="9" y="21" width="110" height="10" fill="blue" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  <path d="M22 20h40" stroke="paper" stroke-width="6" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  <path d="M12 54h104M12 78h104M12 102h104M38 31v94" stroke="steel.d" stroke-width="3" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  <path d="M17 43h12M17 66h12M17 90h12M17 114h12" stroke="blue.e" stroke-width="5" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  <g class="act">
+    <rect x="45" y="37" width="58" height="11" rx="3" fill="green" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+    <rect x="45" y="61" width="40" height="11" rx="3" fill="green" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+    <rect x="45" y="85" width="66" height="11" rx="3" fill="green" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+    <rect x="45" y="109" width="28" height="11" rx="3" fill="green" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  </g>
+  <circle cx="112" cy="110" r="27" fill="page" stroke="page" stroke-width="7.5" transform="matrix(1 0 0 1 -1.5 -0.5)" data-line=""/>
+  <circle cx="112" cy="110" r="27" fill="blue.l" stroke="blue.l" stroke-width="2.5" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  <circle cx="112" cy="110" r="19" fill="paper" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+  <path d="M112 98v12l9 5" stroke="blue.d" stroke-width="5" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
+</svg>

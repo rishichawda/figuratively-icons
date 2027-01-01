@@ -1,0 +1,15 @@
+{
+  "variantOf": "checklist",
+  "differsBy": "state",
+  "standsFor": "every step finished",
+  "use": "Use it for completed work, a passed inspection or a list with nothing left. For steps to do, use `checklist`.",
+  "mustShow": "clipboard with all boxes ticked",
+  "moves": "the last tick",
+  "not": {},
+  "tags": [
+    "all complete",
+    "finished tasks",
+    "inspection passed",
+    "done list"
+  ]
+}

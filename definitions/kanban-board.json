@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "work sorted by how far it has come",
+  "use": "Use it for a team's board: what waits, what is being done and what is finished. For a list of steps, use `checklist`.",
+  "mustShow": "board with three columns of cards",
+  "moves": "the card on the move",
+  "not": {
+    "checklist": "work moves across, it is not ticked off",
+    "dashboard": "work, not readings"
+  },
+  "tags": [
+    "sprint",
+    "agile",
+    "scrum",
+    "task board"
+  ]
+}

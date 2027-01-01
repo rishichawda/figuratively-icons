@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "what is part of the work and what is not",
+  "use": "Use it at the start of a project, in an offer or for the limits of what a team looks after. For the target itself, use `target`.",
+  "mustShow": "dashed frame with three blocks inside and two outside",
+  "moves": "the blocks inside",
+  "not": {
+    "sandbox": "a limit of work, not a place to try",
+    "target": "which parts count, not where to go"
+  },
+  "tags": [
+    "in scope",
+    "out of scope",
+    "project limits",
+    "responsibility"
+  ]
+}

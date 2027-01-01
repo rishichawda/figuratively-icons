@@ -1,0 +1,18 @@
+{
+  "area": "work",
+  "standsFor": "what is planned for which month",
+  "use": "Show a project plan with overlapping phases and a line for today. For the dates alone, use `calendar`.",
+  "mustShow": "bars over a row of months with a marker",
+  "moves": "the line for today",
+  "not": {
+    "trace": "months, not milliseconds",
+    "kanban-board": "time, not state"
+  },
+  "tags": [
+    "gantt",
+    "timeline",
+    "project plan",
+    "milestones",
+    "coming soon"
+  ]
+}
