@@ -1,0 +1,15 @@
+{
+  "variantOf": "flower",
+  "differsBy": "state",
+  "standsFor": "something neglected",
+  "use": "Use it for lost interest, a relationship without care or plants without water. For bloom, use `flower`. For closed work, use `archive`.",
+  "mustShow": "flower with a hanging head and fallen petals",
+  "moves": "the head",
+  "not": {},
+  "tags": [
+    "withered",
+    "neglected",
+    "faded",
+    "dried up"
+  ]
+}

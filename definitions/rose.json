@@ -1,0 +1,18 @@
+{
+  "area": "nature",
+  "standsFor": "love, or thanks with feeling",
+  "use": "Use it for a romantic day, a tribute or beauty with thorns. For a flower of any kind, use `flower`. For affection in general, use `heart`.",
+  "mustShow": "red rose with curled petals, a stem and two leaves",
+  "moves": "the inner petals",
+  "not": {
+    "flower": "a sign of love",
+    "heart": "given on an occasion"
+  },
+  "tags": [
+    "romance",
+    "valentine",
+    "tribute",
+    "thorns",
+    "bouquet"
+  ]
+}

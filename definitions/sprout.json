@@ -1,0 +1,18 @@
+{
+  "area": "nature",
+  "standsFor": "the first stage of growth",
+  "use": "Mark an early stage, such as a pilot, a new hire or a young company. Growth is expected but has not happened yet.",
+  "mustShow": "two leaves on a stem rising from soil",
+  "moves": "leaves",
+  "not": {
+    "tree": "just begun",
+    "wheat": "two leaves"
+  },
+  "tags": [
+    "seedling",
+    "growth",
+    "start",
+    "plant",
+    "incubator"
+  ]
+}

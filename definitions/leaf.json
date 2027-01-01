@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "care for the environment",
+  "use": "Use it for sustainable choices, a green rating or something natural. For a new beginning, use `sprout`.",
+  "mustShow": "one leaf with veins",
+  "moves": "the leaf",
+  "not": {
+    "sprout": "a quality, not a stage",
+    "tree": "one part, not the whole"
+  },
+  "tags": [
+    "eco",
+    "sustainable",
+    "environment",
+    "organic"
+  ]
+}

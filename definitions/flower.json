@@ -1,0 +1,16 @@
+{
+  "area": "nature",
+  "standsFor": "bloom, beauty or spring",
+  "use": "Suggest spring, a garden or a florist. On a wellbeing or event page it is mostly decoration.",
+  "mustShow": "petals round a centre on a stem with leaves",
+  "moves": "centre",
+  "not": {
+    "sun": "petals and a stem"
+  },
+  "tags": [
+    "garden",
+    "spring",
+    "bloom",
+    "florist"
+  ]
+}

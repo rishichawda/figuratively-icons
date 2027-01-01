@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "a plant of the desert",
+  "use": "Use it for a dry climate, a houseplant or a trip to the desert. For a plant that is just starting, use `sprout`.",
+  "mustShow": "cactus with two arms in a pot",
+  "moves": "the flower",
+  "not": {
+    "sprout": "grown, with spines",
+    "tree": "a desert plant, without leaves"
+  },
+  "tags": [
+    "desert",
+    "dry climate",
+    "drought",
+    "succulent"
+  ]
+}
