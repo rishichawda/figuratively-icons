@@ -1,0 +1,18 @@
+{
+  "area": "transport",
+  "standsFor": "a small load, or a crew on its way",
+  "use": "Show the last mile, a courier or a technician who comes to the customer. For large loads between two places, use `truck`.",
+  "mustShow": "one body with a sloping nose and a sliding door",
+  "moves": "wheels",
+  "not": {
+    "truck": "one body, small loads",
+    "ambulance": "no cross and no light",
+    "bus": "goods or a crew, not passengers"
+  },
+  "tags": [
+    "courier",
+    "delivery van",
+    "last mile",
+    "minibus"
+  ]
+}

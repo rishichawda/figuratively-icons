@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 8) scale(1)">
+    <g class="act">
+      <path d="M57 25H72V37H56Q53 37 53 34V29Q53 25 57 25Z" fill="rose.s"/>
+      <path d="M72 25H87Q91 25 91 29V34Q91 37 88 37H72V25Z" fill="blue"/>
+    </g>
+    <path d="M46 21L40 15M56 17L54 9" stroke="rose.s" stroke-width="4" data-area=""/>
+    <path d="M98 21L104 15M88 17L90 9" stroke="blue" stroke-width="4" data-area=""/>
+    <path d="M51.5 35H92.5Q95 35 95 37.5V38.5Q95 41 92.5 41H51.5Q49 41 49 38.5V37.5Q49 35 51.5 35Z" fill="slate"/>
+    <path d="M28 65L42 47.500C46.500 42.500 52 40 58.500 40H80C86.500 40 91.500 42 96 46L115 65Z" fill="white"/>
+    <path d="M5 94V80C5 72.500 9 68 17 66L29 63.500H113L126 65.500C134.500 67.500 139 73 139 81V94A8 8 0 0 1 131 102H13A8 8 0 0 1 5 94Z" fill="blue.d"/>
+    <path d="M50 63.5H93V93.5H50V63.5Z" fill="white"/>
+    <path d="M70 47H59.500C55 47 51.500 48.500 48.500 52L39.500 63H70ZM77 47H80.500C84.500 47 87.500 48.500 90.500 51.500L102 63H77Z" fill="blue"/>
+    <path d="M5 92H139V94A8 8 0 0 1 131 102H13A8 8 0 0 1 5 94Z" fill="slate"/>
+    <path d="M101 57H104.5Q107.5 57 107.5 60V61Q107.5 64 104.5 64H101Q98 64 98 61V60Q98 57 101 57Z" fill="slate"/>
+    <path d="M139 81C139 78 138.300 75.500 137 73.500H129.500A2.500 2.500 0 0 0 127 76V80A3 3 0 0 0 130 83H139Z" fill="amber"/>
+    <path d="M5 80C5 77.500 5.400 75.500 6.300 73.500H10A2 2 0 0 1 12 75.500V82A2 2 0 0 1 10 84H5Z" fill="rose.d"/>
+    <path d="M71.08 67.41Q71.5 66.5 71.92 67.41L74.58 73.09Q75 74 75.99 74.12L82.01 74.88Q83 75 82.26 75.68L77.74 79.82Q77 80.5 77.21 81.48L78.49 87.52Q78.7 88.5 77.83 88.01L72.37 84.99Q71.5 84.5 70.63 84.99L65.17 88.01Q64.3 88.5 64.51 87.52L65.79 81.48Q66 80.5 65.26 79.82L60.74 75.68Q60 75 60.99 74.88L67.01 74.12Q68 74 68.42 73.09Z" fill="amber"/>
+    <circle cx="35" cy="103" r="17" fill="page"/>
+    <circle cx="35" cy="103" r="14.5" fill="slate"/>
+    <circle cx="35" cy="103" r="6.96" fill="steel.l"/>
+    <circle cx="35" cy="103" r="2.47" fill="steel.d"/>
+    <circle cx="108" cy="103" r="17" fill="page"/>
+    <circle cx="108" cy="103" r="14.5" fill="slate"/>
+    <circle cx="108" cy="103" r="6.96" fill="steel.l"/>
+    <circle cx="108" cy="103" r="2.47" fill="steel.d"/>
+  </g>
+</svg>

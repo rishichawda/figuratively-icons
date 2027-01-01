@@ -1,0 +1,16 @@
+{
+  "variantOf": "car",
+  "differsBy": "addition",
+  "standsFor": "a ride with a driver",
+  "use": "Use it for a cab, a ride booked by phone or a trip paid by distance. For a private car, use `car`.",
+  "mustShow": "car with a roof sign and a chequered band",
+  "moves": "the roof sign",
+  "not": {},
+  "tags": [
+    "taxi",
+    "cab",
+    "ride hailing",
+    "ride share",
+    "chauffeur"
+  ]
+}

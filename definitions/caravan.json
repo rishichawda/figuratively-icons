@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "a home on wheels",
+  "use": "Use it for camping, a slow holiday or people who live on the road. For sleeping under canvas, use `tent`. For the car that pulls it, use `car`.",
+  "mustShow": "rounded trailer with a door, a window and a hitch",
+  "moves": "the wheel",
+  "not": {
+    "tent": "rolls, and has a door",
+    "bus": "a home, not a line"
+  },
+  "tags": [
+    "camper",
+    "trailer",
+    "motorhome",
+    "camping trip"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "the police on their way",
+  "use": "Use it for a patrol, an accident or a call for help. For the person, use `police-officer`. For any other emergency, use `siren`.",
+  "mustShow": "car with a light bar on the roof and a badge on the door",
+  "moves": "the light bar",
+  "not": {
+    "car": "a light bar and a badge",
+    "siren": "the car, not the alarm"
+  },
+  "tags": [
+    "patrol car",
+    "squad car",
+    "law enforcement",
+    "emergency call"
+  ]
+}

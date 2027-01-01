@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M112 112h26" stroke="steel.d" stroke-width="6" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <path d="M134 112v12" stroke="slate" stroke-width="6" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <path d="M8 112V52c0-16 10-24 26-24h56c18 0 26 14 28 40l2 44z" fill="white" stroke="white" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <path d="M8 84h111l1 28H8z" fill="amber" stroke="amber" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <rect x="20" y="44" width="36" height="28" rx="5" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <path d="M38 44v28" stroke="paper" stroke-width="3" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <rect x="70" y="44" width="30" height="68" rx="4" fill="paper" stroke="paper" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <rect x="76" y="51" width="18" height="18" rx="3" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <circle cx="94" cy="86" r="3" fill="slate" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <rect x="40" y="18" width="30" height="10" rx="3" fill="steel.d" stroke="steel.d" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <circle cx="40" cy="114" r="18" fill="page" stroke="page" stroke-width="7.614" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)" data-line=""/>
+  <circle cx="40" cy="114" r="18" fill="slate" stroke="slate" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)" class="act"/>
+  <circle cx="40" cy="114" r="7" fill="steel.l" stroke="steel.l" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 -0.9 -1.88)"/>
+  <g transform="translate(-0.9 -1.88) scale(0.98507)">
+    <path d="M9 84H69" stroke="amber.d" stroke-width="2.6"/>
+    <path d="M101 84H118" stroke="amber.d" stroke-width="2.6"/>
+    <path d="M8 90H9Q11 90 11 92V99Q11 101 9 101H8Q6 101 6 99V92Q6 90 8 90Z" fill="rose.d"/>
+    <path d="M71.5 109H98.5Q100 109 100 110.5V111.5Q100 113 98.5 113H71.5Q70 113 70 111.5V110.5Q70 109 71.5 109Z" fill="steel.d"/>
+    <circle cx="40" cy="114" r="2.2" fill="steel.d"/>
+  </g>
+</svg>

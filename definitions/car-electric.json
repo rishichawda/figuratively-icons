@@ -1,0 +1,15 @@
+{
+  "variantOf": "car",
+  "differsBy": "addition",
+  "standsFor": "driving on electricity",
+  "use": "Use it for an electric fleet, clean transport or a car at a charging point. For the point itself, use `charging-station`.",
+  "mustShow": "car with a bolt above it",
+  "moves": "the bolt",
+  "not": {},
+  "tags": [
+    "ev",
+    "electric vehicle",
+    "zero emission",
+    "e-mobility"
+  ]
+}

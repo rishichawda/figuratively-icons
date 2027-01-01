@@ -1,0 +1,15 @@
+{
+  "area": "transport",
+  "standsFor": "private transport by road",
+  "use": "Show a private trip, a rental or a fleet vehicle. In a map legend it stands for the route by road for one household.",
+  "mustShow": "side view with a cabin, a headlamp and two wheels",
+  "moves": "headlamp",
+  "not": {
+    "bus": "low with a sloped cabin"
+  },
+  "tags": [
+    "vehicle",
+    "automobile",
+    "drive"
+  ]
+}

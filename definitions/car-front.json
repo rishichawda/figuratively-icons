@@ -1,0 +1,15 @@
+{
+  "variantOf": "car",
+  "differsBy": "view",
+  "standsFor": "a car coming towards you",
+  "use": "Use it for traffic seen from the front, a parking place or the driver's side of a story. For a car on its way, use `car`.",
+  "mustShow": "front with a windscreen, lights and a grille",
+  "moves": "the lights",
+  "not": {},
+  "tags": [
+    "front view of a car",
+    "parking",
+    "oncoming",
+    "traffic"
+  ]
+}
