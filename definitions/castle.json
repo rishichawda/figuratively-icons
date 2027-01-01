@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a place that is well defended",
+  "use": "Use it for a place to visit, defence in layers or a system that is hard to enter. For protection as such, use `shield`. For a leading position, use `crown`.",
+  "mustShow": "walls with towers, a gate and flags",
+  "moves": "the gate",
+  "not": {
+    "shield": "a place, not a cover",
+    "tent": "built to last"
+  },
+  "tags": [
+    "fortress",
+    "stronghold",
+    "moat",
+    "defence in depth"
+  ]
+}

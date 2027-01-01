@@ -1,0 +1,15 @@
+{
+  "variantOf": "castle",
+  "differsBy": "state",
+  "standsFor": "a defence that has fallen",
+  "use": "Use it for a historic site, a lost position or something old left to decay. For one that stands, use `castle`. For old software that still runs, use `legacy-system`.",
+  "mustShow": "broken walls with one tower left",
+  "moves": "the broken tower",
+  "not": {},
+  "tags": [
+    "ruin",
+    "historic site",
+    "decay",
+    "collapsed fortress"
+  ]
+}

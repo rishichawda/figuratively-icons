@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a room paid for by the night",
+  "use": "Use it for a stay away from home, a booking or bookings that are confirmed. For sleep as such, use `bed`.",
+  "mustShow": "tall building with a star sign and an awning",
+  "moves": "the sign",
+  "not": {
+    "office": "people sleep here",
+    "home": "for a night, not to live in"
+  },
+  "tags": [
+    "accommodation",
+    "booking",
+    "hospitality",
+    "lodging"
+  ]
+}

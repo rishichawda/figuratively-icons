@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a fixed point that guides others",
+  "use": "Use it for a reference everyone steers by, a vision or a warning that is always lit. For choosing a way, use `signpost`.",
+  "mustShow": "striped tower with a beam of light",
+  "moves": "the beam",
+  "not": {
+    "signpost": "it guides from afar",
+    "siren": "always lit, not an emergency"
+  },
+  "tags": [
+    "beacon",
+    "guidance",
+    "north star",
+    "reference point"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "area": "places",
+  "standsFor": "a house that shows old and rare things",
+  "use": "Use it for an exhibition, a collection or culture on a trip. For a building of money or law, use `bank`. For a single work, use `photo` or `easel`.",
+  "mustShow": "building with columns, a banner and a vase on show",
+  "moves": "the vase",
+  "not": {
+    "bank": "shows a vase, keeps no money",
+    "school": "things to look at, not to read"
+  },
+  "tags": [
+    "exhibition",
+    "gallery",
+    "collection",
+    "heritage",
+    "culture"
+  ]
+}

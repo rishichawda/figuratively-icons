@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 126V28h10v10h10V28h10v10h10V28h8v98z" fill="steel.l" stroke="steel.l" stroke-width="2.5" transform="matrix(1 0 0 1 0 -9)"/>
+  <path d="M60 126V82l14-10 8 12 12-18 10 20 14-8 14 20v28z" fill="steel" stroke="steel" stroke-width="2.5" transform="matrix(1 0 0 1 0 -9)" class="act"/>
+  <path d="M28 126v-18a10 10 0 0 1 20 0v18z" fill="slate" stroke="slate" stroke-width="2.5" transform="matrix(1 0 0 1 0 -9)"/>
+  <rect x="30" y="58" width="14" height="18" rx="7" fill="slate" stroke="slate" stroke-width="2.5" transform="matrix(1 0 0 1 0 -9)"/>
+  <path d="M74 100h14M96 112h14M16 88h12M44 92h12" stroke="steel.s" stroke-width="3" transform="matrix(1 0 0 1 0 -9)"/>
+  <rect x="6" y="124" width="132" height="12" rx="5" fill="green.d" stroke="green.d" stroke-width="2.5" transform="matrix(1 0 0 1 0 -9)"/>
+  <rect x="96" y="114" width="20" height="11" rx="3" fill="steel" stroke="steel" stroke-width="2.5" transform="matrix(1 0 0 1 0 -9)"/>
+  <rect x="116" y="118" width="14" height="8" rx="3" fill="steel.l" stroke="steel.l" stroke-width="2.5" transform="matrix(1 0 0 1 0 -9)"/>
+  <path d="M124 90V78" stroke="green.d" stroke-width="3.5" transform="matrix(1 0 0 1 0 -9)"/>
+  <path d="M124 80c-6-6-6-14 0-18 6 6 6 12 0 18z" fill="green" stroke="green" stroke-width="2.5" transform="matrix(1 0 0 1 0 -9)"/>
+  <path d="M12 60H22M40 46H50M14 86H24" stroke="steel" stroke-width="2.6" data-area=""/>
+  <path d="M72 112H84M112 116H122" stroke="steel.s" stroke-width="2.6" data-area=""/>
+  <path d="M60 128C56 112 62 100 60 88C66 92 67 100 65 108C72 108 72 116 68 120L70 128Z" fill="green"/>
+  <path d="M118 128Q120 118 125 121Q128 112 132 120Q138 118 137 128Z" fill="green"/>
+</svg>
