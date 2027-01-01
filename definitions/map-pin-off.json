@@ -1,0 +1,14 @@
+{
+  "variantOf": "map-pin",
+  "differsBy": "state",
+  "standsFor": "a position that is not shared",
+  "use": "Use it for tracking that is turned off, a place without a signal or an address kept private. For a place, use `map-pin`.",
+  "mustShow": "pin with a line across it",
+  "moves": "the line",
+  "not": {},
+  "tags": [
+    "location disabled",
+    "tracking off",
+    "gps off"
+  ]
+}

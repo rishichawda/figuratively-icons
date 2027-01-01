@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "a drawing of an area with a route",
+  "use": "Show a region, a route or a plan with several places on it. It suits travel guides, site plans and roadmaps in the literal sense.",
+  "mustShow": "folded sheet with a dashed route and an end mark",
+  "moves": "route",
+  "not": {
+    "map-pin": "the whole area, not one place"
+  },
+  "tags": [
+    "route",
+    "area",
+    "plan",
+    "navigation"
+  ]
+}

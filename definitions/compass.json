@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "direction or guiding principle",
+  "use": "Use it for a guiding principle, a strategy or an exploration without a fixed route. It also marks navigation tools and orientation guides.",
+  "mustShow": "round case with a two-coloured needle",
+  "moves": "needle",
+  "not": {
+    "clock": "one two-tone needle, no hour ticks"
+  },
+  "tags": [
+    "direction",
+    "navigate",
+    "explore",
+    "strategy"
+  ]
+}

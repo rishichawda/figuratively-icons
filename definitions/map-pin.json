@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "one place",
+  "use": "Mark an office, a meeting place or a delivery address. For a whole route, use `map`.",
+  "mustShow": "drop-shaped marker over its shadow ring",
+  "moves": "ring",
+  "not": {
+    "map": "one place, not the area"
+  },
+  "tags": [
+    "location",
+    "address",
+    "place",
+    "marker"
+  ]
+}
