@@ -1,0 +1,15 @@
+{
+  "variantOf": "laptop",
+  "differsBy": "state",
+  "standsFor": "work that is over for today",
+  "use": "Use it for time off, a device in standby or a laptop ready to be carried. For work in progress, use `laptop`.",
+  "mustShow": "shut laptop seen from above, with a mark and a sticker on its lid",
+  "moves": "the mark on its lid",
+  "not": {},
+  "tags": [
+    "closed laptop",
+    "offline",
+    "log off",
+    "standby"
+  ]
+}

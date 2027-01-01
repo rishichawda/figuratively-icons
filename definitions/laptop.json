@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "a personal computer that is carried",
+  "use": "Use it for the computer a developer or a remote worker carries. It fits the start of a deployment flow, before code reaches a server.",
+  "mustShow": "screen hinged on a keyboard deck",
+  "moves": "the window on screen",
+  "not": {
+    "desktop": "a deck, not a stand"
+  },
+  "tags": [
+    "computer",
+    "notebook computer",
+    "developer",
+    "workstation"
+  ]
+}

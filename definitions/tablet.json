@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "a touch screen used with two hands or a stylus",
+  "use": "Show a touch device larger than a phone, such as one used for drawing, reading or taking orders. It suits forms filled in on site.",
+  "mustShow": "wide slab with a drawing and a stylus",
+  "moves": "drawing",
+  "not": {
+    "phone": "wide, with a stylus"
+  },
+  "tags": [
+    "ipad",
+    "touch",
+    "stylus",
+    "slate"
+  ]
+}

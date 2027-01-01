@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "a computer that stays at a desk",
+  "use": "Show a workstation or an office computer. For a public screen where people serve themselves, use `kiosk`. In a list of supported devices it sits beside `laptop` and `phone`.",
+  "mustShow": "monitor on a stand with a tower beside it",
+  "moves": "tower light",
+  "not": {
+    "laptop": "a stand and a tower",
+    "tv": "no aerials"
+  },
+  "tags": [
+    "computer",
+    "monitor",
+    "workstation",
+    "pc"
+  ]
+}

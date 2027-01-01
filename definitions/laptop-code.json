@@ -1,0 +1,15 @@
+{
+  "variantOf": "laptop",
+  "differsBy": "addition",
+  "standsFor": "writing software",
+  "use": "Use it for a developer at work, a coding course or remote programming. For the code itself, use `code`.",
+  "mustShow": "laptop with angle brackets on its screen",
+  "moves": "the brackets",
+  "not": {},
+  "tags": [
+    "coding",
+    "developer at work",
+    "programming laptop",
+    "software development"
+  ]
+}
