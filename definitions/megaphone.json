@@ -1,0 +1,16 @@
+{
+  "area": "communication",
+  "standsFor": "an announcement to many",
+  "use": "Use it for a launch message, a marketing campaign or a notice to all staff. One sender talks and many people listen.",
+  "mustShow": "cone with a handle and sound lines",
+  "moves": "sound lines",
+  "not": {
+    "speaker": "it is held and aimed, a speaker stands"
+  },
+  "tags": [
+    "announce",
+    "campaign",
+    "broadcast",
+    "marketing"
+  ]
+}

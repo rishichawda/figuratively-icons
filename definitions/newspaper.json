@@ -1,0 +1,16 @@
+{
+  "area": "communication",
+  "standsFor": "published news",
+  "use": "Show press coverage, a news feed or an article published for the public. A company's own report is better shown as `document`.",
+  "mustShow": "folded front page with a masthead, picture and columns",
+  "moves": "the picture",
+  "not": {
+    "document": "masthead and columns, no folded corner"
+  },
+  "tags": [
+    "news",
+    "press",
+    "article",
+    "media"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "variantOf": "bell",
+  "differsBy": "state",
+  "standsFor": "a notice going out now",
+  "use": "Show the moment a reminder fires or a system calls for attention, for example when a limit is passed. A time set in advance is `alarm`.",
+  "mustShow": "tilted bell with sound lines on both sides",
+  "moves": "sound lines",
+  "not": {
+    "alarm": "an event, not a time that was set"
+  },
+  "tags": [
+    "alert",
+    "ring",
+    "reminder due",
+    "trigger"
+  ]
+}

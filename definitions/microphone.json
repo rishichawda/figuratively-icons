@@ -1,0 +1,16 @@
+{
+  "area": "communication",
+  "standsFor": "recording or speaking to an audience",
+  "use": "Mark a podcast, an interview or a voice recording. It can also stand for the speaker's slot in an event programme.",
+  "mustShow": "capsule microphone on a stand",
+  "moves": "the level bars",
+  "not": {
+    "speaker": "takes sound in"
+  },
+  "tags": [
+    "record",
+    "podcast",
+    "voice",
+    "speech"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "variantOf": "bell",
+  "differsBy": "state",
+  "mark": "dot",
+  "standsFor": "a notice nobody has read yet",
+  "use": "Show that something new is waiting for a person, such as an unread comment or a changed order. Once it has been read, go back to `bell`.",
+  "mustShow": "bell with a red dot",
+  "moves": "the dot",
+  "not": {
+    "mail-notification": "a notice inside a product, not a message"
+  },
+  "tags": [
+    "notification",
+    "unread",
+    "badge",
+    "new"
+  ]
+}

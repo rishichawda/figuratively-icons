@@ -1,0 +1,15 @@
+{
+  "variantOf": "microphone",
+  "differsBy": "state",
+  "mark": "off",
+  "standsFor": "a voice nobody can hear",
+  "use": "Use it for a muted person in a call, a recording that is paused or no right to speak. For speech, use `microphone`.",
+  "mustShow": "microphone with the off mark",
+  "moves": "the line",
+  "not": {},
+  "tags": [
+    "muted",
+    "mic off",
+    "silenced"
+  ]
+}

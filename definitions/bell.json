@@ -1,0 +1,16 @@
+{
+  "area": "communication",
+  "standsFor": "a notice or reminder",
+  "use": "Put it where a system tells a person something without waking them, such as a reminder or a list of notices. For an incident that needs action now, use `siren`.",
+  "mustShow": "bell with a clapper",
+  "moves": "clapper",
+  "not": {
+    "siren": "a notice, not an emergency"
+  },
+  "tags": [
+    "notification",
+    "reminder",
+    "alert",
+    "subscribe"
+  ]
+}

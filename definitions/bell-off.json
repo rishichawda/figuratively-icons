@@ -1,0 +1,16 @@
+{
+  "variantOf": "bell",
+  "differsBy": "state",
+  "mark": "off",
+  "standsFor": "notices turned off",
+  "use": "Show muted reminders, quiet hours or a person who has unsubscribed. Things still happen, but nobody is told.",
+  "mustShow": "bell with a line across",
+  "moves": "the line",
+  "not": {},
+  "tags": [
+    "mute",
+    "silence",
+    "do not disturb",
+    "unsubscribe"
+  ]
+}
