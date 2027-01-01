@@ -1,0 +1,15 @@
+{
+  "variantOf": "service",
+  "differsBy": "state",
+  "mark": "cross",
+  "standsFor": "a service that does not answer",
+  "use": "Use it for an incident, a failed deployment or a dependency that is missing. For a service in general, use `service`.",
+  "mustShow": "service with the cross mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "incident",
+    "unavailable",
+    "service outage"
+  ]
+}

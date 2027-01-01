@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a running service",
+  "use": "Use it for a program that is up and answering without a screen, such as the backend in an architecture diagram. The machine it runs on is `server`.",
+  "mustShow": "hexagon with two request rows",
+  "moves": "row lines",
+  "not": {
+    "server": "the software, not the machine",
+    "app": "answers other programs, not a person"
+  },
+  "tags": [
+    "microservice",
+    "backend",
+    "api server",
+    "process"
+  ]
+}

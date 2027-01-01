@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "one large program that does everything",
+  "use": "Show an application whose parts can only be changed and released together. For the small parts it is split into, use `service`. For one program people work in, use `app`.",
+  "mustShow": "one tall block with every function inside it",
+  "moves": "the light in the block",
+  "not": {
+    "service": "everything in one",
+    "legacy-system": "large, not old"
+  },
+  "tags": [
+    "single codebase",
+    "one big application",
+    "monolithic"
+  ]
+}

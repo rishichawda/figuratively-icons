@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "the shared base that other services stand on",
+  "use": "Use it for a platform team, basic infrastructure or tools that every product builds on. For levels that lie on each other, use `layers`.",
+  "mustShow": "wide base plate that carries three apps",
+  "moves": "the middle app",
+  "not": {
+    "layers": "one base with separate things on it",
+    "service": "what is underneath, not what is called"
+  },
+  "tags": [
+    "infrastructure",
+    "foundation",
+    "basic services",
+    "platform team"
+  ]
+}

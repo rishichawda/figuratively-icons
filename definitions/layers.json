@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "things stacked in levels",
+  "use": "Explain a stack, such as network layers or a map with overlays, where each level rests on the one below. Order matters from bottom to top.",
+  "mustShow": "three flat sheets one above another",
+  "moves": "top sheet",
+  "not": {
+    "puzzle": "one above another"
+  },
+  "tags": [
+    "stack",
+    "tiers",
+    "levels",
+    "architecture"
+  ]
+}

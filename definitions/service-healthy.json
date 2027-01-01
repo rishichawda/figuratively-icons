@@ -1,0 +1,15 @@
+{
+  "variantOf": "service",
+  "differsBy": "state",
+  "mark": "check",
+  "standsFor": "a service that answers as it should",
+  "use": "Use it for a passed health check, a deployment that went well or a status page with good news. For a service in general, use `service`.",
+  "mustShow": "service with the check mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "health check",
+    "available",
+    "up and running"
+  ]
+}
