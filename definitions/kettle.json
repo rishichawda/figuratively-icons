@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "water about to boil",
+  "use": "Show a kitchen, a short wait or water for tea and noodles. For the drink itself, use `coffee`. For tea on the table, use `teapot`.",
+  "mustShow": "kettle with a spout and steam",
+  "moves": "the steam",
+  "not": {
+    "cooking-pot": "water only",
+    "coffee": "not ready yet"
+  },
+  "tags": [
+    "boil",
+    "hot water",
+    "steam",
+    "stovetop"
+  ]
+}

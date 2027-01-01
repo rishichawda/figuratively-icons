@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "something quick from the machine",
+  "use": "Use it for breakfast, or for the short notice that pops up on a screen. For warm drinks and meals, use `microwave`. For the loaf, use `bread`.",
+  "mustShow": "toaster with two slices popping up",
+  "moves": "the slices",
+  "not": {
+    "microwave": "for bread, not for a cup",
+    "bread": "the machine, not the loaf"
+  },
+  "tags": [
+    "breakfast",
+    "toast notification",
+    "pop-up notice",
+    "toasted bread"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "tea for more than one",
+  "use": "Use it for a tea break, a guest who stays or a quiet hour. For boiling water, use `kettle`. For one hot drink, use `coffee`.",
+  "mustShow": "round pot with a spout, a handle and a lid",
+  "moves": "the lid",
+  "not": {
+    "kettle": "stands on the table, not on the stove",
+    "coffee": "a pot for several people"
+  },
+  "tags": [
+    "tea",
+    "tea time",
+    "tea break",
+    "hospitality"
+  ]
+}
