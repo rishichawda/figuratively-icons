@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "reaching a place no road leads to",
+  "use": "Use it for a rescue, an inspection from above or quick transport of a few. For scheduled flights, use `plane`.",
+  "mustShow": "cabin with a rotor above and a tail",
+  "moves": "the rotor",
+  "not": {
+    "plane": "it lands anywhere",
+    "drone": "with people on board"
+  },
+  "tags": [
+    "rescue flight",
+    "air ambulance",
+    "chopper",
+    "aerial support"
+  ]
+}

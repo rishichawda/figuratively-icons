@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="59" cy="129" r="10" fill="steel.l"/>
+  <circle cx="85" cy="129" r="10" fill="steel.l"/>
+  <circle cx="72" cy="131" r="9" fill="steel.l"/>
+  <circle cx="24" cy="124" r="13" fill="steel.l" stroke="steel.l" stroke-width="2.642" transform="matrix(0.9462 0 0 0.9462 3.87 4.58)"/>
+  <circle cx="46" cy="126" r="14" fill="steel" stroke="steel" stroke-width="2.642" transform="matrix(0.9462 0 0 0.9462 3.87 4.58)"/>
+  <circle cx="98" cy="126" r="14" fill="steel" stroke="steel" stroke-width="2.642" transform="matrix(0.9462 0 0 0.9462 3.87 4.58)"/>
+  <circle cx="120" cy="124" r="13" fill="steel.l" stroke="steel.l" stroke-width="2.642" transform="matrix(0.9462 0 0 0.9462 3.87 4.58)"/>
+  <circle cx="72" cy="130" r="7" fill="steel.l" stroke="steel.l" stroke-width="2.642" transform="matrix(0.9462 0 0 0.9462 3.87 4.58)"/>
+  <path d="M46 66L22 92v22l24-12zM98 66l24 26v22l-24-12z" fill="rose.d" stroke="rose.d" stroke-width="3.476" transform="matrix(0.7191 0 0 0.7191 19.9561 2.6875)"/>
+  <path d="M72 6c18 14 27 34 27 58v36H45V64c0-24 9-44 27-58z" fill="white" stroke="white" stroke-width="3.476" transform="matrix(0.7191 0 0 0.7191 19.9561 2.6875)"/>
+  <path d="M72 6c11 9 19 20 23 33H49C53 26 61 15 72 6z" fill="rose.s" stroke="rose.s" stroke-width="3.476" transform="matrix(0.7191 0 0 0.7191 19.9561 2.6875)"/>
+  <rect x="54" y="98" width="36" height="10" rx="4" fill="slate" stroke="slate" stroke-width="3.476" transform="matrix(0.7191 0 0 0.7191 19.9561 2.6875)"/>
+  <circle cx="72" cy="62" r="13" fill="steel.d" stroke="steel.d" stroke-width="3.476" transform="matrix(0.7191 0 0 0.7191 19.9561 2.6875)"/>
+  <circle cx="72" cy="62" r="7" fill="blue" transform="matrix(0.7191 0 0 0.7191 19.9561 2.6875)"/>
+  <path d="M56 80h32c0 18-8 24-16 42-8-18-16-24-16-42z" fill="orange" stroke="orange" stroke-width="2.642" transform="matrix(0.9462 0 0 0.9462 3.87 4.58)" class="act"/>
+  <path d="M65 82h14c0 10-4 14-7 22-3-8-7-12-7-22z" fill="lemon" transform="matrix(0.9462 0 0 0.9462 3.87 4.58)"/>
+  <circle cx="35" cy="131" r="8" fill="steel.l"/>
+  <circle cx="109" cy="131" r="8" fill="steel.l"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "travel or freight by air",
+  "use": "Show a flight, air freight or an international trip. In a delivery comparison it is the fast and costly option beside `ship`.",
+  "mustShow": "airliner seen from above",
+  "moves": "wing lights",
+  "not": {
+    "rocket": "wings and a tail, flies level"
+  },
+  "tags": [
+    "flight",
+    "airport",
+    "travel",
+    "airline"
+  ]
+}

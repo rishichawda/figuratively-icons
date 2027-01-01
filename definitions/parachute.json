@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "a safe way down",
+  "use": "Use it for a soft landing, help dropped from the air or a jump with some courage. For cover against bad weather, use `umbrella`. For a second system that takes over, use `failover`.",
+  "mustShow": "striped canopy with lines and a load",
+  "moves": "the load",
+  "not": {
+    "umbrella": "it brings something down safely",
+    "hot-air-balloon": "down, not up"
+  },
+  "tags": [
+    "soft landing",
+    "airdrop",
+    "skydiving",
+    "relief supplies"
+  ]
+}

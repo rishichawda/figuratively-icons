@@ -1,0 +1,15 @@
+{
+  "variantOf": "plane",
+  "differsBy": "state",
+  "standsFor": "a flight that is coming in",
+  "use": "Use it for an arrival, the end of a trip or a pick-up at the airport. For the departure, use `plane-takeoff`.",
+  "mustShow": "aircraft sinking towards a runway",
+  "moves": "the aircraft",
+  "not": {},
+  "tags": [
+    "arrival",
+    "touchdown",
+    "arriving flight",
+    "land"
+  ]
+}

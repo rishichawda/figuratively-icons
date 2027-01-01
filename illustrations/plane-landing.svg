@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(2 4) scale(0.98)">
+    <g transform="rotate(16 72 60)">
+      <path d="M118 68V80" stroke="slate" stroke-width="3.4"/>
+      <circle cx="118" cy="82" r="4.6" fill="slate"/>
+      <path d="M93 70V83" stroke="slate" stroke-width="3.4"/>
+      <circle cx="93" cy="85" r="5" fill="slate"/>
+      <g class="act">
+        <path d="M77.63 44.91Q79 47 81.5 47L92.5 47Q95 47 93.31 45.15L75.69 25.85Q74 24 71.5 24L66.5 24Q64 24 65.37 26.09Z" fill="blue.d"/>
+        <path d="M8.72 19.39Q8 17 10.5 17L19.5 17Q22 17 23.48 19.02L42.52 44.98Q44 47 41.5 47L19.5 47Q17 47 16.28 44.61Z" fill="blue.d"/>
+        <path d="M11 49C11 46.500 13 45 16 45H100C119 45 135 53 135 60.500C135 68 122 72 106 72H42C28 72 14 63 11 49Z" fill="white"/>
+        <path d="M22.49 54.31Q24 53 26 53L40 53Q42 53 40.28 54.02L21.72 64.98Q20 66 18 66L11 66Q9 66 10.51 64.69Z" fill="blue.s"/>
+        <path d="M115 50.500C121 52 126.500 54.500 130 57.500H112Z" fill="slate"/>
+        <path d="M47 65H124" stroke="blue" stroke-width="2.6"/>
+        <circle cx="56" cy="55.5" r="2.1" fill="slate"/>
+        <circle cx="64" cy="55.5" r="2.1" fill="slate"/>
+        <circle cx="72" cy="55.5" r="2.1" fill="slate"/>
+        <circle cx="80" cy="55.5" r="2.1" fill="slate"/>
+        <circle cx="88" cy="55.5" r="2.1" fill="slate"/>
+        <circle cx="96" cy="55.5" r="2.1" fill="slate"/>
+        <path d="M61 71H74Q79 71 79 76V77Q79 82 74 82H61Q56 82 56 77V76Q56 71 61 71Z" fill="steel.d"/>
+        <path d="M77 71H77Q79 71 79 73V80Q79 82 77 82H77Q75 82 75 80V73Q75 71 77 71Z" fill="slate"/>
+        <path d="M60.35 63.88Q62 62 64.5 62L89.5 62Q92 62 89.97 63.46L48.03 93.54Q46 95 43.5 95L35.5 95Q33 95 34.65 93.12Z" fill="blue.s"/>
+      </g>
+    </g>
+  </g>
+  <path d="M10 124H134Q138 124 138 128V132Q138 136 134 136H10Q6 136 6 132V128Q6 124 10 124Z" fill="slate"/>
+  <path d="M20 130H36M54 130H70M88 130H104M122 130H126" stroke="paper" stroke-width="3.6"/>
+</svg>

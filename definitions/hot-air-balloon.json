@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "rising slowly and looking far",
+  "use": "Show an overview from above, a gentle start or a trip with a wide view. For a party, use `balloon`. For growth in figures, use `line-chart`.",
+  "mustShow": "striped envelope with a basket",
+  "moves": "the basket",
+  "not": {
+    "balloon": "it carries people",
+    "rocket": "slow, not fast"
+  },
+  "tags": [
+    "overview",
+    "ascent",
+    "adventure",
+    "lift off gently"
+  ]
+}

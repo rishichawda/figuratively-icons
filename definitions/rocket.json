@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "a launch",
+  "use": "Mark the day a product goes live, a startup or a real space launch. Save it for one big moment, because it loses force when repeated.",
+  "mustShow": "upright rocket with a window, fins and flame",
+  "moves": "flame",
+  "not": {
+    "plane": "upright, on a flame"
+  },
+  "tags": [
+    "launch",
+    "startup",
+    "deploy",
+    "space"
+  ]
+}

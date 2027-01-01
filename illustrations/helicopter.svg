@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M70 48L128 43V53L86 82H60Z" fill="amber"/>
+  <path d="M116.62 27.93Q116 25 119 25L129 25Q132 25 132.45 27.97L136.55 55.03Q137 58 134 58L126 58Q123 58 122.38 55.07Z" fill="blue.d"/>
+  <circle cx="128" cy="46" r="6" fill="steel.l"/>
+  <path d="M128 33V59" stroke="slate" stroke-width="3.4"/>
+  <path d="M44 36H68Q74 36 74 42V44Q74 50 68 50H44Q38 50 38 44V42Q38 36 44 36Z" fill="steel.d"/>
+  <path d="M56 38V22" stroke="slate" stroke-width="6"/>
+  <path d="M7 20H114" stroke="slate" stroke-width="6.5" class="act"/>
+  <path d="M52 13.5H60Q64 13.5 64 17.5V21.5Q64 25.5 60 25.5H52Q48 25.5 48 21.5V17.5Q48 13.5 52 13.5Z" fill="steel.d"/>
+  <path d="M34 98L31 118M70 98L73 118" stroke="slate" stroke-width="5" data-area=""/>
+  <path d="M11 119H88C93 119 96 117 97.500 113" stroke="slate" stroke-width="6" data-area=""/>
+  <path d="M9 80C9 59 28 45 50 45H74C91 45 99 56 99 72C99 91 87 101 68 101H30C17 101 9 93 9 80Z" fill="amber"/>
+  <path d="M95.713 87.000C90.920 96.223 81.132 101.000 68.000 101.000H30C19.530 101.000 12.303 95.811 9.887 87.000Z" fill="blue.d"/>
+  <path d="M16.500 76C18.500 63 31 53 47 52.500V76Z" fill="blue.l"/>
+  <path d="M60 54H72Q76 54 76 58V70Q76 74 72 74H60Q56 74 56 70V58Q56 54 60 54Z" fill="blue.l"/>
+  <path d="M51.500 52V86M80.500 54V86" stroke="amber.d" stroke-width="2.4" data-area=""/>
+  <path d="M58.6 79H63.4Q65 79 65 80.6V80.6Q65 82.2 63.4 82.2H58.6Q57 82.2 57 80.6V80.6Q57 79 58.6 79Z" fill="amber.d"/>
+</svg>

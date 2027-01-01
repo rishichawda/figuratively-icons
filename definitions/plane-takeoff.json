@@ -1,0 +1,15 @@
+{
+  "variantOf": "plane",
+  "differsBy": "state",
+  "standsFor": "a flight that is leaving",
+  "use": "Use it for a departure, the start of a trip or a launch by an airline. For the arrival, use `plane-landing`.",
+  "mustShow": "aircraft climbing from a runway",
+  "moves": "the aircraft",
+  "not": {},
+  "tags": [
+    "departure",
+    "take off",
+    "departing flight",
+    "lift off"
+  ]
+}

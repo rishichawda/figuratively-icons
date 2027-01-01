@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M54 102L60 118M90 102L84 118M66 104V118M78 104V118" stroke="cocoa.d" stroke-width="2.6" data-area=""/>
+  <path d="M72 6C104 6 126 27 126 53C126 75 103 88 92 101H52C41 88 18 75 18 53C18 27 40 6 72 6Z" fill="blue.s"/>
+  <path d="M72 6C95.04 6 110.88 27 110.88 53C110.88 75 94.32 88 86.4 101H57.6C49.68 88 33.12 75 33.12 53C33.12 27 48.96 6 72 6Z" fill="amber"/>
+  <path d="M72 6C85.44 6 94.68 27 94.68 53C94.68 75 85.02 88 80.4 101H63.6C58.98 88 49.32 75 49.32 53C49.32 27 58.56 6 72 6Z" fill="orange"/>
+  <path d="M72 6C76.48 6 79.56 27 79.56 53C79.56 75 76.34 88 74.8 101H69.2C67.66 88 64.44 75 64.44 53C64.44 27 67.52 6 72 6Z" fill="white"/>
+  <path d="M50.59 100.38Q50 99 51.5 99L92.5 99Q94 99 93.41 100.38L91.59 104.62Q91 106 89.5 106L54.5 106Q53 106 52.41 104.62Z" fill="orange.d"/>
+  <path d="M72 104C77 109 76 115.500 72 116C68 115.500 67 109 72 104Z" fill="orange"/>
+  <g class="act">
+    <path d="M57 118H87L85 135A4 4 0 0 1 81 138.500H63A4 4 0 0 1 59 135Z" fill="cocoa"/>
+    <path d="M60 126H84M61 132H83" stroke="cocoa.d" stroke-width="2" data-area=""/>
+    <path d="M56.5 115.5H87.5Q90 115.5 90 118V118Q90 120.5 87.5 120.5H56.5Q54 120.5 54 118V118Q54 115.5 56.5 115.5Z" fill="cocoa.d"/>
+  </g>
+</svg>

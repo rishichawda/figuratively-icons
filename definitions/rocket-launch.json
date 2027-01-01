@@ -1,0 +1,15 @@
+{
+  "variantOf": "rocket",
+  "differsBy": "state",
+  "standsFor": "a launch that is under way",
+  "use": "Use it for the moment of release, a start with full force or a product going live now. For the plan to launch, use `rocket`.",
+  "mustShow": "rocket rising on fire and smoke",
+  "moves": "the fire",
+  "not": {},
+  "tags": [
+    "lift-off",
+    "go live",
+    "launching",
+    "release day"
+  ]
+}
