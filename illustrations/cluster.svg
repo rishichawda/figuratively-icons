@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="72" cy="79" r="45" stroke="blue.l" stroke-width="7"/>
+  <path d="M72 40V79M36 101L72 79L108 101" stroke="steel.d" stroke-width="5" data-area=""/>
+  <g transform="translate(49 9) scale(1)">
+    <path d="M7 0H39Q46 0 46 7V31Q46 38 39 38H7Q0 38 0 31V7Q0 0 7 0Z" fill="steel"/>
+    <path d="M8 5.5H38Q41 5.5 41 8.5V14Q41 17 38 17H8Q5 17 5 14V8.5Q5 5.5 8 5.5Z" fill="slate"/>
+    <path d="M8 21H38Q41 21 41 24V29.5Q41 32.5 38 32.5H8Q5 32.5 5 29.5V24Q5 21 8 21Z" fill="slate"/>
+    <circle cx="11.5" cy="11.25" r="2.4" fill="green"/>
+    <circle cx="11.5" cy="26.75" r="2.4" fill="amber"/>
+    <path d="M19 11.250H34M19 26.750H34" stroke="steel.l" stroke-width="3" data-area=""/>
+  </g>
+  <g transform="translate(5 90) scale(1)">
+    <path d="M7 0H39Q46 0 46 7V31Q46 38 39 38H7Q0 38 0 31V7Q0 0 7 0Z" fill="steel"/>
+    <path d="M8 5.5H38Q41 5.5 41 8.5V14Q41 17 38 17H8Q5 17 5 14V8.5Q5 5.5 8 5.5Z" fill="slate"/>
+    <path d="M8 21H38Q41 21 41 24V29.5Q41 32.5 38 32.5H8Q5 32.5 5 29.5V24Q5 21 8 21Z" fill="slate"/>
+    <circle cx="11.5" cy="11.25" r="2.4" fill="green"/>
+    <circle cx="11.5" cy="26.75" r="2.4" fill="amber"/>
+    <path d="M19 11.250H34M19 26.750H34" stroke="steel.l" stroke-width="3" data-area=""/>
+  </g>
+  <g transform="translate(93 90) scale(1)">
+    <path d="M7 0H39Q46 0 46 7V31Q46 38 39 38H7Q0 38 0 31V7Q0 0 7 0Z" fill="steel"/>
+    <path d="M8 5.5H38Q41 5.5 41 8.5V14Q41 17 38 17H8Q5 17 5 14V8.5Q5 5.5 8 5.5Z" fill="slate"/>
+    <path d="M8 21H38Q41 21 41 24V29.5Q41 32.5 38 32.5H8Q5 32.5 5 29.5V24Q5 21 8 21Z" fill="slate"/>
+    <circle cx="11.5" cy="11.25" r="2.4" fill="green"/>
+    <circle cx="11.5" cy="26.75" r="2.4" fill="amber"/>
+    <path d="M19 11.250H34M19 26.750H34" stroke="steel.l" stroke-width="3" data-area=""/>
+  </g>
+  <circle cx="72" cy="79" r="17.5" fill="page"/>
+  <circle cx="72" cy="79" r="15" fill="blue" class="act"/>
+  <circle cx="72" cy="79" r="6" fill="paper"/>
+</svg>

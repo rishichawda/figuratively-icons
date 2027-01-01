@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "several machines that act as one",
+  "use": "Use it for a set of nodes that share the work and stand in for each other when one fails. For a single machine, use `server`.",
+  "mustShow": "three machines joined in a ring around a hub",
+  "moves": "the hub",
+  "markAt": "top-right",
+  "not": {
+    "server": "many machines, not one",
+    "team": "machines, not people"
+  },
+  "tags": [
+    "nodes",
+    "high availability",
+    "replicas",
+    "orchestration"
+  ]
+}

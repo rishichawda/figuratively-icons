@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a place to try things without harm",
+  "use": "Use it for a test environment, a free trial or code that runs cut off from everything else. For a planned test with a result, use `flask`.",
+  "mustShow": "wooden box of sand with a castle and a spade",
+  "moves": "the spade",
+  "not": {
+    "flask": "free play, not a measured test",
+    "castle": "a toy, not a stronghold"
+  },
+  "tags": [
+    "test environment",
+    "isolation",
+    "playground",
+    "staging"
+  ]
+}

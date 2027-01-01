@@ -1,0 +1,15 @@
+{
+  "variantOf": "pod",
+  "differsBy": "state",
+  "mark": "cross",
+  "standsFor": "a running unit that fell over",
+  "use": "Use it for a crash loop, a failed start or memory that ran out. For one that runs, use `pod`.",
+  "mustShow": "pod with the cross mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "crash loop",
+    "evicted",
+    "restart needed"
+  ]
+}

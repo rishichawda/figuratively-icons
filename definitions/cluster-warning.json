@@ -1,0 +1,15 @@
+{
+  "variantOf": "cluster",
+  "differsBy": "state",
+  "mark": "warning",
+  "standsFor": "a group of machines with a problem",
+  "use": "Use it for a node that is lost, too little capacity or an upgrade that is due. For normal running, use `cluster`.",
+  "mustShow": "cluster with the warning mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "node lost",
+    "capacity warning",
+    "degraded cluster"
+  ]
+}

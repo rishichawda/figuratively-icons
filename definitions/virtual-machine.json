@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "a computer that exists only inside another",
+  "use": "Show a guest system on a shared host, a desktop reached from elsewhere, or a disposable build machine. For the physical host, use `server`.",
+  "mustShow": "screen with a smaller computer inside it",
+  "moves": "the inner computer",
+  "not": {
+    "desktop": "a machine inside a machine"
+  },
+  "tags": [
+    "vm",
+    "hypervisor",
+    "guest",
+    "virtualisation"
+  ]
+}

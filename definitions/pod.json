@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a small group of containers that run together",
+  "use": "Show the smallest unit a cluster schedules: one or more containers that share a network and live and die together. For one sealed unit, use `container`.",
+  "mustShow": "capsule with two boxes inside",
+  "moves": "the lights",
+  "not": {
+    "container": "the shell around the boxes, not one box",
+    "service": "what runs, not what a client calls"
+  },
+  "tags": [
+    "kubernetes",
+    "sidecar",
+    "workload",
+    "replica"
+  ]
+}
