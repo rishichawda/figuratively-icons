@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="72" cy="72" r="68" fill="steel.d"/>
+  <circle cx="72" cy="72" r="65" fill="steel"/>
+  <path d="M72 8V13M72 131V136M8 72H13M131 72H136M26.700 26.700L30.300 30.300M113.700 113.700L117.300 117.300M26.700 117.300L30.300 113.700M113.700 30.300L117.300 26.700" stroke="slate" stroke-width="2.5" data-area=""/>
+  <circle cx="72" cy="72" r="56" fill="ink"/>
+  <path d="M72 72V16A56 56 0 0 1 111.600 32.400Z" fill="green.s" class="act"/>
+  <path d="M72 72L111.600 32.400A56 56 0 0 1 128 72Z" fill="green"/>
+  <circle cx="72" cy="72" r="56" stroke="green.d" stroke-width="2"/>
+  <circle cx="72" cy="72" r="38" stroke="green.d" stroke-width="2.5"/>
+  <circle cx="72" cy="72" r="20" stroke="green.d" stroke-width="2.5"/>
+  <path d="M72 17V127M17 72H127" stroke="green.d" stroke-width="2.5" data-area=""/>
+  <path d="M72 72H126" stroke="green.l" stroke-width="4"/>
+  <circle cx="48" cy="46" r="5.5" fill="rose"/>
+  <circle cx="48" cy="46" r="2" fill="rose.l"/>
+  <circle cx="92" cy="104" r="5.5" fill="amber"/>
+  <circle cx="92" cy="104" r="2" fill="amber.l"/>
+  <circle cx="41" cy="90" r="4" fill="green.l"/>
+  <circle cx="72" cy="72" r="4.5" fill="paper"/>
+</svg>

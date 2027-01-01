@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "a level kept where someone set it",
+  "use": "Use it for heating, a smart home or any loop that measures and corrects. For the reading alone, use `thermometer`. For machines added with the load, use `autoscaling`.",
+  "mustShow": "wall dial with a flame and coloured arcs",
+  "moves": "the flame",
+  "not": {
+    "thermometer": "it acts on the reading",
+    "gauge": "someone sets the goal"
+  },
+  "tags": [
+    "control loop",
+    "heating",
+    "setpoint",
+    "smart heating"
+  ]
+}

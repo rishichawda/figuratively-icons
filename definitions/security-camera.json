@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "watching a place",
+  "use": "Mark a watched area, a video record of an entrance or a privacy notice. A device that only measures values is `sensor`.",
+  "mustShow": "bullet camera on a wall bracket",
+  "moves": "the lens",
+  "not": {
+    "camera": "fixed to a wall",
+    "sensor": "takes a picture"
+  },
+  "tags": [
+    "cctv",
+    "surveillance",
+    "monitoring",
+    "watch"
+  ]
+}

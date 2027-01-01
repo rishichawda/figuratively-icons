@@ -1,0 +1,15 @@
+{
+  "variantOf": "sensor",
+  "differsBy": "state",
+  "mark": "off",
+  "standsFor": "a measuring point that sends nothing",
+  "use": "Use it for a dead cell, a lost signal or a device under repair. For one that measures, use `sensor`.",
+  "mustShow": "sensor with the off mark",
+  "moves": "the line",
+  "not": {},
+  "tags": [
+    "no reading",
+    "lost signal",
+    "device offline"
+  ]
+}

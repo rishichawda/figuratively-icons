@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "finding what the eye cannot see",
+  "use": "Use it for air traffic, a watch on the market or anything that is scanned for all the time. For looking by eye, use `binoculars`. For values on several scales, use `radar-chart`.",
+  "mustShow": "round screen with a turning beam and dots",
+  "moves": "the beam",
+  "not": {
+    "radar-chart": "a search, not a diagram",
+    "satellite-dish": "shows what it finds"
+  },
+  "tags": [
+    "sonar",
+    "air traffic",
+    "early warning",
+    "trend watch"
+  ]
+}

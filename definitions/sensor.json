@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "a device that reads its surroundings",
+  "use": "Use it where a system picks up a value from the real world, such as temperature or motion. It often starts an IoT data flow.",
+  "mustShow": "wall unit with a reading and a round lens, with arcs below it",
+  "moves": "arcs",
+  "not": {
+    "security-camera": "reads a value, takes no picture"
+  },
+  "tags": [
+    "iot",
+    "detector",
+    "telemetry",
+    "probe"
+  ]
+}
