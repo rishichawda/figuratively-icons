@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "fresh from the garden",
+  "use": "Use it for a sauce, a vegetable stall or a work timer named after it. For something hot, use `pepper`. For a mixed plate, use `salad`.",
+  "mustShow": "round red tomato with a green star on top",
+  "moves": "the green star",
+  "not": {
+    "apple": "a vegetable, with a flat top",
+    "pepper": "mild and round"
+  },
+  "tags": [
+    "pomodoro",
+    "vegetable",
+    "ketchup",
+    "sauce"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "good for you",
+  "use": "Use it for healthy food, a vegetable or a chore that pays off later. For a mixed plate, use `salad`. For an orange vegetable, use `carrot`.",
+  "mustShow": "head of broccoli with a thick stalk",
+  "moves": "the florets",
+  "not": {
+    "tree": "to eat, not to climb",
+    "salad": "one vegetable, cooked"
+  },
+  "tags": [
+    "vegetable",
+    "healthy food",
+    "greens",
+    "vegan"
+  ]
+}

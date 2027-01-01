@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a field crop with many kernels",
+  "use": "Use it for farming, animal feed or raw material for fuel. For grain in general, use `wheat`.",
+  "mustShow": "cob between green leaves",
+  "moves": "the kernels",
+  "not": {
+    "wheat": "kernels on a cob",
+    "tractor": "the crop, not the work"
+  },
+  "tags": [
+    "maize",
+    "crop",
+    "feed",
+    "biofuel"
+  ]
+}

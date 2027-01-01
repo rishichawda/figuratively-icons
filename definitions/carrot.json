@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "a vegetable from the garden",
+  "use": "Use it for vegetables, a healthy diet or a recipe. For fruit, use `apple`. For something that rewards people, use `gift`.",
+  "mustShow": "orange root with green leaves",
+  "moves": "the leaves",
+  "not": {
+    "apple": "a vegetable, not fruit"
+  },
+  "tags": [
+    "vegetable",
+    "root",
+    "vegan",
+    "harvest"
+  ]
+}
