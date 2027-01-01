@@ -1,0 +1,17 @@
+{
+  "variantOf": "bucket",
+  "differsBy": "state",
+  "standsFor": "a bucket with nothing in it",
+  "use": "Use it for something that ran dry or is ready to be filled. It also fits storage that was cleared or a new project without files. For one with water, use `bucket`.",
+  "mustShow": "open tub with nothing inside",
+  "moves": "the inside",
+  "not": {},
+  "tags": [
+    "empty pail",
+    "ran dry",
+    "empty storage",
+    "no files",
+    "cleared",
+    "nothing stored"
+  ]
+}

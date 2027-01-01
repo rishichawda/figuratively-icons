@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "an open container to carry water in",
+  "use": "Use it for water, cleaning or something that is filled up. For files kept in object storage, use `storage-bucket`.",
+  "mustShow": "open tapered tub filled with water",
+  "moves": "the water",
+  "not": {
+    "storage-bucket": "water inside, not files",
+    "trash": "no ribs or lid"
+  },
+  "tags": [
+    "pail",
+    "water bucket",
+    "fill",
+    "carry water"
+  ]
+}

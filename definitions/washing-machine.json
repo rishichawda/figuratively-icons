@@ -1,0 +1,16 @@
+{
+  "area": "home",
+  "standsFor": "washing clothes",
+  "use": "Show laundry, a household appliance or a care label. For work that runs by itself, use `gear`.",
+  "mustShow": "box with a round door and a dial",
+  "moves": "drum",
+  "not": {
+    "robot": "a round door with water, no aerial"
+  },
+  "tags": [
+    "laundry",
+    "clean",
+    "appliance",
+    "wash cycle"
+  ]
+}

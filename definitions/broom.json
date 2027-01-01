@@ -1,0 +1,20 @@
+{
+  "area": "home",
+  "standsFor": "tidying up",
+  "use": "Show a clean-up, code put in order or room made for something new. For taking waste away, use `garbage-truck`.",
+  "mustShow": "broom with dust in front of it",
+  "moves": "the dust",
+  "not": {
+    "garbage-truck": "tidying, not collecting",
+    "paint-brush": "it cleans, it does not colour"
+  },
+  "tags": [
+    "clean up",
+    "sweep",
+    "refactor",
+    "housekeeping",
+    "garbage collection",
+    "purge",
+    "reclaim space"
+  ]
+}

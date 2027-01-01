@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "cleaning that picks up what is left",
+  "use": "Use it for a routine clean-up, a cleaning service or a chore done by machine. For a sweep by hand or freed space, use `broom`.",
+  "mustShow": "round body with a hose and a nozzle",
+  "moves": "the nozzle",
+  "not": {
+    "broom": "by machine",
+    "washing-machine": "floors, not clothes"
+  },
+  "tags": [
+    "hoover",
+    "vacuum",
+    "housework",
+    "floor care"
+  ]
+}
