@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "light on one spot in the dark",
+  "use": "Show a search in the dark, a look into one problem or a power cut. For an idea, use `bulb`.",
+  "mustShow": "hand torch with a cone of light",
+  "moves": "the light",
+  "not": {
+    "spotlight": "to find, not to show",
+    "lamp": "carried to where it is needed"
+  },
+  "tags": [
+    "torch",
+    "investigate",
+    "spot",
+    "darkness"
+  ]
+}

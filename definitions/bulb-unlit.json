@@ -1,0 +1,17 @@
+{
+  "variantOf": "bulb",
+  "differsBy": "state",
+  "standsFor": "a light that is off",
+  "use": "Show a room without light, a power cut or energy saved by switching off. It can also mean that nobody has had the idea yet.",
+  "mustShow": "clear glass bulb with a grey filament, without rays",
+  "moves": "filament",
+  "not": {
+    "lamp": "the bulb itself, not the fixture"
+  },
+  "tags": [
+    "light off",
+    "no idea",
+    "switched off",
+    "power cut"
+  ]
+}

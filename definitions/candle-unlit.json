@@ -1,0 +1,15 @@
+{
+  "variantOf": "candle",
+  "differsBy": "state",
+  "standsFor": "a light that has gone out",
+  "use": "Use it for an end, a quiet farewell or a power cut that is over. For a burning one, use `candle`. For an idea nobody followed up, use `bulb-unlit`.",
+  "mustShow": "candle with a thread of smoke",
+  "moves": "the smoke",
+  "not": {},
+  "tags": [
+    "blown out",
+    "extinguished",
+    "burnt out",
+    "farewell"
+  ]
+}

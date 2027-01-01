@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "a small light, or a quiet moment",
+  "use": "Use it for remembrance, a calm evening or light without power. For a fire that spreads, use `fire`.",
+  "mustShow": "burning candle on a dish",
+  "moves": "the flame",
+  "not": {
+    "fire": "small and safe",
+    "bulb": "a mood, not an idea"
+  },
+  "tags": [
+    "candlelight",
+    "remembrance",
+    "ambience",
+    "vigil"
+  ]
+}

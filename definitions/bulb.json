@@ -1,0 +1,16 @@
+{
+  "area": "home",
+  "standsFor": "an idea or insight",
+  "use": "Open a tip box, a brainstorming step or a proposal with it. The idea is new, and nobody has tested it yet.",
+  "mustShow": "glass bulb with a filament and screw base",
+  "moves": "rays",
+  "not": {
+    "lamp": "an idea, not a light in a place"
+  },
+  "tags": [
+    "idea",
+    "insight",
+    "tip",
+    "innovation"
+  ]
+}
