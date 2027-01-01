@@ -1,0 +1,17 @@
+{
+  "variantOf": "cloud",
+  "differsBy": "addition",
+  "standsFor": "servers that a provider runs",
+  "use": "Show rented machines or a managed platform when the reader should see that real servers stand behind it. For the idea in general, `cloud` is enough.",
+  "mustShow": "cloud with server rows inside",
+  "moves": "server lights",
+  "not": {
+    "server": "rented, not in your own building"
+  },
+  "tags": [
+    "hosting",
+    "data centre",
+    "infrastructure",
+    "iaas"
+  ]
+}

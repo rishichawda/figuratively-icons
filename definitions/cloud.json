@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "something hosted elsewhere",
+  "use": "Draw it around or beside services that run at a provider and not in your own building. For wet weather, take `rain`.",
+  "mustShow": "plain cloud with a flat base",
+  "moves": "the cloud",
+  "not": {
+    "globe": "hosting, not reach",
+    "rain": "no drops: hosting, not weather"
+  },
+  "tags": [
+    "hosting",
+    "saas",
+    "provider",
+    "remote"
+  ]
+}

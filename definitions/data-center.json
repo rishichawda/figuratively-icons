@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a building full of machines",
+  "use": "Use it for your own hosting site, a cloud region or a second location kept for disaster recovery. For one machine, use `server`.",
+  "mustShow": "hall with rows of racks and cooling on the roof",
+  "moves": "the rack lights",
+  "not": {
+    "warehouse": "racks with lights, not goods",
+    "server": "the building, not one machine"
+  },
+  "tags": [
+    "region",
+    "colocation",
+    "on-premises",
+    "server room"
+  ]
+}

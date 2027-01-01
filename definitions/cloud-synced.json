@@ -1,0 +1,15 @@
+{
+  "variantOf": "cloud",
+  "differsBy": "state",
+  "mark": "check",
+  "standsFor": "files that are safe in remote storage",
+  "use": "Use it for a finished upload, a backup that is done or devices with the same content. For remote systems, use `cloud`.",
+  "mustShow": "cloud with the check mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "synced",
+    "saved online",
+    "backup complete"
+  ]
+}

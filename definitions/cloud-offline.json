@@ -1,0 +1,15 @@
+{
+  "variantOf": "cloud",
+  "differsBy": "state",
+  "mark": "off",
+  "standsFor": "remote systems out of reach",
+  "use": "Use it for work without a connection, a failed sync or a provider that is not used. For normal use, use `cloud`.",
+  "mustShow": "cloud with the off mark",
+  "moves": "the line",
+  "not": {},
+  "tags": [
+    "offline",
+    "no internet",
+    "not synced"
+  ]
+}
