@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>figuratively icons</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font: 400 13px/1.4 Inter, system-ui, sans-serif; color: var(--figma-color-text, #1E2A3A); background: var(--figma-color-bg, #FFFFFF); }
+form { position: sticky; top: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; padding: 12px; background: inherit; border-bottom: 1px solid var(--figma-color-border, #DCE1EC); }
+label { display: grid; gap: 4px; font-weight: 600; }
+label:first-child { grid-column: 1 / -1; }
+input, select { width: 100%; height: 32px; padding: 0 8px; border: 1px solid var(--figma-color-border-strong, #7E8AA0); border-radius: 6px; font: inherit; font-weight: 400; color: inherit; background: var(--figma-color-bg, #FFFFFF); }
+ul { list-style: none; margin: 0; padding: 12px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+p[hidden] { display: none; }
+select:disabled { opacity: 0.5; }
+button { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 100%; height: 100%; padding: 8px 2px; border: 0; border-radius: 8px; font: inherit; font-size: 11px; color: inherit; background: none; cursor: pointer; overflow-wrap: anywhere; }
+button:hover { background: var(--figma-color-bg-hover, #F4F6FB); }
+:focus-visible { outline: 2px solid var(--figma-color-border-selected, #5B3BC4); outline-offset: 1px; }
+button svg { width: 56px; height: 56px; border-radius: 6px; }
+[data-set='icons'] svg { width: 40px; height: 40px; padding: 8px; }
+[data-theme='dusk'] svg { background: #1B2233; }
+[data-theme='light'] svg, [data-theme='mono'] svg { background: #FFFFFF; }
+p { margin: 0; padding: 12px; }
+</style>
+</head>
+<body>
+<form id="choices">
+  <label>Search by what a thing is or does<input name="find" type="search" placeholder="delivery, money, weather" autocomplete="off"></label>
+  <label>Set<select name="set"><option value="illustrations">Illustrations, 48 px and up</option><option value="icons">Icons, 16 to 47 px</option></select></label>
+  <label>Theme<select name="theme"></select></label>
+  <label>One tone<select name="hue"><option value="">Own colours</option></select></label>
+  <label>Skin<select name="skin"><option value="">As drawn</option></select></label>
+  <label>Finish<select name="finish"><option value="">Flat</option><option value="soft">Soft</option></select></label>
+  <label>Contrast<select name="contrast"><option value="">Normal</option><option value="more">More</option></select></label>
+  <label>Mark<select name="mark"><option value="">None</option></select></label>
+</form>
+<p id="none" role="status" hidden>No icon matches. Try a more general word.</p>
+<ul id="icons"></ul>
+<script>{{script}}</script>
+</body>
+</html>
