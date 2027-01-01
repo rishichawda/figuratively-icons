@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone at the wheel",
+  "use": "Use it for a taxi, a courier or whoever takes people and goods from one place to another. For being in charge of a direction, use `steering-wheel`.",
+  "mustShow": "person with a cap behind a steering wheel",
+  "moves": "the steering wheel",
+  "not": {
+    "steering-wheel": "the person, not the control",
+    "pilot": "on the road, not in the air"
+  },
+  "tags": [
+    "chauffeur",
+    "courier",
+    "taxi driver",
+    "behind the wheel"
+  ]
+}

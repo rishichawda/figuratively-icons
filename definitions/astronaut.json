@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "a person in space",
+  "use": "Show space travel, a crew on a mission or exploration far from home. For the journey, use `rocket`.",
+  "mustShow": "round helmet with a visor on a suit",
+  "moves": "the visor",
+  "not": {
+    "rocket": "the person, not the vehicle",
+    "vr-headset": "a real place"
+  },
+  "tags": [
+    "space explorer",
+    "spacewalk",
+    "cosmonaut",
+    "space suit"
+  ]
+}

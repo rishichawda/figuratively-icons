@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 0)">
+    <path d="M30 128Q24 128 24 122V112C24 98 36 89.5 53 85.5L63 82H81L91 85.5C108 89.5 120 98 120 112V122Q120 128 114 128Z" fill="rose"/>
+    <path d="M57 84L72 100L87 84L81 82H63Z" fill="rose.d"/>
+    <path d="M69.5 64H74.5Q80.5 64 80.5 70V79Q80.5 85 74.5 85H69.5Q63.5 85 63.5 79V70Q63.5 64 69.5 64Z" fill="skin3.s"/>
+    <g transform="translate(-2.88 -3.04) scale(1.04)">
+      <circle cx="51.5" cy="54" r="4" fill="skin3.s"/>
+      <circle cx="92.5" cy="54" r="4" fill="skin3.s"/>
+      <path d="M52 47C52 35 60 27.5 72 27.5S92 35 92 47V56C92 60 90.5 63.5 87.5 66.5C83.5 70.5 78 73 72 73S60.5 70.5 56.5 66.5C53.5 63.5 52 60 52 56Z" fill="skin3"/>
+      <path d="M50.5 38H58C55.5 42 54.4 47 54.6 53.5L50.6 52Z" fill="black-hair"/>
+      <path d="M93.5 38H86C88.5 42 89.6 47 89.4 53.5L93.4 52Z" fill="black-hair"/>
+      <path d="M72 57.4C76.5 55.8 82 58.4 81.8 64C81.6 71.5 78 77 72 77S62.4 71.5 62.2 64C62 58.4 67.5 55.8 72 57.4Z" fill="black-hair"/>
+      <path d="M61 47.6Q64.2 45.8 67.6 47M76.4 47Q79.8 45.8 83 47.6" stroke="black-hair.d" stroke-width="2.1"/>
+      <circle cx="64.5" cy="53" r="2.2" fill="ink.d"/>
+      <circle cx="79.5" cy="53" r="2.2" fill="ink.d"/>
+      <path d="M67.5 64.5Q72 68 76.5 64.5" stroke="skin3" stroke-width="2.4"/>
+      <g transform="translate(0 -4.5)">
+        <path d="M49 43C49 30 59 21.5 72 21.5C85 21.5 95 30 95 43Z" fill="rose"/>
+        <path d="M50 38.5H94Q98 38.5 98 42.5V42.5Q98 46.5 94 46.5H50Q46 46.5 46 42.5V42.5Q46 38.5 50 38.5Z" fill="rose.d"/>
+        <path d="M52 46H92Q88 51 72 51Q56 51 52 46Z" fill="ink.d"/>
+      </g>
+    </g>
+  </g>
+  <g class="act">
+    <path d="M30 132A42 42 0 0 1 114 132" stroke="black.d" stroke-width="10"/>
+    <path d="M40 124L62 120M104 124L82 120" stroke="black.d" stroke-width="7"/>
+    <path d="M68 112H76Q84 112 84 120V125Q84 133 76 133H68Q60 133 60 125V120Q60 112 68 112Z" fill="black.d"/>
+  </g>
+  <circle cx="72" cy="122.5" r="4.6" fill="rose"/>
+  <circle cx="35.5" cy="113.5" r="7.5" fill="skin3.s"/>
+  <circle cx="108.5" cy="113.5" r="7.5" fill="skin3.s"/>
+</svg>

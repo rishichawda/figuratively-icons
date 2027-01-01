@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who flies a plane",
+  "use": "Use it for a crew, an airline or whoever has the controls. For the flight itself, use `plane`. For a trip to space, use `astronaut`.",
+  "mustShow": "person with a peaked cap, a headset and stripes on the shoulders",
+  "moves": "the wings on the cap",
+  "not": {
+    "police-officer": "wings and a headset",
+    "astronaut": "stays in the air"
+  },
+  "tags": [
+    "captain",
+    "flight crew",
+    "airline staff",
+    "aviator"
+  ]
+}
