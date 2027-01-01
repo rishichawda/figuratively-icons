@@ -1,0 +1,16 @@
+{
+  "variantOf": "line-chart",
+  "differsBy": "state",
+  "standsFor": "a measurement that goes down",
+  "use": "Use it for falling sales, lower cost or errors that become rare. For a course in general, use `line-chart`.",
+  "mustShow": "falling line with a marked last point",
+  "moves": "the last point",
+  "markAt": "top-right",
+  "not": {},
+  "tags": [
+    "decline",
+    "decrease",
+    "downturn",
+    "loss"
+  ]
+}

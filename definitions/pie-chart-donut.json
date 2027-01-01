@@ -1,0 +1,15 @@
+{
+  "variantOf": "pie-chart",
+  "differsBy": "view",
+  "standsFor": "shares around a total in the middle",
+  "use": "Use it if the sum matters as much as its parts, with the number written in the hole. For shares alone, use `pie-chart`.",
+  "mustShow": "ring in three parts",
+  "moves": "the raised part",
+  "not": {},
+  "tags": [
+    "donut chart",
+    "ring chart",
+    "total",
+    "breakdown by share"
+  ]
+}

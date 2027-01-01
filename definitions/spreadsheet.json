@@ -1,0 +1,18 @@
+{
+  "area": "work",
+  "standsFor": "sums and tables worked out in cells",
+  "use": "Use it for a budget, a plan with formulas or a file people calculate in. For plain records, use `data-table`.",
+  "mustShow": "page with a grid of cells, one cell chosen and a sum sign",
+  "moves": "the chosen cell",
+  "markAt": "top-right",
+  "not": {
+    "data-table": "people calculate here",
+    "calculator": "many sums at once"
+  },
+  "tags": [
+    "excel",
+    "csv",
+    "formula",
+    "budget"
+  ]
+}

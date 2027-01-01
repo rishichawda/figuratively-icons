@@ -1,0 +1,25 @@
+{
+  "area": "work",
+  "standsFor": "a measurement compared over categories",
+  "use": "Compare amounts side by side, such as sales by region, or label a report. For one value followed over weeks, `line-chart` is clearer.",
+  "mustShow": "screen on a stand with bars",
+  "moves": "bars",
+  "not": {
+    "line-chart": "bars, not a path over time"
+  },
+  "tags": [
+    "bar chart",
+    "metrics",
+    "statistics",
+    "report"
+  ],
+  "slots": [
+    {
+      "x": 16,
+      "y": 44,
+      "max": 70,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}

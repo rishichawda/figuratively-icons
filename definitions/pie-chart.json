@@ -1,0 +1,16 @@
+{
+  "area": "work",
+  "standsFor": "shares of a whole",
+  "use": "Show how a whole divides, such as a budget or market share. It works with a few large parts, not with many small ones.",
+  "mustShow": "disc with one slice pulled out",
+  "moves": "the slice",
+  "not": {
+    "chart": "parts of one total"
+  },
+  "tags": [
+    "share",
+    "proportion",
+    "segment",
+    "split"
+  ]
+}

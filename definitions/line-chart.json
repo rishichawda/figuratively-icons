@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "a measurement changing over time",
+  "use": "Show how a figure moves across weeks or years, such as growth, load or temperature. It labels trends and forecasts.",
+  "mustShow": "card with axes and a rising path with a marked last point",
+  "moves": "the last point",
+  "not": {
+    "chart": "a path, not bars",
+    "vital-signs": "axes and a marked point, no beat"
+  },
+  "tags": [
+    "trend",
+    "growth",
+    "time series",
+    "monitoring"
+  ]
+}
