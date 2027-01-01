@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "two versions shown to see which works better",
+  "use": "Show an experiment that splits visitors or traffic between a control and a change. For an experiment in general, use `flask`.",
+  "mustShow": "one page split into halves marked A and B, with a check mark on one",
+  "moves": "the winning half",
+  "markAt": "top-right",
+  "not": {
+    "scale": "people choose, not a weighing",
+    "browser": "two pages at once"
+  },
+  "tags": [
+    "split test",
+    "experiment variant",
+    "conversion",
+    "canary"
+  ]
+}

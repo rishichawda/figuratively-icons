@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "trying out how much a system can carry",
+  "use": "Show a trial with many visitors at once, run before the real ones come. For the narrow place such a trial finds, use `bottleneck`.",
+  "mustShow": "machine that bends under a heavy weight",
+  "moves": "the weight",
+  "not": {
+    "bottleneck": "the trial, not what it finds",
+    "scale": "how much it carries, not what weighs more"
+  },
+  "tags": [
+    "stress test",
+    "performance test",
+    "capacity test",
+    "peak traffic"
+  ]
+}

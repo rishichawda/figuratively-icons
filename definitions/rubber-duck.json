@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "finding a fault by explaining it aloud",
+  "use": "Use it for debugging out loud, a sounding board or a colleague who only has to listen. For the fault itself, use `bug`.",
+  "mustShow": "yellow bath duck",
+  "moves": "the head",
+  "not": {
+    "bird": "a toy, not an animal"
+  },
+  "tags": [
+    "debugging",
+    "rubber ducking",
+    "sounding board",
+    "bath toy"
+  ]
+}

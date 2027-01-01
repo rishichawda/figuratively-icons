@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "a fault in software",
+  "use": "Mark a defect report, a failing test or the step where a fault gets in. Release notes can use it for the list of fixes.",
+  "mustShow": "beetle with six legs and a split shell",
+  "moves": "feelers",
+  "not": {
+    "virus": "a fault, not an attack"
+  },
+  "tags": [
+    "defect",
+    "error",
+    "issue",
+    "debug"
+  ]
+}

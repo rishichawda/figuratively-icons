@@ -1,0 +1,15 @@
+{
+  "variantOf": "bug",
+  "differsBy": "state",
+  "mark": "check",
+  "standsFor": "a fault that is gone",
+  "use": "Use it for a closed report, a tested repair or a release note about corrections. For an open fault, use `bug`.",
+  "mustShow": "beetle with the check mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "resolved issue",
+    "bugfix",
+    "patched"
+  ]
+}
