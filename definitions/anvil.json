@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "where metal is shaped",
+  "use": "Use it for craft, hard forming or a tool that takes every blow. For the blow itself, use `hammer`. For a weight that drags you down, use `tech-debt`.",
+  "mustShow": "anvil on a wooden block, with sparks",
+  "moves": "the sparks",
+  "not": {
+    "hammer": "takes the blow, does not give it",
+    "bomb": "heavy, not dangerous"
+  },
+  "tags": [
+    "blacksmith",
+    "forge",
+    "forging",
+    "metalwork"
+  ]
+}

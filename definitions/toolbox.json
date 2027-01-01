@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "all the tools for a job",
+  "use": "Use it for a kit, a set of utilities or what a craftsperson brings along. For one tool, use `wrench`.",
+  "mustShow": "metal case with tools sticking out",
+  "moves": "the tools",
+  "not": {
+    "pocket-knife": "separate tools",
+    "first-aid": "to repair, not to heal"
+  },
+  "tags": [
+    "tool kit",
+    "utilities",
+    "sdk",
+    "handyman"
+  ]
+}

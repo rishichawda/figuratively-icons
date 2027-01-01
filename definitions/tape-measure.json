@@ -1,0 +1,18 @@
+{
+  "area": "energy",
+  "standsFor": "checking whether it fits",
+  "use": "Use it for a size taken on site, a made-to-measure offer or a parcel limit. For a length on paper, use `ruler`. For what is part of the work, use `scope`.",
+  "mustShow": "round case with the tape pulled out",
+  "moves": "the tape",
+  "markAt": "top-right",
+  "not": {
+    "ruler": "on site, not on paper",
+    "scale": "length, not weight"
+  },
+  "tags": [
+    "measure",
+    "dimensions",
+    "made to measure",
+    "body size"
+  ]
+}
