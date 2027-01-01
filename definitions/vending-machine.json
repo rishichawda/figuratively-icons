@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "buying without staff",
+  "use": "Use it for a machine that sells drinks or snacks at any hour. For a machine that gives out money, use `atm`. For one where people pay at a shop, use `payment-terminal`.",
+  "mustShow": "tall machine with rows of cans behind glass",
+  "moves": "the can in the tray",
+  "not": {
+    "atm": "gives goods, not money",
+    "fridge": "it sells what is in it"
+  },
+  "tags": [
+    "snack machine",
+    "drinks machine",
+    "automatic sale",
+    "slot for coins"
+  ]
+}

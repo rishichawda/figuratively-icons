@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="9" y="8" width="126" height="128" rx="6" fill="steel.l" stroke="steel.l" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="20" y="24" width="21" height="36" rx="4" fill="amber" stroke="amber" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="20" y="34" width="21" height="12" fill="cocoa.d" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="45" y="24" width="21" height="36" rx="4" fill="amber" stroke="amber" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="45" y="34" width="21" height="12" fill="cocoa.d" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="74" y="38" width="24" height="22" rx="3" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="74" y="45" width="24" height="7" fill="paper" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="101" y="38" width="24" height="22" rx="3" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="101" y="45" width="24" height="7" fill="paper" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <path d="M22 92c0-4 3-4 3-8h11c0 4 3 4 3 8v30H22z" fill="rose" stroke="rose" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <path d="M44 92c0-4 3-4 3-8h11c0 4 3 4 3 8v30H44z" fill="rose" stroke="rose" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="25" y="77" width="11" height="7" rx="2" fill="rose.d" stroke="rose.d" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="47" y="77" width="11" height="7" rx="2" fill="rose.d" stroke="rose.d" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <path d="M76 92v-6a6 6 0 0 1 6-6h6M96 80h12M116 80h4a6 6 0 0 1 6 6v6M76 102v14M126 102v14" stroke="steel" stroke-width="3.5" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="6" y="60" width="132" height="11" rx="4" fill="steel.d" stroke="steel.d" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="6" y="122" width="132" height="11" rx="4" fill="steel.d" stroke="steel.d" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="84" y="119" width="34" height="17" rx="4" fill="paper" stroke="paper" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)" class="act"/>
+  <rect x="91" y="125" width="20" height="5" rx="2.5" fill="rose.d" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <path d="M6.5 8H6.5Q9 8 9 10.5V133.5Q9 136 6.5 136H6.5Q4 136 4 133.5V10.5Q4 8 6.5 8Z" fill="steel.d"/>
+  <path d="M137.5 8H137.5Q140 8 140 10.5V133.5Q140 136 137.5 136H137.5Q135 136 135 133.5V10.5Q135 8 137.5 8Z" fill="steel.d"/>
+  <path d="M80 53.500H90" stroke="blue.d" stroke-width="3"/>
+  <path d="M106 53.500H116" stroke="blue.d" stroke-width="3"/>
+</svg>

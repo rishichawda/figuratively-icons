@@ -1,0 +1,18 @@
+{
+  "area": "money",
+  "standsFor": "goods on offer and in stock",
+  "use": "Use it for stock that is available, the range a shop offers or the place where an item stands. For an item that has run out, use `shelf-empty`; for the building that keeps goods, use `warehouse`.",
+  "mustShow": "shop shelf with two full rows of goods",
+  "moves": "the price label",
+  "not": {
+    "warehouse": "goods on show for buyers, not kept in store",
+    "vending-machine": "an open shelf with staff nearby, not a machine"
+  },
+  "tags": [
+    "in stock",
+    "stock",
+    "inventory",
+    "product range",
+    "supermarket"
+  ]
+}

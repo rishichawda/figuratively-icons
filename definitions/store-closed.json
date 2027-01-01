@@ -1,0 +1,15 @@
+{
+  "variantOf": "store",
+  "differsBy": "state",
+  "standsFor": "a shop that does not sell at the moment",
+  "use": "Use it for closing time, a business that gave up or an offer that is not available. For one that sells, use `store`.",
+  "mustShow": "shop with its shutter down and a sign",
+  "moves": "the sign",
+  "not": {},
+  "tags": [
+    "shut",
+    "out of business",
+    "closing time",
+    "not available"
+  ]
+}

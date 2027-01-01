@@ -1,0 +1,16 @@
+{
+  "area": "money",
+  "standsFor": "a place that sells to the public",
+  "use": "Show a shop that serves customers, a marketplace or the retail end of a supply chain. Stock kept out of sight belongs in `warehouse`.",
+  "mustShow": "shopfront with a striped awning, door and window",
+  "moves": "the door",
+  "not": {
+    "warehouse": "an awning and a window, sells to people"
+  },
+  "tags": [
+    "shop",
+    "retail",
+    "merchant",
+    "market"
+  ]
+}

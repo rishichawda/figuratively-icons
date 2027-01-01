@@ -1,0 +1,17 @@
+{
+  "variantOf": "shelf",
+  "differsBy": "state",
+  "standsFor": "goods that are sold out",
+  "use": "Use it for a product out of stock, a gap in supply or a part that has to be ordered again. For goods that are there, use `shelf`.",
+  "mustShow": "shop shelf with goods and one empty place",
+  "moves": "the price label of the empty place",
+  "not": {
+    "shopping-basket": "what is missing, not what was taken"
+  },
+  "tags": [
+    "out of stock",
+    "sold out",
+    "stock shortage",
+    "reorder"
+  ]
+}

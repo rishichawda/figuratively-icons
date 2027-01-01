@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "the point where a sale is paid",
+  "use": "Show a checkout, a till or income as it comes in. For the goods chosen so far, use `cart`.",
+  "mustShow": "till with keys, a display and an open drawer",
+  "moves": "the drawer",
+  "not": {
+    "calculator": "it takes money",
+    "payment-terminal": "cash, not cards"
+  },
+  "tags": [
+    "till",
+    "checkout counter",
+    "point of sale",
+    "takings"
+  ]
+}

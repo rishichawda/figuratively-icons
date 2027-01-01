@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 9H20Q21 9 21 10V21Q21 22 20 22H4Q3 22 3 21V10Q3 9 4 9Z" fill="steel.l"/>
+  <path d="M5.2 11H18.8Q19.4 11 19.4 11.6V20.4Q19.4 21 18.8 21H5.2Q4.6 21 4.6 20.4V11.6Q4.6 11 5.2 11Z" fill="steel"/>
+  <path d="M5 13.500H19M5 20H19" stroke="steel.d" stroke-width="1" data-area=""/>
+  <path d="M2.9 21H21.1Q22 21 22 21.9V22Q22 22.9 21.1 22.9H2.9Q2 22.9 2 22V21.9Q2 21 2.9 21Z" fill="steel.d"/>
+  <path d="M7.4 14.3H16.6Q17.8 14.3 17.8 15.5V17.9Q17.8 19.1 16.6 19.1H7.4Q6.2 19.1 6.2 17.9V15.5Q6.2 14.3 7.4 14.3Z" fill="slate" class="act"/>
+  <path d="M8.700 16.700H15.300" stroke="paper" stroke-width="1.5"/>
+  <path d="M1.200 7H5.520V10A2.160 2.160 0 0 1 1.200 10Z" fill="rose.s"/>
+  <path d="M5.520 7H9.840V10A2.160 2.160 0 0 1 5.520 10Z" fill="white"/>
+  <path d="M9.840 7H14.160V10A2.160 2.160 0 0 1 9.840 10Z" fill="rose.s"/>
+  <path d="M14.160 7H18.480V10A2.160 2.160 0 0 1 14.160 10Z" fill="white"/>
+  <path d="M18.480 7H22.800V10A2.160 2.160 0 0 1 18.480 10Z" fill="rose.s"/>
+  <path d="M2.87 2.35Q3.2 1.4 4.2 1.4L19.8 1.4Q20.8 1.4 21.13 2.35L22.47 6.25Q22.8 7.2 21.8 7.2L2.2 7.2Q1.2 7.2 1.53 6.25Z" fill="rose.d"/>
+</svg>
