@@ -1,0 +1,16 @@
+{
+  "area": "sport",
+  "standsFor": "team sport played indoors on a court",
+  "use": "Label the sport itself, a fixture list or an indoor court booking. In a list of clubs it tells the court sports from those played on a pitch.",
+  "mustShow": "ball with curved seams",
+  "moves": "seams",
+  "not": {
+    "football": "curved seams"
+  },
+  "tags": [
+    "sport",
+    "court",
+    "match",
+    "nba"
+  ]
+}

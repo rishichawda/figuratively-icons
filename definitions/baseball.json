@@ -1,0 +1,16 @@
+{
+  "area": "sport",
+  "standsFor": "three strikes and out",
+  "use": "Use it for the sport, a season in America or a hit out of the park. For a sport of kicking, use `football`.",
+  "mustShow": "white ball with red seams and a wooden bat",
+  "moves": "the ball",
+  "not": {
+    "tennis": "hit with a bat, not a racket"
+  },
+  "tags": [
+    "bat and ball",
+    "home run",
+    "softball",
+    "pitcher"
+  ]
+}

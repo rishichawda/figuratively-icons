@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "strength and teamwork",
+  "use": "Use it for the sport, a hard but fair contest or American football. For a round ball to kick, use `football`. For pushing against each other, use `tug-of-war`.",
+  "mustShow": "oval ball with laces, between high posts",
+  "moves": "the ball",
+  "not": {
+    "football": "an oval ball",
+    "boxing-glove": "a team, not two fighters"
+  },
+  "tags": [
+    "american football",
+    "rugby ball",
+    "touchdown",
+    "scrum"
+  ]
+}

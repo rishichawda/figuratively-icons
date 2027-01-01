@@ -1,0 +1,17 @@
+{
+  "area": "sport",
+  "standsFor": "over the net with the hands",
+  "use": "Use it for the sport, a day at the beach or a task passed on quickly. For a ball to kick, use `football`. For a ball for a basket, use `basketball`.",
+  "mustShow": "ball with curved stripes above a net",
+  "moves": "the ball",
+  "not": {
+    "basketball": "over a net, not through a hoop",
+    "football": "played with the hands"
+  },
+  "tags": [
+    "beach volleyball",
+    "net sport",
+    "spike",
+    "serve"
+  ]
+}

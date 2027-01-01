@@ -1,0 +1,16 @@
+{
+  "area": "sport",
+  "standsFor": "team sport",
+  "use": "Label a match, a league or a pitch booking. It stands for the game known as soccer in North America, so check your audience.",
+  "mustShow": "ball with a centre pentagon and seams",
+  "moves": "pentagon",
+  "not": {
+    "basketball": "pentagons, not curved seams"
+  },
+  "tags": [
+    "soccer",
+    "sport",
+    "match",
+    "league"
+  ]
+}
