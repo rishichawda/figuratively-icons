@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "used again instead of thrown away",
+  "use": "Use it for material that comes back, packaging or a second life for a product. For waste, use `trash`. For a part used in many places, use `component`.",
+  "mustShow": "three bent arrows chasing each other in a triangle",
+  "moves": "the arrows",
+  "not": {
+    "trash": "it comes back",
+    "infinity": "a new use, not an endless one"
+  },
+  "tags": [
+    "recycling",
+    "reuse",
+    "circular economy",
+    "second life"
+  ]
+}

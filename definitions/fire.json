@@ -1,0 +1,16 @@
+{
+  "area": "nature",
+  "standsFor": "burning, or something urgent",
+  "use": "Mark something burning, a fire risk or a task that cannot wait. For the equipment that ends it, use `fire-extinguisher`.",
+  "mustShow": "flame with an inner flame",
+  "moves": "inner flame",
+  "not": {
+    "drop": "a licking edge and an inner flame"
+  },
+  "tags": [
+    "flame",
+    "burn",
+    "hot",
+    "urgent"
+  ]
+}

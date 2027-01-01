@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "people sitting together and talking",
+  "use": "Use it for a story, an evening with friends or a night outdoors. For something burning out of control, use `fire`. For a look back as a team, use `meeting`.",
+  "mustShow": "flames on crossed logs",
+  "moves": "the flames",
+  "not": {
+    "fire": "wanted, not a danger",
+    "tent": "the evening, not the bed"
+  },
+  "tags": [
+    "bonfire",
+    "storytelling",
+    "camping",
+    "gathering"
+  ]
+}
