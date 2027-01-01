@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a value far from the normal range",
+  "use": "Mark a sudden jump in cost, a strange login time or a reading that warns before anything fails. For the normal course, use `line-chart`.",
+  "mustShow": "line in its band, with one point far above",
+  "moves": "the point outside",
+  "not": {
+    "line-chart": "one point breaks out of a band",
+    "scatter-plot": "a course over time, not single cases"
+  },
+  "tags": [
+    "anomaly detection",
+    "out of range",
+    "unusual value",
+    "early warning"
+  ]
+}

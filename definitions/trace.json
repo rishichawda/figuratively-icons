@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "one request followed through every service",
+  "use": "Use it to show where the time goes in a call that crosses several services. For readings over time, use `line-chart`.",
+  "mustShow": "steps of different length, each starting inside the one above",
+  "moves": "the slowest step",
+  "not": {
+    "line-chart": "parts of one request, not a trend",
+    "roadmap": "milliseconds, not months"
+  },
+  "tags": [
+    "distributed tracing",
+    "spans",
+    "latency breakdown",
+    "waterfall"
+  ]
+}

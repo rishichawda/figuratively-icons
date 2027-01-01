@@ -1,0 +1,26 @@
+{
+  "area": "software",
+  "standsFor": "many readings on one screen",
+  "use": "Show the screen where a team watches several figures at once. It fits the end of a data pipeline, where the numbers reach people.",
+  "mustShow": "panel with a gauge, a number tile and small bars",
+  "moves": "gauge tile",
+  "not": {
+    "chart": "several readings at once",
+    "app": "readings, no side menu"
+  },
+  "tags": [
+    "metrics",
+    "overview",
+    "kpi",
+    "monitoring"
+  ],
+  "slots": [
+    {
+      "x": 107.5,
+      "y": 42,
+      "max": 36,
+      "anchor": "middle",
+      "fill": "ink"
+    }
+  ]
+}
