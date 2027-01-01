@@ -1,0 +1,15 @@
+{
+  "area": "time",
+  "standsFor": "waiting, or time running out",
+  "use": "Show that someone has to wait and nobody knows exactly how long, such as a pending review. Where the duration is measured, use `timer`.",
+  "mustShow": "two glass bulbs in a frame with sand falling",
+  "moves": "sand",
+  "not": {
+    "timer": "waiting with no number"
+  },
+  "tags": [
+    "wait",
+    "pending",
+    "loading"
+  ]
+}

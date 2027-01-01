@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M36 20v104M108 20v104" stroke="amber.d" stroke-width="5" data-area=""/>
+  <path d="M44 20h56v16c0 20-20 24-20 36s20 16 20 36v16H44v-16c0-20 20-24 20-36S44 56 44 36z" fill="steel.l"/>
+  <g class="act">
+    <path d="M49.600 52.150C55.550 59.780 64 64.200 64 72H80C80 64.200 88.450 59.780 94.400 52.150Q72 58 49.600 52.150Z" fill="amber"/>
+    <path d="M72 70V106" stroke="amber" stroke-width="4"/>
+    <path d="M44 124V114C55 111 63 101 72 99C81 101 89 111 100 114V124Z" fill="amber"/>
+  </g>
+  <path d="M44 20h56v16c0 20-20 24-20 36s20 16 20 36v16H44v-16c0-20 20-24 20-36S44 56 44 36z" stroke="steel" stroke-width="5"/>
+  <path d="M53 32C53 42 58 48 62 53" stroke="paper" stroke-width="4" data-area=""/>
+  <path d="M32.5 8.5H111.5Q117.5 8.5 117.5 14.5V17Q117.5 23 111.5 23H32.5Q26.5 23 26.5 17V14.5Q26.5 8.5 32.5 8.5Z" fill="amber.d"/>
+  <path d="M32.5 121H111.5Q117.5 121 117.5 127V129.5Q117.5 135.5 111.5 135.5H32.5Q26.5 135.5 26.5 129.5V127Q26.5 121 32.5 121Z" fill="amber.d"/>
+</svg>

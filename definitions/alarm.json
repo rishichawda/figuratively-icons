@@ -1,0 +1,17 @@
+{
+  "area": "time",
+  "standsFor": "a set moment that calls for action",
+  "use": "Mark a deadline that wakes someone, such as a paging rule or a daily standup reminder. It suits a step that starts because a set time has come.",
+  "mustShow": "clock with two bells and feet",
+  "moves": "bells",
+  "not": {
+    "clock": "bells and feet",
+    "bell": "a set time, not an event"
+  },
+  "tags": [
+    "wake",
+    "deadline",
+    "reminder",
+    "trigger"
+  ]
+}

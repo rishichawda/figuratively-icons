@@ -1,0 +1,15 @@
+{
+  "variantOf": "hourglass",
+  "differsBy": "state",
+  "standsFor": "time that has run out",
+  "use": "Use it for a timeout, an expired offer or a deadline that has passed. For waiting, use `hourglass`.",
+  "mustShow": "glass with all its sand at the bottom",
+  "moves": "the sand",
+  "not": {},
+  "tags": [
+    "timeout",
+    "expired",
+    "time is up",
+    "overdue"
+  ]
+}

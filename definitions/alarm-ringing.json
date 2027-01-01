@@ -1,0 +1,15 @@
+{
+  "variantOf": "alarm",
+  "differsBy": "state",
+  "standsFor": "the set moment has come",
+  "use": "Use it for a deadline that is due now, a job that starts or time to get up. For a time that is set, use `alarm`.",
+  "mustShow": "clock shaking with sound lines",
+  "moves": "the bells",
+  "not": {},
+  "tags": [
+    "going off",
+    "due now",
+    "wake up",
+    "time to act"
+  ]
+}

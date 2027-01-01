@@ -1,0 +1,16 @@
+{
+  "area": "time",
+  "standsFor": "a measured duration or latency",
+  "use": "Show how long a step takes, a time limit or the latency of a request. The hour at which something starts belongs to `clock`.",
+  "mustShow": "stopwatch with a crown and one hand",
+  "moves": "hand",
+  "not": {
+    "clock": "a crown and a measured value"
+  },
+  "tags": [
+    "stopwatch",
+    "duration",
+    "latency",
+    "benchmark"
+  ]
+}

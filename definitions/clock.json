@@ -1,0 +1,16 @@
+{
+  "area": "time",
+  "standsFor": "a time of day or a scheduled job",
+  "use": "Show that something happens at a certain hour, such as a nightly job or opening times. To show how long it took, use `timer`.",
+  "mustShow": "round wall clock with hour ticks and two hands",
+  "moves": "minute hand",
+  "not": {
+    "timer": "hangs on a wall, has two hands and no crown"
+  },
+  "tags": [
+    "schedule",
+    "time",
+    "cron",
+    "hour"
+  ]
+}

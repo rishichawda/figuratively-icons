@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M42 114l-10 16M102 114l10 16" stroke="steel.d" stroke-width="7" transform="matrix(0.77 0.1082 -0.1082 0.77 24.4168 11.713)"/>
+  <g class="act">
+    <path d="M18 36a20 20 0 0 1 40 0z" fill="steel" stroke="steel" stroke-width="3.215" transform="matrix(0.6866 -0.3651 0.3651 0.6866 13.3895 32.2012)"/>
+    <path d="M86 36a20 20 0 0 1 40 0z" fill="steel" stroke="steel" stroke-width="3.215" transform="matrix(0.5594 0.5402 -0.5402 0.5594 59.7066 -27.753)"/>
+  </g>
+  <circle cx="72" cy="78" r="48" fill="rose.d" stroke="rose.d" stroke-width="3.215" transform="matrix(0.77 0.1082 -0.1082 0.77 24.4168 11.713)"/>
+  <circle cx="72" cy="78" r="38" fill="paper" stroke="paper" stroke-width="3.215" transform="matrix(0.77 0.1082 -0.1082 0.77 24.4168 11.713)"/>
+  <path d="M72 46v6M104 78h-6M40 78h6M72 110v-6" stroke="steel.d" stroke-width="3.215" transform="matrix(0.77 0.1082 -0.1082 0.77 24.4168 11.713)"/>
+  <path d="M72 78V56M72 78l15 9" stroke="slate" stroke-width="4.5" transform="matrix(0.77 0.1082 -0.1082 0.77 24.4168 11.713)"/>
+  <circle cx="72" cy="78" r="5" fill="rose.d" transform="matrix(0.77 0.1082 -0.1082 0.77 24.4168 11.713)"/>
+  <path d="M12 40c-6 10-6 22-4 32M22 14c-6 4-10 9-12 14M134 52c4 10 4 22 0 32M130 22c4 4 7 9 8 14" stroke="amber" stroke-width="6" transform="matrix(0.96 0 0 0.96 2.64 6.48)"/>
+</svg>
