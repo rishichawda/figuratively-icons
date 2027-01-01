@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "summer in a slice",
+  "use": "Use it for hot days, a picnic or something refreshing. For a sour touch, use `lemon-slice`. For ice on a stick, use `ice-cream`.",
+  "mustShow": "slice of red melon with a green rind and seeds",
+  "moves": "the seeds",
+  "not": {
+    "lemon-slice": "sweet, not sour",
+    "ice-cream": "fruit, not frozen"
+  },
+  "tags": [
+    "melon",
+    "summer fruit",
+    "refreshing",
+    "picnic"
+  ]
+}

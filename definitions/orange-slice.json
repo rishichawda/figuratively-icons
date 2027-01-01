@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "fresh fruit cut to share",
+  "use": "Use it for juice, vitamins, a drink with fruit or a break at a match. For the sour taste, use `lemon`.",
+  "mustShow": "half round of an orange with its segments",
+  "moves": "the segments",
+  "not": {
+    "lemon-slice": "half a round with a thick dark peel",
+    "apple": "cut open, so the segments show"
+  },
+  "tags": [
+    "orange",
+    "citrus",
+    "juice",
+    "vitamin c"
+  ]
+}

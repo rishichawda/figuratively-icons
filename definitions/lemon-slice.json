@@ -1,0 +1,15 @@
+{
+  "variantOf": "lemon",
+  "differsBy": "view",
+  "standsFor": "a fresh detail that finishes a drink or a dish",
+  "use": "Use it for a garnish, a cold drink or a small extra with effect. For the sour fruit, use `lemon`. For sweet citrus, use `orange-slice`.",
+  "mustShow": "yellow round slice with its segments",
+  "moves": "the segments",
+  "not": {},
+  "tags": [
+    "citrus slice",
+    "garnish",
+    "vitamin",
+    "cocktail"
+  ]
+}

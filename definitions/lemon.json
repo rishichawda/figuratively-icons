@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "something sour",
+  "use": "Use it for citrus, a fresh taste or an ingredient for drinks. For healthy food in general, use `apple`. For a purchase that disappoints, use `parcel-returned`.",
+  "mustShow": "whole lemon with a cut half",
+  "moves": "the cut half",
+  "not": {
+    "apple": "sour, not sweet"
+  },
+  "tags": [
+    "citrus",
+    "sour",
+    "vitamin c",
+    "lemonade"
+  ]
+}
