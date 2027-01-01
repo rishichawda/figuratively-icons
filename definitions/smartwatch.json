@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "a device worn on the wrist",
+  "use": "Show steps, heart rate or messages read on the wrist. In a device list it is the smallest screen, beside `phone` and `tablet`.",
+  "mustShow": "square watch with straps and a heart on its screen",
+  "moves": "the heart",
+  "not": {
+    "clock": "straps and a screen"
+  },
+  "tags": [
+    "wearable",
+    "fitness tracker",
+    "watch",
+    "health"
+  ]
+}

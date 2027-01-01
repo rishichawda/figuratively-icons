@@ -1,0 +1,15 @@
+{
+  "variantOf": "phone",
+  "differsBy": "state",
+  "mark": "off",
+  "standsFor": "no mobile in use",
+  "use": "Use it for a quiet zone, a device that is switched off or time away from a screen. For a device in use, use `phone`.",
+  "mustShow": "phone with the off mark",
+  "moves": "the line",
+  "not": {},
+  "tags": [
+    "no phones",
+    "digital detox",
+    "switched off"
+  ]
+}

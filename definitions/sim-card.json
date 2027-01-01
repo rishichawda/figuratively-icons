@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "a mobile number in a chip",
+  "use": "Use it for a phone contract, a prepaid number or a device that connects over the mobile network. For storage, use `memory-card`. For the phone, use `phone`.",
+  "mustShow": "small card with a cut corner and gold contacts",
+  "moves": "the contacts",
+  "not": {
+    "memory-card": "gold contacts in the middle, no storage",
+    "chip": "a card to swap, not a processor"
+  },
+  "tags": [
+    "mobile network",
+    "phone number",
+    "prepaid",
+    "esim"
+  ]
+}

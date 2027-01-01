@@ -1,0 +1,18 @@
+{
+  "area": "devices",
+  "standsFor": "a mobile device",
+  "use": "Show a smartphone, a text message or a user on the move. A program that runs on it is `app-mobile`; a voice conversation is `call`.",
+  "mustShow": "tall dark body with a screen, speaker and home bar",
+  "moves": "cards on screen",
+  "not": {
+    "tablet": "tall and narrow",
+    "call": "the device",
+    "app-mobile": "the device, not the program on it"
+  },
+  "tags": [
+    "mobile",
+    "smartphone",
+    "handset",
+    "device"
+  ]
+}

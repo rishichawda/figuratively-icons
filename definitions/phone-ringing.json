@@ -1,0 +1,15 @@
+{
+  "variantOf": "phone",
+  "differsBy": "state",
+  "standsFor": "a call coming in on a mobile",
+  "use": "Use it for an incoming call, an alert on the go or a device that wants attention. For a voice call in general, use `call`.",
+  "mustShow": "phone shaking between two sets of lines",
+  "moves": "the lines",
+  "not": {},
+  "tags": [
+    "incoming call",
+    "vibrate",
+    "mobile alert",
+    "ringtone"
+  ]
+}
