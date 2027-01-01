@@ -1,0 +1,16 @@
+{
+  "area": "science",
+  "standsFor": "one part that fits with others",
+  "use": "Use it for a plugin, an add-on or a part that completes a larger system. It also marks a problem solved piece by piece.",
+  "mustShow": "piece with a tab and a socket",
+  "moves": "the piece",
+  "not": {
+    "layers": "fits side by side"
+  },
+  "tags": [
+    "plugin",
+    "extension",
+    "integration",
+    "problem"
+  ]
+}

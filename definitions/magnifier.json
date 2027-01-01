@@ -1,0 +1,16 @@
+{
+  "area": "science",
+  "standsFor": "searching",
+  "use": "Use it for a search, an inspection or a closer look at details. In a process it marks the step where someone investigates.",
+  "mustShow": "round lens with a handle",
+  "moves": "the shine on the lens",
+  "not": {
+    "eye": "a tool that looks for something"
+  },
+  "tags": [
+    "search",
+    "find",
+    "inspect",
+    "zoom"
+  ]
+}

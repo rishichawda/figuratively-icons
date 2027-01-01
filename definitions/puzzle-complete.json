@@ -1,0 +1,15 @@
+{
+  "variantOf": "puzzle",
+  "differsBy": "state",
+  "standsFor": "all parts in their place",
+  "use": "Use it for a finished integration, a solved problem or a full team. For one part, use `puzzle`.",
+  "mustShow": "four parts joined into a square",
+  "moves": "the last part",
+  "not": {},
+  "tags": [
+    "solved",
+    "all parts",
+    "integrated",
+    "whole picture"
+  ]
+}

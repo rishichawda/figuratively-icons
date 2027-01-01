@@ -1,0 +1,18 @@
+{
+  "variantOf": "magnifier",
+  "differsBy": "addition",
+  "standsFor": "searching in a text",
+  "use": "Show a document review, an audit or a search that looks through the words of a page. A search in general is `magnifier`.",
+  "mustShow": "lens with a handle over lines of text",
+  "moves": "the found line",
+  "markAt": "top-right",
+  "not": {
+    "document": "the reading, not the page"
+  },
+  "tags": [
+    "review",
+    "audit",
+    "full-text search",
+    "proofread"
+  ]
+}
