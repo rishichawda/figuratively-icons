@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "quick food on the side",
+  "use": "Use it for fast food, a side order or a snack in the park. For the main dish, use `burger`. For a snack at the cinema, use `popcorn`.",
+  "mustShow": "blue and white box full of long yellow fries",
+  "moves": "the fries",
+  "not": {
+    "burger": "the side, not the main dish",
+    "popcorn": "warm, with a meal"
+  },
+  "tags": [
+    "chips",
+    "fast food",
+    "side order",
+    "fried potatoes"
+  ]
+}

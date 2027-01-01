@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "comfort in small pieces",
+  "use": "Use it for a treat, cocoa or a pause with something sweet. For a wrapped sweet, use `candy`. For a break in general, use `coffee`.",
+  "mustShow": "bar of chocolate half out of its wrapper, with one corner gone",
+  "moves": "the squares",
+  "not": {
+    "candy": "broken off a bar",
+    "bread": "a treat, not a meal"
+  },
+  "tags": [
+    "cocoa",
+    "chocolate bar",
+    "confectionery",
+    "sweet tooth"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "area": "food",
+  "standsFor": "a small sweet reward",
+  "use": "Use it for a treat, a children's party or something offered to win people over. For a dessert, use `cupcake`. For a prize that was earned, use `medal`.",
+  "mustShow": "wrapped sweet with twisted ends",
+  "moves": "the stripes",
+  "not": {
+    "cupcake": "wrapped, one bite",
+    "gift": "a sweet, not a surprise"
+  },
+  "tags": [
+    "sweets",
+    "sweet",
+    "bonbon",
+    "treat",
+    "sugar"
+  ]
+}

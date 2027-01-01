@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "watching what happens",
+  "use": "Show a film night, an audience or a drama others enjoy from outside. For making a film, use `clapperboard`.",
+  "mustShow": "striped tub full of popcorn",
+  "moves": "the popcorn",
+  "not": {
+    "clapperboard": "watching, not making",
+    "cookie": "for an audience"
+  },
+  "tags": [
+    "cinema snack",
+    "spectator",
+    "film night",
+    "entertainment"
+  ]
+}
