@@ -1,0 +1,16 @@
+{
+  "area": "home",
+  "standsFor": "comfort at home",
+  "use": "Show a living room, furniture or time to relax at home. In a rental listing it marks a furnished place or a shared lounge.",
+  "mustShow": "two-seat sofa with arms and a cushion",
+  "moves": "cushion",
+  "not": {
+    "bed": "a back and two arms"
+  },
+  "tags": [
+    "couch",
+    "living room",
+    "furniture",
+    "lounge"
+  ]
+}

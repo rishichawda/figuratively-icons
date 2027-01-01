@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "somewhere to sit",
+  "use": "Show a guest, a free place or a seat at the table. For work at a desk, use `office-chair`; for comfort, use `sofa`.",
+  "mustShow": "wooden chair with a slatted back, seen from the front",
+  "moves": "the seat",
+  "not": {
+    "office-chair": "it stands still",
+    "sofa": "for one person"
+  },
+  "tags": [
+    "seat",
+    "place at the table",
+    "dining",
+    "furniture"
+  ]
+}

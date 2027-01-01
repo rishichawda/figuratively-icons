@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M31 86H36Q39 86 39 89V133Q39 136 36 136H31Q28 136 28 133V89Q28 86 31 86Z" fill="cocoa.d"/>
+  <path d="M108 86H113Q116 86 116 89V133Q116 136 113 136H108Q105 136 105 133V89Q105 86 108 86Z" fill="cocoa.d"/>
+  <path d="M36 110H108Q110 110 110 112V115Q110 117 108 117H36Q34 117 34 115V112Q34 110 36 110Z" fill="cocoa.d"/>
+  <path d="M32 7H35Q39 7 39 11V83Q39 87 35 87H32Q28 87 28 83V11Q28 7 32 7Z" fill="cocoa"/>
+  <path d="M109 7H112Q116 7 116 11V83Q116 87 112 87H109Q105 87 105 83V11Q105 7 109 7Z" fill="cocoa"/>
+  <path d="M37 17Q72 9 107 17V31Q72 23 37 31Z" fill="cocoa.s"/>
+  <path d="M37 38Q72 31 107 38V51Q72 44 37 51Z" fill="cocoa.s"/>
+  <path d="M37 59Q72 52 107 59V72Q72 65 37 72Z" fill="cocoa.s"/>
+  <path d="M50 21Q66 18 82 19" stroke="cocoa.l" stroke-width="2.5" data-area=""/>
+  <circle cx="44" cy="23" r="1.8" fill="cocoa.d"/>
+  <circle cx="100" cy="23" r="1.8" fill="cocoa.d"/>
+  <circle cx="44" cy="44" r="1.8" fill="cocoa.d"/>
+  <circle cx="100" cy="44" r="1.8" fill="cocoa.d"/>
+  <circle cx="44" cy="65" r="1.8" fill="cocoa.d"/>
+  <circle cx="100" cy="65" r="1.8" fill="cocoa.d"/>
+  <path d="M30 80H114L128 91V96A4 4 0 0 1 124 100H20A4 4 0 0 1 16 96V91Z" fill="cocoa" class="act"/>
+  <path d="M16 92H128V96A4 4 0 0 1 124 100H20A4 4 0 0 1 16 96Z" fill="cocoa.d"/>
+  <path d="M36 86H78" stroke="cocoa.l" stroke-width="2.5"/>
+</svg>

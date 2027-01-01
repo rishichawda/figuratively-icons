@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "a quiet place to sit",
+  "use": "Use it for a rest, a waiting room or furniture. For room for several people, use `sofa`. For a chair at a desk, use `office-chair`.",
+  "mustShow": "wide padded chair with a cushion",
+  "moves": "the cushion",
+  "not": {
+    "sofa": "for one",
+    "chair": "soft, for resting"
+  },
+  "tags": [
+    "easy chair",
+    "lounge",
+    "recliner",
+    "comfort"
+  ]
+}
