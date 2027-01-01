@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "facts about things and how they relate",
+  "use": "Use it where the links matter as much as the entries: people, places and products joined by named relations. For trained weights, use `model`.",
+  "mustShow": "different kinds of things joined by labelled lines",
+  "moves": "the central thing",
+  "not": {
+    "model": "named things, not neurons",
+    "org-chart": "any relation, not only rank"
+  },
+  "tags": [
+    "ontology",
+    "entities",
+    "relations",
+    "graph database"
+  ]
+}

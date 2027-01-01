@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "records found by how close they are",
+  "use": "Show where embeddings are kept so that similar items can be found, as in retrieval for a language model. Plain rows belong in `database`.",
+  "mustShow": "cylinder with a card in front that shows three arrows from one point",
+  "moves": "the arrows",
+  "not": {
+    "database": "arrows on a card, not a plain cylinder"
+  },
+  "tags": [
+    "embeddings",
+    "similarity",
+    "semantic search",
+    "index"
+  ]
+}

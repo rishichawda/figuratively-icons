@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 0) scale(0.02389)">
+    <g transform="scale(6)">
+      <g transform="translate(0 9)">
+        <path d="M20 80A52 16 0 0 1 124 80V96A52 16 0 0 1 20 96Z" fill="blue"/>
+        <path d="M20 55A52 16 0 0 1 124 55V71A52 16 0 0 1 20 71Z" fill="page" stroke="page" stroke-width="13.2" data-line=""/>
+        <path d="M20 55A52 16 0 0 1 124 55V71A52 16 0 0 1 20 71Z" fill="blue"/>
+        <path d="M20 30A52 16 0 0 1 124 30V46A52 16 0 0 1 20 46Z" fill="page" stroke="page" stroke-width="13.2" data-line=""/>
+        <path d="M20 30A52 16 0 0 1 124 30V46A52 16 0 0 1 20 46Z" fill="blue"/>
+        <ellipse cx="72" cy="30" rx="42" ry="8.5" fill="blue.l"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(-0.45 -0.3) scale(1)">
+    <path d="M11.5 9.6H21.1Q23.3 9.6 23.3 11.8V21Q23.3 23.2 21.1 23.2H11.5Q9.3 23.2 9.3 21V11.8Q9.3 9.6 11.5 9.6Z" fill="page" stroke="page" stroke-width="2.2"/>
+    <path d="M11.5 9.6H21.1Q23.3 9.6 23.3 11.8V21Q23.3 23.2 21.1 23.2H11.5Q9.3 23.2 9.3 21V11.8Q9.3 9.6 11.5 9.6Z" fill="steel"/>
+    <path d="M11.7 10.8H20.9Q22.1 10.8 22.1 12V20.8Q22.1 22 20.9 22H11.7Q10.5 22 10.5 20.8V12Q10.5 10.8 11.7 10.8Z" fill="paper"/>
+    <g class="act">
+      <path d="M12.7 20L14.06 13.78" stroke="blue" stroke-width="1.3" data-area=""/>
+      <path d="M14.27 12.35Q14.4 12.2 14.46 12.39L15.22 14.96Q15.28 15.15 15.08 15.11L12.57 14.56Q12.37 14.52 12.5 14.37Z" fill="blue"/>
+      <path d="M12.7 20L19.34 18.22" stroke="orange" stroke-width="1.3" data-area=""/>
+      <path d="M20.71 17.75Q20.9 17.8 20.76 17.94L18.82 19.79Q18.68 19.93 18.63 19.74L17.96 17.26Q17.91 17.07 18.1 17.12Z" fill="orange"/>
+      <path d="M12.7 20L17.89 14.48" stroke="green" stroke-width="1.3" data-area=""/>
+      <path d="M18.81 13.36Q19 13.3 18.95 13.49L18.28 16.09Q18.23 16.28 18.08 16.14L16.22 14.39Q16.07 14.25 16.26 14.19Z" fill="green"/>
+    </g>
+    <circle cx="12.7" cy="20" r="1.1" fill="slate"/>
+  </g>
+</svg>

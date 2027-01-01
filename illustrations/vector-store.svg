@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 0) scale(0.86)">
+    <g transform="translate(0 4)">
+      <path d="M22 84A50 15 0 0 1 122 84V104A50 15 0 0 1 22 104Z" fill="blue"/>
+      <path d="M22 58A50 15 0 0 1 122 58V78A50 15 0 0 1 22 78Z" fill="page" stroke="page" stroke-width="5" data-line=""/>
+      <path d="M22 58A50 15 0 0 1 122 58V78A50 15 0 0 1 22 78Z" fill="blue"/>
+      <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="page" stroke="page" stroke-width="5" data-line=""/>
+      <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="blue"/>
+      <ellipse cx="72" cy="32" rx="45.5" ry="11.5" fill="blue.l"/>
+      <path d="M48 55.2A50 15 0 0 0 78 56.9" stroke="blue.d" stroke-width="3.5"/>
+      <circle cx="108" cy="52.4" r="3" fill="green.l"/>
+      <circle cx="98" cy="54.8" r="3" fill="blue.l"/>
+      <path d="M48 79.45A50 15 0 0 0 78 81.15" stroke="blue.d" stroke-width="3.5"/>
+      <circle cx="108" cy="76.65" r="3" fill="blue.l"/>
+      <circle cx="98" cy="79.05" r="3" fill="blue.l"/>
+      <path d="M48 105.45A50 15 0 0 0 78 107.15" stroke="blue.d" stroke-width="3.5"/>
+      <circle cx="108" cy="102.65" r="3" fill="blue.l"/>
+      <circle cx="98" cy="105.05" r="3" fill="blue.l"/>
+    </g>
+  </g>
+  <path d="M68 58H128Q140 58 140 70V126Q140 138 128 138H68Q56 138 56 126V70Q56 58 68 58Z" fill="page" stroke="page" stroke-width="5"/>
+  <path d="M68 58H128Q140 58 140 70V126Q140 138 128 138H68Q56 138 56 126V70Q56 58 68 58Z" fill="steel"/>
+  <path d="M69 64H127Q134 64 134 71V125Q134 132 127 132H69Q62 132 62 125V71Q62 64 69 64Z" fill="paper"/>
+  <path d="M73 72V122H126" stroke="steel" stroke-width="4.5" data-area=""/>
+  <g class="act">
+    <path d="M74 121L84.14 82.96" stroke="blue" stroke-width="5" data-area=""/>
+    <path d="M85.31 76.72Q86 76 86.24 76.97L89.05 88.33Q89.29 89.3 88.32 89.04L77.5 86.15Q76.53 85.89 77.22 85.17Z" fill="blue"/>
+    <path d="M74 121L102.35 87.50" stroke="green" stroke-width="5" data-area=""/>
+    <path d="M106.07 82.36Q107 82 106.8 82.98L104.49 94.44Q104.29 95.42 103.53 94.77L94.97 87.55Q94.21 86.9 95.14 86.54Z" fill="green"/>
+    <path d="M74 121L118.06 108.91" stroke="orange" stroke-width="5" data-area=""/>
+    <path d="M124.03 106.77Q125 107 124.28 107.7L115.9 115.84Q115.18 116.54 114.91 115.58L111.95 104.77Q111.68 103.81 112.65 104.04Z" fill="orange"/>
+  </g>
+  <circle cx="74" cy="121" r="5.5" fill="slate"/>
+</svg>

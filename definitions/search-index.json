@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "the sorted cards that make a search fast",
+  "use": "Show an index over documents or a table, or a catalogue people look things up in. For the act of searching, use `magnifier`.",
+  "mustShow": "drawer of cards with coloured tabs",
+  "moves": "the raised card",
+  "not": {
+    "archive": "cards that point to things, not the things",
+    "magnifier": "what is searched, not the search"
+  },
+  "tags": [
+    "catalogue",
+    "lookup",
+    "elasticsearch",
+    "inverted index"
+  ]
+}
