@@ -1,0 +1,16 @@
+{
+  "variantOf": "queue",
+  "differsBy": "state",
+  "standsFor": "messages that nobody could process",
+  "use": "Use it for a dead letter queue, jobs that failed too often or orders set aside for a person to check. For work still waiting its turn, use `queue`.",
+  "mustShow": "queue with one card thrown out below it",
+  "moves": "the card that was thrown out",
+  "markAt": "bottom-left",
+  "not": {},
+  "tags": [
+    "dead letter queue",
+    "poison message",
+    "failed jobs",
+    "rejected messages"
+  ]
+}

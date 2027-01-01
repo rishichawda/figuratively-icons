@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M30 44v22M72 44v22M114 44v22M51 82v20M93 82v20" stroke="steel.d" stroke-width="5" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="6" y="60" width="132" height="24" rx="12" fill="amber" stroke="amber" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <path d="M20 72h12M112 72h12" stroke="amber.d" stroke-width="4" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="58" y="62" width="28" height="20" rx="5" fill="rose" stroke="rose" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)" class="act"/>
+  <path d="M66 72h12" stroke="paper" stroke-width="4" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="12" y="10" width="36" height="36" rx="9" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="54" y="10" width="36" height="36" rx="9" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="96" y="10" width="36" height="36" rx="9" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <circle cx="30" cy="28" r="7" fill="paper" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <circle cx="72" cy="28" r="7" fill="paper" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <circle cx="114" cy="28" r="7" fill="paper" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="33" y="98" width="36" height="36" rx="18" fill="green" stroke="green" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <rect x="75" y="98" width="36" height="36" rx="18" fill="green" stroke="green" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <circle cx="51" cy="116" r="7" fill="paper" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+  <circle cx="93" cy="116" r="7" fill="paper" transform="matrix(0.9851 0 0 0.9851 1.07 1.07)"/>
+</svg>

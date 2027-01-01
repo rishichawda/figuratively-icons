@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "what happened, written down in order",
+  "use": "Show application logs, an audit trail or a change history that is only ever added to. For notes a person keeps, use `notebook`.",
+  "mustShow": "long paper roll with dated rows in three levels",
+  "moves": "the newest row",
+  "not": {
+    "receipt": "events, not amounts",
+    "terminal": "a record, not a session"
+  },
+  "tags": [
+    "logs",
+    "audit trail",
+    "history",
+    "append only"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "work waiting in order",
+  "use": "Show jobs or messages held until a worker is free, for example between two services. It explains why the sender does not have to wait.",
+  "mustShow": "tray holding items in a row, the next one lit",
+  "moves": "the next item",
+  "not": {
+    "switch": "items in order",
+    "conveyor": "waiting"
+  },
+  "tags": [
+    "jobs",
+    "backlog",
+    "messages",
+    "kafka topic"
+  ]
+}

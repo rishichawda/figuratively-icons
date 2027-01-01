@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 8H126Q139 8 139 21V61Q139 74 126 74H18Q5 74 5 61V21Q5 8 18 8Z" fill="slate"/>
+  <path d="M20 19H35Q40 19 40 24V50Q40 55 35 55H20Q15 55 15 50V24Q15 19 20 19Z" fill="blue"/>
+  <path d="M50 19H65Q70 19 70 24V50Q70 55 65 55H50Q45 55 45 50V24Q45 19 50 19Z" fill="blue"/>
+  <path d="M80 19H95Q100 19 100 24V50Q100 55 95 55H80Q75 55 75 50V24Q75 19 80 19Z" fill="blue"/>
+  <path d="M21.500 29H33.500M21.500 38H29M51.500 29H63.500M51.500 38H59M81.500 29H93.500M81.500 38H89" stroke="paper" stroke-width="4" data-area=""/>
+  <path d="M106.500 28V24.500Q106.500 20.500 110.500 20.500H113M122 20.500H124.500Q128.500 20.500 128.500 24.500V28M128.500 45V49.500Q128.500 53.500 124.500 53.500H122M113 53.500H110.500Q106.500 53.500 106.500 49.500V45" stroke="steel" stroke-width="3" data-area=""/>
+  <circle cx="27.5" cy="64.5" r="2.7" fill="steel"/>
+  <circle cx="57.5" cy="64.5" r="2.7" fill="steel"/>
+  <circle cx="87.5" cy="64.5" r="2.7" fill="steel"/>
+  <circle cx="117.5" cy="64.5" r="3.2" fill="rose"/>
+  <g transform="rotate(16 104 110)">
+    <path d="M91 85H117Q123 85 123 91V131Q123 137 117 137H91Q85 137 85 131V91Q85 85 91 85Z" fill="rose" class="act"/>
+    <path d="M95 102L113 120M113 102L95 120" stroke="paper" stroke-width="6" data-area=""/>
+  </g>
+  <path d="M66 95L58 89M66 111H56M68 125L60 130" stroke="steel" stroke-width="4.5" data-area=""/>
+</svg>

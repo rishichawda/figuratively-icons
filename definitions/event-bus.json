@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a shared channel where many send and many listen",
+  "use": "Show publish and subscribe: senders drop an event on the line and every interested service picks it up. When each item is taken once and in order, use `queue`.",
+  "mustShow": "one thick line with stops above and below it",
+  "moves": "the event on the line",
+  "not": {
+    "queue": "everyone hears it, nobody takes it away",
+    "pipeline": "no order of steps"
+  },
+  "tags": [
+    "publish subscribe",
+    "broker",
+    "topic",
+    "event driven"
+  ]
+}

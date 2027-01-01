@@ -1,0 +1,15 @@
+{
+  "variantOf": "queue",
+  "differsBy": "state",
+  "standsFor": "more work than there is room for",
+  "use": "Use it for a jam, messages that are turned away or a team that cannot take more. For a normal line, use `queue`.",
+  "mustShow": "tray full of items with more piling up",
+  "moves": "the item that does not fit",
+  "not": {},
+  "tags": [
+    "congestion",
+    "overflow",
+    "jam",
+    "backpressure limit"
+  ]
+}

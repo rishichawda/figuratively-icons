@@ -1,0 +1,15 @@
+{
+  "variantOf": "queue",
+  "differsBy": "state",
+  "standsFor": "no work waiting",
+  "use": "Use it for free capacity, workers without a job or a backlog that is cleared. For work that waits, use `queue`.",
+  "mustShow": "tray with four empty places",
+  "moves": "the last place",
+  "not": {},
+  "tags": [
+    "idle",
+    "no jobs",
+    "backlog cleared",
+    "drained"
+  ]
+}
