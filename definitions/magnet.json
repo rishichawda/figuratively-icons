@@ -1,0 +1,16 @@
+{
+  "area": "science",
+  "standsFor": "attraction",
+  "use": "Show what draws people or things in, such as a campaign that brings leads. In a physics lesson it stands for magnetism itself.",
+  "mustShow": "horseshoe with two tips and pull lines",
+  "moves": "pull lines",
+  "not": {
+    "link": "open at one end, tips in two tones"
+  },
+  "tags": [
+    "attract",
+    "attraction",
+    "pull",
+    "magnetic field"
+  ]
+}

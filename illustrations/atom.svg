@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M103 18.306A62 23 120 1 1 41 125.694A62 23 120 1 1 103 18.306Z" stroke="blue.e" stroke-width="5" data-area=""/>
+  <path d="M10 72A62 23 0 1 1 134 72A62 23 0 1 1 10 72Z" stroke="blue" stroke-width="5" data-area=""/>
+  <path d="M41 18.306A62 23 60 1 1 103 125.694A62 23 60 1 1 41 18.306Z" stroke="blue.d" stroke-width="5" data-area=""/>
+  <circle cx="72" cy="61.5" r="7.6" fill="blue.s"/>
+  <circle cx="81.09" cy="66.75" r="7.6" fill="rose"/>
+  <circle cx="81.09" cy="77.25" r="7.6" fill="blue.d"/>
+  <circle cx="72" cy="82.5" r="7.6" fill="rose.d"/>
+  <circle cx="62.91" cy="77.25" r="7.6" fill="blue"/>
+  <circle cx="62.91" cy="66.75" r="7.6" fill="rose"/>
+  <circle cx="72" cy="72" r="7.6" fill="rose.d"/>
+  <circle cx="24.5" cy="57.22" r="9.9" fill="page"/>
+  <g class="act">
+    <circle cx="24.5" cy="57.22" r="7.4" fill="amber"/>
+    <circle cx="22.5" cy="55.02" r="2" fill="amber.l"/>
+    <circle cx="108.69" cy="107.23" r="9.9" fill="page"/>
+    <circle cx="108.69" cy="107.23" r="7.4" fill="amber"/>
+    <circle cx="106.69" cy="105.03" r="2" fill="amber.l"/>
+    <circle cx="35.49" cy="115.8" r="9.9" fill="page"/>
+    <circle cx="35.49" cy="115.8" r="7.4" fill="amber"/>
+    <circle cx="33.49" cy="113.6" r="2" fill="amber.l"/>
+  </g>
+</svg>

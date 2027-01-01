@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "one thing split into its parts",
+  "use": "Use it for analysis, light broken into colours or one input seen in several ways. For parts put together, use `puzzle`.",
+  "mustShow": "glass triangle with a ray going in and colours coming out",
+  "moves": "the colours",
+  "not": {
+    "pie-chart": "it splits, it does not measure",
+    "rainbow": "made on purpose"
+  },
+  "tags": [
+    "refraction",
+    "spectrum",
+    "breakdown",
+    "analysis"
+  ]
+}

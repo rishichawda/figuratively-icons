@@ -1,0 +1,16 @@
+{
+  "area": "science",
+  "standsFor": "matter at its smallest, or physics",
+  "use": "Head a physics or chemistry topic with it, or mark research at the smallest scale. In a course outline it separates natural science from engineering.",
+  "mustShow": "nucleus with three crossed orbits",
+  "moves": "electrons",
+  "not": {
+    "planet": "three orbits"
+  },
+  "tags": [
+    "physics",
+    "nuclear",
+    "science",
+    "particle"
+  ]
+}

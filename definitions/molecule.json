@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "atoms bound into something new",
+  "use": "Use it for chemistry, a compound or a medicine and what it is made of. For the smallest part, use `atom`. For a whole made of joined parts, use `puzzle-complete`.",
+  "mustShow": "balls of different sizes joined by bars",
+  "moves": "the central ball",
+  "not": {
+    "atom": "several bound together",
+    "knowledge-graph": "matter, not facts"
+  },
+  "tags": [
+    "chemistry compound",
+    "chemical",
+    "compound",
+    "formula structure"
+  ]
+}
