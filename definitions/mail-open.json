@@ -1,0 +1,17 @@
+{
+  "variantOf": "mail",
+  "differsBy": "state",
+  "standsFor": "a message that has been read",
+  "use": "Show that somebody opened a letter or an email, or show what it says. It fits open rates and delivery receipts.",
+  "mustShow": "open envelope with a letter coming out",
+  "moves": "lines of the letter",
+  "not": {
+    "inbox": "one opened message, not a tray of them"
+  },
+  "tags": [
+    "read",
+    "opened",
+    "letter content",
+    "newsletter"
+  ]
+}

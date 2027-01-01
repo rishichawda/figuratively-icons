@@ -1,0 +1,15 @@
+{
+  "variantOf": "inbox",
+  "differsBy": "state",
+  "standsFor": "everything that came in has been handled",
+  "use": "Use it for a cleared list, no requests or a page with nothing on it yet. For work that waits, use `inbox`.",
+  "mustShow": "empty tray",
+  "moves": "the tray",
+  "not": {},
+  "tags": [
+    "inbox zero",
+    "all done",
+    "no messages",
+    "empty state"
+  ]
+}

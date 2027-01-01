@@ -1,0 +1,15 @@
+{
+  "variantOf": "mail",
+  "differsBy": "state",
+  "mark": "clock",
+  "standsFor": "a message that will be sent later",
+  "use": "Use it for a newsletter with a date, a delayed answer or a reminder. For a message in general, use `mail`.",
+  "mustShow": "envelope with the clock mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "send later",
+    "delayed message",
+    "scheduled email"
+  ]
+}

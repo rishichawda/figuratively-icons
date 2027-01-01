@@ -1,0 +1,16 @@
+{
+  "area": "communication",
+  "standsFor": "a message sent",
+  "use": "Show a message on its way, such as a confirmation email or a letter by post. The place where messages pile up is `inbox`.",
+  "mustShow": "closed envelope with a flap",
+  "moves": "flap",
+  "not": {
+    "inbox": "one message on its way, not the place it lands"
+  },
+  "tags": [
+    "email",
+    "envelope",
+    "message",
+    "letter"
+  ]
+}

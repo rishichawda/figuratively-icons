@@ -1,0 +1,18 @@
+{
+  "variantOf": "mail",
+  "differsBy": "state",
+  "mark": "dot",
+  "standsFor": "a new message waiting",
+  "use": "Show that an email or letter has arrived and nobody has opened it. After reading, `mail-open` takes its place.",
+  "mustShow": "closed envelope with a red dot",
+  "moves": "the dot",
+  "not": {
+    "bell-notification": "a message, not a notice inside a product"
+  },
+  "tags": [
+    "unread mail",
+    "new email",
+    "incoming",
+    "badge"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "communication",
+  "standsFor": "the place where incoming work lands",
+  "use": "Mark where requests, tickets or messages collect before someone sorts them. It is the start of a triage process.",
+  "mustShow": "open tray with a paper dropping into it",
+  "moves": "the paper",
+  "not": {
+    "mail": "the tray, not the envelope",
+    "archive": "arriving, not stored"
+  },
+  "tags": [
+    "tray",
+    "intake",
+    "incoming",
+    "requests"
+  ]
+}

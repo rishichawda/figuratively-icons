@@ -1,0 +1,17 @@
+{
+  "area": "communication",
+  "standsFor": "mail on its way out or waiting to be fetched",
+  "use": "Use it for post that is dropped off, a delivery address or letters nobody has fetched. For arrived work, use `inbox`. For messages that nobody could process, use `queue-failed`.",
+  "mustShow": "box on a post with a flag up and a letter",
+  "moves": "the flag",
+  "not": {
+    "inbox": "letters, not tasks",
+    "mail": "the box, not the message"
+  },
+  "tags": [
+    "letterbox",
+    "post",
+    "mailbox",
+    "letters"
+  ]
+}
