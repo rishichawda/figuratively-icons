@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g class="act">
+    <circle cx="48" cy="128" r="7" fill="slate" stroke="slate" stroke-width="2.5"/>
+    <circle cx="96" cy="128" r="7" fill="slate" stroke="slate" stroke-width="2.5"/>
+  </g>
+  <path d="M55 36V13h34v23" stroke="steel.d" stroke-width="6"/>
+  <rect x="28" y="32" width="88" height="92" rx="13" fill="orange" stroke="orange" stroke-width="2.5"/>
+  <rect x="44" y="32.9" width="10" height="90.2" fill="cocoa.d"/>
+  <rect x="90" y="32.9" width="10" height="90.2" fill="cocoa.d"/>
+  <rect x="60" y="58" width="24" height="32" rx="5" fill="paper" stroke="paper" stroke-width="2.5"/>
+  <rect x="65" y="66" width="14" height="5" rx="2.5" fill="slate"/>
+  <rect x="65" y="76" width="14" height="5" rx="2.5" fill="steel"/>
+  <path d="M51.5 29H56.5Q58 29 58 30.5V32.5Q58 34 56.5 34H51.5Q50 34 50 32.5V30.5Q50 29 51.5 29Z" fill="steel.d"/>
+  <path d="M87.5 29H92.5Q94 29 94 30.5V32.5Q94 34 92.5 34H87.5Q86 34 86 32.5V30.5Q86 29 87.5 29Z" fill="steel.d"/>
+  <path d="M35.500 52V46A7 7 0 0 1 38.500 40" stroke="orange.l" stroke-width="4" data-area=""/>
+</svg>

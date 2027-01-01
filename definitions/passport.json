@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "leave to cross a border",
+  "use": "Use it for travel papers, a visa or a move to another country. For proof of who someone is, use `id-card`. For one sign-in that opens many apps, use `single-sign-on`.",
+  "mustShow": "small book with a globe on the cover and a page showing",
+  "moves": "the globe",
+  "not": {
+    "id-card": "it lets you through a border",
+    "book": "a document, not a text"
+  },
+  "tags": [
+    "visa",
+    "travel document",
+    "citizenship",
+    "border control"
+  ]
+}

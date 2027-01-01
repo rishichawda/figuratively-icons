@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "a trip",
+  "use": "Mark a business trip, a baggage rule or the travel section of a policy. In a booking flow it stands for what the traveller brings.",
+  "mustShow": "upright case with a pull handle, bands and wheels",
+  "moves": "wheels",
+  "not": {
+    "briefcase": "upright on wheels"
+  },
+  "tags": [
+    "suitcase",
+    "travel",
+    "baggage",
+    "journey"
+  ]
+}
