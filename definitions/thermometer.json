@@ -1,0 +1,16 @@
+{
+  "area": "health",
+  "standsFor": "a temperature",
+  "use": "Mark a fever, a storage temperature or climate data. A reading that has nothing to do with heat belongs on `gauge`.",
+  "mustShow": "glass tube with a bulb and marks",
+  "moves": "column",
+  "not": {
+    "syringe": "a bulb, sealed, no plunger"
+  },
+  "tags": [
+    "temperature",
+    "fever",
+    "heat",
+    "climate"
+  ]
+}

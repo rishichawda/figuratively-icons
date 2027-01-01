@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "an examination by a doctor",
+  "use": "Use it for a check-up, a diagnosis or listening closely to how a system is doing. For the reading on a screen, use `vital-signs`.",
+  "mustShow": "ear tubes, a hose and a round chest piece",
+  "moves": "the chest piece",
+  "not": {
+    "vital-signs": "a person examines",
+    "headphones": "to examine, not to enjoy"
+  },
+  "tags": [
+    "diagnosis",
+    "check-up",
+    "examination",
+    "clinic visit"
+  ]
+}

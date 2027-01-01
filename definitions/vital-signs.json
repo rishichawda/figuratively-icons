@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "a live health reading of a body or a system",
+  "use": "Mark patient monitoring, or a health check that tells whether a service is alive. It shows a current state, not a long trend.",
+  "mustShow": "monitor with a beat trace",
+  "moves": "trace",
+  "not": {
+    "line-chart": "a repeating beat, no axes",
+    "heart": "a reading"
+  },
+  "tags": [
+    "heartbeat",
+    "ecg",
+    "health check",
+    "pulse"
+  ]
+}

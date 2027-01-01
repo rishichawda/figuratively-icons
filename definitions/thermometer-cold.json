@@ -1,0 +1,15 @@
+{
+  "variantOf": "thermometer",
+  "differsBy": "state",
+  "standsFor": "a low temperature",
+  "use": "Use it for frost, a cold chain or a room that needs heating. For a high one, use `thermometer-hot`. For a slow first call, use `cold-start`.",
+  "mustShow": "short column with a snowflake",
+  "moves": "the column",
+  "not": {},
+  "tags": [
+    "freezing point",
+    "frost",
+    "chill",
+    "below zero"
+  ]
+}

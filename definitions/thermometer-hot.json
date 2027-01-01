@@ -1,0 +1,15 @@
+{
+  "variantOf": "thermometer",
+  "differsBy": "state",
+  "standsFor": "a high temperature",
+  "use": "Use it for fever, a heatwave or a machine that runs too hot. For a low one, use `thermometer-cold`.",
+  "mustShow": "full column with a small sun",
+  "moves": "the column",
+  "not": {},
+  "tags": [
+    "overheated",
+    "heatwave",
+    "high fever",
+    "burning up"
+  ]
+}
