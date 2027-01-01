@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "a picture thrown on a wall",
+  "use": "Use it for a film night, a talk in a dark room or equipment to book. For the screen and slides, use `presentation`.",
+  "mustShow": "box with a lens and a beam",
+  "moves": "the beam",
+  "not": {
+    "presentation": "the device, not the talk",
+    "flashlight": "a picture, not just light"
+  },
+  "tags": [
+    "beamer",
+    "projection",
+    "home cinema",
+    "screening"
+  ]
+}

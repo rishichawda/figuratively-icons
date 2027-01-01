@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(2 5) scale(0.96)">
+    <path d="M17 56H127Q135 56 135 64V125Q135 133 127 133H17Q9 133 9 125V64Q9 56 17 56Z" fill="slate"/>
+    <path d="M14 50H130Q135 50 135 55V69H9V55Q9 50 14 50Z" fill="black"/>
+    <path d="M26 51h15l-9 17H17zM56 51h15l-9 17H47zM86 51h15l-9 17H77zM116 51h13l-9 17h-13z" fill="paper"/>
+    <g transform="rotate(-13 14 46)">
+      <path d="M14 28.5H130Q135 28.5 135 33.5V42.5Q135 47.5 130 47.5H14Q9 47.5 9 42.5V33.5Q9 28.5 14 28.5Z" fill="black" class="act"/>
+      <path d="M17 29.500h15l9 17H26zM47 29.500h15l9 17H56zM77 29.500h15l9 17H86zM107 29.500h13l9 17h-13z" fill="paper"/>
+    </g>
+    <path d="M9 47Q9 41 15 41H20L29 62V69H9Z" fill="steel"/>
+    <circle cx="17" cy="49" r="2.4" fill="slate"/>
+    <circle cx="21" cy="62" r="2.4" fill="slate"/>
+    <path d="M19 92.500H125M19 109.500H125M55 109.500V126M91 109.500V126" stroke="steel" stroke-width="2" data-area=""/>
+    <path data-slot="1" d="M24 82H62" stroke="amber" stroke-width="4.6"/>
+    <path data-slot="2" d="M24 101H86" stroke="steel.l" stroke-width="4"/>
+    <path d="M27 118H45" stroke="amber" stroke-width="4.6"/>
+    <path d="M64 118H82" stroke="paper" stroke-width="4.6"/>
+    <path d="M100 118H118" stroke="rose" stroke-width="4.6"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "a film on its way to the screen",
+  "use": "Use it for a cinema, an archive of footage or a series of episodes. For shooting a film, use `clapperboard`.",
+  "mustShow": "round reel with holes and a strip of film",
+  "moves": "the reel",
+  "not": {
+    "clapperboard": "the film, not the shoot",
+    "tire": "film, not rubber"
+  },
+  "tags": [
+    "cinema",
+    "footage",
+    "episodes",
+    "movie reel"
+  ]
+}

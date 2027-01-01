@@ -1,0 +1,15 @@
+{
+  "variantOf": "video",
+  "differsBy": "state",
+  "mark": "off",
+  "standsFor": "a call without a picture",
+  "use": "Use it for someone who joins by voice only, a stream that is paused or a camera without permission. For a picture, use `video`.",
+  "mustShow": "video camera with the off mark",
+  "moves": "the line",
+  "not": {},
+  "tags": [
+    "stop video",
+    "audio only",
+    "webcam off"
+  ]
+}

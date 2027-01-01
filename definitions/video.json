@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "recording moving pictures",
+  "use": "Mark a recording, a video call or footage that is waiting for an edit. The film project as a whole is `clapperboard`.",
+  "mustShow": "body with a side horn and a record light",
+  "moves": "record light",
+  "not": {
+    "camera": "a side horn",
+    "clapperboard": "the device"
+  },
+  "tags": [
+    "film",
+    "recording",
+    "stream",
+    "camcorder"
+  ]
+}

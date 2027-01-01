@@ -1,0 +1,32 @@
+{
+  "area": "media",
+  "standsFor": "a film, or a take",
+  "use": "Mark a film shoot, a scene or a production schedule. In a video workflow it stands for the planning and the takes, before the edit.",
+  "mustShow": "slate with a striped hinged arm",
+  "moves": "arm",
+  "not": {
+    "video": "the production, not the device"
+  },
+  "tags": [
+    "movie",
+    "cinema",
+    "scene",
+    "production"
+  ],
+  "slots": [
+    {
+      "x": 22.83,
+      "y": 88.23,
+      "max": 104,
+      "anchor": "start",
+      "fill": "white.l"
+    },
+    {
+      "x": 23.12,
+      "y": 106.76,
+      "max": 104,
+      "anchor": "start",
+      "fill": "white.l"
+    }
+  ]
+}
