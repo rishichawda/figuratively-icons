@@ -1,0 +1,15 @@
+{
+  "variantOf": "test-tube",
+  "differsBy": "addition",
+  "standsFor": "many samples side by side",
+  "use": "Use it for a series of tests, a comparison of samples or work in a laboratory. For one sample, use `test-tube`.",
+  "mustShow": "three tubes in a stand",
+  "moves": "the middle tube",
+  "not": {},
+  "tags": [
+    "samples",
+    "series of tests",
+    "batch testing",
+    "lab rack"
+  ]
+}

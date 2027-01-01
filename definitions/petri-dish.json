@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "something grown in the lab",
+  "use": "Show a culture, a small test or an environment in which things multiply. For a sample taken, use `test-tube`.",
+  "mustShow": "round dish with colonies",
+  "moves": "the colonies",
+  "not": {
+    "test-tube": "it grows here",
+    "virus": "the place, not the germ"
+  },
+  "tags": [
+    "culture",
+    "bacteria",
+    "laboratory growth",
+    "agar"
+  ]
+}

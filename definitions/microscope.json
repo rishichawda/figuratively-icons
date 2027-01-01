@@ -1,0 +1,16 @@
+{
+  "area": "science",
+  "standsFor": "looking closely at something small",
+  "use": "Use it for lab analysis, medical research or a study that goes into fine detail. For an ordinary search or a closer look, use `magnifier`.",
+  "mustShow": "eyepiece tube, arm, stage and base",
+  "moves": "the sample",
+  "not": {
+    "magnifier": "a lab instrument on a base"
+  },
+  "tags": [
+    "lab",
+    "biology",
+    "research",
+    "analysis"
+  ]
+}

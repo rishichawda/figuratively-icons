@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "a sample taken for testing",
+  "use": "Show a blood sample, a specimen on its way to a lab or a single test. For an open-ended trial, use `flask`.",
+  "mustShow": "tilted glass tube with a cap and a label, part full",
+  "moves": "the sample",
+  "not": {
+    "flask": "a straight tube that holds one sample",
+    "thermometer": "holds a sample, no scale"
+  },
+  "tags": [
+    "specimen",
+    "lab test",
+    "blood test",
+    "assay"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "flask",
+  "differsBy": "state",
+  "standsFor": "an experiment that is running",
+  "use": "Use it for a reaction, a test in progress or a mix that produces something new. For an experiment in general, use `flask`.",
+  "mustShow": "bubbling flask with foam rising out",
+  "moves": "the foam",
+  "not": {},
+  "tags": [
+    "chemical reaction",
+    "bubbling",
+    "test in progress",
+    "mixing"
+  ]
+}

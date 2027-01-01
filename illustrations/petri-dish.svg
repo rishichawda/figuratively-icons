@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="72" cy="72" r="67" fill="blue.l"/>
+  <circle cx="72" cy="72" r="60" stroke="blue" stroke-width="3"/>
+  <circle cx="72" cy="72" r="56" fill="white"/>
+  <circle cx="72" cy="72" r="52" fill="rose.l"/>
+  <g class="act">
+    <circle cx="52" cy="54" r="16" fill="green"/>
+    <circle cx="52" cy="54" r="10" stroke="green.s" stroke-width="3"/>
+    <circle cx="52" cy="54" r="5" fill="green.d"/>
+    <circle cx="68" cy="98" r="13" fill="amber"/>
+    <circle cx="68" cy="98" r="7.5" stroke="amber.s" stroke-width="2.6"/>
+    <circle cx="68" cy="98" r="3" fill="amber.d"/>
+    <circle cx="98" cy="68" r="12" fill="violet"/>
+    <circle cx="98" cy="68" r="5" fill="violet.d"/>
+    <circle cx="95" cy="98" r="6.5" fill="green"/>
+  </g>
+  <circle cx="95" cy="98" r="2.4" fill="green.d"/>
+  <circle cx="80" cy="44" r="4.5" fill="amber"/>
+  <circle cx="38" cy="82" r="4" fill="violet"/>
+  <circle cx="46" cy="98" r="3" fill="green"/>
+  <circle cx="110" cy="90" r="2.5" fill="amber"/>
+  <circle cx="76" cy="78" r="2.5" fill="violet"/>
+  <path d="M98 31A48 48 0 0 1 114 51" stroke="paper" stroke-width="5" data-area=""/>
+</svg>

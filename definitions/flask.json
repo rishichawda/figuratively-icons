@@ -1,0 +1,16 @@
+{
+  "area": "science",
+  "standsFor": "an experiment",
+  "use": "Use it for a trial whose result is not known yet, such as an A/B test or a prototype. It also labels chemistry and lab work.",
+  "mustShow": "conical flask with liquid and bubbles",
+  "moves": "bubbles",
+  "not": {
+    "drop": "a glass cone with a neck"
+  },
+  "tags": [
+    "experiment",
+    "chemistry",
+    "lab",
+    "test"
+  ]
+}
