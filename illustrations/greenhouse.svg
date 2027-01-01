@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10 122H134Q136 122 136 124V132Q136 134 134 134H10Q8 134 8 132V124Q8 122 10 122Z" fill="cocoa"/>
+  <path d="M10 128H134M28 123V128M52 123V128M92 123V128M116 123V128M40 128V132.500M104 128V132.500" stroke="cocoa.s" stroke-width="2" data-area=""/>
+  <path d="M14 60H130V122H14V60Z" fill="blue.l"/>
+  <path d="M8 58L72 12L136 58Z" fill="blue.l"/>
+  <path d="M28 100C18 92 18 78 24 72C32 78 34 90 32 100ZM32 100C30 86 38 76 48 74C50 86 44 98 34 102Z" fill="green"/>
+  <g class="act">
+    <path d="M30 104L29 86M32 104L41 86" stroke="green.d" stroke-width="2.6" data-area=""/>
+    <path d="M112 100C104 92 100 80 104 72C112 76 116 88 114 100ZM114 100C114 88 120 78 128 78C130 90 124 98 116 102Z" fill="green"/>
+    <path d="M113 104L108 86M115 104L122 88" stroke="green.d" stroke-width="2.6" data-area=""/>
+    <circle cx="41" cy="78" r="3" fill="rose.d"/>
+    <circle cx="122" cy="80" r="3" fill="rose.d"/>
+    <path d="M20 102H46L43 122H23Z" fill="orange.d"/>
+    <path d="M100 102H126L123 122H103Z" fill="orange.d"/>
+    <path d="M19.5 99H46.5Q48 99 48 100.5V103.5Q48 105 46.5 105H19.5Q18 105 18 103.5V100.5Q18 99 19.5 99Z" fill="orange"/>
+    <path d="M99.5 99H126.5Q128 99 128 100.5V103.5Q128 105 126.5 105H99.5Q98 105 98 103.5V100.5Q98 99 99.5 99Z" fill="orange"/>
+  </g>
+  <path d="M30 44V58M72 14V58M114 44V58M51 30V58M93 30V58M14 60V122M130 60V122M14 90H52M92 90H130" stroke="green.d" stroke-width="3" data-area=""/>
+  <path d="M57 68H87Q90 68 90 71V134H54V71Q54 68 57 68Z" fill="green.d"/>
+  <path d="M60 73H70Q71 73 71 74V106Q71 107 70 107H60Q59 107 59 106V74Q59 73 60 73Z" fill="blue.l"/>
+  <path d="M74 73H84Q85 73 85 74V106Q85 107 84 107H74Q73 107 73 106V74Q73 73 74 73Z" fill="blue.l"/>
+  <path d="M60 111H84Q85 111 85 112V128Q85 129 84 129H60Q59 129 59 128V112Q59 111 60 111Z" fill="green"/>
+  <circle cx="83" cy="113" r="2.4" fill="amber"/>
+  <path d="M8 60H136" stroke="green.d" stroke-width="7"/>
+  <path d="M9 58L72 13L135 58" stroke="green.d" stroke-width="7" data-area=""/>
+</svg>

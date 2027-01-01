@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a company or its workplace",
+  "use": "Use it for a company, its headquarters or a business customer. In a diagram it often frames the systems that run on site.",
+  "mustShow": "tower with a grid of windows and a lower wing",
+  "moves": "one lit window",
+  "not": {
+    "home": "many storeys",
+    "hospital": "no cross"
+  },
+  "tags": [
+    "building",
+    "company",
+    "headquarters",
+    "enterprise"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "places",
+  "standsFor": "where things are made",
+  "use": "Use it for the place where goods are produced, at the start of a supply chain. It also marks industrial emissions or a manufacturing customer.",
+  "mustShow": "saw-tooth roof with a chimney and smoke",
+  "moves": "smoke",
+  "not": {
+    "warehouse": "a chimney and saw-tooth roof"
+  },
+  "tags": [
+    "plant",
+    "manufacturing",
+    "production",
+    "industry"
+  ]
+}

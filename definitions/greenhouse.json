@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "plants grown under glass",
+  "use": "Use it for a nursery, vegetables out of season or young plants kept from the cold. For the first stage of growth itself, use `sprout`.",
+  "mustShow": "glass house with plants inside",
+  "moves": "the plants",
+  "not": {
+    "home": "for plants",
+    "sprout": "the shelter, not the plant"
+  },
+  "tags": [
+    "nursery",
+    "controlled environment",
+    "glasshouse",
+    "horticulture"
+  ]
+}
