@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "moving air",
+  "use": "Use it for a breeze, ventilation outdoors or a day for sailing. For power made from it, use `wind-turbine`. For a trend in figures, use `line-chart`.",
+  "mustShow": "three curling lines with a leaf",
+  "moves": "the leaf",
+  "not": {
+    "wind-turbine": "the air, not the machine",
+    "tornado": "it moves things, it does not tear them"
+  },
+  "tags": [
+    "breeze",
+    "gust",
+    "airflow",
+    "tailwind"
+  ]
+}

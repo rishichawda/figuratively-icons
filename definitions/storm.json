@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "violent weather, or sudden trouble",
+  "use": "Mark severe weather, a rough period or a warning for travellers. In a risk plan it stands for the event people prepare for. For a system that is out, use `server-down`.",
+  "mustShow": "dark cloud with a lightning bolt",
+  "moves": "bolt",
+  "not": {
+    "rain": "the bolt",
+    "lightning": "the weather, not the single strike"
+  },
+  "tags": [
+    "thunder",
+    "thunderstorm",
+    "turbulence",
+    "severe weather"
+  ]
+}

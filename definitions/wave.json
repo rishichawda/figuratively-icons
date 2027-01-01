@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "a force that comes and goes",
+  "use": "Use it for a surge, a trend that sweeps in or the sea. For one liquid, use `drop`.",
+  "mustShow": "curling breaker with foam",
+  "moves": "the crest",
+  "not": {
+    "drop": "a mass in motion",
+    "data-stream": "it breaks, it does not run on"
+  },
+  "tags": [
+    "surge",
+    "sea",
+    "ocean",
+    "tide"
+  ]
+}

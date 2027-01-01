@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 134V96C10 44 44 14 84 16c26 2 42 18 44 36-10-8-24-8-32 2-14 18-2 46 42 48v32z" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -1.88)"/>
+  <path d="M6 134v-8c20-10 34-4 50 2s50 6 82-6v12z" fill="blue.d" stroke="blue.d" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -1.88)"/>
+  <path d="M84 16c26 2 42 18 44 36-3-2-6-4-10-5 2 8-6 12-12 7-2-8-10-12-18-8-4-8-14-8-18-2-6-6-14-4-18 2-6-2-12 0-16 6C46 26 64 15 84 16z" fill="white" stroke="white" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -1.88)" class="act"/>
+  <path d="M24 104c4-20 12-34 24-44M42 110c2-16 8-28 18-36" stroke="blue.l" stroke-width="5" transform="matrix(0.9851 0 0 0.9851 1.07 -1.88)"/>
+  <circle cx="124" cy="64" r="3" fill="white"/>
+  <circle cx="116" cy="72" r="2.2" fill="white"/>
+</svg>

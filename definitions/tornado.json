@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "destruction that moves fast",
+  "use": "Use it for chaos, a crisis that spreads or extreme weather. For bad weather in general, use `storm`.",
+  "mustShow": "twisting funnel of wind with debris",
+  "moves": "the debris",
+  "not": {
+    "storm": "it moves and tears things along",
+    "funnel": "weather, not a filter"
+  },
+  "tags": [
+    "twister",
+    "chaos",
+    "cyclone",
+    "disruption"
+  ]
+}
