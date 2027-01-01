@@ -1,0 +1,16 @@
+{
+  "area": "health",
+  "standsFor": "thinking by a person",
+  "use": "Use it for human judgement, learning or memory, for example the step where an expert decides. A trained network has its own icon, `model`.",
+  "mustShow": "two lobes with folds",
+  "moves": "a fold",
+  "not": {
+    "model": "a living mind, not a trained network"
+  },
+  "tags": [
+    "mind",
+    "memory",
+    "cognition",
+    "neurology"
+  ]
+}

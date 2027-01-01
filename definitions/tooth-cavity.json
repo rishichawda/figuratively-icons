@@ -1,0 +1,15 @@
+{
+  "variantOf": "tooth",
+  "differsBy": "state",
+  "standsFor": "damage that grows if nobody acts",
+  "use": "Use it for tooth decay, a visit to the dentist or care that came too late. For dental care, use `tooth`.",
+  "mustShow": "tooth with a dark hole",
+  "moves": "the hole",
+  "not": {},
+  "tags": [
+    "decay",
+    "toothache",
+    "caries",
+    "dental problem"
+  ]
+}

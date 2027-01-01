@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "the frame that holds a body up",
+  "use": "Use it for an X-ray, orthopaedics or a treat for a dog. For the animal, use `dog`. For a page that is still empty, use `browser-loading`.",
+  "mustShow": "bone with two knobs at each end",
+  "moves": "the bone",
+  "not": {
+    "tooth": "a bone of the body",
+    "dumbbell": "grown, not made"
+  },
+  "tags": [
+    "skeleton",
+    "x-ray",
+    "orthopaedics",
+    "fracture"
+  ]
+}

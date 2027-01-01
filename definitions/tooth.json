@@ -1,0 +1,16 @@
+{
+  "area": "health",
+  "standsFor": "dental care",
+  "use": "Mark a dental appointment, an oral care product or the dental part of an insurance plan. It separates the dentist from general health care.",
+  "mustShow": "molar with two roots and a highlight",
+  "moves": "highlight",
+  "not": {
+    "heart": "two roots"
+  },
+  "tags": [
+    "dentist",
+    "dental",
+    "enamel",
+    "oral"
+  ]
+}
