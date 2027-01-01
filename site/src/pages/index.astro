@@ -1,0 +1,38 @@
+---
+// The first page, with its example already drawn.
+import Sets from '../components/Sets.astro';
+import Take from '../components/Take.astro';
+import Shell from '../layouts/Shell.astro';
+import { above, again, areas, data, defaults, drawingOf, example, icons, names, markStore, type IconName } from '../lib/pack.ts';
+import * as show from '../scripts/show.js';
+import * as words from '../scripts/words.js';
+
+const hits = words.read(words.index(data.icons, data.small), example.text);
+const steps = hits.map((hit: { word: string; icons: IconName[] }, at: number) => ({ at, name: hit.icons[0]!, word: hit.word, hit }));
+const lit = show.lit(steps, data.icons);
+const result = show.row(steps, [], { icons: data.icons, art: again, drawing: drawingOf, theme: 'light' });
+// search engines show this name
+const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'figuratively icons', url: new URL(Astro.url.pathname, Astro.site).href };
+---
+<Shell title="figuratively icons: write it and see it drawn" description={`Type a word or a whole sentence and watch it turn into pictures. ${defaults.length} icons and illustrations, plus ${names.length - defaults.length} variants, to copy as an image, SVG or code.`} here="icons">
+<script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(website)} />
+{/* The small set comes in a file that page.js gets. The pages of the categories show both sets without a script. */}
+<noscript slot="head"><style is:inline>#sets { display: none !important; }</style></noscript>
+<main id="top">
+{/* Hides the example before it is painted, because page.js types it, and all of the page when a link names something else to draw. Without page.js both come back. */}
+<script is:inline>{ let wrote; try { wrote = sessionStorage.getItem('wrote'); } catch {} const { dataset } = document.documentElement; if (!wrote && !location.hash && matchMedia('(prefers-reduced-motion: no-preference)').matches) { dataset.example = 'waits'; setTimeout(() => { if (dataset.example === 'waits') delete dataset.example; }, 2000); } if (location.hash && !location.hash.startsWith('#area-')) { dataset.link = 'waits'; setTimeout(() => { delete dataset.link; }, 2000); } }</script>
+<div class="say">
+  <div class="promise"><h1>Write it and see it drawn</h1><p>{defaults.length} icons and illustrations, plus {names.length - defaults.length} variants, drawn for apps, diagrams, docs and slides. Each one tells you what it means and when to use it.</p></div>
+  <div class="field"><div class="mirror" id="mirror" aria-hidden="true" set:html={show.mirror(example.text, hits, again)} /><textarea id="field" rows="1" maxlength="140" spellcheck="false" autocomplete="off" autocapitalize="off" enterkeyhint="done" aria-label="Now type your own sentence, or just one word, to see it drawn" set:text={example.text} /></div>
+  <label class="hint" id="hint" for="field">Now type your own sentence</label>
+</div>
+<section class="zone" id="zone" data-view="row" aria-label="Result"><div class="result" id="result" set:html={result} />
+<Take /></section>
+<Sets><label class="goto">Jump to <select id="goto"><option value="">a category</option>{Object.entries(areas).map(([area, title]) => <option value={area}>{title}</option>)}</select></label></Sets>
+<nav class="wall" id="wall" aria-label="All icons">{Object.entries(areas).map(([area, title]) => <section aria-labelledby={`area-${area}`}><h2 id={`area-${area}`}><a href={`areas/${area}/`}>{title}</a> <small>{defaults.filter(name => icons[name].area === area).length} icons</small></h2><ul role="list">{defaults.filter(name => icons[name].area === area).map(name =>
+  <li><a href={`icons/${name}/`} id={`w-${name}`} data-icon={name} class={lit.has(name) ? 'lit' : undefined}><svg class="art" viewBox="0 0 144 144" aria-hidden="true"><g id={`d-${name}`} set:html={drawingOf(name)} /></svg><Fragment set:html={again(name, undefined, 'icons')} /><span>{name}</span></a></li>)}</ul></section>)}</nav>
+</main>
+<svg hidden id="store" set:html={markStore} />
+<script is:inline type="application/json" id="data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+</Shell>
+<script>import '../scripts/page.js';</script>
