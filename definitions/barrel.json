@@ -1,0 +1,19 @@
+{
+  "area": "energy",
+  "standsFor": "wine or beer by the cask",
+  "use": "Use it for a cellar, a brewery or something that ripens for years. For oil and its price, use `oil-barrel`. For one glass, use `beer` or `wine-glass`.",
+  "mustShow": "wooden barrel with iron hoops and a tap",
+  "moves": "the drop at the tap",
+  "markAt": "top-right",
+  "not": {
+    "oil-barrel": "wood, for wine or beer",
+    "bucket": "closed and stored"
+  },
+  "tags": [
+    "cask",
+    "keg",
+    "wine cellar",
+    "brewery",
+    "aged"
+  ]
+}

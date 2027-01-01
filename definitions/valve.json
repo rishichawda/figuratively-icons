@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "control over how much flows",
+  "use": "Use it for a pipe that can be closed, a supply that is cut back or a plant with many pipes. For where it comes out, use `tap`. For work that piles up, use `queue-full`.",
+  "mustShow": "hand wheel on a pipe",
+  "moves": "the wheel",
+  "not": {
+    "tap": "along the way, not at the end",
+    "steering-wheel": "flow, not direction"
+  },
+  "tags": [
+    "flow control",
+    "pipe",
+    "shut-off",
+    "plumbing"
+  ]
+}

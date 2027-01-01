@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "crude oil, or another liquid in bulk",
+  "use": "Show crude oil, chemicals or another liquid traded by the drum. It fits energy prices, storage limits and hazardous goods.",
+  "mustShow": "steel drum with ribs and a drop on its side",
+  "moves": "the drop",
+  "not": {
+    "database": "ribs and a drop, holds liquid",
+    "fuel-pump": "the stock, not the filling",
+    "drum": "it holds oil, it makes no music"
+  },
+  "tags": [
+    "petroleum",
+    "crude",
+    "chemicals"
+  ]
+}

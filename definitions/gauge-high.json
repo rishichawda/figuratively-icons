@@ -1,0 +1,15 @@
+{
+  "variantOf": "gauge",
+  "differsBy": "state",
+  "standsFor": "a level at its limit",
+  "use": "Use it for full load, too much pressure or a budget almost spent. For a level with room to spare, use `gauge-low`.",
+  "mustShow": "needle at the end of the scale",
+  "moves": "the needle",
+  "not": {},
+  "tags": [
+    "overload",
+    "peak",
+    "maxed out",
+    "full load"
+  ]
+}

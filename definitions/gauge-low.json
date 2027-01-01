@@ -1,0 +1,15 @@
+{
+  "variantOf": "gauge",
+  "differsBy": "state",
+  "standsFor": "a level far below its limit",
+  "use": "Use it for little load, slow speed or a reserve that is nearly empty. For a level near its limit, use `gauge-high`.",
+  "mustShow": "needle at the start of the scale",
+  "moves": "the needle",
+  "not": {},
+  "tags": [
+    "low load",
+    "idle",
+    "underused",
+    "slow speed"
+  ]
+}

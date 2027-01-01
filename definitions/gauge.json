@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "a level or rate against its limit",
+  "use": "Show a reading close to or far from its limit, such as speed, pressure or a rate limit. It works for performance targets too.",
+  "mustShow": "half dial with zones and a needle",
+  "moves": "needle",
+  "not": {
+    "timer": "a half dial with zones"
+  },
+  "tags": [
+    "speed",
+    "performance",
+    "pressure",
+    "limit"
+  ]
+}
