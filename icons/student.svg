@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(0 2.4)">
+    <path d="M9.1 5H14.9Q17.4 5 17.4 7.5V12.5Q17.4 15 14.9 15H9.1Q6.6 15 6.6 12.5V7.5Q6.6 5 9.1 5Z" fill="black-hair"/>
+  </g>
+  <path d="M3 21.5V20.4C3 16.6 7 14.6 12 14.6S21 16.6 21 20.4V21.5Q21 22.5 20 22.5H4Q3 22.5 3 21.5Z" fill="green"/>
+  <g transform="translate(0 2.4)">
+    <path d="M11.5 11.6H12.5Q13.7 11.6 13.7 12.8V14.8Q13.7 16 12.5 16H11.5Q10.3 16 10.3 14.8V12.8Q10.3 11.6 11.5 11.6Z" fill="skin3.s"/>
+    <circle cx="12" cy="8.3" r="5" fill="skin3"/>
+    <path d="M8 4.6V7.2Q12 8.2 16 7.2V4.6Z" fill="green.d"/>
+    <path d="M11.25 0.66Q12 0.4 12.75 0.66L20.65 3.44Q21.4 3.7 20.65 3.96L12.75 6.74Q12 7 11.25 6.74L3.35 3.96Q2.6 3.7 3.35 3.44Z" fill="green"/>
+    <path d="M19.4 4.3V8.3" stroke="amber" stroke-width="1.1"/>
+    <circle cx="19.4" cy="9.2" r="1.1" fill="amber"/>
+  </g>
+  <g class="act">
+    <path d="M5.6 17.2H18.4Q19.4 17.2 19.4 18.2V21.8Q19.4 22.8 18.4 22.8H5.6Q4.6 22.8 4.6 21.8V18.2Q4.6 17.2 5.6 17.2Z" fill="green.d"/>
+    <path d="M5.6 17.2L12 18.6V22L5.6 20.8Z" fill="paper"/>
+    <path d="M18.4 17.2L12 18.6V22L18.4 20.8Z" fill="white"/>
+  </g>
+</svg>

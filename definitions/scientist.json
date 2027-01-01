@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who does research",
+  "use": "Use it for a laboratory, a study or whoever runs the experiment. For the experiment itself, use `flask`. For care of patients, use `doctor`.",
+  "mustShow": "person with goggles and a white coat, beside a flask",
+  "moves": "the flask",
+  "not": {
+    "doctor": "finds things out, does not treat",
+    "flask": "the person, not the work"
+  },
+  "tags": [
+    "researcher",
+    "chemist",
+    "laboratory staff",
+    "study author"
+  ]
+}

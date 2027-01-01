@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who is learning",
+  "use": "Use it for a course, a trainee or a new member of the team. For a finished course, use `graduation-cap`.",
+  "mustShow": "head and shoulders with a cap and a book",
+  "moves": "the book",
+  "not": {
+    "graduation-cap": "a person, not the result",
+    "person": "still learning"
+  },
+  "tags": [
+    "learner",
+    "trainee",
+    "pupil",
+    "apprentice"
+  ]
+}

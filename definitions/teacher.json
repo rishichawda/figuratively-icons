@@ -1,0 +1,17 @@
+{
+  "area": "people",
+  "standsFor": "someone who explains to a class",
+  "use": "Use it for a lesson, a training or whoever runs a course. For advice to one person, use `adviser`. For the school as a place, use `school`.",
+  "mustShow": "person with a pointer in front of a blackboard",
+  "moves": "the pointer",
+  "not": {
+    "student": "explains, does not listen",
+    "adviser": "a class, not one person"
+  },
+  "tags": [
+    "lecturer",
+    "trainer",
+    "instructor",
+    "lesson"
+  ]
+}
