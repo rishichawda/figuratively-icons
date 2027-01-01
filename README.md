@@ -1,4 +1,4 @@
-<h1 align="center">figuratively icons</h1>
+<h1 align="center"><a href="assets/logo.dusk.svg#gh-dark-mode-only"><img src="assets/logo.dusk.svg#gh-dark-mode-only" alt="figuratively icons" width="400"></a><a href="assets/logo.light.svg#gh-light-mode-only"><img src="assets/logo.light.svg#gh-light-mode-only" alt="figuratively icons" width="400"></a></h1>
 
 <p align="center">Icons and illustrations, drawn for apps, diagrams, docs and slides. There is one of each for every name, with a written definition that says what it stands for, when to use it and how it differs from the ones that look like it.</p>
 

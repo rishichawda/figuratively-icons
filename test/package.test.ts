@@ -188,6 +188,13 @@ before(() => {
 });
 after(() => rmSync(dir, { recursive: true, force: true }));
 
+test('the heading of the README is the logo for each page colour, with the name as its text', () => {
+  const heading = /^<h1 align="center">(.*)<\/h1>$/m.exec(readFileSync(join(root, 'README.md'), 'utf8'))![1]!;
+  assert.deepEqual([...heading.matchAll(/<img src="([^"#]+)#gh-(\w+)-mode-only" alt="([^"]*)"/g)].map(m => m.slice(1)), [['assets/logo.dusk.svg', 'dark', 'figuratively icons'], ['assets/logo.light.svg', 'light', 'figuratively icons']]);
+  // a README picture has no access to the typeface
+  for (const look of ['light', 'dusk']) assert.doesNotMatch(readFileSync(join(root, `assets/logo.${look}.svg`), 'utf8'), /<text/);
+});
+
 test('the README for npm has full addresses and one picture for each light and dark pair', () => {
   const file = join(dir, 'README.md'), source = readFileSync(join(root, 'README.md'), 'utf8');
   writeFileSync(file, source);

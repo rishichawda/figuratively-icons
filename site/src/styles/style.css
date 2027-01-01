@@ -1,11 +1,11 @@
 /* Text is 40, 22, 16 or 14 px. The icons bring the colour, so the page has a ground, one zone and one accent. */
 :root, [data-theme='light'], [data-theme='mono'] {
   --page: #FFFFFF; --zone: #F1EFFB; --tint: #F1EFFB; --ink: #1E1A3C; --sub: #59547A; --line: #D3CDEE; --control: #7F79A3;
-  --accent: #5B3BC4; --on-accent: #FFFFFF; --code: #1E1A3C; --on-code: #F1EFFB; color-scheme: light;
+  --accent: #5B3BC4; --on-accent: #FFFFFF; --code: #1E1A3C; --on-code: #F1EFFB; --logo: #2FB585; color-scheme: light;
 }
 [data-theme='dusk'] {
   --page: #1C1A33; --zone: #262342; --tint: #312C5C; --ink: #F1EFFB; --sub: #BDB7DC; --line: #443F68; --control: #8E88B5;
-  --accent: #B7A3FB; --on-accent: #1C1A33; --code: #121024; --on-code: #F1EFFB; color-scheme: dark;
+  --accent: #B7A3FB; --on-accent: #1C1A33; --code: #121024; --on-code: #F1EFFB; --logo: #5FD3A2; color-scheme: dark;
 }
 * { box-sizing: border-box; min-width: 0; }
 body { margin: 0; }
@@ -36,7 +36,8 @@ body { margin: 0; }
 .top { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.75rem; padding: 0.75rem var(--side); }
 .top :is(a, button) { display: flex; align-items: center; min-height: 2.75rem; color: var(--ink); font-weight: 600; text-decoration: none; }
 .top :is(a, button):hover { color: var(--accent); }
-.top .brand { margin-right: auto; font: 700 1.375rem Gabarito, Figtree, sans-serif; }
+.top .brand { gap: 0.625rem; margin-right: auto; font: 700 1.375rem Gabarito, Figtree, sans-serif; }
+.top .brand svg { flex: none; width: 1.875rem; }
 .top nav { display: flex; gap: 1.75rem; }
 .top nav [aria-current] { box-shadow: inset 0 -3px var(--accent); }
 .top .switch { position: relative; justify-content: space-between; width: 3.75rem; min-height: 2rem; padding: 0 0.375rem; border: 1.5px solid var(--control); border-radius: 1rem; background: var(--zone); cursor: pointer; }
@@ -315,4 +316,9 @@ main:has(.sets [value='icons']:checked) .wall { --cell: 3.75rem; --rows: 0.25rem
   .code:not(.get .code) pre { padding: 2.75rem 1rem 0.875rem; }
   .unlike { grid-template-columns: minmax(0, 1fr); }
   .variants ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+}
+/* the logo, the link and the switch share one row from 360 px */
+@container page (width < 26rem) {
+  .top .brand { gap: 0.5rem; font-size: 1rem; }
+  .top .brand svg { width: 1.5rem; }
 }

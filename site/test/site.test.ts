@@ -182,6 +182,20 @@ test('nothing is left to fill in, every link leads to a file of the site, and ev
   }
 });
 
+/** The width and height in the header of a PNG. */
+const size = (png: string): number[] => [16, 20].map(at => Buffer.from(png, 'latin1').readUInt32BE(at));
+
+test('every page shows the logo beside the name, which alone names the link', () => {
+  for (const [path, html] of Object.entries(local)) if (path.endsWith('.html')) assert.match(html, /<a class="brand" href="[^"]+"><svg [^>]*aria-hidden="true"[^>]*>.*?<\/svg>figuratively icons<\/a>/s, path);
+});
+
+test('every page has the tab icon as SVG and as PNG, and the icon for a home screen', () => {
+  for (const [path, html] of Object.entries(local)) if (path.endsWith('.html')) for (const icon of [
+    /<link rel="icon" href="[^"]*favicon\.svg" type="image\/svg\+xml">/, /<link rel="icon" href="[^"]*favicon\.png" type="image\/png" sizes="96x96">/, /<link rel="apple-touch-icon" href="[^"]*apple-touch-icon\.png">/,
+  ]) assert.match(html, icon, path);
+  assert.deepEqual([size(local['favicon.png']!), size(local['apple-touch-icon.png']!)], [[96, 96], [180, 180]]);
+});
+
 test('titles and descriptions differ between pages', () => {
   for (const tag of [/<title>(.*?)<\/title>/, /<meta name="description" content="(.*?)">/]) {
     const found = Object.entries(local).filter(([p]) => p.endsWith('.html')).map(([, html]) => tag.exec(html)![1]);
