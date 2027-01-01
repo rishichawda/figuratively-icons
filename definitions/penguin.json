@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "at home in the cold",
+  "use": "Use it for ice and snow, a zoo or the Linux system. For a bird that flies, use `bird`. For cold in general, use `snowflake`.",
+  "mustShow": "black and white penguin that stands upright",
+  "moves": "the wings",
+  "not": {
+    "bird": "walks and swims, does not fly",
+    "duck": "from the ice, not the pond"
+  },
+  "tags": [
+    "linux",
+    "antarctic",
+    "ice",
+    "zoo"
+  ]
+}

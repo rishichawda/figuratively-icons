@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "very light, or writing with style",
+  "use": "Use it for a small footprint, a soft touch or an author. For writing and editing, use `pen`.",
+  "mustShow": "one quill with a shaft",
+  "moves": "the feather",
+  "not": {
+    "pen": "light, not a tool",
+    "bird": "one part, not the animal"
+  },
+  "tags": [
+    "lightweight",
+    "quill",
+    "author",
+    "soft"
+  ]
+}

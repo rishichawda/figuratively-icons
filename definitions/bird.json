@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "a bird, or wildlife in the garden",
+  "use": "Use it for nature, a bird watch or a quiet morning outdoors. For a short message, use `social-post`. For a careful release, use `canary-release`.",
+  "mustShow": "small bird on a branch",
+  "moves": "the wing",
+  "not": {
+    "bee": "feathers and a beak",
+    "feather": "the animal, not one part"
+  },
+  "tags": [
+    "birdwatching",
+    "songbird",
+    "wildlife",
+    "birdsong"
+  ]
+}

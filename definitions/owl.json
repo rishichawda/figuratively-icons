@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "wisdom, or work at night",
+  "use": "Use it for expert advice, a night shift or a mentor. For thinking itself, use `brain`.",
+  "mustShow": "owl with large eyes on a branch",
+  "moves": "the eyes",
+  "not": {
+    "bird": "wise, not free",
+    "graduation-cap": "experience, not a degree"
+  },
+  "tags": [
+    "wisdom",
+    "night owl",
+    "mentor",
+    "expert"
+  ]
+}
