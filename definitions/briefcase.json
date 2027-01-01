@@ -1,0 +1,16 @@
+{
+  "area": "work",
+  "standsFor": "a job, a business or a portfolio",
+  "use": "Label a business account, a job opening or a portfolio of projects. It separates work from personal use in a comparison.",
+  "mustShow": "case with a handle and a clasp",
+  "moves": "clasp",
+  "not": {
+    "luggage": "low and wide with a clasp, no wheels"
+  },
+  "tags": [
+    "work",
+    "career",
+    "business",
+    "portfolio"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "the spot where somebody works",
+  "use": "Use it for desk booking, a home office or furniture for work. For the seat, use `office-chair`. For people who help, use `headset`.",
+  "mustShow": "table top on a leg and a chest of drawers, with a lamp",
+  "moves": "the lamp",
+  "not": {
+    "office-chair": "the table, not the seat",
+    "desktop": "the furniture, not the computer"
+  },
+  "tags": [
+    "writing table",
+    "home office",
+    "desk booking",
+    "worktop"
+  ]
+}

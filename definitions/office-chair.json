@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "a place at work",
+  "use": "Show a post to fill, furniture for an office or work at a desk. For a seat at home, use `chair`. For a paid seat in software, use `licence`.",
+  "mustShow": "swivel chair on wheels",
+  "moves": "the backrest",
+  "not": {
+    "sofa": "for work, not rest",
+    "chair": "it turns and rolls"
+  },
+  "tags": [
+    "seat",
+    "vacancy",
+    "workstation",
+    "swivel chair"
+  ]
+}
