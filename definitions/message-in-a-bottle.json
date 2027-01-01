@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "a message without a sure reader",
+  "use": "Use it for a call that may never be answered, or feedback sent into the unknown. For a letter that arrives, use `mail`. For an empty bottle, use `bottle`.",
+  "mustShow": "corked bottle with a rolled letter, floating on waves",
+  "moves": "the waves",
+  "not": {
+    "mail": "nobody knows who reads it",
+    "bottle": "carries words, not drink"
+  },
+  "tags": [
+    "sent into the unknown",
+    "call for help",
+    "castaway",
+    "no reply"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "variantOf": "link",
+  "differsBy": "state",
+  "standsFor": "a reference that leads nowhere",
+  "use": "Use it for a dead address, a lost connection or a dependency that is gone. For one that works, use `link`.",
+  "mustShow": "chain pulled apart with sparks",
+  "moves": "the right part",
+  "not": {},
+  "tags": [
+    "broken link",
+    "dead link",
+    "disconnected",
+    "unlink",
+    "failed integration"
+  ]
+}

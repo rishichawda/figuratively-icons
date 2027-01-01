@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "a reference from one thing to another",
+  "use": "Mark a hyperlink, a reference between records or a dependency between two parts. A file that travels with a message is `paperclip`.",
+  "mustShow": "two interlocked chain links",
+  "moves": "one link",
+  "not": {
+    "paperclip": "joins two equals"
+  },
+  "tags": [
+    "url",
+    "chain",
+    "connection",
+    "reference",
+    "anchor link"
+  ]
+}

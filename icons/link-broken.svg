@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(-45 12 12)">
+    <path d="M9.700 6.700L8.400 7.900L10 8.500L9 9.700H4.800A2.300 2.300 0 0 0 4.800 14.300H9.200L10.100 15.200L8.600 15.900L9.600 17.300H4.800A5.300 5.300 0 0 1 4.800 6.700Z" fill="steel"/>
+    <path d="M14.300 6.700L15.400 7.800L13.900 8.700L14.900 9.700H19.200A2.300 2.300 0 0 1 19.200 14.300H14.800L13.800 15.100L15.300 16L14.300 17.300H19.200A5.300 5.300 0 0 0 19.200 6.700Z" fill="steel.d" class="act"/>
+  </g>
+  <path d="M7 2.900L8.200 5.400" stroke="amber" stroke-width="1.9" data-area=""/>
+  <path d="M2.900 7L5.400 8.200" stroke="amber" stroke-width="1.9" data-area=""/>
+  <path d="M17 21.100L15.800 18.600" stroke="amber" stroke-width="1.9" data-area=""/>
+  <path d="M21.100 17L18.600 15.800" stroke="amber" stroke-width="1.9" data-area=""/>
+</svg>

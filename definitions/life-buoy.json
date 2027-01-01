@@ -1,0 +1,16 @@
+{
+  "area": "signs",
+  "standsFor": "help for someone in trouble",
+  "use": "Mark a rescue, a recovery plan or the help page of a product. Use it where the reader is already stuck.",
+  "mustShow": "ring with four bands and a rope",
+  "moves": "rope",
+  "not": {
+    "target": "a rope and an open centre"
+  },
+  "tags": [
+    "support",
+    "rescue",
+    "help",
+    "safety"
+  ]
+}
