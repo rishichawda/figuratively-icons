@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "who reports to whom",
+  "use": "Show a company, a department or any tree with one root. For links in every direction, use `knowledge-graph`.",
+  "mustShow": "one person above, three below, joined by lines",
+  "moves": "the person at the top",
+  "not": {
+    "team": "rank, not togetherness",
+    "knowledge-graph": "one parent each"
+  },
+  "tags": [
+    "hierarchy",
+    "reporting line",
+    "structure",
+    "sitemap"
+  ]
+}

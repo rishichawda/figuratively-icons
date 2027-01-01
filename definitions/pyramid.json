@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "levels that rest on each other",
+  "use": "Use it for needs, tests or ranks where a broad base carries a small top. For equal layers of a system, use `layers`. For steps that lose people on the way, use `funnel`.",
+  "mustShow": "triangle of four levels, the lowest the widest",
+  "moves": "the top level",
+  "not": {
+    "layers": "they get smaller towards the top",
+    "funnel": "the base carries the rest, nothing falls out"
+  },
+  "tags": [
+    "hierarchy of needs",
+    "test levels",
+    "broad base",
+    "levels of importance"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "ideas that branch from one in the middle",
+  "use": "Use it for a brainstorm or the first collection of topics. For facts that are linked in every direction, use `knowledge-graph`. For who reports to whom, use `org-chart`.",
+  "mustShow": "one large bubble with curved branches to smaller ones",
+  "moves": "the bubble in the middle",
+  "not": {
+    "knowledge-graph": "all lines start in the middle",
+    "org-chart": "ideas, not ranks"
+  },
+  "tags": [
+    "brainstorming",
+    "idea map",
+    "topics",
+    "collecting ideas"
+  ]
+}

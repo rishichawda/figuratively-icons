@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 52v18M24 96V78a8 8 0 0 1 8-8h80a8 8 0 0 1 8 8v18M72 70v26" stroke="blue.d" stroke-width="5" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <rect x="48" y="6" width="48" height="48" rx="12" fill="blue.s" stroke="blue.s" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)" class="act"/>
+  <circle cx="72" cy="22" r="8.500" fill="skin4" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <path d="M63.5 21.83A8.5 8.5 0 0 1 80.5 21.83Q77.27 17.75 72.68 18.26Q66.73 18.94 63.5 21.83Z" fill="black-hair" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <path d="M56 45c0-9 6-13 16-13s16 4 16 13z" fill="paper" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <rect x="6" y="94" width="38" height="42" rx="10" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <rect x="53" y="94" width="38" height="42" rx="10" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <rect x="100" y="94" width="38" height="42" rx="10" fill="blue" stroke="blue" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <circle cx="25" cy="108" r="7" fill="skin2" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <path d="M18 107.86A7 7 0 0 1 32 107.86Q29.34 104.5 25.56 104.92Q20.66 105.48 18 107.86Z" fill="brown-hair" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <circle cx="72" cy="108" r="7" fill="skin3" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <path d="M65 107.86A7 7 0 0 1 79 107.86Q76.34 104.5 72.56 104.92Q67.66 105.48 65 107.86Z" fill="black-hair" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <circle cx="119" cy="108" r="7" fill="skin1" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <path d="M112 107.86A7 7 0 0 1 126 107.86Q123.34 104.5 119.56 104.92Q114.66 105.48 112 107.86Z" fill="blond-hair" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+  <path d="M12 129c0-8 5-12 13-12s13 4 13 12zM59 129c0-8 5-12 13-12s13 4 13 12zM106 129c0-8 5-12 13-12s13 4 13 12z" fill="blue.d" transform="matrix(0.9851 0 0 0.9851 1.07 2.06)"/>
+</svg>

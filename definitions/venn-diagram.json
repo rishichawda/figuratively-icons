@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "what two groups have in common",
+  "use": "Use it for the overlap of two markets, skills or sets of users. For parts of one whole, use `pie-chart`.",
+  "mustShow": "two circles that overlap, with the shared part filled",
+  "moves": "the shared part",
+  "not": {
+    "pie-chart": "two groups that meet, not one that is split",
+    "team": "groups of anything, not people"
+  },
+  "tags": [
+    "overlap",
+    "intersection",
+    "common ground",
+    "shared interests"
+  ]
+}
