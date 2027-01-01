@@ -1,0 +1,17 @@
+{
+  "variantOf": "hammer",
+  "differsBy": "addition",
+  "standsFor": "putting something together by hand",
+  "use": "Show assembly in progress: a nail goes in, a part gets fixed to another. It suits a do-it-yourself guide or a workshop.",
+  "mustShow": "claw hammer above a nail in a board",
+  "moves": "nail",
+  "not": {
+    "gavel": "a nail in a board, not a verdict"
+  },
+  "tags": [
+    "nail",
+    "assemble",
+    "diy",
+    "fasten"
+  ]
+}

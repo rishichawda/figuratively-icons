@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "something held in place for good",
+  "use": "Use it for a repair, a shelf on the wall or a part that must not come loose. For metal parts with a nut, use `bolt`. For the tool, use `screwdriver`.",
+  "mustShow": "screw with a round head, a slot and a pointed thread",
+  "moves": "the thread",
+  "not": {
+    "bolt": "a point and no nut",
+    "hammer-nail": "turned in, not driven in"
+  },
+  "tags": [
+    "fixing",
+    "fastener",
+    "wood screw",
+    "hardware part"
+  ]
+}

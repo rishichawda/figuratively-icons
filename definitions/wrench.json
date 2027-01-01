@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "repair or adjustment",
+  "use": "Show maintenance, a fix or a change of settings on something that already exists. Making something new is `hammer`.",
+  "mustShow": "slanted open-ended wrench gripping a nut",
+  "moves": "nut",
+  "not": {
+    "hammer": "adjusts, does not build"
+  },
+  "tags": [
+    "repair",
+    "maintenance",
+    "fix",
+    "tool"
+  ]
+}

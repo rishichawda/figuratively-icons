@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "building something",
+  "use": "Show construction, a build step or something made by hand. For small corrections to a thing that already works, take `wrench`.",
+  "mustShow": "claw hammer",
+  "moves": "hammer head",
+  "not": {
+    "gavel": "a claw, no block"
+  },
+  "tags": [
+    "build",
+    "construct",
+    "make",
+    "carpentry"
+  ]
+}

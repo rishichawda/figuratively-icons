@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "a small adjustment by hand",
+  "use": "Use it for assembly, fine work or opening something up. For repair in general, use `wrench`.",
+  "mustShow": "screwdriver with a grip",
+  "moves": "the blade",
+  "not": {
+    "wrench": "small and exact",
+    "hammer": "it turns, it does not hit"
+  },
+  "tags": [
+    "assemble",
+    "tighten",
+    "tweak",
+    "opening up"
+  ]
+}
