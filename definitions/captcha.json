@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "a test that a visitor is a person",
+  "use": "Show it on a form that programs should not fill in. For proof of who the person is, use `passkey`. For limits on what gets through, use `firewall`.",
+  "mustShow": "grid of small pictures, some of them ticked",
+  "moves": "the ticks",
+  "not": {
+    "image-recognition": "a person looks, not a machine",
+    "two-factor": "asks if you are a person, not which one"
+  },
+  "tags": [
+    "bot check",
+    "prove you are human",
+    "robot test",
+    "picture puzzle"
+  ]
+}

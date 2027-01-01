@@ -1,0 +1,19 @@
+{
+  "area": "security",
+  "standsFor": "a second proof when signing in",
+  "use": "Use it where a password is not enough and a code on the phone comes next. For signing in with no password at all, use `passkey`.",
+  "mustShow": "password field, and a phone that shows a code",
+  "moves": "the code on the phone",
+  "markAt": "bottom-left",
+  "not": {
+    "password": "two proofs, not one",
+    "passkey": "a code comes after the password"
+  },
+  "tags": [
+    "2fa",
+    "mfa",
+    "verification code",
+    "authenticator",
+    "one-time code"
+  ]
+}

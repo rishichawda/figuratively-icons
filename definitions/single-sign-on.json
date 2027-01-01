@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "one sign-in that opens many apps",
+  "use": "Use it for a company login, sign-in with another account or an identity provider shared by partners. For access to one thing, use `key`.",
+  "mustShow": "one key with a line to each of three app windows",
+  "moves": "the middle window",
+  "not": {
+    "key": "opens several apps at once",
+    "password": "one sign-in for all, not a secret to type"
+  },
+  "tags": [
+    "federated identity",
+    "identity provider",
+    "saml",
+    "company login"
+  ]
+}
