@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 128L44 42l18 22L88 14l50 114z" fill="green" stroke="green" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -0.9)"/>
+  <path d="M26 134V98a46 46 0 0 1 92 0v36z" fill="steel" stroke="steel" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -0.9)"/>
+  <path d="M38 134V98a34 34 0 0 1 68 0v36z" fill="slate" stroke="slate" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -0.9)"/>
+  <path d="M60 100h24l18 34H42z" fill="slate.l" stroke="slate.l" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -0.9)"/>
+  <path d="M62 100a10 10 0 0 1 20 0z" fill="amber" stroke="amber" stroke-width="2.538" transform="matrix(0.9851 0 0 0.9851 1.07 -0.9)" class="act"/>
+  <path d="M72 108v5M72 121v8" stroke="paper" stroke-width="4.5" transform="matrix(0.9851 0 0 0.9851 1.07 -0.9)"/>
+  <g transform="translate(1.07 -0.9) scale(0.98507)">
+    <path d="M88 12.500L103.500 42L92 48L84 42H73.500Z" fill="white"/>
+    <path d="M105.400 84.500L113.700 81.100M38.600 84.500L30.300 81.100M95.100 70.400L100.900 63.500M48.900 70.400L43.100 63.500M80.700 63.100L82.900 54.400M63.300 63.100L61.100 54.400M27 100H37M107 100H117M27 117H37M107 117H117" stroke="steel.d" stroke-width="2.2" data-area=""/>
+  </g>
+</svg>

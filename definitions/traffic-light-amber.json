@@ -1,0 +1,15 @@
+{
+  "variantOf": "traffic-light",
+  "differsBy": "state",
+  "standsFor": "get ready to stop",
+  "use": "Use it for a project at risk, a check with doubts or a change that is about to happen. For stop, use `traffic-light-red`.",
+  "mustShow": "signal with only the amber light lit",
+  "moves": "the amber light",
+  "not": {},
+  "tags": [
+    "at risk",
+    "yellow light",
+    "prepare",
+    "amber status"
+  ]
+}

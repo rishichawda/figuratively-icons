@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "a way through a mountain",
+  "use": "Show a road or railway under a mountain, a crossing below a river or a long stretch to get past. For a way over, use `bridge`. For a private connection, use `vpn`.",
+  "mustShow": "road leading into an arch in a mountain",
+  "moves": "the light at the far end",
+  "not": {
+    "bridge": "through, not over",
+    "road": "enclosed on all sides"
+  },
+  "tags": [
+    "passage",
+    "underpass",
+    "subway",
+    "tube"
+  ]
+}

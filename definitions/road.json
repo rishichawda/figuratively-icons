@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "the way ahead",
+  "use": "Show a journey, a route between places or traffic. For the drawing of an area, use `map`. For a plan with stages, use `roadmap`.",
+  "mustShow": "road running to the horizon with a broken line",
+  "moves": "the line in the middle",
+  "not": {
+    "map": "the way itself, not a drawing of it",
+    "roadmap": "a way, not a plan by months"
+  },
+  "tags": [
+    "street",
+    "highway",
+    "journey",
+    "path"
+  ]
+}

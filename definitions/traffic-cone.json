@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "a place being worked on, keep clear",
+  "use": "Use it for planned maintenance or a road that is being repaired. For a page or a feature that is not finished yet, use `work-in-progress`. For a danger, use `warning`.",
+  "mustShow": "striped cone on a square foot",
+  "moves": "the stripes",
+  "not": {
+    "warning": "work, not danger",
+    "work-in-progress": "keep clear of this place",
+    "stop-sign": "go around, not back"
+  },
+  "tags": [
+    "maintenance",
+    "roadworks",
+    "keep clear"
+  ]
+}

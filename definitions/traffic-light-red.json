@@ -1,0 +1,15 @@
+{
+  "variantOf": "traffic-light",
+  "differsBy": "state",
+  "standsFor": "the rule says stop now",
+  "use": "Use it for a blocked release, a failed check or a project in serious trouble. For go, use `traffic-light`.",
+  "mustShow": "signal with only the red light lit",
+  "moves": "the red light",
+  "not": {},
+  "tags": [
+    "stop now",
+    "blocked release",
+    "red status",
+    "critical"
+  ]
+}

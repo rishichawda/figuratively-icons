@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "a rule that says stop or go",
+  "use": "Show a rule that opens or closes the way, such as a release gate or a feature switch. It also explains a red, amber and green status.",
+  "mustShow": "housing with three lamps, one lit",
+  "moves": "lit lamp",
+  "not": {
+    "siren": "three lamps in a column"
+  },
+  "tags": [
+    "signal",
+    "status",
+    "control",
+    "permit"
+  ]
+}
