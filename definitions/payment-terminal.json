@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "paying by card at a counter",
+  "use": "Show a purchase in a shop, a tap to pay or the moment a payment is approved. For the card itself, use `card`.",
+  "mustShow": "hand terminal with a card in it and a receipt",
+  "moves": "the card",
+  "not": {
+    "card": "the device, not the card",
+    "calculator": "it takes payments"
+  },
+  "tags": [
+    "card reader",
+    "contactless",
+    "tap to pay",
+    "checkout device"
+  ]
+}

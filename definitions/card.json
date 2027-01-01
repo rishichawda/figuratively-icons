@@ -1,0 +1,16 @@
+{
+  "area": "money",
+  "standsFor": "a card payment",
+  "use": "Put it on the checkout step where a customer pays by credit or debit card. It also labels stored payment methods and billing settings.",
+  "mustShow": "card with a chip and a stripe of number groups",
+  "moves": "chip",
+  "not": {
+    "id-card": "a payment chip and no portrait"
+  },
+  "tags": [
+    "credit card",
+    "debit",
+    "payment",
+    "checkout"
+  ]
+}

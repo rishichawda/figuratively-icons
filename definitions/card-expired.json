@@ -1,0 +1,15 @@
+{
+  "variantOf": "card",
+  "differsBy": "state",
+  "mark": "warning",
+  "standsFor": "a card past its date",
+  "use": "Use it for payment details that need an update or a subscription about to stop. For a valid one, use `card`.",
+  "mustShow": "card with the warning mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "update payment",
+    "out-of-date card",
+    "billing problem"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "money",
+  "standsFor": "where a person keeps money or credentials",
+  "use": "Show a personal balance, a digital wallet or the place where payment cards are kept. It belongs to one person, while `bank` is an institution.",
+  "mustShow": "folded wallet with a clasp and a card edge",
+  "moves": "clasp",
+  "not": {
+    "card": "the holder, not what is held"
+  },
+  "tags": [
+    "purse",
+    "funds",
+    "balance",
+    "keys"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "card",
+  "differsBy": "state",
+  "mark": "cross",
+  "standsFor": "a payment that did not go through",
+  "use": "Use it for a refused card, a failed renewal or a limit that was reached. For payment in general, use `card`.",
+  "mustShow": "card with the cross mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "payment failed",
+    "card refused",
+    "insufficient funds"
+  ]
+}
