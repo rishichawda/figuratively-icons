@@ -1,0 +1,16 @@
+{
+  "area": "work",
+  "standsFor": "making a paper copy",
+  "use": "Mark a paper copy, a print shop or a label printed at a packing desk. It shows where a digital process still ends on paper.",
+  "mustShow": "box with paper going in and a printed sheet coming out",
+  "moves": "printed sheet",
+  "not": {
+    "inbox": "a machine with a light"
+  },
+  "tags": [
+    "print",
+    "copy",
+    "paper",
+    "output"
+  ]
+}

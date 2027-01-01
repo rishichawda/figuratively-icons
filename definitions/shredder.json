@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "destroying a document for good",
+  "use": "Use it for data that must not be read again, or for the end of a storage period. For throwing something away, use `trash`. For hiding parts of a page, use `data-privacy`.",
+  "mustShow": "page that goes into a machine and comes out as strips",
+  "moves": "the strips",
+  "not": {
+    "trash": "it cannot be taken out again",
+    "archive": "gone, not kept"
+  },
+  "tags": [
+    "shred",
+    "destroy data",
+    "secure disposal",
+    "end of retention"
+  ]
+}

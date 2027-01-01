@@ -1,0 +1,15 @@
+{
+  "variantOf": "trash",
+  "differsBy": "state",
+  "standsFor": "waste waiting to be cleared",
+  "use": "Use it for storage that is full of deleted things or a clean-up that is due. For something thrown away, use `trash`.",
+  "mustShow": "bin with paper sticking out and the lid pushed up",
+  "moves": "the paper",
+  "not": {},
+  "tags": [
+    "overflowing bin",
+    "clear trash",
+    "full bin",
+    "clean-up due"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "turning paper into a file",
+  "use": "Use it for the step where letters, forms or photos become digital. For the other way round, use `printer`. For reading a code on a parcel, use `barcode-scanner`.",
+  "mustShow": "open flat scanner with a page and a line of light",
+  "moves": "the line of light",
+  "not": {
+    "printer": "from paper to file",
+    "barcode-scanner": "a whole page, not a code"
+  },
+  "tags": [
+    "scan",
+    "digitise paper",
+    "flatbed",
+    "paperless"
+  ]
+}

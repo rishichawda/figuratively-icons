@@ -1,0 +1,16 @@
+{
+  "area": "work",
+  "standsFor": "something thrown away or deleted",
+  "use": "Mark data that is deleted, waste to collect or a step that throws results away. If records are kept but out of use, choose `archive`.",
+  "mustShow": "ribbed bin with a lid",
+  "moves": "lid",
+  "not": {
+    "bucket": "ribs and a lid, takes things out of use"
+  },
+  "tags": [
+    "delete",
+    "bin",
+    "remove",
+    "waste"
+  ]
+}

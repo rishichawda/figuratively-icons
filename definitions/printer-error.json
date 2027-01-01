@@ -1,0 +1,15 @@
+{
+  "variantOf": "printer",
+  "differsBy": "state",
+  "mark": "warning",
+  "standsFor": "printing that is stuck",
+  "use": "Use it for a paper jam, ink that is low or a device that needs help. For printing, use `printer`.",
+  "mustShow": "printer with the warning mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "paper jam",
+    "out of ink",
+    "printing problem"
+  ]
+}
