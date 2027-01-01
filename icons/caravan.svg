@@ -5,7 +5,7 @@
   <rect x="3.9" y="7.2" width="5.5" height="4.5" rx=".7" fill="blue" stroke="blue" stroke-width="1.25"/>
   <rect x="11.3" y="7" width="4.7" height="11" rx=".5" fill="paper" stroke="paper" stroke-width="1.25"/>
   <circle cx="14.7" cy="13" r=".6" fill="slate"/>
-  <circle cx="6.7" cy="18.5" r="3.3" fill="page" stroke="page" stroke-width="3.45" data-line=""/>
+  <circle cx="6.7" cy="18.5" r="3.3" fill="page" stroke="page" stroke-width="3.45"/>
   <circle cx="6.7" cy="18.5" r="3.3" fill="slate" stroke="slate" stroke-width="1.25" class="act"/>
   <circle cx="6.7" cy="18.5" r="1.2" fill="steel.l"/>
 </svg>

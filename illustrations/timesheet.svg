@@ -13,7 +13,7 @@
     <rect x="45" y="85" width="66" height="11" rx="3" fill="green" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
     <rect x="45" y="109" width="28" height="11" rx="3" fill="green" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
   </g>
-  <circle cx="112" cy="110" r="27" fill="page" stroke="page" stroke-width="7.5" transform="matrix(1 0 0 1 -1.5 -0.5)" data-line=""/>
+  <circle cx="112" cy="110" r="27" fill="page" stroke="page" stroke-width="7.5" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
   <circle cx="112" cy="110" r="27" fill="blue.l" stroke="blue.l" stroke-width="2.5" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
   <circle cx="112" cy="110" r="19" fill="paper" transform="matrix(1 0 0 1 -1.5 -0.5)"/>
   <path d="M112 98v12l9 5" stroke="blue.d" stroke-width="5" transform="matrix(1 0 0 1 -1.5 -0.5)"/>

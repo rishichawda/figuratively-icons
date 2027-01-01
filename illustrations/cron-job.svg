@@ -6,7 +6,7 @@
   <circle cx="42" cy="21" r="3.5" fill="green"/>
   <path d="M24 46l12 10-12 10M44 67h20" stroke="green" stroke-width="6"/>
   <path d="M24 86h32" stroke="steel" stroke-width="5"/>
-  <circle cx="102" cy="100" r="33" fill="page" stroke="page" stroke-width="7.5" data-line=""/>
+  <circle cx="102" cy="100" r="33" fill="page" stroke="page" stroke-width="7.5"/>
   <circle cx="102" cy="100" r="33" fill="blue" stroke="blue" stroke-width="2.5"/>
   <circle cx="102" cy="100" r="24" fill="paper"/>
   <path d="M102 84v16l12 8" stroke="slate" stroke-width="6" class="act"/>

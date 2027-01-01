@@ -4,9 +4,9 @@
       <g transform="translate(0 9)">
         <g class="act">
           <path d="M20 80A52 16 0 0 1 124 80V96A52 16 0 0 1 20 96Z" fill="blue.s"/>
-          <path d="M20 55A52 16 0 0 1 124 55V71A52 16 0 0 1 20 71Z" fill="page" stroke="page" stroke-width="22" data-line=""/>
+          <path d="M20 55A52 16 0 0 1 124 55V71A52 16 0 0 1 20 71Z" fill="page" stroke="page" stroke-width="22"/>
           <path d="M20 55A52 16 0 0 1 124 55V71A52 16 0 0 1 20 71Z" fill="blue.s"/>
-          <path d="M20 30A52 16 0 0 1 124 30V46A52 16 0 0 1 20 46Z" fill="page" stroke="page" stroke-width="22" data-line=""/>
+          <path d="M20 30A52 16 0 0 1 124 30V46A52 16 0 0 1 20 46Z" fill="page" stroke="page" stroke-width="22"/>
           <path d="M20 30A52 16 0 0 1 124 30V46A52 16 0 0 1 20 46Z" fill="blue.s"/>
         </g>
         <ellipse cx="72" cy="30" rx="42" ry="8.5" fill="blue.l"/>
@@ -14,11 +14,11 @@
     </g>
     <g transform="translate(2 46) scale(0.68)">
       <g transform="translate(0 9)">
-        <path d="M20 30A52 16 0 0 1 124 30V46A52 16 0 0 1 20 46Z" fill="page" stroke="page" stroke-width="19.41" data-line=""/>
+        <path d="M20 30A52 16 0 0 1 124 30V46A52 16 0 0 1 20 46Z" fill="page" stroke="page" stroke-width="19.41"/>
         <path d="M20 80A52 16 0 0 1 124 80V96A52 16 0 0 1 20 96Z" fill="blue"/>
-        <path d="M20 55A52 16 0 0 1 124 55V71A52 16 0 0 1 20 71Z" fill="page" stroke="page" stroke-width="19.41" data-line=""/>
+        <path d="M20 55A52 16 0 0 1 124 55V71A52 16 0 0 1 20 71Z" fill="page" stroke="page" stroke-width="19.41"/>
         <path d="M20 55A52 16 0 0 1 124 55V71A52 16 0 0 1 20 71Z" fill="blue"/>
-        <path d="M20 30A52 16 0 0 1 124 30V46A52 16 0 0 1 20 46Z" fill="page" stroke="page" stroke-width="19.41" data-line=""/>
+        <path d="M20 30A52 16 0 0 1 124 30V46A52 16 0 0 1 20 46Z" fill="page" stroke="page" stroke-width="19.41"/>
         <path d="M20 30A52 16 0 0 1 124 30V46A52 16 0 0 1 20 46Z" fill="blue"/>
         <ellipse cx="72" cy="30" rx="42" ry="8.5" fill="blue.l"/>
       </g>

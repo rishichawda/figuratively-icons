@@ -154,7 +154,7 @@ test('every drawing keeps the canvas and line of its set, and names one moving p
 
 test('drawings hold paint names only: no colours, scripts, text, images or references', () => {
   const paints = new Set(['none', 'page', ...PAINTS]);
-  const allowed = ['x', 'y', 'width', 'height', 'rx', 'ry', 'cx', 'cy', 'r', 'd', 'fill', 'fill-rule', 'stroke', 'stroke-width', 'stroke-linecap', 'stroke-linejoin', 'transform', 'class', 'data-area', 'data-line'];
+  const allowed = ['x', 'y', 'width', 'height', 'rx', 'ry', 'cx', 'cy', 'r', 'd', 'fill', 'fill-rule', 'stroke', 'stroke-width', 'stroke-linecap', 'stroke-linejoin', 'transform', 'class', 'data-area'];
   const drawings = [...entries, ...Object.entries(marks).map(([name, mark]) => [`mark ${name}`, mark] as const)]
     .flatMap(([name, { drawing, small }]) => [{ name, drawing, attributes: [...allowed, 'data-slot'] }, ...(small === undefined ? [] : [{ name: `${name}, small`, drawing: small, attributes: allowed }])]);
   for (const { name, drawing, attributes } of drawings) {
@@ -162,7 +162,7 @@ test('drawings hold paint names only: no colours, scripts, text, images or refer
     assert.doesNotMatch(drawing, /<g [^>]*(fill|stroke)/, `${name}: a group gives no colour, so that each shape says its own`);
     for (const [, tag] of drawing.matchAll(/<([a-zA-Z]+)/g)) assert.ok(['g', 'rect', 'circle', 'ellipse', 'path'].includes(tag!), `${name}: <${tag}>`);
     for (const [, attribute] of drawing.matchAll(/ ([a-zA-Z-]+)="/g)) assert.ok(attributes.includes(attribute!), `${name}: ${attribute}`);
-    for (const [shape] of drawing.matchAll(/<[^>]* data-(?:line|area)[^>]*>/g)) assert.match(shape, shape.includes('data-line') ? /"page"/ : /^(?!.*fill).* stroke="/, `${name}: data-line is for a gap and data-area for a line without a fill`);
+    for (const [shape] of drawing.matchAll(/<[^>]* data-area[^>]*>/g)) assert.match(shape, /^(?!.*fill).* stroke="/, `${name}: data-area is for a line without a fill`);
     for (const t of THEMES) assert.doesNotMatch(applyPaint(drawing, { theme: t }), /undefined/, `${name} in ${t}`);
   }
 });

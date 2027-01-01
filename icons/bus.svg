@@ -5,9 +5,9 @@
   <rect x="14.3" y="6.6" width="5.4" height="12.1" rx=".6" fill="blue.l" stroke="blue.l" stroke-width="1.25" class="act"/>
   <path d="M17 6.6v12" stroke="slate" stroke-width="1.25"/>
   <path d="M2.8 14h10" stroke="paper" stroke-width="1.5"/>
-  <circle cx="6.7" cy="18.9" r="2.6" fill="page" stroke="page" stroke-width="3.45" data-line=""/>
+  <circle cx="6.7" cy="18.9" r="2.6" fill="page" stroke="page" stroke-width="3.45"/>
   <circle cx="6.7" cy="18.9" r="2.6" fill="slate" stroke="slate" stroke-width="1.25"/>
-  <circle cx="17" cy="18.9" r="2.6" fill="page" stroke="page" stroke-width="3.45" data-line=""/>
+  <circle cx="17" cy="18.9" r="2.6" fill="page" stroke="page" stroke-width="3.45"/>
   <circle cx="17" cy="18.9" r="2.6" fill="slate" stroke="slate" stroke-width="1.25"/>
   <circle cx="6.7" cy="18.9" r="0.9" fill="steel.l"/>
   <circle cx="17" cy="18.9" r="0.9" fill="steel.l"/>

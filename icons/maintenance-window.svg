@@ -6,8 +6,8 @@
   <path d="M6.5 1.9v3.2M15.5 1.9v3.2" stroke="blue.d" stroke-width="2"/>
   <rect x="4.8" y="11" width="2.7" height="2.7" rx=".7" fill="blue"/>
   <rect x="4.8" y="15.7" width="2.7" height="2.7" rx=".7" fill="blue"/>
-  <circle cx="15.7" cy="15.7" r="6.5" fill="page" stroke="page" stroke-width="3.45" data-line=""/>
-  <path d="M9.3 9.8C6.5 8.8 5 6 5.7 3c.3-1.2 1-2 2-2.7v4L12 6.5l4.3-2.2v-4c1 .7 1.7 1.5 2 2.7.7 3-.8 5.8-3.6 6.8v10.9a2.7 2.7 0 0 1-5.4 0z" fill="page" stroke="page" stroke-width="6.161" transform="matrix(0.396 0.396 -0.396 0.396 15.62 6.1165)" data-line=""/>
+  <circle cx="15.7" cy="15.7" r="6.5" fill="page" stroke="page" stroke-width="3.45"/>
+  <path d="M9.3 9.8C6.5 8.8 5 6 5.7 3c.3-1.2 1-2 2-2.7v4L12 6.5l4.3-2.2v-4c1 .7 1.7 1.5 2 2.7.7 3-.8 5.8-3.6 6.8v10.9a2.7 2.7 0 0 1-5.4 0z" fill="page" stroke="page" stroke-width="6.161" transform="matrix(0.396 0.396 -0.396 0.396 15.62 6.1165)"/>
   <circle cx="15.7" cy="15.7" r="6.5" fill="amber.l" stroke="amber.l" stroke-width="1.25"/>
   <path d="M9.3 9.8C6.5 8.8 5 6 5.7 3c.3-1.2 1-2 2-2.7v4L12 6.5l4.3-2.2v-4c1 .7 1.7 1.5 2 2.7.7 3-.8 5.8-3.6 6.8v10.9a2.7 2.7 0 0 1-5.4 0z" fill="steel.d" stroke="steel.d" stroke-width="2.232" transform="matrix(0.396 0.396 -0.396 0.396 15.62 6.1165)" class="act"/>
 </svg>

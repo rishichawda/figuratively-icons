@@ -3,9 +3,9 @@
     <g transform="translate(0 4)">
       <g class="act">
         <path d="M22 84A50 15 0 0 1 122 84V104A50 15 0 0 1 22 104Z" fill="blue.s"/>
-        <path d="M22 58A50 15 0 0 1 122 58V78A50 15 0 0 1 22 78Z" fill="page" stroke="page" stroke-width="8.06" data-line=""/>
+        <path d="M22 58A50 15 0 0 1 122 58V78A50 15 0 0 1 22 78Z" fill="page" stroke="page" stroke-width="8.06"/>
         <path d="M22 58A50 15 0 0 1 122 58V78A50 15 0 0 1 22 78Z" fill="blue.s"/>
-        <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="page" stroke="page" stroke-width="8.06" data-line=""/>
+        <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="page" stroke="page" stroke-width="8.06"/>
         <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="blue.s"/>
       </g>
       <ellipse cx="72" cy="32" rx="45.5" ry="11.5" fill="blue.l"/>
@@ -22,11 +22,11 @@
   </g>
   <g transform="translate(6 44) scale(0.66)">
     <g transform="translate(0 4)">
-      <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="page" stroke="page" stroke-width="7.58" data-line=""/>
+      <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="page" stroke="page" stroke-width="7.58"/>
       <path d="M22 84A50 15 0 0 1 122 84V104A50 15 0 0 1 22 104Z" fill="blue"/>
-      <path d="M22 58A50 15 0 0 1 122 58V78A50 15 0 0 1 22 78Z" fill="page" stroke="page" stroke-width="7.58" data-line=""/>
+      <path d="M22 58A50 15 0 0 1 122 58V78A50 15 0 0 1 22 78Z" fill="page" stroke="page" stroke-width="7.58"/>
       <path d="M22 58A50 15 0 0 1 122 58V78A50 15 0 0 1 22 78Z" fill="blue"/>
-      <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="page" stroke="page" stroke-width="7.58" data-line=""/>
+      <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="page" stroke="page" stroke-width="7.58"/>
       <path d="M22 32A50 15 0 0 1 122 32V52A50 15 0 0 1 22 52Z" fill="blue"/>
       <ellipse cx="72" cy="32" rx="45.5" ry="11.5" fill="blue.l"/>
       <path d="M48 55.2A50 15 0 0 0 78 56.9" stroke="blue.d" stroke-width="3.5"/>

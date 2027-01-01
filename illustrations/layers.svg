@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
   <path d="M72 66l63 29a3 3 0 0 1 0 5l-63 30L9 100a3 3 0 0 1 0-5z" fill="amber" stroke="amber" stroke-width="2.5"/>
-  <path d="M72 40l63 29a3 3 0 0 1 0 5l-63 30L9 74a3 3 0 0 1 0-5z" fill="page" stroke="page" stroke-width="7.5" data-line=""/>
+  <path d="M72 40l63 29a3 3 0 0 1 0 5l-63 30L9 74a3 3 0 0 1 0-5z" fill="page" stroke="page" stroke-width="7.5"/>
   <path d="M72 40l63 29a3 3 0 0 1 0 5l-63 30L9 74a3 3 0 0 1 0-5z" fill="blue" stroke="blue" stroke-width="2.5"/>
-  <path d="M72 13l63 29a3 3 0 0 1 0 5L72 77 9 47a3 3 0 0 1 0-5z" fill="page" stroke="page" stroke-width="7.5" data-line=""/>
+  <path d="M72 13l63 29a3 3 0 0 1 0 5L72 77 9 47a3 3 0 0 1 0-5z" fill="page" stroke="page" stroke-width="7.5"/>
   <path d="M72 13l63 29a3 3 0 0 1 0 5L72 77 9 47a3 3 0 0 1 0-5z" fill="violet" stroke="violet" stroke-width="2.5" class="act"/>
 </svg>

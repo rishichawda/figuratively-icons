@@ -46,7 +46,7 @@ Rename its files and add the old name to `formerly` in the `.json` file. An icon
 - Write colours as names, never as hex values. A name is a colour and a tone, as in `blue.l` (light), `blue`, `blue.s` (shade) and `blue.d` (dark). All the names are in `src/theme.json`.
 - Black parts are `black` where they touch the page and `ink` inside the drawing. `black` gets a little lighter on a dark page so that it stays visible, while `ink` doesn't change. Dark brown has the same kind of pair, `brown` and `umber`.
 - Skin is `skin1` to `skin5`, and hair has names of its own, such as `black-hair`. The `skin` option changes the skin names, and hair that would be too close to a dark skin gets a darker colour. A thing that only has a similar colour gets another name, as an egg does with `shell`.
-- To make a gap or a hole, draw a shape in the colour `page` over the parts it cuts, and the build cuts it out of them. If a gap must stay visible with `contrast: 'more'`, write `data-line=""` on it, and it becomes a line there.
+- To make a gap or a hole, draw a shape in the colour `page` over the parts it cuts, and the build cuts it out of them.
 - A body that is drawn as a thick line gets `data-area=""`, so that it is shaded like a filled shape.
 - Exactly one element has `class="act"`, which is the part that would move when the thing is busy. It can be a group.
 - Text in an illustration is a bar with `data-slot`, either a rectangle or a straight line, and its place is listed under `slots`. Don't write words in the drawing.

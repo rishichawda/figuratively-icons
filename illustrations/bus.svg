@@ -7,10 +7,10 @@
   <path d="M114 37v66" stroke="slate" stroke-width="2.5"/>
   <rect x="7.9" y="76" width="92" height="7" fill="paper"/>
   <rect x="10" y="90" width="8" height="8" rx="3" fill="rose.d"/>
-  <circle cx="38" cy="111" r="14" fill="page" stroke="page" stroke-width="7.5" data-line=""/>
+  <circle cx="38" cy="111" r="14" fill="page" stroke="page" stroke-width="7.5"/>
   <circle cx="38" cy="111" r="14" fill="slate" stroke="slate" stroke-width="2.5"/>
   <circle cx="38" cy="111" r="6" fill="steel.l" stroke="steel.l" stroke-width="2.5"/>
-  <circle cx="88" cy="111" r="14" fill="page" stroke="page" stroke-width="7.5" data-line=""/>
+  <circle cx="88" cy="111" r="14" fill="page" stroke="page" stroke-width="7.5"/>
   <circle cx="88" cy="111" r="14" fill="slate" stroke="slate" stroke-width="2.5"/>
   <circle cx="88" cy="111" r="6" fill="steel.l" stroke="steel.l" stroke-width="2.5"/>
   <path d="M42.5 18.5H99.5Q102 18.5 102 21V22Q102 24.5 99.5 24.5H42.5Q40 24.5 40 22V21Q40 18.5 42.5 18.5Z" fill="amber.s"/>

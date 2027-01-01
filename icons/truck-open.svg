@@ -7,12 +7,12 @@
         <path d="M26 55H44Q48 55 48 59V79Q48 83 44 83H26Q22 83 22 79V59Q22 55 26 55Z" fill="amber"/>
         <path d="M56 47H70Q74 47 74 51V79Q74 83 70 83H56Q52 83 52 79V51Q52 47 56 47Z" fill="cocoa"/>
       </g>
-      <path d="M88 56Q88 50 94 50L103 50Q113 50 119.32 57.75L130.17 71.07Q135 77 136.5 84.5L137.02 87.1Q138 92 133 92L93 92Q88 92 88 87Z" fill="page" stroke="page" stroke-width="13.2" data-line=""/>
+      <path d="M88 56Q88 50 94 50L103 50Q113 50 119.32 57.75L130.17 71.07Q135 77 136.5 84.5L137.02 87.1Q138 92 133 92L93 92Q88 92 88 87Z" fill="page" stroke="page" stroke-width="13.2"/>
       <path d="M88 56Q88 50 94 50L103 50Q113 50 119.32 57.75L130.17 71.07Q135 77 136.5 84.5L137.02 87.1Q138 92 133 92L93 92Q88 92 88 87Z" fill="blue.s"/>
       <path d="M99 64Q99 60 103 60L105 60Q110 60 112.88 64.08L119.69 73.73Q122 77 118 77L103 77Q99 77 99 73Z" fill="blue.l"/>
-      <circle cx="34" cy="102" r="21.6" fill="page" data-line=""/>
+      <circle cx="34" cy="102" r="21.6" fill="page"/>
       <circle cx="34" cy="102" r="15" fill="slate"/>
-      <circle cx="108" cy="102" r="21.6" fill="page" data-line=""/>
+      <circle cx="108" cy="102" r="21.6" fill="page"/>
       <circle cx="108" cy="102" r="15" fill="slate"/>
     </g>
   </g>

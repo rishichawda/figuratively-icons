@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
   <path d="M44 16Q44 6 54 6L101 6Q104 6 106.12 8.12L125.88 27.88Q128 30 128 33L128 112Q128 122 118 122L54 122Q44 122 44 112Z" fill="blue.s"/>
   <g transform="translate(-8 6) scale(1)">
-    <path d="M30 24Q30 14 40 14L87 14Q90 14 92.12 16.12L111.88 35.88Q114 38 114 41L114 120Q114 130 104 130L40 130Q30 130 30 120Z" fill="page" stroke="page" stroke-width="5" data-line=""/>
-    <path d="M90 14L114 38H97Q90 38 90 31Z" fill="page" stroke="page" stroke-width="5" data-line=""/>
+    <path d="M30 24Q30 14 40 14L87 14Q90 14 92.12 16.12L111.88 35.88Q114 38 114 41L114 120Q114 130 104 130L40 130Q30 130 30 120Z" fill="page" stroke="page" stroke-width="5"/>
+    <path d="M90 14L114 38H97Q90 38 90 31Z" fill="page" stroke="page" stroke-width="5"/>
     <path d="M30 24Q30 14 40 14L87 14Q90 14 92.12 16.12L111.88 35.88Q114 38 114 41L114 120Q114 130 104 130L40 130Q30 130 30 120Z" fill="blue" class="act"/>
     <path d="M90 14L114 38H97Q90 38 90 31Z" fill="blue.l"/>
     <path d="M46 36H70Q74 36 74 40V40Q74 44 70 44H46Q42 44 42 40V40Q42 36 46 36Z" fill="paper"/>

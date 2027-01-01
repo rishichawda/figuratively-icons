@@ -9,8 +9,8 @@
   <rect x="34" y="78" width="40" height="5" rx="2.5" fill="violet.l"/>
   <path d="M34 111c8-18 14-18 11-6s8 6 12-1 6 5 14 1" stroke="violet.d" stroke-width="3.5" class="act"/>
   <path d="M32 119h42" stroke="violet.e" stroke-width="2.5"/>
-  <path d="M90 104l-5 30 13-7 13 7-5-30z" fill="page" stroke="page" stroke-width="7.5" data-line=""/>
-  <circle cx="98" cy="98" r="17" fill="page" stroke="page" stroke-width="7.5" data-line=""/>
+  <path d="M90 104l-5 30 13-7 13 7-5-30z" fill="page" stroke="page" stroke-width="7.5"/>
+  <circle cx="98" cy="98" r="17" fill="page" stroke="page" stroke-width="7.5"/>
   <path d="M90 104l-5 30 13-7 13 7-5-30z" fill="violet.d" stroke="violet.d" stroke-width="2.5"/>
   <circle cx="98" cy="98" r="17" fill="violet" stroke="violet" stroke-width="2.5"/>
   <circle cx="98" cy="98" r="9" fill="paper"/>

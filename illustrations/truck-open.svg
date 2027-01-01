@@ -6,17 +6,17 @@
     <path d="M24 43H52Q58 43 58 49V61Q58 67 52 67H24Q18 67 18 61V49Q18 43 24 43Z" fill="paper"/>
     <path d="M26 50H50Q52 50 52 52V52Q52 54 50 54H26Q24 54 24 52V52Q24 50 26 50Z" fill="blue"/>
     <path d="M26 57H40Q42 57 42 59V59Q42 61 40 61H26Q24 61 24 59V59Q24 57 26 57Z" fill="blue.l"/>
-    <path d="M90 53Q90 48 95 48L106 48Q115 48 120.12 55.4L130.45 70.32Q133 74 135 78L135.21 78.42Q137 82 137 86L137 90Q137 94 133 94L94 94Q90 94 90 90Z" fill="page" stroke="page" stroke-width="5" data-line=""/>
+    <path d="M90 53Q90 48 95 48L106 48Q115 48 120.12 55.4L130.45 70.32Q133 74 135 78L135.21 78.42Q137 82 137 86L137 90Q137 94 133 94L94 94Q90 94 90 90Z" fill="page" stroke="page" stroke-width="5"/>
     <path d="M90 53Q90 48 95 48L106 48Q115 48 120.12 55.4L130.45 70.32Q133 74 135 78L135.21 78.42Q137 82 137 86L137 90Q137 94 133 94L94 94Q90 94 90 90Z" fill="blue.s"/>
     <path d="M99 59Q99 55 103 55L108 55Q113 55 115.82 59.13L123.74 70.7Q126 74 122 74L103 74Q99 74 99 70Z" fill="blue.l"/>
     <path d="M102.5 80H108.5Q110 80 110 81.5V81.5Q110 83 108.5 83H102.5Q101 83 101 81.5V81.5Q101 80 102.5 80Z" fill="blue.l"/>
     <path d="M133 80H135Q137 80 137 82V86Q137 88 135 88H133Q131 88 131 86V82Q131 80 133 80Z" fill="amber"/>
     <path d="M10.5 92H133.5Q138 92 138 96.5V96.5Q138 101 133.5 101H10.5Q6 101 6 96.5V96.5Q6 92 10.5 92Z" fill="slate"/>
-    <circle cx="34" cy="103" r="15.5" fill="page" data-line=""/>
+    <circle cx="34" cy="103" r="15.5" fill="page"/>
     <circle cx="34" cy="103" r="13" fill="slate"/>
     <circle cx="34" cy="103" r="6" fill="steel.l"/>
     <circle cx="34" cy="103" r="2.2" fill="steel.d"/>
-    <circle cx="110" cy="103" r="15.5" fill="page" data-line=""/>
+    <circle cx="110" cy="103" r="15.5" fill="page"/>
     <circle cx="110" cy="103" r="13" fill="slate"/>
     <circle cx="110" cy="103" r="6" fill="steel.l"/>
     <circle cx="110" cy="103" r="2.2" fill="steel.d"/>

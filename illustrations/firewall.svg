@@ -13,7 +13,7 @@
   <rect x="29" y="108" width="40" height="22" rx="4" fill="rose.s" stroke="rose.s" stroke-width="2.5" transform="matrix(1 0 0 1 0 -8)"/>
   <rect x="74" y="108" width="40" height="22" rx="4" fill="rose.s" stroke="rose.s" stroke-width="2.5" transform="matrix(1 0 0 1 0 -8)"/>
   <rect x="118" y="108" width="19" height="22" rx="4" fill="rose" stroke="rose" stroke-width="2.5" transform="matrix(1 0 0 1 0 -8)"/>
-  <path d="M76 30c3 21 32 32 32 65a35 38 0 0 1-70 2c-1-16 7-26 12-37 4 7 7 11 12 12 3-13 0-26 14-42z" fill="page" stroke="page" stroke-width="7.5" transform="matrix(1 0 0 1 0 -8)" data-line=""/>
+  <path d="M76 30c3 21 32 32 32 65a35 38 0 0 1-70 2c-1-16 7-26 12-37 4 7 7 11 12 12 3-13 0-26 14-42z" fill="page" stroke="page" stroke-width="7.5" transform="matrix(1 0 0 1 0 -8)"/>
   <path d="M76 30c3 21 32 32 32 65a35 38 0 0 1-70 2c-1-16 7-26 12-37 4 7 7 11 12 12 3-13 0-26 14-42z" fill="orange" stroke="orange" stroke-width="2.5" transform="matrix(1 0 0 1 0 -8)" class="act"/>
   <path d="M75 84c3 11 16 17 16 30a17 17 0 0 1-34 0c0-9 5-13 7-20 3 3 5 4 8 4 2-5 2-8 3-14z" fill="lemon" stroke="lemon" stroke-width="2.5" transform="matrix(1 0 0 1 0 -8)"/>
 </svg>
