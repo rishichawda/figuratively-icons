@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 26C66 16 68 10 62 6M74 26c2-10 8-12 12-18" stroke="green" stroke-width="7" transform="matrix(0.96 0 0 0.96 3 4)"/>
+  <path d="M72 22c10 16 62 20 62 64 0 30-26 44-62 44S10 116 10 86c0-44 52-48 62-64z" fill="violet.s" stroke="violet.s" stroke-width="2.604" transform="matrix(0.96 0 0 0.96 3 4)"/>
+  <path d="M72 40c12 12 48 18 48 46 0 22-20 32-48 32s-48-10-48-32c0-28 36-34 48-46z" fill="paper" stroke="paper" stroke-width="2.604" transform="matrix(0.96 0 0 0.96 3 4)"/>
+  <path d="M72 56c10 8 34 14 34 32 0 16-14 22-34 22s-34-6-34-22c0-18 24-24 34-32z" fill="violet.l" stroke="violet.l" stroke-width="2.604" transform="matrix(0.96 0 0 0.96 3 4)"/>
+  <path d="M72 70c7 5 20 9 20 20s-8 13-20 13-20-3-20-13 13-15 20-20z" fill="paper" stroke="paper" stroke-width="2.604" transform="matrix(0.96 0 0 0.96 3 4)"/>
+  <path d="M72 82c4 3 9 5 9 9s-4 6-9 6-9-2-9-6 5-6 9-9z" fill="violet.d" stroke="violet.d" stroke-width="2.604" transform="matrix(0.96 0 0 0.96 3 4)" class="act"/>
+  <path d="M58 131l-4 6M72 131v6M86 131l4 6" stroke="cocoa" stroke-width="4" transform="matrix(0.96 0 0 0.96 3 4)"/>
+  <path d="M21 84Q23 70 36 60" stroke="violet.l" stroke-width="3.5" data-area=""/>
+  <path d="M70 25Q66 18 62 12" stroke="green.d" stroke-width="2.4" data-area=""/>
+</svg>

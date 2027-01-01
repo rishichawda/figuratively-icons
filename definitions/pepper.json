@@ -1,0 +1,18 @@
+{
+  "area": "food",
+  "standsFor": "hot stuff",
+  "use": "Use it for spicy food, a heat scale or a topic that burns. For a mild vegetable, use `carrot`. For danger from heat, use `fire`.",
+  "mustShow": "red chilli with a green stalk",
+  "moves": "the shine",
+  "not": {
+    "carrot": "hot, not sweet",
+    "fire": "a taste, not a flame"
+  },
+  "tags": [
+    "chilli",
+    "spicy",
+    "hot",
+    "capsicum",
+    "heat level"
+  ]
+}

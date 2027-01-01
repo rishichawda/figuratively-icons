@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "healthy fats, or a modern breakfast",
+  "use": "Show a balanced diet, a brunch or something that is ripe for a short time only. For fresh food in general, use `apple`.",
+  "mustShow": "half with a stone in it",
+  "moves": "the stone",
+  "not": {
+    "egg": "a fruit with a stone",
+    "apple": "a fashion as much as a food"
+  },
+  "tags": [
+    "guacamole",
+    "healthy fat",
+    "brunch",
+    "ripeness"
+  ]
+}

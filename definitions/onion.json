@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "one layer under the next",
+  "use": "Show an architecture in rings, defence in layers or a problem that goes deeper the longer you look. For levels on top of each other, use `layers`.",
+  "mustShow": "cut onion with rings and a shoot",
+  "moves": "the innermost ring",
+  "not": {
+    "layers": "around a core, not stacked",
+    "target": "layers to peel, not to hit"
+  },
+  "tags": [
+    "onion architecture",
+    "rings",
+    "core",
+    "nested"
+  ]
+}

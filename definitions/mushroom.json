@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "the forest and what grows on its floor",
+  "use": "Use it for wild food, autumn or a walk in the woods. For a plant that is just starting, use `sprout`. For parts that nobody sees, use `iceberg`.",
+  "mustShow": "brown cap on a thick pale stem in the grass",
+  "moves": "the cap",
+  "not": {
+    "sprout": "grown, with a cap",
+    "umbrella": "it grows"
+  },
+  "tags": [
+    "fungus",
+    "mycelium",
+    "forest floor",
+    "foraging"
+  ]
+}
