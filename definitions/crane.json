@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "lifting heavy things into place",
+  "use": "Mark a building site, heavy equipment or a large move that needs preparation. In a project plan it can stand for the construction phase.",
+  "mustShow": "tower crane with a jib, counterweight and hanging load",
+  "moves": "load",
+  "not": {
+    "robot-arm": "a lattice tower on a site"
+  },
+  "tags": [
+    "construction",
+    "lift",
+    "site",
+    "build"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "farm work done by machine",
+  "use": "Show ploughing, harvest or the machinery on a farm. At the start of a food supply chain it marks where the crop is worked.",
+  "mustShow": "tall rear wheel, small front wheel, cab and exhaust",
+  "moves": "rear wheel",
+  "not": {
+    "truck": "one tall rear wheel and no cargo box"
+  },
+  "tags": [
+    "farming",
+    "agriculture",
+    "field",
+    "machinery"
+  ]
+}

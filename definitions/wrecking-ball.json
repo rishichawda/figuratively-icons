@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "tearing down to make room",
+  "use": "Use it for a building that goes, or an old system that is taken out for good. For clearing the ground afterwards, use `bulldozer`. For throwing away a file, use `trash`.",
+  "mustShow": "iron ball on a chain that hits a brick wall",
+  "moves": "the ball",
+  "not": {
+    "bulldozer": "breaks, does not clear",
+    "bomb": "planned, not a danger"
+  },
+  "tags": [
+    "demolition",
+    "tear down",
+    "teardown",
+    "decommission"
+  ]
+}

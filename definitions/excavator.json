@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "heavy work that prepares the ground",
+  "use": "Use it for groundwork, roadworks or a site before anything stands on it. For lifting, use `crane`.",
+  "mustShow": "digger on tracks with a raised bucket",
+  "moves": "the bucket",
+  "not": {
+    "crane": "it digs, it does not lift",
+    "tractor": "a building site, not a field"
+  },
+  "tags": [
+    "digger",
+    "groundwork",
+    "earthworks",
+    "construction machine"
+  ]
+}
