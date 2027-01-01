@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "cash or a sum paid",
+  "use": "Show money changing hands as cash, a salary or a payout. In a payment flow it marks the moment funds arrive.",
+  "mustShow": "note with a centre disc and corner marks",
+  "moves": "centre disc",
+  "not": {
+    "card": "cash, not credit",
+    "ticket": "no notches"
+  },
+  "tags": [
+    "cash",
+    "money",
+    "payment",
+    "salary"
+  ]
+}

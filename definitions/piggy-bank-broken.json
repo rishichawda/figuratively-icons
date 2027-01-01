@@ -1,0 +1,15 @@
+{
+  "variantOf": "piggy-bank",
+  "differsBy": "state",
+  "standsFor": "savings that had to be spent",
+  "use": "Use it for an emergency fund in use, a budget that was opened or money saved for this moment. For saving, use `piggy-bank`.",
+  "mustShow": "cracked pig in pieces with coins between them",
+  "moves": "the coins",
+  "not": {},
+  "tags": [
+    "emergency fund",
+    "savings spent",
+    "broke",
+    "cash out"
+  ]
+}

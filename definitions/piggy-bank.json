@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "money put aside little by little",
+  "use": "Use it for savings, a small reserve or costs that were avoided. For money kept by an institution, use `bank`.",
+  "mustShow": "pig with a slot in its back and a coin above it",
+  "moves": "the coin",
+  "not": {
+    "wallet": "put aside, not to spend",
+    "bank": "at home, not an institution"
+  },
+  "tags": [
+    "savings",
+    "save money",
+    "reserve",
+    "nest egg"
+  ]
+}

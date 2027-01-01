@@ -1,0 +1,16 @@
+{
+  "area": "money",
+  "standsFor": "small amounts of money, or a cost",
+  "use": "Show a running cost, small change or spending counted in units, such as tokens or credits. It works beside a price per request.",
+  "mustShow": "stacks of coins with a large coin standing in front",
+  "moves": "top coin",
+  "not": {
+    "banknote": "a cost counted in units"
+  },
+  "tags": [
+    "money",
+    "cost",
+    "change",
+    "tokens"
+  ]
+}

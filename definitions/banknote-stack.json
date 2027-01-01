@@ -1,0 +1,15 @@
+{
+  "variantOf": "banknote",
+  "differsBy": "addition",
+  "standsFor": "a large amount of cash",
+  "use": "Use it for revenue, a payout or a budget in full. For one note, use `banknote`.",
+  "mustShow": "bundles of notes with a band",
+  "moves": "the band",
+  "not": {},
+  "tags": [
+    "bundle of cash",
+    "pile of money",
+    "revenue",
+    "payout amount"
+  ]
+}

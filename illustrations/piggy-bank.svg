@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M55 58Q52 58 51.72 55.01L50.28 39.99Q50 37 52.81 38.05L71.19 44.95Q74 46 74 49L74 55Q74 58 71 58Z" fill="rose.d"/>
+  <path d="M42 102H55Q58 102 58 105V123Q58 126 55 126H42Q39 126 39 123V105Q39 102 42 102Z" fill="rose.s"/>
+  <path d="M92 102H105Q108 102 108 105V123Q108 126 105 126H92Q89 126 89 123V105Q89 102 92 102Z" fill="rose.s"/>
+  <path d="M42 124H55Q58 124 58 127V130Q58 133 55 133H42Q39 133 39 130V127Q39 124 42 124Z" fill="rose.d"/>
+  <path d="M92 124H105Q108 124 108 127V130Q108 133 105 133H92Q89 133 89 130V127Q89 124 92 124Z" fill="rose.d"/>
+  <path d="M125 76C136 78 139 68 133 65C127 62 125 71 134 73" stroke="rose.s" stroke-width="5.5" data-area=""/>
+  <path d="M34 58c10-12 24-18 42-18 32 0 52 18 52 40s-20 38-52 38c-18 0-32-5-42-16l-18-5a8 8 0 0 1-6-8V77a8 8 0 0 1 6-8l9-3z" fill="rose"/>
+  <path d="M34 102C44 113 58 118 76 118C100 118 119 109 126 94C116 104 99 109 78 109C58 109 45 106 34 97Z" fill="rose.s"/>
+  <path d="M38.85 61.05Q36 62 35.16 59.12L29.84 40.88Q29 38 31.9 38.77L41.1 41.23Q44 42 46.12 44.12L54.88 52.88Q57 55 54.15 55.95Z" fill="rose.s"/>
+  <path d="M39.92 55.43Q38 56 37.47 54.07L35.53 46.93Q35 45 36.92 45.55L40.08 46.45Q42 47 43.41 48.41L46.59 51.59Q48 53 46.08 53.57Z" fill="rose.l"/>
+  <ellipse cx="14.5" cy="83" rx="6.5" ry="12" fill="rose.s"/>
+  <ellipse cx="13" cy="79" rx="1.7" ry="2.8" fill="rose.d"/>
+  <ellipse cx="13" cy="87.5" rx="1.7" ry="2.8" fill="rose.d"/>
+  <circle cx="42" cy="73" r="4.7" fill="slate"/>
+  <circle cx="43.4" cy="71.4" r="1.5" fill="paper"/>
+  <ellipse cx="47" cy="88" rx="6" ry="4" fill="rose.s"/>
+  <path d="M94 55Q109 60 115 74" stroke="rose.l" stroke-width="4" data-area=""/>
+  <path d="M61.2 46H98.8Q102 46 102 49.2V49.3Q102 52.5 98.8 52.5H61.2Q58 52.5 58 49.3V49.2Q58 46 61.2 46Z" fill="ink"/>
+  <path d="M69.18 49A21 21 0 1 1 90.82 49Z" fill="amber" class="act"/>
+  <circle cx="80" cy="31" r="16.8" fill="amber.d"/>
+  <circle cx="80" cy="31" r="14.07" fill="amber.l"/>
+  <path d="M71.18 28.48L80 20.92L88.82 28.48Z" fill="amber.d"/>
+  <path d="M72.75 29.74H75.9V36.88H72.75V29.74Z" fill="amber.d"/>
+  <path d="M78.42 29.74H81.57V36.88H78.42V29.74Z" fill="amber.d"/>
+  <path d="M84.09 29.74H87.24V36.88H84.09V29.74Z" fill="amber.d"/>
+  <path d="M71.18 37.3H88.82V40.03H71.18V37.3Z" fill="amber.d"/>
+</svg>

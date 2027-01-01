@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "wealth that keeps its worth",
+  "use": "Use it for a reserve, a safe investment or the best tier. For everyday money, use `coins`.",
+  "mustShow": "three stacked bars with a shine",
+  "moves": "the top bar",
+  "not": {
+    "coins": "stored, not spent",
+    "gem": "worth by weight, not rarity"
+  },
+  "tags": [
+    "bullion",
+    "ingot",
+    "reserve",
+    "investment"
+  ]
+}
