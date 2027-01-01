@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "a physical connection between two devices",
+  "use": "Show wiring, a wired link or data moving from one box to the next by hand. For mains power, use `plug`.",
+  "mustShow": "looped lead with a plug at each end",
+  "moves": "the loose plug",
+  "not": {
+    "plug": "data, not mains power",
+    "link": "a real lead, not a reference"
+  },
+  "tags": [
+    "wire",
+    "lead",
+    "usb cable",
+    "wired"
+  ]
+}

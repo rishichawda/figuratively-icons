@@ -1,0 +1,15 @@
+{
+  "variantOf": "server",
+  "differsBy": "state",
+  "mark": "warning",
+  "standsFor": "a machine under strain",
+  "use": "Use it for high load, a disk that is almost full or an update that is due. For one that runs well, use `server`.",
+  "mustShow": "server with the warning mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "high load",
+    "degraded",
+    "server alert"
+  ]
+}

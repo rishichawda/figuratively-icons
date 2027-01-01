@@ -1,0 +1,15 @@
+{
+  "variantOf": "router",
+  "differsBy": "state",
+  "mark": "off",
+  "standsFor": "no network at home or at work",
+  "use": "Use it for a lost connection, a line that is cut or a device that is switched off. For a working network, use `router`.",
+  "mustShow": "router with the off mark",
+  "moves": "the line",
+  "not": {},
+  "tags": [
+    "wifi off",
+    "no connection",
+    "network down"
+  ]
+}

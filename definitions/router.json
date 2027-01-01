@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "the box that joins a home or office to the network",
+  "use": "Show the box that gives a home or an office its wireless network. In a network diagram it sits between the devices and the provider.",
+  "mustShow": "flat box with two aerials and arcs",
+  "moves": "arcs",
+  "not": {
+    "switch": "aerials and arcs, no row of ports",
+    "antenna": "a box"
+  },
+  "tags": [
+    "wifi",
+    "wireless",
+    "network",
+    "modem"
+  ]
+}

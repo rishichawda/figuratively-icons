@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "a machine that runs services for others",
+  "use": "Show a physical or virtual machine that runs your services. Write its role in the label, such as web, build or mail.",
+  "mustShow": "rack of three units with lights and slots",
+  "moves": "lights",
+  "not": {
+    "database": "units with lights, not a cylinder"
+  },
+  "tags": [
+    "host",
+    "rack",
+    "compute",
+    "backend"
+  ]
+}

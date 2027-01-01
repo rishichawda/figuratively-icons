@@ -1,0 +1,15 @@
+{
+  "variantOf": "server",
+  "differsBy": "state",
+  "mark": "cross",
+  "standsFor": "a machine that does not answer",
+  "use": "Use it for an outage, a crash or a host taken out of use. For one that runs, use `server`.",
+  "mustShow": "server with the cross mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "outage",
+    "host down",
+    "crash"
+  ]
+}
