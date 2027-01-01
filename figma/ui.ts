@@ -26,7 +26,7 @@ const tiles = (Object.keys(icons) as IconName[]).map(name => {
 function draw(): void {
   hue.disabled = theme.value === 'mono';
   skin.disabled = hue.disabled || hue.value !== '';
-  contrast.disabled = theme.value === 'dusk' || set.value !== 'icons';
+  contrast.disabled = theme.value === 'dusk';
   list.dataset.theme = theme.value;
   list.dataset.set = set.value;
   for (const { name, button } of tiles) button.innerHTML = `${drawn(name)}<span>${name}</span>`;
