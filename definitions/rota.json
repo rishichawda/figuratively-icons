@@ -1,0 +1,17 @@
+{
+  "area": "time",
+  "standsFor": "whose turn it is",
+  "use": "Use it for on-call duty, shifts or a list of who cleans the kitchen. For a date alone, use `calendar`. For the group itself, use `team`.",
+  "mustShow": "week plan with a different person on each day",
+  "moves": "the bar under today's person",
+  "not": {
+    "calendar": "shows who, not only when",
+    "team": "one after another, not together"
+  },
+  "tags": [
+    "on call",
+    "shift plan",
+    "duty list",
+    "taking turns"
+  ]
+}

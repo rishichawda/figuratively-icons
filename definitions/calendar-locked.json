@@ -1,0 +1,16 @@
+{
+  "variantOf": "calendar",
+  "differsBy": "state",
+  "mark": "lock",
+  "standsFor": "a period in which nothing may change",
+  "use": "Use it for a change freeze before a holiday, a closed booking period or accounts that are final. For days when changes are allowed, use `maintenance-window`.",
+  "mustShow": "calendar with the lock mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "change freeze",
+    "code freeze",
+    "blackout period",
+    "closed period"
+  ]
+}

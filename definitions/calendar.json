@@ -1,0 +1,16 @@
+{
+  "area": "time",
+  "standsFor": "a date or a plan by days",
+  "use": "Use it for a booking, a release date or a plan laid out by days. When hours and minutes matter, `clock` fits better.",
+  "mustShow": "page with two rings, a header and a day grid with one day marked",
+  "moves": "marked day",
+  "not": {
+    "clock": "days, not hours"
+  },
+  "tags": [
+    "date",
+    "schedule",
+    "event",
+    "deadline"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "calendar",
+  "differsBy": "state",
+  "mark": "check",
+  "standsFor": "an appointment that took place",
+  "use": "Use it for a meeting that is over, a booking that is confirmed or a day that was used well. For a date still to come, use `calendar`.",
+  "mustShow": "calendar with the check mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "confirmed booking",
+    "attended",
+    "scheduled successfully"
+  ]
+}

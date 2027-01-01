@@ -1,0 +1,15 @@
+{
+  "variantOf": "calendar",
+  "differsBy": "state",
+  "mark": "warning",
+  "standsFor": "a date that needs attention",
+  "use": "Use it for a deadline that is close or missed, two bookings at the same time or a renewal that is due. For a normal date, use `calendar`.",
+  "mustShow": "calendar with the warning mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "deadline missed",
+    "double booking",
+    "renewal due"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "calendar",
+  "differsBy": "state",
+  "mark": "cross",
+  "standsFor": "an appointment that will not happen",
+  "use": "Use it for a meeting called off, a booking withdrawn or a day that is closed. For a date that stands, use `calendar`.",
+  "mustShow": "calendar with the cross mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "called off",
+    "event cancelled",
+    "no-show"
+  ]
+}

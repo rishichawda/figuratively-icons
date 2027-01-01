@@ -1,0 +1,18 @@
+{
+  "area": "time",
+  "standsFor": "the hours when changes are allowed",
+  "use": "Use it for planned work on a system, a night of updates or the time a service may be down. For days when nothing may change, use `calendar-locked`.",
+  "mustShow": "calendar with a wrench in front",
+  "moves": "the wrench",
+  "markAt": "bottom-left",
+  "not": {
+    "calendar": "the wrench says work on a system",
+    "wrench": "tied to a date"
+  },
+  "tags": [
+    "planned downtime",
+    "scheduled maintenance",
+    "change window",
+    "update night"
+  ]
+}
