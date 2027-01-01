@@ -1,0 +1,4 @@
+import type { Drawing } from '../../draw.ts';
+
+const drawing: Drawing = {"canvas":144,"drawing":"<path d=\"M8 74c0-14 18-26 34-28l12-14 14 12 18-20 20 22c16 4 30 14 30 28z\" fill=\"green\" stroke=\"green\" stroke-width=\"2.5\"/><ellipse cx=\"72\" cy=\"86\" rx=\"65\" ry=\"38\" fill=\"cocoa.l\" stroke=\"cocoa.l\" stroke-width=\"2.5\"/><ellipse cx=\"72\" cy=\"90\" rx=\"56\" ry=\"29\" fill=\"blue\" stroke=\"blue\" stroke-width=\"2.5\"/><g class=\"act\"><rect x=\"36\" y=\"72\" width=\"22\" height=\"22\" rx=\"4\" fill=\"paper\" stroke=\"paper\" stroke-width=\"2.5\"/><path d=\"M42 80h10M42 86h10\" stroke=\"slate\" stroke-width=\"3.5\"/><circle cx=\"76\" cy=\"98\" r=\"11\" fill=\"amber\" stroke=\"amber\" stroke-width=\"2.5\"/><path d=\"M96 66l13 22H83z\" fill=\"rose\" stroke=\"rose\" stroke-width=\"2.5\"/></g>"};
+export default drawing;

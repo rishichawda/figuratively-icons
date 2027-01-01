@@ -1,0 +1,4 @@
+import type { Drawing } from '../../draw.ts';
+
+const drawing: Drawing = {"canvas":144,"drawing":"<rect x=\"6\" y=\"22\" width=\"132\" height=\"100\" rx=\"10\" fill=\"steel.l\" stroke=\"steel.l\" stroke-width=\"2.538\" transform=\"matrix(0.9851 0 0 0.9851 1.07 1.07)\"/><rect x=\"6\" y=\"22\" width=\"132\" height=\"100\" rx=\"10\" fill=\"paper\" transform=\"matrix(0.9851 0 0 0.9851 1.07 1.07)\"/><rect x=\"6\" y=\"22\" width=\"132\" height=\"100\" rx=\"10\" stroke=\"steel.l\" stroke-width=\"5.076\" transform=\"matrix(0.9851 0 0 0.9851 1.07 1.07)\"/><path d=\"M20 36h8v52h-8zM33 36h4v52h-4zM42 36h10v52H42zM57 36h4v52h-4zM66 36h6v52h-6zM77 36h10v52H77zM92 36h4v52h-4zM101 36h8v52h-8zM114 36h4v52h-4zM121 36h4v52h-4z\" fill=\"ink\" transform=\"matrix(0.9851 0 0 0.9851 1.07 1.07)\" class=\"act\"/><path d=\"M22 104h16M50 104h16M78 104h16M106 104h16\" stroke=\"slate\" stroke-width=\"5\" transform=\"matrix(0.9851 0 0 0.9851 1.07 1.07)\"/>"};
+export default drawing;

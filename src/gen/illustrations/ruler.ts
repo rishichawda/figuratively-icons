@@ -1,0 +1,4 @@
+import type { Drawing } from '../../draw.ts';
+
+const drawing: Drawing = {"canvas":144,"drawing":"<g transform=\"rotate(-45 72 72)\"><path d=\"M5 50H139Q145 50 145 56V88Q145 94 139 94H5Q-1 94 -1 88V56Q-1 50 5 50Z\" fill=\"amber\"/><path d=\"M-1 85H145V88Q145 94 139 94H5Q-1 94 -1 88V85Z\" fill=\"amber.s\"/><path d=\"M5 50H139Q145 50 145 56V58H-1V56Q-1 50 5 50Z\" fill=\"amber.l\"/><g class=\"act\"><path d=\"M9 53V73M37 53V73M65 53V73M93 53V73M121 53V73\" stroke=\"cocoa.d\" stroke-width=\"3.4\" data-area=\"\"/><path d=\"M23 53V66M51 53V66M79 53V66M107 53V66\" stroke=\"cocoa.d\" stroke-width=\"2.8\" data-area=\"\"/><path d=\"M16 53V60M30 53V60M44 53V60M58 53V60M72 53V60M86 53V60M100 53V60M114 53V60\" stroke=\"cocoa.d\" stroke-width=\"2.2\" data-area=\"\"/></g><circle cx=\"133\" cy=\"74\" r=\"5.6\" stroke=\"amber.d\" stroke-width=\"2.4\"/><circle cx=\"133\" cy=\"74\" r=\"4.5\" fill=\"paper\"/></g>"};
+export default drawing;

@@ -1,0 +1,4 @@
+import type { Drawing } from '../../draw.ts';
+
+const drawing: Drawing = {"canvas":144,"drawing":"<path d=\"M30 133Q23 133 25 125C29 107 48 99 72 99C96 99 115 107 119 125Q121 133 114 133Z\" fill=\"amber\"/><path d=\"M50 101Q72 128 94 101Q84 96 72 96Q60 96 50 101Z\" fill=\"white\"/><circle cx=\"72\" cy=\"112\" r=\"3.6\" fill=\"amber.d\"/><circle cx=\"35\" cy=\"60\" r=\"8\" fill=\"skin2.s\"/><circle cx=\"109\" cy=\"60\" r=\"8\" fill=\"skin2.s\"/><circle cx=\"72\" cy=\"56\" r=\"38\" fill=\"skin2\"/><path d=\"M70 24c2-10 16-10 15 0c-1 7-10 6-9 0\" stroke=\"light-brown-hair\" stroke-width=\"5\"/><circle cx=\"57\" cy=\"54\" r=\"3\" fill=\"ink.d\"/><circle cx=\"87\" cy=\"54\" r=\"3\" fill=\"ink.d\"/><g class=\"act\"><path d=\"M66.5 77H77.5Q81 77 81 80.5V80.5Q81 84 77.5 84H66.5Q63 84 63 80.5V80.5Q63 77 66.5 77Z\" fill=\"blue.d\"/><circle cx=\"72\" cy=\"72\" r=\"10.5\" fill=\"blue\"/></g><circle cx=\"72\" cy=\"72\" r=\"4.5\" fill=\"paper\"/>"};
+export default drawing;

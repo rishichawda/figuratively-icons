@@ -1,0 +1,4 @@
+import type { Drawing } from '../../draw.ts';
+
+const drawing: Drawing = {"canvas":144,"drawing":"<circle cx=\"72\" cy=\"72\" r=\"62\" fill=\"steel\" stroke=\"steel\" stroke-width=\"2.5\" class=\"act\"/><circle cx=\"48\" cy=\"50\" r=\"12\" fill=\"steel.s\" stroke=\"steel.s\" stroke-width=\"2.5\"/><circle cx=\"92\" cy=\"44\" r=\"8\" fill=\"steel.s\" stroke=\"steel.s\" stroke-width=\"2.5\"/><circle cx=\"86\" cy=\"92\" r=\"16\" fill=\"steel.s\" stroke=\"steel.s\" stroke-width=\"2.5\"/><circle cx=\"46\" cy=\"98\" r=\"7\" fill=\"steel.s\" stroke=\"steel.s\" stroke-width=\"2.5\"/><circle cx=\"114\" cy=\"74\" r=\"6\" fill=\"steel.s\" stroke=\"steel.s\" stroke-width=\"2.5\"/><circle cx=\"70\" cy=\"66\" r=\"4.500\" fill=\"steel.s\" stroke=\"steel.s\" stroke-width=\"2.5\"/><path d=\"M56 41Q60 50 53 58M97 78Q101 92 91 101M97 38Q99 45 94 49\" stroke=\"steel.d\" stroke-width=\"2.4\" data-area=\"\"/>"};
+export default drawing;

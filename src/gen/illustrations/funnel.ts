@@ -1,0 +1,4 @@
+import type { Drawing } from '../../draw.ts';
+
+const drawing: Drawing = {"canvas":144,"drawing":"<circle cx=\"40\" cy=\"17\" r=\"7\" fill=\"amber\"/><circle cx=\"63\" cy=\"9\" r=\"6\" fill=\"rose\"/><circle cx=\"104\" cy=\"14\" r=\"6.5\" fill=\"blue\"/><ellipse cx=\"72\" cy=\"41\" rx=\"64\" ry=\"14\" fill=\"violet.l\"/><ellipse cx=\"72\" cy=\"41\" rx=\"55\" ry=\"9.5\" fill=\"violet.d\"/><circle cx=\"82\" cy=\"31\" r=\"7\" fill=\"green\"/><path d=\"M8 41A64 14 0 0 0 136 41L110 74Q72 92 34 74Z\" fill=\"violet\"/><path d=\"M8 41A64 14 0 0 0 136 41L133 45A62 13.500 0 0 1 11 45Z\" fill=\"violet.l\"/><path d=\"M34 74Q72 92 110 74L89 100Q72 109 55 100Z\" fill=\"violet.s\"/><path d=\"M55 100Q72 109 89 100L83 108V121Q72 126 61 121V108Z\" fill=\"violet.d\"/><circle cx=\"72\" cy=\"134.5\" r=\"6.5\" fill=\"amber\" class=\"act\"/>"};
+export default drawing;
