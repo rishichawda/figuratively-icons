@@ -1,0 +1,38 @@
+---
+import '@fontsource/gabarito/latin-600.css';
+import '@fontsource/gabarito/latin-700.css';
+import '@fontsource/figtree/latin-400.css';
+import '@fontsource/figtree/latin-600.css';
+import '../styles/style.css';
+
+interface Props { title: string; description: string; /** How many folders below the first page. */ depth?: number; here?: 'icons' | 'use'; /** Shown in place of a page that does not exist, at any depth. */ missing?: boolean }
+const { title, description, depth = 0, here, missing } = Astro.props;
+const base = missing ? import.meta.env.BASE_URL.replace(/\/?$/, '/') : '../'.repeat(depth), home = base || './';
+---
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:site_name" content="figuratively icons">
+{!missing && <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href}>}
+<slot name="head" />
+<link rel="icon" href={`${base}favicon.svg`}>
+<link rel="stylesheet" href={`${base}paint.css`}>
+<script is:inline>{ let saved; try { saved = localStorage.getItem('theme'); } catch {} document.documentElement.dataset.theme = saved === 'light' || saved === 'dusk' ? saved : matchMedia('(prefers-color-scheme: dark)').matches ? 'dusk' : 'light'; }</script>
+<noscript><style is:inline>.take, .goto, #theme { display: none !important; }</style></noscript>
+</head>
+<body><div class="page">
+<a class="skip" href="#top">Skip to content</a>
+<header class="top"><a class="brand" href={home}>figuratively icons</a>
+<nav aria-label="Pages"><a href={home} aria-current={here === 'icons' ? 'page' : undefined}>Icons</a><a href={`${base}use/`} aria-current={here === 'use' ? 'page' : undefined}>How to use</a></nav>
+<button type="button" id="theme" class="switch" role="switch" aria-checked="false" aria-label="Dark mode" title="Dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1l2.1-2.1M17 7l2.1-2.1"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg><i></i></button></header>
+<slot />
+<p class="quiet" id="said" role="status"></p>
+<footer class="foot"><span>The drawings and the code are under Apache-2.0</span><a href={`${base}llms.txt`}>Working with an AI agent? Give it llms.txt</a></footer>
+</div></body>
+</html>
