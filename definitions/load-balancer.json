@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "requests shared out over several machines",
+  "use": "Show it between the visitors and a row of servers that all do the same work. For one entrance with different services behind it, use `gateway`.",
+  "mustShow": "one box above, with an equal line to each of three servers",
+  "moves": "the three dots in the balancer",
+  "not": {
+    "gateway": "the machines behind it are alike",
+    "cluster": "shows who shares out the work"
+  },
+  "tags": [
+    "round robin",
+    "spread traffic",
+    "distribute requests",
+    "traffic manager"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a machine close to the people who use it",
+  "use": "Use it for a content network, a shop's own server or code that runs in the visitor's region. For machines in one central place, use `data-center`.",
+  "mustShow": "small server with a place marker above it",
+  "moves": "the place marker",
+  "not": {
+    "server": "the place matters",
+    "map-pin": "marks a machine, not an address"
+  },
+  "tags": [
+    "edge computing",
+    "content network",
+    "nearby region",
+    "point of presence"
+  ]
+}

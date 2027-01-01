@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "the one entrance that sends each request on",
+  "use": "Draw it where outside requests come in at one point and go on to several services. It fits API gateways, load balancers and reverse proxies.",
+  "mustShow": "block with one line in and three lines out",
+  "moves": "the incoming dot",
+  "not": {
+    "firewall": "sends requests on, does not block them",
+    "checkpoint": "routes traffic, does not stop it"
+  },
+  "tags": [
+    "api gateway",
+    "ingress",
+    "proxy"
+  ]
+}
