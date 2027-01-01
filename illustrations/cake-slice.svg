@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10 66L100 34c18 6 32 18 34 32z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 6)"/>
+  <path d="M10 66h124v14H10z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 6)"/>
+  <path d="M10 80h124v18H10z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 6)"/>
+  <path d="M10 98h124v10H10z" fill="rose.d" stroke="rose.d" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 6)"/>
+  <path d="M10 108h124v14H10z" fill="cocoa.d" stroke="cocoa.d" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 6)"/>
+  <path d="M10 60c30-14 60-24 90-30 18 6 32 18 34 34-6 10-14 10-20 2-6 8-14 8-20 0-6 10-16 10-22 0-6 8-14 8-20 0-6 8-16 8-22 0-6 8-16 6-20-6z" fill="white" stroke="white" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 6)"/>
+  <g class="act">
+    <circle cx="100" cy="24" r="13" fill="rose.d" stroke="rose.d" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 6)"/>
+    <path d="M100 12c2-4 6-6 10-6" stroke="green.d" stroke-width="4" transform="matrix(0.9565 0 0 0.9565 3.13 6)"/>
+  </g>
+  <rect x="4" y="122" width="136" height="11" rx="5" fill="steel" stroke="steel" stroke-width="2.614" transform="matrix(0.9565 0 0 0.9565 3.13 6)"/>
+  <path d="M12.7 92.5H131.2V97.5H12.7V92.5Z" fill="white"/>
+  <circle cx="34" cy="88" r="2" fill="umber"/>
+  <circle cx="62" cy="90" r="1.8" fill="umber"/>
+  <circle cx="94" cy="88" r="2.2" fill="umber"/>
+  <circle cx="118" cy="89" r="1.8" fill="umber"/>
+  <circle cx="26" cy="114" r="2" fill="umber"/>
+  <circle cx="54" cy="116" r="1.8" fill="umber"/>
+  <circle cx="82" cy="114" r="2.2" fill="umber"/>
+  <circle cx="110" cy="116" r="2" fill="umber"/>
+  <path d="M91 28Q92 23 96 21" stroke="rose" stroke-width="3.6" data-area=""/>
+</svg>

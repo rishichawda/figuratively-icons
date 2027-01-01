@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "a celebration",
+  "use": "Mark a birthday, an anniversary or the dessert course. It suits a team calendar or a page that celebrates a milestone.",
+  "mustShow": "layered cake with icing and one candle",
+  "moves": "candle flame",
+  "not": {
+    "bread": "icing and a candle"
+  },
+  "tags": [
+    "birthday",
+    "anniversary",
+    "party",
+    "dessert"
+  ]
+}

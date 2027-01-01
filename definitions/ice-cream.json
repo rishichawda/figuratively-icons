@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a treat",
+  "use": "Use it for summer, a small pleasure or a choice of flavours. For cold itself, use `snowflake`.",
+  "mustShow": "cone with two scoops",
+  "moves": "the top scoop",
+  "not": {
+    "cake": "for no reason at all",
+    "snowflake": "a pleasure, not the cold"
+  },
+  "tags": [
+    "gelato",
+    "treat",
+    "summer",
+    "flavours"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "a sweet snack, or a browser cookie",
+  "use": "Mark a snack, a bakery item or the data a website keeps in the browser. For the notice that asks visitors first, use `cookie-consent`. For the time a person stays signed in, use `session`.",
+  "mustShow": "round biscuit with chips and a bite taken out",
+  "moves": "crumbs",
+  "not": {
+    "cake": "flat, with a bite taken out",
+    "pizza": "a whole round, not a slice"
+  },
+  "tags": [
+    "biscuit",
+    "snack",
+    "browser cookie"
+  ]
+}

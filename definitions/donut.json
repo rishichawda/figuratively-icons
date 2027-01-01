@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a sweet with a hole in the middle",
+  "use": "Use it for a treat at the office, a bakery or something sweet with coffee. For a quick snack, use `cookie`. For a chart in this form, use `pie-chart-donut`.",
+  "mustShow": "ring with icing and sprinkles",
+  "moves": "the icing",
+  "not": {
+    "cookie": "a ring",
+    "life-buoy": "to eat"
+  },
+  "tags": [
+    "doughnut",
+    "pastry",
+    "sprinkles",
+    "sugar"
+  ]
+}

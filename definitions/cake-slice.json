@@ -1,0 +1,15 @@
+{
+  "variantOf": "cake",
+  "differsBy": "addition",
+  "standsFor": "a piece of cake",
+  "use": "Use it for a small celebration, a cafe or a treat for one. For the whole celebration, use `cake`. For a share of the market, use `pie-chart`.",
+  "mustShow": "wedge of cake with a cherry",
+  "moves": "the cherry",
+  "not": {},
+  "tags": [
+    "slice of cake",
+    "dessert portion",
+    "pastry shop",
+    "birthday treat"
+  ]
+}

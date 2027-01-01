@@ -1,0 +1,15 @@
+{
+  "variantOf": "donut",
+  "differsBy": "state",
+  "standsFor": "a small treat that was started",
+  "use": "Use it for a break in progress, a sweet nobody could wait for or a treat to share. For the whole ring, use `donut`. For a share of a total, use `pie-chart`.",
+  "mustShow": "ring cake with a bite taken from one side",
+  "moves": "the bite",
+  "not": {},
+  "tags": [
+    "bitten doughnut",
+    "snack break",
+    "treat started",
+    "sweet tooth"
+  ]
+}

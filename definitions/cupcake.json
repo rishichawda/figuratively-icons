@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a little celebration",
+  "use": "Use it for a small success, a bakery or a birthday at work. For a big one with candles, use `cake`. For a biscuit, use `cookie`.",
+  "mustShow": "small cake with swirled cream and a cherry",
+  "moves": "the cherry",
+  "not": {
+    "cake": "small, for one",
+    "candy": "baked, not wrapped"
+  },
+  "tags": [
+    "muffin",
+    "dessert",
+    "fairy cake",
+    "small treat"
+  ]
+}
