@@ -1,0 +1,17 @@
+{
+  "area": "communication",
+  "standsFor": "a short message for everybody to see",
+  "use": "Use it for a post on a social network, a status update or a comment that people like. For a message to one person, use `chat`. For news from a paper, use `newspaper`.",
+  "mustShow": "card with a person, two lines and a heart",
+  "moves": "the heart",
+  "not": {
+    "chat": "for everybody, not between two",
+    "newspaper": "from a person, not from an editor"
+  },
+  "tags": [
+    "tweet",
+    "status update",
+    "public post",
+    "feed"
+  ]
+}

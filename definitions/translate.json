@@ -1,0 +1,16 @@
+{
+  "area": "communication",
+  "standsFor": "changing text from one language to another",
+  "use": "Show text moving between languages, a localised version or an interpreter at work. It also marks the language setting of a product.",
+  "mustShow": "two overlapping tiles with characters of two scripts",
+  "moves": "the front tile",
+  "not": {
+    "chat": "scripts on tiles, not bubbles"
+  },
+  "tags": [
+    "language",
+    "localisation",
+    "i18n",
+    "interpreter"
+  ]
+}

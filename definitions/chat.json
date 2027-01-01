@@ -1,0 +1,16 @@
+{
+  "area": "communication",
+  "standsFor": "a conversation between two sides",
+  "use": "Show an exchange of messages between people, or between a customer and a bot. It also marks a comment thread or a messaging channel.",
+  "mustShow": "two overlapping bubbles, one with three dots",
+  "moves": "the dots",
+  "not": {
+    "question": "dots, no question mark"
+  },
+  "tags": [
+    "messages",
+    "conversation",
+    "comment",
+    "talk"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "communication",
+  "standsFor": "a question or a decision to make",
+  "use": "Mark an open point, a FAQ or the place in a flow where somebody has to decide. Write the actual question in the label.",
+  "mustShow": "speech bubble with a question mark, in front of a second bubble",
+  "moves": "the mark",
+  "not": {
+    "chat": "a question mark, no dots"
+  },
+  "tags": [
+    "help",
+    "decision",
+    "faq",
+    "ask"
+  ]
+}
