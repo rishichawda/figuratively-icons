@@ -1,0 +1,251 @@
+// What a drawing needs geometry for: cutting its gaps, and the lines of the contrast option. Both run when the modules are written, so no app carries this.
+import pathkit, { type Path } from 'pathkit-wasm';
+import { createRequire } from 'node:module';
+import contrastRules from './contrast.json' with { type: 'json' };
+import { contrast } from '../src/color.ts';
+import { paint } from '../src/paint.ts';
+
+const kit = await load();
+/** The library would fetch its file where `fetch` exists, which fails for a path, and it leaves handlers on the process that hide where an error came from. */
+async function load() {
+  const { fetch } = globalThis, events = ['uncaughtException', 'unhandledRejection'] as const;
+  const before = events.map(event => process.listeners(event as 'uncaughtException'));
+  Reflect.set(globalThis, 'fetch', undefined);
+  try {
+    return await pathkit({ locateFile: file => createRequire(import.meta.url).resolve(`pathkit-wasm/bin/${file}`) });
+  } finally {
+    Reflect.set(globalThis, 'fetch', fetch);
+    events.forEach((event, i) => {
+      for (const listener of process.listeners(event as 'uncaughtException')) if (!before[i]!.includes(listener)) process.off(event, listener);
+    });
+  }
+}
+
+/** a, b, c, d, e, f of an SVG matrix. */
+type Matrix = [number, number, number, number, number, number];
+const PLAIN: Matrix = [1, 0, 0, 1, 0, 0];
+const times = (m: Matrix, n: Matrix): Matrix => [m[0] * n[0] + m[2] * n[1], m[1] * n[0] + m[3] * n[1], m[0] * n[2] + m[2] * n[3], m[1] * n[2] + m[3] * n[3], m[0] * n[4] + m[2] * n[5] + m[4], m[1] * n[4] + m[3] * n[5] + m[5]];
+const inverse = ([a, b, c, d, e, f]: Matrix): Matrix => {
+  const size = a * d - b * c;
+  return [d / size, -b / size, -c / size, a / size, (c * f - d * e) / size, (b * e - a * f) / size];
+};
+
+function matrix(transform = ''): Matrix {
+  return [...transform.matchAll(/(\w+)\(([^)]*)\)/g)].reduce((m, [, kind, text]) => {
+    const [a = 0, b, c] = text!.trim().split(/[\s,]+/).map(Number);
+    switch (kind) {
+      case 'translate': return times(m, [1, 0, 0, 1, a, b ?? 0]);
+      case 'scale': return times(m, [a, 0, 0, b ?? a, 0, 0]);
+      case 'matrix': return times(m, text!.trim().split(/[\s,]+/).map(Number) as Matrix);
+      case 'rotate': {
+        const turn = (a * Math.PI) / 180, [x, y] = [b ?? 0, c ?? 0];
+        return times(times(times(m, [1, 0, 0, 1, x, y]), [Math.cos(turn), Math.sin(turn), -Math.sin(turn), Math.cos(turn), 0, 0]), [1, 0, 0, 1, -x, -y]);
+      }
+      default: throw new Error(`a drawing cannot use the transform "${kind}"`);
+    }
+  }, PLAIN);
+}
+
+type Attributes = Record<string, string>;
+const INHERITED = ['fill', 'stroke', 'stroke-width', 'stroke-linecap', 'stroke-linejoin'];
+const GEOMETRY = ['d', 'x', 'y', 'width', 'height', 'rx', 'ry', 'cx', 'cy', 'r', 'transform'];
+const text = (tag: string, attributes: Attributes): string => `<${tag}${Object.entries(attributes).map(([name, value]) => ` ${name}="${value}"`).join('')}/>`;
+const short = (n: number): string => String(+n.toFixed(2));
+
+/** One shape of a drawing: where it stands in the text, and how it looks with what its groups give it. */
+interface Shape {
+  token: number;
+  tag: string;
+  own: Attributes;
+  look: Attributes;
+  at: Matrix;
+}
+
+const FORMS = ['path', 'rect', 'circle', 'ellipse'];
+
+function read(drawing: string): { tokens: string[]; shapes: Shape[] } {
+  const tokens = drawing.match(/<[^>]*>|[^<]+/g) ?? [], shapes: Shape[] = [];
+  const groups: { at: Matrix; look: Attributes }[] = [{ at: PLAIN, look: { fill: 'none', stroke: 'none' } }];
+  tokens.forEach((token, i) => {
+    if (token.startsWith('</')) return void groups.pop();
+    const tag = /^<(\w+)/.exec(token)?.[1];
+    if (tag !== 'g' && !FORMS.includes(tag ?? '')) return;
+    const own = Object.fromEntries([...token.matchAll(/([\w-]+)="([^"]*)"/g)].map(([, name, value]) => [name!, value!])), above = groups.at(-1)!;
+    const at = times(above.at, matrix(own.transform)), look = { ...above.look, ...Object.fromEntries(INHERITED.filter(name => name in own).map(name => [name, own[name]!])) };
+    if (tag === 'g') groups.push({ at, look }); else shapes.push({ token: i, tag: tag!, own, look, at });
+  });
+  return { tokens, shapes };
+}
+
+const oval = (x: number, y: number, a: number, b: number): string => `M${x - a} ${y}A${a} ${b} 0 1 1 ${x + a} ${y}A${a} ${b} 0 1 1 ${x - a} ${y}Z`;
+function outline({ tag, own }: Shape): string {
+  if (tag === 'path') return own.d!;
+  const [x, y, cx, cy, width, height] = ['x', 'y', 'cx', 'cy', 'width', 'height'].map(name => Number(own[name] ?? 0)) as [number, number, number, number, number, number];
+  if (tag === 'circle') return oval(cx, cy, Number(own.r), Number(own.r));
+  if (tag === 'ellipse') return oval(cx, cy, Number(own.rx), Number(own.ry));
+  const a = Math.min(Number(own.rx ?? own.ry ?? 0), width / 2), b = Math.min(Number(own.ry ?? own.rx ?? 0), height / 2);
+  if (!a || !b) return `M${x} ${y}h${width}v${height}h${-width}Z`;
+  const turn = (dx: number, dy: number): string => `a${a} ${b} 0 0 1 ${dx} ${dy}`;
+  return `M${x + a} ${y}h${width - 2 * a}${turn(a, b)}v${height - 2 * b}${turn(-a, b)}h${2 * a - width}${turn(-a, -b)}v${2 * b - height}${turn(a, -b)}Z`;
+}
+
+const { UNION, INTERSECT, DIFFERENCE } = kit.PathOp;
+const empty = (path: Path): boolean => path.toSVGString() === '';
+const moved = (path: Path, m: Matrix): Path => path.copy().transform(m[0], m[2], m[4], m[1], m[3], m[5], 0, 0, 1);
+const combined = (a: Path, b: Path, how: typeof UNION): Path => {
+  const out = a.copy();
+  out.op(b, how);
+  return out;
+};
+const filled = (shape: Shape): Path => kit.FromSVGString(outline(shape));
+/** The area of a shape's line, `more` wider than drawn. */
+function lined(shape: Shape, more = 0): Path {
+  const { 'stroke-width': width, 'stroke-linecap': cap, 'stroke-linejoin': join } = shape.look;
+  // the outer element of every drawing asks for round ends and joins
+  return filled(shape).stroke({ width: Number(width ?? 0) + more, cap: cap === 'butt' ? kit.StrokeCap.BUTT : kit.StrokeCap.ROUND, join: join === 'miter' ? kit.StrokeJoin.MITER : kit.StrokeJoin.ROUND });
+}
+/** All that a shape paints, on the canvas. `grown` adds that much on every side. */
+function area(shape: Shape, grown = 0): Path {
+  const { fill, stroke } = shape.look, scale = Math.sqrt(Math.abs(shape.at[0] * shape.at[3] - shape.at[1] * shape.at[2]));
+  const drawn = stroke !== 'none' || grown > 0 ? lined({ ...shape, look: { ...shape.look, 'stroke-width': stroke === 'none' ? '0' : shape.look['stroke-width']! } }, (2 * grown) / scale) : undefined;
+  const whole = fill === 'none' ? drawn! : drawn ? combined(filled(shape), drawn, UNION) : filled(shape);
+  return moved(whole, shape.at);
+}
+const isPage = ({ look }: Shape): boolean => look.fill === 'page' || look.stroke === 'page';
+
+/**
+ * Cuts every shape painted in `page` out of what was painted before it, and leaves the shape itself out.
+ * A shape that no gap touches stays as written. A gap that cuts nothing is a mistake in a drawing, but not in the ring round a
+ * mark, which may lie beside the drawing: `clear` allows it.
+ */
+export function cut(drawing: string, clear = false): string {
+  const { tokens, shapes } = read(drawing);
+  if (!shapes.some(isPage)) return drawing;
+  const below: { shape: Shape; fill?: Path; stroke?: Path; touched: boolean }[] = [];
+  for (const shape of shapes) {
+    const { fill, stroke } = shape.look;
+    if (!isPage(shape)) {
+      const same = fill === stroke;
+      below.push({
+        shape, touched: false,
+        ...(fill !== 'none' && { fill: same ? combined(filled(shape), lined(shape), UNION) : filled(shape) }),
+        ...(stroke !== 'none' && !same && { stroke: lined(shape) }),
+      });
+      continue;
+    }
+    tokens[shape.token] = '';
+    const knife = area(shape);
+    let used = false;
+    for (const part of below) {
+      const own = moved(knife, inverse(part.shape.at));
+      for (const layer of ['fill', 'stroke'] as const) {
+        const path = part[layer];
+        if (!path || empty(combined(path, own, INTERSECT))) continue;
+        if ('data-slot' in part.shape.own) throw new Error('a gap cuts a text place');
+        used = part.touched = true;
+        part[layer] = combined(path, own, DIFFERENCE);
+      }
+    }
+    if (!used && !clear) throw new Error(`a shape painted in "page" cuts nothing: ${text(shape.tag, shape.own)}`);
+  }
+  for (const { shape, fill, stroke, touched } of below) {
+    if (!touched) continue;
+    const { class: act, 'data-area': body, ...kept } = Object.fromEntries(Object.entries(shape.own).filter(([name]) => name !== 'transform' && !GEOMETRY.includes(name) && !INHERITED.includes(name)));
+    // a path of its own must not take the line its group gives
+    const plain = shape.own.stroke === undefined && shape.look.stroke !== 'none' ? { stroke: 'none' } : {};
+    const layers = ([[fill, shape.look.fill, {}], [stroke, shape.look.stroke, body === undefined ? { 'data-line': '' } : {}]] as [Path | undefined, string, Attributes][])
+      .filter(([path]) => path && !empty(path))
+      .map(([path, name, line]) => text('path', {
+        d: path!.toSVGString().replace(/-?\d*\.\d+/g, n => short(Number(n))), fill: name, ...plain,
+        ...(path!.getFillTypeString() === 'evenodd' && { 'fill-rule': 'evenodd' }), ...line, ...(shape.own.transform && { transform: shape.own.transform }), ...kept,
+      }));
+    tokens[shape.token] = act === undefined || !layers.length ? layers.join('') : layers.length === 1 ? layers[0]!.replace('/>', ` class="${act}"/>`) : `<g class="${act}">${layers.join('')}</g>`;
+  }
+  return tokens.join('');
+}
+
+/**
+ * A drawing that reaches over the edge of its canvas, moved inside, and made smaller where it is too large for that.
+ * The lines of the contrast option need it: they lie half outside the parts they go round.
+ */
+export function fitted(drawing: string, canvas: number): string {
+  const boxes = read(drawing).shapes.map(shape => area(shape).computeTightBounds());
+  const left = Math.min(...boxes.map(box => box.fLeft)), top = Math.min(...boxes.map(box => box.fTop));
+  const right = Math.max(...boxes.map(box => box.fRight)), bottom = Math.max(...boxes.map(box => box.fBottom));
+  // less than this cannot be seen
+  if (Math.min(left, top) > -0.05 && Math.max(right, bottom) < canvas + 0.05) return drawing;
+  const size = Math.min(1, canvas / (right - left), canvas / (bottom - top));
+  /** The smallest move that brings both ends inside. */
+  const move = (from: number, to: number): number => Math.max(-from * size, Math.min(0, canvas - to * size));
+  const round = (n: number): number => +n.toFixed(3);
+  return `<g transform="translate(${round(move(left, right))} ${round(move(top, bottom))})${size < 1 ? ` scale(${round(size)})` : ''}">${drawing}</g>`;
+}
+
+const bounds = (path: Path): number => {
+  const { fLeft, fTop, fRight, fBottom } = path.getBounds();
+  return Math.max(0, fRight - fLeft) * Math.max(0, fBottom - fTop);
+};
+const family = (name: string): string => name.split('.')[0]!;
+const against = (name: string, ground: string): boolean => contrast(paint(name), paint(ground)) >= contrastRules.need;
+const skin = contrastRules.skin as Record<string, string>;
+/** The colour of the line round a part: the deep tone of its family, or a darker one where that is too light on a white page. */
+function lineOf(name: string): string {
+  const own = family(name);
+  if (contrastRules.white.includes(own)) return contrastRules.whiteLine;
+  return skin[own] ?? [`${own}.d`, ...contrastRules.ladder].find(line => against(line, 'paper'))!;
+}
+
+/**
+ * A small drawing for `contrast: 'more'`, with a line round each part that is pale on a white page. Its gaps are still to be cut.
+ * It needs the drawing before the cut: the ring round a part goes away, because the line does its work, a gap that carries
+ * `data-line` becomes a line, and a hole stays a hole.
+ */
+export function strong(drawing: string): string {
+  const { tokens, shapes } = read(drawing), below: { name: string; area: Path; grown: Path }[] = [];
+  /** The paints a shape lies on, from the top. A part is taken away a little larger than it is, so that a sliver of its edge does not count. */
+  const under = (shape: Shape): { names: string[]; bare: boolean } => {
+    const whole = area(shape), names: string[] = [];
+    let rest = whole;
+    for (const part of [...below].reverse()) {
+      const both = combined(rest, part.area, INTERSECT);
+      if (empty(both)) continue;
+      if (bounds(both) > 0.02 * bounds(whole)) names.push(part.name);
+      rest = combined(rest, part.grown, DIFFERENCE);
+      if (empty(rest)) return { names, bare: false };
+    }
+    return { names, bare: true };
+  };
+  /** The same shape in one paint, wider on every side. `data-line` keeps it flat in the soft finish, whose light end would be too pale. */
+  const wider = ({ tag, own, look, at }: Shape, name: string): string => {
+    const { class: _, 'data-area': __, 'data-line': ___, stroke: ____, 'stroke-width': _____, 'stroke-linejoin': ______, 'stroke-linecap': _______, ...rest } = own;
+    const scale = Math.sqrt(Math.abs(at[0] * at[3] - at[1] * at[2])), width = look.stroke === 'none' ? 0 : Number(look['stroke-width']);
+    return text(tag, { 'data-line': '', ...rest, fill: look.fill === 'none' ? 'none' : name, stroke: name, 'stroke-width': short(width + (2 * contrastRules.width) / scale), 'stroke-linejoin': 'round' });
+  };
+  shapes.forEach((shape, i) => {
+    const { look, own, token } = shape;
+    if (isPage(shape)) {
+      if ('data-line' in own) {
+        const [on] = under(shape).names;
+        const line = on === undefined ? undefined : lineOf(on);
+        tokens[token] = line === undefined ? '' : text(shape.tag, Object.fromEntries(Object.entries(own).map(([name, value]) => [name, value === 'page' ? line : value])));
+        return;
+      }
+      const next = shapes.slice(i + 1).find(other => !isPage(other)), gap = area(shape);
+      if (next && (outline(next) === outline(shape) || bounds(combined(gap, area(next), INTERSECT)) > bounds(gap) / 2)) tokens[token] = '';
+      else tokens[token] = wider(shape, lineOf(under(shape).names[0] ?? 'paper')) + tokens[token];
+      return;
+    }
+    const name = look.fill === 'none' ? look.stroke! : look.fill!, body = look.fill !== 'none' || 'data-area' in own;
+    const white = !body && contrastRules.white.includes(family(name));
+    const spared = (): boolean => {
+      const { names, bare } = under(shape);
+      return !bare && names.length > 0 && names.every(on => against(name, on));
+    };
+    if ((body && family(name) in skin) || (!against(name, 'paper') && !(white && spared()))) {
+      const both = wider(shape, lineOf(name)) + tokens[token]!.replace(' class="act"', '');
+      tokens[token] = own.class === undefined ? both : `<g class="${own.class}">${both}</g>`;
+    }
+    below.push({ name, area: area(shape), grown: area(shape, 0.6) });
+  });
+  return tokens.join('');
+}

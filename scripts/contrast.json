@@ -1,0 +1,8 @@
+{
+  "width": 0.9,
+  "need": 3,
+  "white": ["paper", "white"],
+  "whiteLine": "steel.d",
+  "skin": { "skin1": "fawn.d", "skin2": "fawn.d", "skin3": "fawn.d", "skin4": "cocoa.d", "skin5": "cocoa.d", "other-skin": "cocoa.d" },
+  "ladder": ["fawn.d", "cocoa.d"]
+}
