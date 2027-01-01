@@ -1,0 +1,137 @@
+---
+import Art from '../components/Art.astro';
+import Code from '../components/Code.astro';
+import Shell from '../layouts/Shell.astro';
+import tools from '../data/tools.json';
+import { art, illustrations } from '../lib/pack.ts';
+
+// the bars of the truck give way to a word the reader can change
+const [slot] = illustrations.truck.slots!;
+const lettered = art('truck').replace(/<[a-z]+ data-slot="[^>]*\/>/g, '').replace('</svg>', `<text x="${slot!.x}" y="${slot!.y}" text-anchor="${slot!.anchor}" data-max="${slot!.max}" font-size="12" font-family="Figtree, sans-serif" fill="var(--i-ink)">Fish</text></svg>`);
+---
+<Shell title="How to use figuratively icons" description="How to get the icons into your slides, HTML, React, Vue, Svelte, JavaScript, Mermaid, draw.io or Figma, or hand them to an AI agent." depth={1} here="use">
+<main id="top" class="guide">
+<h1>Where do you want to use them?</h1>
+<nav class="tools zone" aria-label="Tools">{tools.map(({ kind, tools: own }) => <div><span>{kind}</span><ul role="list">{own.map(({ id, name }) => <li><a href={`#${id}`}>{name}</a></li>)}</ul></div>)}</nav>
+<div class="columns"><div class="parts">
+<section class="part" id="slides"><h2>Slides and documents</h2><ol>
+<li><h3>Find your drawing</h3><p>Type a word or a sentence on the <a href="../">first page</a>, or browse the icons there and open the one you like.</p></li>
+<li><h3>Copy the image</h3><p>Press "Copy image", then paste it into your slide or document. The background is transparent, so it works on a page of any colour.</p></li>
+<li><h3>Or save it as a file</h3><p>PNG works in any program that takes pictures. If yours takes SVG too, go with that, since it stays sharp however large you make it. And if your slide is dark, pick "Dark" under "Colours" first.</p></li>
+</ol></section>
+<section class="part" id="html"><h2>HTML</h2><ol>
+<li><h3>Install the package</h3><Code title="Terminal" code="npm install figuratively-icons" /></li>
+<li><h3>Point to a file</h3><p>Every drawing is in the package as an SVG file, in light, dusk (for dark pages) and mono (grey). Use the ones in <code>illustrations</code> from 48 px up, and the ones in <code>icons</code> for anything smaller.</p><Code title="HTML" code={`<img src="node_modules/figuratively-icons/dist/svg/illustrations/light/truck.svg"
+     width="96" height="96" alt="Delivery">
+<img src="node_modules/figuratively-icons/dist/svg/icons/light/truck.svg"
+     width="24" height="24" alt="Delivery">`} /></li>
+<li><h3>Here's what you get</h3><Art name="truck" /><Art name="truck" set="icons" size={24} /></li>
+</ol></section>
+<section class="part" id="react"><h2>React</h2><ol>
+<li><h3>Install the package</h3><Code title="Terminal" code="npm install figuratively-icons" /></li>
+<li><h3>Import the icons you use</h3><p>Only the ones you import end up in your bundle.</p><Code title="React" code={`import { Icon } from 'figuratively-icons/react';
+import home from 'figuratively-icons/illustrations/home';
+
+<Icon icon={home} size={96} title="Home" />`} /></li>
+<li><h3>Change it</h3><p>The component also takes <code>theme</code>, <code>hue</code>, <code>skin</code>, <code>finish</code>, <code>contrast</code> and <code>mark</code>. Any other props you add end up on the SVG element. Screen readers skip an icon that has no title, so give it one if people need to hear what it is.</p><Art name="home" /></li>
+<li><h3>Use the small one</h3><p>Need it for a button, a menu or a list? Import the same name from <code>icons</code> instead. That one is drawn for 16 to 47 px.</p><Code title="Import, small" code={`import home from 'figuratively-icons/icons/home';`} /><Art name="home" set="icons" size={24} /></li>
+</ol></section>
+<section class="part" id="vue"><h2>Vue</h2><ol>
+<li><h3>Install the package</h3><Code title="Terminal" code="npm install figuratively-icons" /></li>
+<li><h3>Import the icons you use</h3><p>Only the ones you import end up in your bundle.</p><Code title="Vue" code={`<script setup>
+import { Icon } from 'figuratively-icons/vue';
+import home from 'figuratively-icons/illustrations/home';
+</script>
+
+<template>
+  <Icon :icon="home" :size="96" title="Home" />
+</template>`} /></li>
+<li><h3>Change it</h3><p>The component also takes <code>theme</code>, <code>hue</code>, <code>skin</code>, <code>finish</code>, <code>contrast</code> and <code>mark</code>. Any other attributes you add end up on the SVG element. Screen readers skip an icon that has no title, so give it one if people need to hear what it is.</p><Art name="home" /></li>
+<li><h3>Use the small one</h3><p>Need it for a button, a menu or a list? Import the same name from <code>icons</code> instead. That one is drawn for 16 to 47 px.</p><Code title="Import, small" code={`import home from 'figuratively-icons/icons/home';`} /><Art name="home" set="icons" size={24} /></li>
+</ol></section>
+<section class="part" id="svelte"><h2>Svelte</h2><ol>
+<li><h3>Install the package</h3><Code title="Terminal" code="npm install figuratively-icons" /></li>
+<li><h3>Import the icons you use</h3><p>Only the ones you import end up in your bundle.</p><Code title="Svelte" code={`<script>
+  import { Icon } from 'figuratively-icons/svelte';
+  import home from 'figuratively-icons/illustrations/home';
+</script>
+
+<Icon icon={home} size={96} title="Home" />`} /></li>
+<li><h3>Change it</h3><p>The component also takes <code>theme</code>, <code>hue</code>, <code>skin</code>, <code>finish</code>, <code>contrast</code> and <code>mark</code>. Any other attributes you add end up on the SVG element. Screen readers skip an icon that has no title, so give it one if people need to hear what it is.</p><Art name="home" /></li>
+<li><h3>Use the small one</h3><p>Need it for a button, a menu or a list? Import the same name from <code>icons</code> instead. That one is drawn for 16 to 47 px.</p><Code title="Import, small" code={`import home from 'figuratively-icons/icons/home';`} /><Art name="home" set="icons" size={24} /></li>
+</ol></section>
+<section class="part" id="javascript"><h2>JavaScript</h2><ol>
+<li><h3>Install the package</h3><Code title="Terminal" code="npm install figuratively-icons" /></li>
+<li><h3>Draw an icon</h3><p>The options let you pick the theme, the size and a few other things. With <code>hue</code> the whole drawing turns into one tone, with <code>skin</code> every person gets the same skin, and <code>finish: 'soft'</code> adds a little shading. The <code>title</code> is what screen readers read out. If you need it smaller than 48 px, import it from <code>icons</code> instead of <code>illustrations</code>.</p><Code title="JavaScript" code={`import { svg } from 'figuratively-icons/draw';
+import truck from 'figuratively-icons/illustrations/truck';
+
+svg(truck, { hue: 'green', size: 96, title: 'Delivery' });`} /><Art name="truck" hue="green" /></li>
+<li><h3>Show another state</h3><p>A variant is the same thing in another state, such as open or empty, or seen from the front, and it has a name of its own. If there isn't one for what you need, you can put a mark on any icon to say that it's done, failed, off, new, waiting, locked or needs attention.</p><Code title="JavaScript, a variant and a mark" code={`import { svg } from 'figuratively-icons'; // every icon, by name
+
+svg('door-open');                 // a variant of door
+svg('truck', { mark: 'check' });  // a mark, on any icon`} /><Art name="door-open" /><Art name="truck" mark="check" /></li>
+<li><h3>Write your own words on it</h3><p>Some illustrations have bars where the text would be. You can leave those out and write real words in their place.</p><Code title="JavaScript, with text" code={`import { illustrations, paint, shapes } from 'figuratively-icons';
+
+const [place] = illustrations.truck.slots;
+const drawing = \`<svg viewBox="0 0 144 144" fill="none"
+  stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  \${shapes('truck')}
+  <text x="\${place.x}" y="\${place.y}" font-size="12"
+    fill="\${paint(place.fill)}">Fish</text>
+</svg>\`;`} /><div class="try"><label for="words">Words on the truck</label><input id="words" value="Fish" maxlength="10" autocomplete="off"><div id="lettered" set:html={lettered} /></div></li>
+<li><h3>Make it move</h3><p>Every icon has one part with the class <code>act</code>, which is the part that would move when the thing is busy. Animate that and leave the rest still.</p><Code title="CSS, for an inline SVG" code={`@media (prefers-reduced-motion: no-preference) {
+  .act { animation: pulse 1s ease-in-out 4; }
+}
+@keyframes pulse { 50% { opacity: 0.15; } }`} /><div class="try"><button class="button" type="button" id="play">Play once</button><div id="moving"><Art name="router" /></div></div></li>
+</ol>
+<h3 id="exports">Everything the package exports</h3>
+<div class="scroll" tabindex="0" role="region" aria-labelledby="exports"><table><thead><tr><th scope="col">Name</th><th scope="col">What it gives you</th></tr></thead><tbody>
+<tr><th scope="row"><code>svg(name, options)</code></th><td>One icon as a complete SVG. Options: <code>theme</code> (light, dusk, mono), <code>hue</code> (blue, violet, green, rose, amber, steel) for one tone, <code>skin</code> (light, medium-light, medium, medium-dark, dark), <code>finish</code> (flat, soft), <code>contrast</code> (more, for icons on a light page), <code>mark</code> (check, clock, cross, dot, lock, off, warning), <code>page</code> (the colour behind a mark), <code>size</code> in px, <code>title</code>, and <code>set</code> (icons or illustrations). If you don't name a set, you get the illustration.</td></tr>
+<tr><th scope="row"><code>shapes(name, options)</code></th><td>The shapes alone, without the bars that stand for text, for when you want to use them in a larger drawing of your own. It takes the same options as <code>svg</code>, except <code>size</code> and <code>title</code>.</td></tr>
+<tr><th scope="row"><code>paint(name, options)</code></th><td>The colour of a paint name, such as the <code>fill</code> of a text place. Options: <code>theme</code>, <code>hue</code>, <code>skin</code>.</td></tr>
+<tr><th scope="row"><code>icons</code>, <code>illustrations</code></th><td>The definitions, with the meaning, look-alikes, variants and tags of every icon. The illustrations also say where you can write text.</td></tr>
+<tr><th scope="row"><code>figuratively-icons/draw</code></th><td><code>svg</code>, <code>shapes</code> and <code>paint</code> for single icons: <code>svg(truck, options)</code>.</td></tr>
+<tr><th scope="row"><code>figuratively-icons/icons/…</code>, <code>/illustrations/…</code></th><td>One drawing, for <code>draw</code> and the components: <code>icons/truck</code> for 16 to 47 px, <code>illustrations/truck</code> from 48 px.</td></tr>
+<tr><th scope="row"><code>figuratively-icons/react</code>, <code>/vue</code>, <code>/svelte</code></th><td>The component <code>Icon</code>. It takes <code>icon</code> and the options of <code>svg</code>.</td></tr>
+<tr><th scope="row"><code>figuratively-icons/svg/…</code></th><td>The finished files: <code>icons/light/truck.svg</code>, <code>illustrations/dusk/truck.svg</code>.</td></tr>
+<tr><th scope="row"><code>figuratively-icons/iconify/…</code>, <code>/drawio/…</code></th><td>Files per theme for Mermaid and Iconify tools, and for draw.io: <code>iconify/illustrations-light.json</code>, <code>iconify/icons-light.json</code>, <code>drawio/figuratively-light.xml</code>.</td></tr>
+<tr><th scope="row"><code>figuratively-icons/icons.json</code>, <code>/llms.txt</code></th><td>The same definitions as a file, for search tools and agents.</td></tr>
+</tbody></table></div></section>
+<section class="part" id="mermaid"><h2>Mermaid</h2><ol>
+<li><h3>Install the package</h3><Code title="Terminal" code="npm install figuratively-icons" /></li>
+<li><h3>Register the icons once</h3><p>If you're on Mermaid 13, you also need its own <code>@mermaid-js/plugin-icons</code>, and you have to register that one first.</p><Code title="JavaScript" code={`import mermaid from 'mermaid';
+import icons from 'figuratively-icons/iconify/illustrations-light.json';
+
+mermaid.registerIconPacks([{ name: 'figuratively', icons }]);
+await mermaid.run();`} /></li>
+<li><h3>Name an icon in a flowchart</h3><p>Write a sentence on the <a href="../">first page</a> and copy its code for Mermaid, or write the chart yourself. Either way, each icon needs both <code>w</code> and <code>h</code>.</p><Code title="Mermaid" code={`flowchart LR
+  a@{ icon: "figuratively:store", label: "store", w: 96, h: 96 }
+  b@{ icon: "figuratively:truck", label: "truck", w: 96, h: 96 }
+  a --> b`} /><Art name="store" /><Art name="truck" /></li>
+</ol></section>
+<section class="part" id="drawio"><h2>draw.io</h2><ol>
+<li><h3>Install the package</h3><Code title="Terminal" code="npm install figuratively-icons" /></li>
+<li><h3>Open a library</h3><p>In draw.io, go to "File", then "Open library from", then "Device", and pick the file for the theme you want.</p><Code title="Files" code={`node_modules/figuratively-icons/dist/drawio/figuratively-light.xml
+node_modules/figuratively-icons/dist/drawio/figuratively-dusk.xml
+node_modules/figuratively-icons/dist/drawio/figuratively-mono.xml`} /></li>
+<li><h3>Search the side panel</h3><p>All the icons are now in the side panel. The search there looks at the tags too, so you don't need to know the exact name.</p><Art name="warehouse" /></li>
+</ol></section>
+<section class="part" id="figma"><h2>Figma</h2><ol>
+<li><h3>Pick an icon and its colours</h3><p>Open an icon from the <a href="../">first page</a> and change its colours if you want to.</p></li>
+<li><h3>Download the SVG</h3><p>Press "Download SVG" and import the file into your Figma document. You can still edit every shape there.</p><Art name="layers" /></li>
+<li><h3>Keep the file name</h3><p>The file is named after the icon and its mark, such as <code>truck-check</code>, so you can find it here again.</p></li>
+</ol></section>
+<section class="part" id="agents"><h2>Agents</h2><ol>
+<li><h3>Give your agent the definitions</h3><p><a href="../llms.txt">llms.txt</a> lists every icon with what it means, when to use it and which icons it could be mixed up with. You get the same file with the package, along with <code>icons.json</code> if a program needs to read it.</p><Code title="Files" code={`node_modules/figuratively-icons/dist/llms.txt
+node_modules/figuratively-icons/dist/icons.json`} /></li>
+<li><h3>Let it choose by meaning</h3><p>The definitions explain things like how a clock differs from a timer, so your agent doesn't have to guess from the name.</p><Art name="robot" /></li>
+</ol></section>
+</div>
+<aside class="rules" aria-labelledby="rules"><h2 id="rules">Wherever you use them</h2><ul>
+<li><Art name="camera" /><p>Use the illustration from 48 px up. Any smaller and its details run together, so switch to the icon with the same name.</p></li>
+<li><Art name="warehouse" /><p>Put a word next to it or under it.</p></li>
+<li><Art name="timer" /><p>Read what an icon means before you pick it. A clock is for a time of day, for example, and a timer is for a length of time.</p></li>
+</ul></aside></div>
+</main>
+</Shell>
+<script>import '../scripts/use.js';</script>
