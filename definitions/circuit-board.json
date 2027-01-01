@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "the electronics inside a device",
+  "use": "Show hardware design, an embedded controller or a board that carries the parts. For one part on it, use `chip`.",
+  "mustShow": "board with a chip, traces and small parts",
+  "moves": "the chip",
+  "not": {
+    "chip": "the board that joins the parts"
+  },
+  "tags": [
+    "motherboard",
+    "pcb",
+    "embedded",
+    "microcontroller"
+  ]
+}

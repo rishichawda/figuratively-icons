@@ -1,0 +1,25 @@
+{
+  "area": "devices",
+  "standsFor": "a processor",
+  "use": "Use it for a processor, compute capacity or a device that calculates by itself. It belongs in hardware diagrams and on performance pages. For a copy kept close for speed, use `cache`.",
+  "mustShow": "square package with pins on all sides and a die in the middle",
+  "moves": "pins",
+  "not": {
+    "memory-card": "pins on all sides"
+  },
+  "tags": [
+    "cpu",
+    "processor",
+    "semiconductor",
+    "microchip"
+  ],
+  "slots": [
+    {
+      "x": 50.75,
+      "y": 66.75,
+      "max": 50,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}

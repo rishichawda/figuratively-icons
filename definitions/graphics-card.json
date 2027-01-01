@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "a processor for many sums at once",
+  "use": "Use it for training models, rendering or any heavy parallel work. For the main processor or a cache, use `chip`.",
+  "mustShow": "long card with two fans and a row of contacts",
+  "moves": "the fans",
+  "not": {
+    "chip": "a whole card with cooling, not one square",
+    "circuit-board": "it plugs in"
+  },
+  "tags": [
+    "gpu",
+    "accelerator",
+    "rendering",
+    "cuda"
+  ]
+}
