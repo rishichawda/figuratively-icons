@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "smoothing out what is creased",
+  "use": "Show clothes care, a hotel service or a shirt for a big day. For washing first, use `washing-machine`.",
+  "mustShow": "pointed sole plate with a handle and steam",
+  "moves": "the steam",
+  "not": {
+    "washing-machine": "after the wash",
+    "kettle": "steam for clothes, not for tea"
+  },
+  "tags": [
+    "ironing",
+    "wrinkles",
+    "steam",
+    "clothes care"
+  ]
+}

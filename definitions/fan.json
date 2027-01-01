@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "moving air to cool something",
+  "use": "Show cooling, a hot summer day or fresh air in a room. For cold itself, use `snowflake`. For a machine under load, use `server-warning`.",
+  "mustShow": "table fan with blades in a cage",
+  "moves": "the blades",
+  "not": {
+    "wind": "made by a machine",
+    "wind-turbine": "it uses power, it makes none"
+  },
+  "tags": [
+    "cooling",
+    "ventilation",
+    "air",
+    "summer heat"
+  ]
+}

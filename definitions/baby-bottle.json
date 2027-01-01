@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "milk for the smallest",
+  "use": "Use it for infant food, a parents' room or feeding every few hours. For the child, use `baby`. For milk in the fridge, use `milk`.",
+  "mustShow": "bottle with a rubber teat and marks for the amount",
+  "moves": "the milk",
+  "not": {
+    "milk": "for a baby, from a teat",
+    "bottle": "for drinking milk, not wine"
+  },
+  "tags": [
+    "infant feeding",
+    "formula",
+    "nursing",
+    "newborn care"
+  ]
+}
