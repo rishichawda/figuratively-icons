@@ -1,0 +1,16 @@
+{
+  "area": "money",
+  "standsFor": "something given free",
+  "use": "Show a voucher, a bonus or something handed over without payment. It suits reward programmes, donations and seasonal offers.",
+  "mustShow": "box with a lid, ribbon and bow",
+  "moves": "bow",
+  "not": {
+    "parcel": "ribbon and bow, not tape and label"
+  },
+  "tags": [
+    "present",
+    "reward",
+    "bonus",
+    "donation"
+  ]
+}

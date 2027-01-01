@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "a price that people bid up",
+  "use": "Use it for bids, ad exchanges or anything sold to whoever offers most. For a ruling, use `gavel`.",
+  "mustShow": "raised paddle with a number beside a gavel",
+  "moves": "the paddle",
+  "not": {
+    "gavel": "a sale, not a judgement",
+    "price-tag": "the price is still open"
+  },
+  "tags": [
+    "bidding",
+    "bid",
+    "offer",
+    "ad exchange"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "area": "money",
+  "standsFor": "a customer who comes back",
+  "use": "Use it for a bonus programme, regular guests or the share of customers who stay. For paying, use `card`. For something given at once, use `gift`.",
+  "mustShow": "card with a star and a row of marks, the last one still empty",
+  "moves": "the last filled mark",
+  "markAt": "top-right",
+  "not": {
+    "card": "collects visits, does not pay",
+    "gift": "earned over time, not given at once"
+  },
+  "tags": [
+    "customer retention",
+    "bonus programme",
+    "regular customer",
+    "stamp card"
+  ]
+}

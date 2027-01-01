@@ -1,0 +1,15 @@
+{
+  "variantOf": "scale",
+  "differsBy": "state",
+  "standsFor": "one side that weighs more",
+  "use": "Use it for a clear preference, an unfair rule or a comparison with a winner. For an open question, use `scale`.",
+  "mustShow": "beam slanting to the heavy side",
+  "moves": "the beam",
+  "not": {},
+  "tags": [
+    "imbalance",
+    "bias",
+    "unfair",
+    "outweigh"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "money",
+  "standsFor": "weighing one thing against another",
+  "use": "Show a trade-off between two options, such as cost against speed, or fairness in a legal text. The final ruling is `gavel`.",
+  "mustShow": "beam balance with two pans at different heights",
+  "moves": "pans",
+  "not": {
+    "gavel": "compares, does not rule"
+  },
+  "tags": [
+    "balance",
+    "compare",
+    "trade-off",
+    "justice"
+  ]
+}

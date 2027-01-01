@@ -1,0 +1,15 @@
+{
+  "variantOf": "gift",
+  "differsBy": "state",
+  "standsFor": "a surprise revealed",
+  "use": "Use it for a reward that was claimed, a new feature unpacked or thanks for a present. For one still wrapped, use `gift`.",
+  "mustShow": "open box with sparks coming out",
+  "moves": "the sparks",
+  "not": {},
+  "tags": [
+    "unwrapped",
+    "claimed reward",
+    "surprise",
+    "revealed"
+  ]
+}
