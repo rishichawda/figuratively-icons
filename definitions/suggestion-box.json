@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "ideas from everyone, without a name",
+  "use": "Use it for feedback that people hand in by themselves. For a vote, use `ballot`. For an idea itself, use `bulb`.",
+  "mustShow": "box with a slot and a note with a light bulb going in",
+  "moves": "the note",
+  "not": {
+    "ballot": "ideas, not votes",
+    "bulb": "collected from many"
+  },
+  "tags": [
+    "feedback",
+    "anonymous ideas",
+    "proposals",
+    "employee ideas"
+  ]
+}

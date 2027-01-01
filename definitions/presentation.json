@@ -1,0 +1,16 @@
+{
+  "area": "work",
+  "standsFor": "something shown to an audience",
+  "use": "Mark a talk, a pitch or the review where results are shown to others. On an agenda it separates listening from discussion.",
+  "mustShow": "hanging screen on a tripod with a picture and lines",
+  "moves": "the picture",
+  "not": {
+    "chart": "a hung slide on a tripod, not a measurement"
+  },
+  "tags": [
+    "slides",
+    "keynote",
+    "demo",
+    "pitch"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "someone speaking to a room",
+  "use": "Use it for a talk, a statement or a lecture. For the slides, use `presentation`; for the sound, use `microphone`.",
+  "mustShow": "speaker's stand with a microphone",
+  "moves": "the microphone",
+  "not": {
+    "presentation": "the person who talks, not the slides",
+    "podium": "for speaking, not for winners"
+  },
+  "tags": [
+    "speech",
+    "keynote speaker",
+    "press conference",
+    "lecture"
+  ]
+}

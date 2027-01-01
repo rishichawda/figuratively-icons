@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "thinking out loud with others",
+  "use": "Use it for a workshop, a design session or a first sketch of an idea. For slides already made, use `presentation`.",
+  "mustShow": "white board with a sketch, a pen and a sponge",
+  "moves": "the pen",
+  "not": {
+    "presentation": "made together, not shown",
+    "blackboard": "a meeting, not a lesson"
+  },
+  "tags": [
+    "brainstorming",
+    "workshop",
+    "sketch",
+    "ideation"
+  ]
+}
