@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "living matter that can make you ill",
+  "use": "Use it for a laboratory sample, medical waste or the risk of infection. For radiation, use `radiation`. For poison, use `skull`. For a virus itself, use `virus`.",
+  "mustShow": "warning triangle with three open rings that meet",
+  "moves": "the ring in the middle",
+  "not": {
+    "radiation": "from living things",
+    "virus": "the warning, not the cause"
+  },
+  "tags": [
+    "biological hazard",
+    "infectious",
+    "contamination",
+    "lab safety"
+  ]
+}

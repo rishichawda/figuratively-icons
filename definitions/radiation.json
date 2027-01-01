@@ -1,0 +1,17 @@
+{
+  "area": "science",
+  "standsFor": "rays that harm the body",
+  "use": "Use it for X-ray rooms, nuclear waste or anything that needs a shield. For infectious matter, use `biohazard`. For a power station, use `power-plant`.",
+  "mustShow": "round sign with three dark blades around a dot",
+  "moves": "the dot",
+  "not": {
+    "biohazard": "rays, not germs",
+    "fan": "a warning, nothing turns"
+  },
+  "tags": [
+    "radioactive",
+    "nuclear hazard",
+    "x-ray area",
+    "ionising"
+  ]
+}

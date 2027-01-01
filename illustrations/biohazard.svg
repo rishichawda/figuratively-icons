@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M65.87 14.46Q72 3 78.13 14.46L134.87 120.54Q141 132 128 132L16 132Q3 132 9.13 120.54Z" fill="black"/>
+  <path d="M68.22 23.85Q72 16.8 75.78 23.85L126.42 118.45Q130.2 125.5 122.2 125.5L21.8 125.5Q13.8 125.5 17.58 118.45Z" fill="amber"/>
+  <path d="M69.16 53.27A21.3 21.3 0 1 0 74.84 53.27L74.84 54.063A14.91 14.91 0 1 1 69.16 54.063Z" fill="ink"/>
+  <g transform="rotate(120 72 90)">
+    <path d="M69.16 53.27A21.3 21.3 0 1 0 74.84 53.27L74.84 54.063A14.91 14.91 0 1 1 69.16 54.063Z" fill="ink"/>
+  </g>
+  <g transform="rotate(240 72 90)">
+    <path d="M69.16 53.27A21.3 21.3 0 1 0 74.84 53.27L74.84 54.063A14.91 14.91 0 1 1 69.16 54.063Z" fill="ink"/>
+  </g>
+  <circle cx="72" cy="68.7" r="14.84" fill="amber"/>
+  <g transform="rotate(120 72 90)">
+    <circle cx="72" cy="68.7" r="14.84" fill="amber"/>
+  </g>
+  <g transform="rotate(240 72 90)">
+    <circle cx="72" cy="68.7" r="14.84" fill="amber"/>
+  </g>
+  <path d="M60.682 74.704A19.028 19.028 0 0 1 83.318 74.704L80.615 78.357A14.484 14.484 0 0 0 63.385 78.357Z" fill="ink"/>
+  <g transform="rotate(120 72 90)">
+    <path d="M60.682 74.704A19.028 19.028 0 0 1 83.318 74.704L80.615 78.357A14.484 14.484 0 0 0 63.385 78.357Z" fill="ink"/>
+  </g>
+  <g transform="rotate(240 72 90)">
+    <path d="M60.682 74.704A19.028 19.028 0 0 1 83.318 74.704L80.615 78.357A14.484 14.484 0 0 0 63.385 78.357Z" fill="ink"/>
+  </g>
+  <g class="act">
+    <circle cx="72" cy="90" r="4.26" fill="amber"/>
+    <path d="M72 90V83.468" stroke="amber" stroke-width="1.6"/>
+    <g transform="rotate(120 72 90)">
+      <path d="M72 90V83.468" stroke="amber" stroke-width="1.6"/>
+    </g>
+    <g transform="rotate(240 72 90)">
+      <path d="M72 90V83.468" stroke="amber" stroke-width="1.6"/>
+    </g>
+  </g>
+</svg>
