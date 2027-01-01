@@ -1,0 +1,15 @@
+{
+  "variantOf": "pizza",
+  "differsBy": "view",
+  "standsFor": "the entire thing before it is shared",
+  "use": "Use it for a whole order, a team lunch or a total before it is split. For one share, use `pizza`.",
+  "mustShow": "round pizza with lines where it is cut",
+  "moves": "the toppings",
+  "not": {},
+  "tags": [
+    "whole pizza",
+    "team lunch",
+    "total",
+    "party food"
+  ]
+}

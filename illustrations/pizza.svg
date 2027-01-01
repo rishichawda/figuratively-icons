@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 46c32-16 72-16 104 0L77 130a6 6 0 0 1-10 0z" fill="lemon" stroke="lemon" stroke-width="2.5"/>
+  <path d="M15 28c36-18 78-18 114 0a7 7 0 0 1 3 9l-5 11C93 33 51 33 17 48l-5-11a7 7 0 0 1 3-9z" fill="crust" stroke="crust" stroke-width="2.5"/>
+  <g class="act">
+    <circle cx="54" cy="64" r="11" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+    <circle cx="91" cy="68" r="11" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+    <circle cx="72" cy="98" r="10" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+  </g>
+  <path d="M21 50C54 36 90 36 123 50" stroke="rose.s" stroke-width="4" data-area=""/>
+  <circle cx="34" cy="32" r="3" fill="crust.d"/>
+  <circle cx="62" cy="24" r="2.6" fill="crust.d"/>
+  <circle cx="92" cy="26" r="3.4" fill="crust.d"/>
+  <circle cx="114" cy="34" r="2.4" fill="crust.d"/>
+  <path d="M18 42C54 27 90 27 126 42" stroke="crust.s" stroke-width="3" data-area=""/>
+  <circle cx="50" cy="61" r="2" fill="rose"/>
+  <circle cx="58" cy="67" r="1.8" fill="rose"/>
+  <circle cx="88" cy="65" r="1.8" fill="rose"/>
+  <circle cx="95" cy="71" r="2" fill="rose"/>
+  <circle cx="69" cy="95" r="1.8" fill="rose"/>
+  <circle cx="75" cy="101" r="1.8" fill="rose"/>
+  <path d="M66 74C64 66 70 60 79 59C80 67 75 74 66 74Z" fill="green"/>
+  <path d="M69 71L76 63" stroke="green.d" stroke-width="1.8" data-area=""/>
+  <path d="M80 86C86 81 93 83 96 88C90 92 84 91 80 86Z" fill="green"/>
+  <path d="M83 86.500H92" stroke="green.d" stroke-width="1.8"/>
+</svg>

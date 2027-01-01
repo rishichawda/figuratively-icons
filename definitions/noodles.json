@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a hot bowl to share",
+  "use": "Use it for Asian food, a warm lunch or street food. For cooking it, use `cooking-pot`. For code that nobody can follow, use `code-tangled`.",
+  "mustShow": "bowl of noodles with chopsticks and an egg",
+  "moves": "the noodles",
+  "not": {
+    "cooking-pot": "ready to eat",
+    "cutlery": "one dish, not a meal in general"
+  },
+  "tags": [
+    "ramen",
+    "noodle soup",
+    "udon",
+    "soup bowl"
+  ]
+}

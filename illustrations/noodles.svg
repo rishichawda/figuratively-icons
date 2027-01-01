@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M84 66L128 10M98 68l36-46" stroke="cocoa.d" stroke-width="6"/>
+  <path d="M18 70c6-16 20-20 32-16 8-10 28-10 36 0 14-6 30 0 36 16z" fill="amber" stroke="amber" stroke-width="2.5" class="act"/>
+  <path d="M28 66c6-6 14-6 20 0M54 66c4-8 14-8 20 0M84 66c4-6 14-6 20 0" stroke="amber.d" stroke-width="4.5"/>
+  <ellipse cx="46" cy="62" rx="15" ry="11" fill="paper" stroke="paper" stroke-width="2.5"/>
+  <ellipse cx="46" cy="62" rx="15" ry="11" fill="paper"/>
+  <ellipse cx="46" cy="62" rx="15" ry="11" stroke="paper" stroke-width="5"/>
+  <circle cx="46" cy="62" r="6" fill="orange"/>
+  <path d="M8 70h128c0 28-18 46-38 54H46C26 116 8 98 8 70z" fill="rose.s" stroke="rose.s" stroke-width="2.5"/>
+  <rect x="46" y="122" width="52" height="13" rx="5" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+  <circle cx="82" cy="61" r="4" stroke="green.d" stroke-width="2.6"/>
+  <circle cx="108" cy="64" r="3.6" stroke="green.d" stroke-width="2.4"/>
+  <circle cx="72" cy="55" r="3.4" stroke="green.d" stroke-width="2.4"/>
+  <path d="M8 70h128c0 28-18 46-38 54H46C26 116 8 98 8 70z" fill="rose.s"/>
+  <path d="M8 70h128c0 3 0 5-.5 8H8.500C8 75 8 73 8 70z" fill="rose.d"/>
+  <path d="M30 94l8 7 8-7 8 7 8-7 8 7 8-7 8 7 8-7 8 7 8-7" stroke="rose.l" stroke-width="4" data-area=""/>
+  <path d="M51 122H93Q98 122 98 127V130Q98 135 93 135H51Q46 135 46 130V127Q46 122 51 122Z" fill="rose.d"/>
+</svg>

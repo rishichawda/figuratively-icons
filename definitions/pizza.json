@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "fast or shared food",
+  "use": "Mark a team lunch, a takeaway or fast food. It also helps when teaching fractions, since a slice is a clear part of a whole.",
+  "mustShow": "one slice with a crust and toppings",
+  "moves": "a topping",
+  "not": {
+    "pie-chart": "a crust and toppings"
+  },
+  "tags": [
+    "slice",
+    "takeaway",
+    "fast food",
+    "share"
+  ]
+}

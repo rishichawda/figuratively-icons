@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a quick meal",
+  "use": "Show fast food, lunch or a menu to take away. For levels that lie on each other, use `layers`.",
+  "mustShow": "bun with lettuce, cheese and meat",
+  "moves": "the top bun",
+  "not": {
+    "bread": "a whole meal",
+    "layers": "food, not levels"
+  },
+  "tags": [
+    "hamburger",
+    "fast food",
+    "lunch",
+    "takeaway meal"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a light and healthy choice",
+  "use": "Show a side dish, a canteen menu or a diet plan. For one raw vegetable, use `carrot`.",
+  "mustShow": "bowl of leaves with tomato, cucumber and egg",
+  "moves": "the leaves",
+  "not": {
+    "noodles": "cold and light",
+    "carrot": "a dish, not one vegetable"
+  },
+  "tags": [
+    "healthy eating",
+    "lettuce",
+    "side dish",
+    "light meal"
+  ]
+}

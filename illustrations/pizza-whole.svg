@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="72" cy="72" r="64" fill="crust" stroke="crust" stroke-width="2.5"/>
+  <circle cx="72" cy="72" r="53" fill="lemon" stroke="lemon" stroke-width="2.5"/>
+  <path d="M72 19v106M26 45l92 54M118 45L26 99" stroke="lemon.d" stroke-width="3.5"/>
+  <g class="act">
+    <circle cx="54" cy="46" r="9" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+    <circle cx="98" cy="52" r="9" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+    <circle cx="104" cy="88" r="9" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+    <circle cx="72" cy="104" r="9" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+    <circle cx="40" cy="84" r="9" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+    <circle cx="78" cy="74" r="7" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+  </g>
+  <circle cx="72" cy="72" r="53" stroke="rose.s" stroke-width="3"/>
+  <circle cx="20" cy="50" r="3" fill="crust.d"/>
+  <circle cx="40" cy="22" r="2.6" fill="crust.d"/>
+  <circle cx="98" cy="15" r="3" fill="crust.d"/>
+  <circle cx="128" cy="56" r="2.6" fill="crust.d"/>
+  <circle cx="124" cy="100" r="3" fill="crust.d"/>
+  <circle cx="60" cy="129" r="2.8" fill="crust.d"/>
+  <circle cx="20" cy="96" r="2.4" fill="crust.d"/>
+  <circle cx="51" cy="43" r="1.8" fill="rose"/>
+  <circle cx="57" cy="49" r="1.6" fill="rose"/>
+  <circle cx="95" cy="49" r="1.6" fill="rose"/>
+  <circle cx="101" cy="55" r="1.8" fill="rose"/>
+  <circle cx="101" cy="85" r="1.6" fill="rose"/>
+  <circle cx="107" cy="91" r="1.8" fill="rose"/>
+  <circle cx="69" cy="101" r="1.8" fill="rose"/>
+  <circle cx="75" cy="107" r="1.6" fill="rose"/>
+  <circle cx="37" cy="81" r="1.6" fill="rose"/>
+  <circle cx="43" cy="87" r="1.8" fill="rose"/>
+  <path d="M76 38C76 32 82 28 88 30C88 36 82 40 76 38Z" fill="green"/>
+  <path d="M46 66C46 60 52 56 58 58C58 64 52 68 46 66Z" fill="green"/>
+  <path d="M84 104C84 98 90 94 95 96C95 102 90 106 84 104Z" fill="green"/>
+  <path d="M92 72C94 67 100 66 104 70C102 75 96 76 92 72Z" fill="green"/>
+  <path d="M52 104C50 99 54 94 59 94C61 99 58 104 52 104Z" fill="green"/>
+</svg>
