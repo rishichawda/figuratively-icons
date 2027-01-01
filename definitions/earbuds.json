@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "listening without a cable",
+  "use": "Use it for music on the way, a podcast or sound for one person. For large ones over the head, use `headphones`. For someone who hears badly, use `hearing-aid`.",
+  "mustShow": "two small earphones above their open case",
+  "moves": "the light of the case",
+  "not": {
+    "headphones": "sit in the ear",
+    "hearing-aid": "for music, not for hearing better"
+  },
+  "tags": [
+    "wireless earphones",
+    "in-ear",
+    "earphones",
+    "airpods"
+  ]
+}

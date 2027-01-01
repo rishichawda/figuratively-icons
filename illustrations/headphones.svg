@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21 74V60A51 51 0 0 1 123 60V74" stroke="steel.d" stroke-width="5" data-area=""/>
+  <path d="M26 47A49 49 0 0 1 118 47" stroke="slate" stroke-width="12" data-area=""/>
+  <path d="M38.300 35.600A44 44 0 0 1 105.700 35.600" stroke="slate.l" stroke-width="3.5" data-area=""/>
+  <path d="M19.5 60H22.5Q25.5 60 25.5 63V77Q25.5 80 22.5 80H19.5Q16.5 80 16.5 77V63Q16.5 60 19.5 60Z" fill="steel"/>
+  <g class="act">
+    <g transform="rotate(-13 32 101)">
+      <path d="M27 70H27Q43 70 43 86V116Q43 132 27 132H27Q11 132 11 116V86Q11 70 27 70Z" fill="amber"/>
+      <path d="M11 104H43V116Q43 132 27 132H27Q11 132 11 116V104Z" fill="amber.s"/>
+      <path d="M18 87V99" stroke="amber.l" stroke-width="4"/>
+      <path d="M41.5 66H41.5Q53 66 53 77.5V124.5Q53 136 41.5 136H41.5Q30 136 30 124.5V77.5Q30 66 41.5 66Z" fill="slate"/>
+      <path d="M42 74H42Q48 74 48 80V122Q48 128 42 128H42Q36 128 36 122V80Q36 74 42 74Z" fill="ink"/>
+    </g>
+    <g transform="translate(144 0) scale(-1 1)">
+      <path d="M19.5 60H22.5Q25.5 60 25.5 63V77Q25.5 80 22.5 80H19.5Q16.5 80 16.5 77V63Q16.5 60 19.5 60Z" fill="steel"/>
+      <g transform="rotate(-13 32 101)">
+        <path d="M27 70H27Q43 70 43 86V116Q43 132 27 132H27Q11 132 11 116V86Q11 70 27 70Z" fill="amber"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(144 0) scale(-1 1)">
+    <g transform="rotate(-13 32 101)">
+      <path d="M11 104H43V116Q43 132 27 132H27Q11 132 11 116V104Z" fill="amber.s"/>
+      <path d="M18 87V99" stroke="amber.l" stroke-width="4"/>
+      <path d="M41.5 66H41.5Q53 66 53 77.5V124.5Q53 136 41.5 136H41.5Q30 136 30 124.5V77.5Q30 66 41.5 66Z" fill="slate"/>
+      <path d="M42 74H42Q48 74 48 80V122Q48 128 42 128H42Q36 128 36 122V80Q36 74 42 74Z" fill="ink"/>
+    </g>
+  </g>
+</svg>

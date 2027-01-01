@@ -1,0 +1,17 @@
+{
+  "area": "devices",
+  "standsFor": "listening alone and undisturbed",
+  "use": "Use it for audio guides, focus time or sound that only one person hears. For a conversation with support, use `headset`.",
+  "mustShow": "band with two ear cushions",
+  "moves": "the cushions",
+  "not": {
+    "headset": "no microphone, nobody speaks",
+    "speaker": "one person hears it"
+  },
+  "tags": [
+    "listen",
+    "audio",
+    "focus",
+    "podcast listening"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "area": "devices",
+  "standsFor": "a voice assistant in a room",
+  "use": "Show spoken commands at home, a voice interface or a device that is always listening. For sound alone, use `speaker`.",
+  "mustShow": "flat round speaker with a ring of light, buttons on top and sound waves",
+  "moves": "the ring of light",
+  "not": {
+    "speaker": "it listens and answers"
+  },
+  "tags": [
+    "voice assistant",
+    "voice control",
+    "smart home",
+    "home assistant"
+  ]
+}

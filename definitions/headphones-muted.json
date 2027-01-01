@@ -1,0 +1,15 @@
+{
+  "variantOf": "headphones",
+  "differsBy": "state",
+  "mark": "off",
+  "standsFor": "no sound in the ears",
+  "use": "Use it for a member who has turned off all voices, a silent mode or a quiet carriage. For listening, use `headphones`.",
+  "mustShow": "headphones with the off mark",
+  "moves": "the line",
+  "not": {},
+  "tags": [
+    "deafened",
+    "silent mode",
+    "sound off"
+  ]
+}
