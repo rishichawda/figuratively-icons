@@ -1,7 +1,7 @@
 import { after, before, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -187,6 +187,22 @@ before(() => {
   run('npm', ['install', '--offline', '--no-audit', '--no-fund', `./${pack!.filename}`], dir);
 });
 after(() => rmSync(dir, { recursive: true, force: true }));
+
+test('the README for npm has full addresses and one picture for each light and dark pair', () => {
+  const file = join(dir, 'README.md'), source = readFileSync(join(root, 'README.md'), 'utf8');
+  writeFileSync(file, source);
+  run('node', ['scripts/readme.ts', file], root);
+  const readme = readFileSync(file, 'utf8');
+  assert.doesNotMatch(readme, /-mode-only/);
+  assert.equal(readme.match(/<picture>/g)?.length, source.match(/<img [^>]*#gh-dark-mode-only/g)!.length);
+  const { version } = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8')) as { version: string };
+  for (const [, tag, inText] of readme.matchAll(/(?:src|srcset|href)="([^"]+)"|\]\(([^)]+)\)/g)) {
+    const address = (tag ?? inText)!;
+    assert.match(address, /^(https:|#)/);
+    const ours = address.split(`/v${version}/`)[1];
+    if (ours) assert.ok(existsSync(join(root, ours)), address);
+  }
+});
 
 test('the packed package holds the build and the legal files only', () => {
   assert.deepEqual(files.filter(p => !/^(dist\/|LICENSE$|NOTICE$|README\.md$|CHANGELOG\.md$|package\.json$)/.test(p)), []);

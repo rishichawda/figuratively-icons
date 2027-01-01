@@ -34,6 +34,8 @@ jobs:
       - name: Every name has both drawings
         run: node scripts/complete.ts
       - run: npm run check
+      - name: The README for npm
+        run: node scripts/readme.ts README.md
       - name: Stage the package
         env:
           DIST_TAG: ${{ github.event.release.prerelease && 'next' || 'latest' }}
