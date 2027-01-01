@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13 131H131Q134 131 134 134V134Q134 137 131 137H13Q10 137 10 134V134Q10 131 13 131Z" fill="steel.d"/>
+  <path d="M18 122H126Q128 122 128 124V130Q128 132 126 132H18Q16 132 16 130V124Q16 122 18 122Z" fill="cocoa"/>
+  <path d="M28 96H116V123H28V96Z" fill="orange.l"/>
+  <path d="M31 96h10v27h-10zM46 96h10v27h-10zM88 96h10v27h-10zM103 96h10v27h-10z" fill="orange"/>
+  <path d="M27 88H117Q120 88 120 91V94Q120 97 117 97H27Q24 97 24 94V91Q24 88 27 88Z" fill="rose.d"/>
+  <path d="M29.5 90.5H114.5Q116 90.5 116 92V92Q116 93.5 114.5 93.5H29.5Q28 93.5 28 92V92Q28 90.5 29.5 90.5Z" fill="amber"/>
+  <path d="M58 123V112A14 14 0 0 1 86 112V123Z" fill="cocoa.d"/>
+  <path d="M34 88L38 70H106L110 88Z" fill="orange"/>
+  <path d="M38 67H106Q108 67 108 69V71Q108 73 106 73H38Q36 73 36 71V69Q36 67 38 67Z" fill="amber"/>
+  <path d="M42 67L46 50H98L102 67Z" fill="orange"/>
+  <path d="M45 47H99Q101 47 101 49V50Q101 52 99 52H45Q43 52 43 50V49Q43 47 45 47Z" fill="rose.d"/>
+  <path d="M50 47L54 33H90L94 47Z" fill="orange"/>
+  <path d="M53 30H91Q93 30 93 32V33Q93 35 91 35H53Q51 35 51 33V32Q51 30 53 30Z" fill="amber"/>
+  <path d="M56 30Q57 18 72 17Q87 18 88 30Z" fill="amber"/>
+  <path d="M64 29Q65 22 69 19M80 29Q79 22 75 19M72 18V29" stroke="amber.d" stroke-width="2.2" data-area=""/>
+  <path d="M45 75h8v10h-8zM57 75h8v10h-8zM79 75h8v10h-8zM91 75h8v10h-8z" fill="orange.d"/>
+  <path d="M68 74H76Q77 74 77 75V84Q77 85 76 85H68Q67 85 67 84V75Q67 74 68 74Z" fill="blue.d"/>
+  <path d="M53 55h8v9h-8zM83 55h8v9h-8z" fill="orange.d"/>
+  <path d="M68.5 54H75.5Q76.5 54 76.5 55V63Q76.5 64 75.5 64H68.5Q67.5 64 67.5 63V55Q67.5 54 68.5 54Z" fill="blue.d"/>
+  <path d="M59 37h6v7h-6zM79 37h6v7h-6z" fill="orange.d"/>
+  <path d="M70 37H74Q75 37 75 38V43Q75 44 74 44H70Q69 44 69 43V38Q69 37 70 37Z" fill="blue.d"/>
+  <path d="M71 10H73Q74 10 74 11V17Q74 18 73 18H71Q70 18 70 17V11Q70 10 71 10Z" fill="amber.d"/>
+  <g class="act">
+    <path d="M72 14V4" stroke="cocoa.d" stroke-width="2.4"/>
+    <path d="M73 3L90 7L73 12.500Z" fill="orange.d"/>
+  </g>
+</svg>

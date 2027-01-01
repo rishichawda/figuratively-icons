@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a place where Muslims worship",
+  "use": "Use it for the Friday prayer, Ramadan or a sight on a map. For a Christian place of worship, use `church`. For a Hindu one, use `temple`.",
+  "mustShow": "building with a dome, two minarets and a crescent",
+  "moves": "the crescent",
+  "not": {
+    "church": "a dome with a crescent",
+    "parliament": "for prayer, with two minarets"
+  },
+  "tags": [
+    "muslim",
+    "islam",
+    "minaret",
+    "friday prayer"
+  ]
+}

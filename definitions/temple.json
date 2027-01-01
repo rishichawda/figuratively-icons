@@ -1,0 +1,18 @@
+{
+  "area": "places",
+  "standsFor": "a place where Hindus or Buddhists worship",
+  "use": "Use it for a festival, a pilgrimage or a sight on a map. For a Muslim place of worship, use `mosque`. For ruins with columns, use `museum`.",
+  "mustShow": "stepped tower over a gate with steps",
+  "moves": "the flag on the top",
+  "not": {
+    "mosque": "a stepped tower, not a dome",
+    "pyramid": "a building, not a diagram"
+  },
+  "tags": [
+    "hindu",
+    "buddhist",
+    "shrine",
+    "pagoda",
+    "pilgrimage"
+  ]
+}

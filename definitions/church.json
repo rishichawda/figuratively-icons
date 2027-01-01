@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a place where Christians worship",
+  "use": "Use it for a service, a wedding or a sight on a map. For a Muslim place of worship, use `mosque`. For a Jewish one, use `synagogue`.",
+  "mustShow": "building with a steeple and a cross on top",
+  "moves": "the bell",
+  "not": {
+    "mosque": "a steeple with a cross",
+    "castle": "for prayer, not for defence"
+  },
+  "tags": [
+    "chapel",
+    "cathedral",
+    "christian",
+    "parish"
+  ]
+}

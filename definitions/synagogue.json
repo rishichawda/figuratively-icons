@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a place where Jews worship",
+  "use": "Use it for the Sabbath, a bar mitzvah or a sight on a map. For a Christian place of worship, use `church`. For a Muslim one, use `mosque`.",
+  "mustShow": "building with a round gable and a six-pointed star",
+  "moves": "the star",
+  "not": {
+    "church": "a six-pointed star, no steeple",
+    "school": "for prayer, not for lessons"
+  },
+  "tags": [
+    "jewish",
+    "judaism",
+    "sabbath",
+    "shul"
+  ]
+}
