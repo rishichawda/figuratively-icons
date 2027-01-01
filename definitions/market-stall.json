@@ -1,0 +1,18 @@
+{
+  "area": "places",
+  "standsFor": "selling on the street",
+  "use": "Use it for a farmers' market, a small trader or a stand at a fair. For a shop with a door, use `store`. For what the customer carries, use `shopping-basket`.",
+  "mustShow": "table of fruit under a striped awning",
+  "moves": "the awning",
+  "not": {
+    "store": "a table, not a building",
+    "shopping-basket": "the seller, not the purchase"
+  },
+  "tags": [
+    "street market",
+    "farmers market",
+    "stand",
+    "booth",
+    "street vendor"
+  ]
+}

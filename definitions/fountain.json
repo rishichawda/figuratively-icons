@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "water that rises for pleasure",
+  "use": "Use it for a square, a park or a meeting place in town. For the supply at home, use `tap`.",
+  "mustShow": "two round basins with water that rises and falls",
+  "moves": "the water",
+  "not": {
+    "tap": "for the eye, not for use",
+    "swimming-pool": "nobody swims in it"
+  },
+  "tags": [
+    "city square",
+    "park",
+    "plaza",
+    "water feature"
+  ]
+}

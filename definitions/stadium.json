@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a large crowd in one place",
+  "use": "Show a match, a concert or a crowd that arrives all at once. For the game itself, use `football`. For a value close to its limit, use `gauge-high`.",
+  "mustShow": "oval stands around a pitch, with floodlights",
+  "moves": "the floodlights",
+  "not": {
+    "football": "the place, not the game",
+    "theatre-masks": "a crowd outdoors, not a stage"
+  },
+  "tags": [
+    "arena",
+    "venue",
+    "big event",
+    "spectators"
+  ]
+}

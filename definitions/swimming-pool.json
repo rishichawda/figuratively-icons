@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "a place to swim",
+  "use": "Use it for a hotel, a sports centre or a lesson in the water. For the open sea, use `wave`. For washing at home, use `bath`.",
+  "mustShow": "pool with a ladder and lanes on the water",
+  "moves": "the lanes",
+  "not": {
+    "wave": "water in a basin, not the sea",
+    "fountain": "people go in"
+  },
+  "tags": [
+    "pool",
+    "indoor pool",
+    "aquatics",
+    "lido"
+  ]
+}
