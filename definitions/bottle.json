@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a drink to take along",
+  "use": "Use it for refreshment, returnable packaging or water on the way. For a glass of wine, use `wine-glass`. For the place where everything slows down, use `bottleneck`.",
+  "mustShow": "tall bottle with a narrow neck and a label",
+  "moves": "the level inside",
+  "not": {
+    "tap": "carried along",
+    "flask": "for drinking, not for testing"
+  },
+  "tags": [
+    "water bottle",
+    "beverage",
+    "refill",
+    "drinking water"
+  ]
+}

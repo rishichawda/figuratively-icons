@@ -1,0 +1,15 @@
+{
+  "variantOf": "coffee",
+  "differsBy": "state",
+  "standsFor": "a break that is over",
+  "use": "Use it for low energy, a cup to refill or the end of a meeting. For the break itself, use `coffee`.",
+  "mustShow": "upright cup without steam, open at the top, with a ring of coffee left inside",
+  "moves": "the ring of coffee",
+  "not": {},
+  "tags": [
+    "empty cup",
+    "out of coffee",
+    "refill needed",
+    "break over"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "bottle",
+  "differsBy": "state",
+  "standsFor": "a drink that is finished",
+  "use": "Use it for recycling glass, a deposit or a container to refill. For a full one, use `bottle`. For goods that are sold out, use `shelf-empty`.",
+  "mustShow": "clear bottle with only a little left at the bottom",
+  "moves": "the label",
+  "not": {},
+  "tags": [
+    "returnable",
+    "empty glass",
+    "deposit bottle",
+    "refill station"
+  ]
+}

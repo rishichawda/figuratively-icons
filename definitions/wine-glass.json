@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "a drink for a special evening",
+  "use": "Show a dinner, a tasting or an evening out. For a success with others, use `cake`.",
+  "mustShow": "stemmed glass half full",
+  "moves": "the wine",
+  "not": {
+    "bottle": "served, not carried",
+    "coffee": "for an evening, not a break"
+  },
+  "tags": [
+    "wine",
+    "toast",
+    "tasting",
+    "fine dining"
+  ]
+}

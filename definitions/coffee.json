@@ -1,0 +1,16 @@
+{
+  "area": "food",
+  "standsFor": "a short break, or a hot drink",
+  "use": "Mark a break in an agenda, a café or an informal chat. In a schedule it shows when nothing formal is planned.",
+  "mustShow": "cup with a handle on a saucer, with steam",
+  "moves": "steam",
+  "not": {
+    "trophy": "one handle, a saucer and steam"
+  },
+  "tags": [
+    "break",
+    "cafe",
+    "tea",
+    "drink"
+  ]
+}

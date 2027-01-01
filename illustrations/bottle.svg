@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M60 21h24v22c0 10 18 14 18 34v49a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V77c0-20 18-24 18-34z" fill="green"/>
+  <path d="M63.500 21h17v23c0 10 18 14 18 33v48.500a7 7 0 0 1-7 7H52.500a7 7 0 0 1-7-7V77c0-19 18-23 18-33z" fill="green.l"/>
+  <path d="M45 66Q58 60 72 66T99 66C101 69 102 73 102 77V126a10 10 0 0 1-10 10H52a10 10 0 0 1-10-10V77C42 73 43 69 45 66Z" fill="green" class="act"/>
+  <path d="M42 84H102V120H42V84Z" fill="paper"/>
+  <path d="M42 84H102V87H42V84Z" fill="green.d"/>
+  <path d="M42 117H102V120H42V117Z" fill="green.d"/>
+  <circle cx="60" cy="102" r="11" fill="lemon"/>
+  <circle cx="60" cy="102" r="8" fill="lemon.l"/>
+  <path d="M60 94V110M53 98L67 106M53 106L67 98" stroke="lemon" stroke-width="2" data-area=""/>
+  <path d="M79 97H94M79 107H89" stroke="green.d" stroke-width="4" data-area=""/>
+  <path d="M61 6H83Q87 6 87 10V17Q87 21 83 21H61Q57 21 57 17V10Q57 6 61 6Z" fill="amber"/>
+  <path d="M64 10V17M72 10V17M80 10V17" stroke="amber.d" stroke-width="2.2" data-area=""/>
+  <path d="M66 27V42C66 48 59 51 55 57" stroke="paper" stroke-width="4" data-area=""/>
+</svg>

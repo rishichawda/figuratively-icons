@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "drinks with colleagues or friends",
+  "use": "Use it for a social evening, a festival or the end of the working week. For a short break in the day, use `coffee`.",
+  "mustShow": "mug with foam and a handle",
+  "moves": "the foam",
+  "not": {
+    "coffee": "after work, not during it",
+    "wine-glass": "casual, not special"
+  },
+  "tags": [
+    "pub",
+    "brewery",
+    "social",
+    "after work"
+  ]
+}
