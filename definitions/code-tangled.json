@@ -1,0 +1,15 @@
+{
+  "variantOf": "code",
+  "differsBy": "state",
+  "standsFor": "code that nobody can follow",
+  "use": "Use it for functions that call each other in circles, old fixes on top of fixes or a file everyone avoids. For code that is in order, use `code`.",
+  "mustShow": "code page whose lines run into a knot",
+  "moves": "the loose end",
+  "not": {},
+  "tags": [
+    "spaghetti code",
+    "unreadable code",
+    "needs refactoring",
+    "messy code"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "source code someone wrote",
+  "use": "Show the source a developer writes, a repository or a code sample. For the act of running commands, `terminal` fits better.",
+  "mustShow": "page with angle brackets and indented lines",
+  "moves": "a code line",
+  "not": {
+    "terminal": "written, not run",
+    "document": "brackets"
+  },
+  "tags": [
+    "source",
+    "programming",
+    "script",
+    "develop"
+  ]
+}

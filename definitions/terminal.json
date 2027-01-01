@@ -1,0 +1,39 @@
+{
+  "area": "software",
+  "standsFor": "a command line: whoever types or calls",
+  "use": "Show commands typed by a developer, a script that is run or a remote session. Installation guides often start with it.",
+  "mustShow": "dark window with three dots and lines of output",
+  "moves": "cursor bar",
+  "not": {
+    "function": "a session, not one piece of code"
+  },
+  "tags": [
+    "shell",
+    "console",
+    "cli",
+    "command"
+  ],
+  "slots": [
+    {
+      "x": 32.5,
+      "y": 66.5,
+      "max": 98,
+      "anchor": "start",
+      "fill": "white.l"
+    },
+    {
+      "x": 15.5,
+      "y": 84.5,
+      "max": 114,
+      "anchor": "start",
+      "fill": "white.l"
+    },
+    {
+      "x": 15.5,
+      "y": 98.5,
+      "max": 114,
+      "anchor": "start",
+      "fill": "white.l"
+    }
+  ]
+}

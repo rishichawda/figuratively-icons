@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "one piece of code that runs when it is called",
+  "use": "Use it for a small piece of code that starts on demand and stops when it is done, such as a serverless handler or a single calculation.",
+  "mustShow": "a tile with a lambda, one way in and one way out",
+  "moves": "the way out",
+  "not": {
+    "terminal": "one piece of code, not a session",
+    "chip": "a lambda and two ends, not many pins",
+    "code": "runs, is not a page of text"
+  },
+  "tags": [
+    "lambda",
+    "serverless",
+    "handler",
+    "faas"
+  ]
+}

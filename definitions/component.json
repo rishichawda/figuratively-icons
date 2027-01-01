@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a part built once and used in many places",
+  "use": "Use it for a button in a design system, a shared module or a block that several pages use. For a part added from outside, use `puzzle`.",
+  "mustShow": "four equal diamonds set in a diamond, one in another colour",
+  "moves": "the diamond in another colour",
+  "not": {
+    "puzzle": "equal parts, not a part that completes",
+    "layers": "side by side, not stacked"
+  },
+  "tags": [
+    "reusable part",
+    "design system",
+    "ui kit",
+    "shared module"
+  ]
+}
