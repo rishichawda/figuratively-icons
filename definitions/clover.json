@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "luck",
+  "use": "Use it for a lucky find, a draw or a result nobody could plan. For chance as such, use `dice`.",
+  "mustShow": "clover with four leaves",
+  "moves": "the fourth leaf",
+  "not": {
+    "dice": "good luck, not chance",
+    "flower": "a sign of luck"
+  },
+  "tags": [
+    "lucky",
+    "four-leaf clover",
+    "fortune",
+    "draw"
+  ]
+}

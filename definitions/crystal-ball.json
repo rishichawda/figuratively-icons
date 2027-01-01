@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "saying what will come",
+  "use": "Use it for a forecast, a prediction by a model or a guess about the future. For a view far ahead, use `telescope`.",
+  "mustShow": "glass ball on a stand with a glow inside",
+  "moves": "the glow",
+  "not": {
+    "telescope": "a guess, not a sight",
+    "globe": "no map on it"
+  },
+  "tags": [
+    "prediction",
+    "forecast",
+    "fortune",
+    "foresight"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "done as if by itself",
+  "use": "Show automatic help, an effect or a step the user does not have to take. For newness, use `sparkles`.",
+  "mustShow": "wand with a star at its tip",
+  "moves": "the star",
+  "not": {
+    "sparkles": "it acts, it is not a label",
+    "pen": "nobody does it by hand"
+  },
+  "tags": [
+    "auto-fix",
+    "wizard",
+    "effect",
+    "one click"
+  ]
+}

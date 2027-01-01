@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "luck that is hung above a door",
+  "use": "Use it for a good wish, or for the start of something new. For a lucky find, use `clover`. For chance, use `dice`.",
+  "mustShow": "horseshoe, open at the top, with nail holes",
+  "moves": "the nail holes",
+  "not": {
+    "clover": "a wish, not a find",
+    "magnet": "iron for a hoof, with holes for nails"
+  },
+  "tags": [
+    "good luck",
+    "lucky charm",
+    "blessing",
+    "farrier"
+  ]
+}
