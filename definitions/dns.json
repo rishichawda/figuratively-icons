@@ -1,0 +1,16 @@
+{
+  "area": "software",
+  "standsFor": "the directory that turns a name into an address",
+  "use": "Put it where a request looks up an address before it can travel, such as a domain name or service discovery. For the entrance that receives the request, use `gateway`.",
+  "mustShow": "globe standing on a server",
+  "moves": "the globe",
+  "not": {
+    "book": "a directory to look something up in, not a text to read"
+  },
+  "tags": [
+    "name server",
+    "domain",
+    "lookup",
+    "service discovery"
+  ]
+}

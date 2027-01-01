@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a rule that blocks unwanted traffic",
+  "use": "Place it on the line between the internet and your network, where unwanted traffic is stopped. Security groups and network policies fit here too.",
+  "mustShow": "brick wall with a flame in front",
+  "moves": "flame",
+  "not": {
+    "bricks": "the flame",
+    "shield": "blocks traffic, not harm in general"
+  },
+  "tags": [
+    "waf",
+    "network policy",
+    "block",
+    "filter"
+  ]
+}

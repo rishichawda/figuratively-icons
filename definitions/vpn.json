@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "a private connection across a public network",
+  "use": "Put it where staff or a second site reach internal systems over the internet. For the public internet alone, use `globe`. For a closed thing in general, use `lock`.",
+  "mustShow": "globe with a padlock in front",
+  "moves": "the padlock",
+  "markAt": "top-right",
+  "not": {
+    "globe": "a padlock in front, so it is closed to others",
+    "lock": "guards a connection, not one thing"
+  },
+  "tags": [
+    "virtual private network",
+    "private connection",
+    "ssh tunnel",
+    "remote access"
+  ]
+}

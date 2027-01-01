@@ -1,0 +1,15 @@
+{
+  "variantOf": "firewall",
+  "differsBy": "state",
+  "standsFor": "an attacker who got through",
+  "use": "Use it for a break-in, a rule with a gap or a defence that has failed. For one that holds, use `firewall`.",
+  "mustShow": "brick wall with a flame in front, broken open on one side, with loose bricks",
+  "moves": "the loose bricks",
+  "not": {},
+  "tags": [
+    "intrusion",
+    "breach",
+    "hacked",
+    "security hole"
+  ]
+}
