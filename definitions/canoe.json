@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "moving on water by hand",
+  "use": "Use it for a trip on a river, or slow travel without an engine. For a boat with sails, use `sailboat`. For cargo at sea, use `ship`.",
+  "mustShow": "open boat with two seats and a paddle across it",
+  "moves": "the paddle",
+  "not": {
+    "sailboat": "moved by hand, not by wind",
+    "ship": "for one or two people"
+  },
+  "tags": [
+    "kayak",
+    "paddling",
+    "river trip",
+    "rowing boat"
+  ]
+}

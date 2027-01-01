@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "moving with the wind",
+  "use": "Show steady progress with little fuel, a leisure trip or a regatta. For freight, use `ship`. For the right direction, use `compass`.",
+  "mustShow": "hull with two sails",
+  "moves": "the large sail",
+  "not": {
+    "ship": "wind, not an engine",
+    "kite": "it carries people"
+  },
+  "tags": [
+    "sailing",
+    "yacht",
+    "leisure",
+    "regatta"
+  ]
+}

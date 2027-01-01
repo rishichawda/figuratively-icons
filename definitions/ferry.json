@@ -1,0 +1,17 @@
+{
+  "area": "transport",
+  "standsFor": "a ship that takes people and cars across",
+  "use": "Use it for a crossing to an island or a link between two shores. For cargo overseas, use `ship`. For a trip under sail, use `sailboat`.",
+  "mustShow": "wide ship with rows of windows and a funnel",
+  "moves": "the waves",
+  "not": {
+    "ship": "carries people and cars, not containers",
+    "bridge": "crosses by boat"
+  },
+  "tags": [
+    "crossing",
+    "car ferry",
+    "passenger ship",
+    "island link"
+  ]
+}

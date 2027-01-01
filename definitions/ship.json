@@ -1,0 +1,16 @@
+{
+  "area": "transport",
+  "standsFor": "goods or people moving by sea",
+  "use": "Show ocean freight or a port. For people and cars on a crossing, use `ferry`. In a supply chain it marks the long, slow leg that carries the largest loads.",
+  "mustShow": "hull with a bridge and stacked containers on water",
+  "moves": "water",
+  "not": {
+    "truck": "a hull on water"
+  },
+  "tags": [
+    "vessel",
+    "boat",
+    "port",
+    "freight"
+  ]
+}
