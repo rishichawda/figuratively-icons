@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "an update that old connections no longer fit",
+  "use": "Use it for a new major version, a removed field or an interface that changed without a path for old clients. For the interface itself, use `api`.",
+  "mustShow": "plug whose pins do not match the socket",
+  "moves": "the sparks",
+  "not": {
+    "api": "the two sides do not fit",
+    "link-broken": "made that way by a change, not worn out"
+  },
+  "tags": [
+    "major version",
+    "incompatible update",
+    "api change",
+    "removed field"
+  ]
+}

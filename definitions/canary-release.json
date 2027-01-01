@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a new version shown to a few people first",
+  "use": "Use it when a small part of the traffic goes to the new version before everyone gets it. For a test which version people like, use `ab-test`.",
+  "mustShow": "yellow canary standing on a box with an arrow going up",
+  "moves": "the wing",
+  "not": {
+    "ab-test": "a careful start, not a contest",
+    "bird": "a release to a few people, not wildlife"
+  },
+  "tags": [
+    "gradual rollout",
+    "canary deployment",
+    "staged release",
+    "progressive delivery"
+  ]
+}

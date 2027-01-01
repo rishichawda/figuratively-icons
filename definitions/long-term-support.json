@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a version that is looked after for years",
+  "use": "Use it for a release that keeps getting fixes, a promise of support or a product with a known end date. For safety in general, use `shield`.",
+  "mustShow": "shield with a calendar page on it",
+  "moves": "the last marked day",
+  "not": {
+    "shield": "the calendar says for how long",
+    "calendar": "a promise, not an appointment"
+  },
+  "tags": [
+    "lts",
+    "extended support",
+    "maintained version",
+    "support period"
+  ]
+}

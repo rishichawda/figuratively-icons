@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "what is new in a version",
+  "use": "Use it for the page that tells readers what was added, changed and repaired. For a fresh version that only a few get, use `canary-release`.",
+  "mustShow": "page of points with a star badge at its corner",
+  "moves": "the star badge",
+  "not": {
+    "document": "about one version",
+    "event-log": "written for readers, not by a machine"
+  },
+  "tags": [
+    "changelog",
+    "version history",
+    "news of a version",
+    "update notes"
+  ]
+}

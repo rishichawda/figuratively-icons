@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "back to the version before",
+  "use": "Use it for a release that is undone, a restored copy or a change that did not work. For the release itself, use `rocket-launch`.",
+  "mustShow": "two versions with an arrow from the new one to the old one",
+  "moves": "the arrow",
+  "markAt": "bottom-left",
+  "not": {
+    "git-branch": "goes back, does not split",
+    "parcel-returned": "a version, not goods"
+  },
+  "tags": [
+    "revert",
+    "undo release",
+    "restore version",
+    "previous version"
+  ]
+}
