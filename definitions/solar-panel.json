@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "power made from sunlight",
+  "use": "Mark electricity made on a roof or in a solar farm. In an energy mix it sits beside `wind-turbine` as a renewable source.",
+  "mustShow": "tilted panel with a cell grid and a sun",
+  "moves": "sun",
+  "not": {
+    "calendar": "tilted on a leg, with a sun"
+  },
+  "tags": [
+    "solar",
+    "renewable",
+    "photovoltaic",
+    "energy"
+  ]
+}

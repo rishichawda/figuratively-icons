@@ -1,0 +1,16 @@
+{
+  "area": "energy",
+  "standsFor": "power made from wind",
+  "use": "Show electricity from a wind farm, on land or at sea. In a comparison of energy sources it pairs with `solar-panel`.",
+  "mustShow": "three blades on a tall mast",
+  "moves": "blades",
+  "not": {
+    "antenna": "blades, no waves"
+  },
+  "tags": [
+    "wind power",
+    "renewable",
+    "energy",
+    "windmill"
+  ]
+}

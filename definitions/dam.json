@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "holding back until it is needed",
+  "use": "Use it for water power, a reservoir or protection against floods. For how much flows, use `valve`. For work that waits its turn, use `queue`.",
+  "mustShow": "wall with water behind and jets below",
+  "moves": "the jets",
+  "not": {
+    "valve": "it holds back, it does not only adjust",
+    "bricks": "water stands behind it"
+  },
+  "tags": [
+    "hydropower",
+    "reservoir",
+    "flood protection",
+    "water storage"
+  ]
+}

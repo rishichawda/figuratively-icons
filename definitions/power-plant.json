@@ -1,0 +1,17 @@
+{
+  "area": "energy",
+  "standsFor": "electricity made in one large place",
+  "use": "Use it for the energy supply, a nuclear site or a heavy load on the grid. For the lines that carry it, use `power-tower`.",
+  "mustShow": "two cooling towers with steam",
+  "moves": "the steam",
+  "not": {
+    "factory": "it makes power, not goods",
+    "power-tower": "made here, not carried"
+  },
+  "tags": [
+    "nuclear power",
+    "energy supply",
+    "cooling tower",
+    "base load"
+  ]
+}
