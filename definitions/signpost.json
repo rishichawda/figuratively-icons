@@ -11,7 +11,8 @@
     "direction",
     "decision",
     "fork",
-    "wayfinding"
+    "wayfinding",
+    "decide"
   ],
   "slots": [
     {

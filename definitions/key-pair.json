@@ -10,6 +10,7 @@
     "public key",
     "private key",
     "encryption",
-    "asymmetric"
+    "asymmetric",
+    "encrypt"
   ]
 }

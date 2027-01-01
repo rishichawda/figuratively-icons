@@ -12,7 +12,8 @@
     "delivery",
     "shipping",
     "lorry",
-    "freight"
+    "freight",
+    "deliver"
   ],
   "slots": [
     {

@@ -12,7 +12,8 @@
     "sql",
     "records",
     "postgres",
-    "storage"
+    "storage",
+    "data"
   ],
   "slots": [
     {

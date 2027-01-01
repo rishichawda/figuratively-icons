@@ -13,6 +13,7 @@
     "blocked",
     "forbidden",
     "error",
-    "cancelled"
+    "cancelled",
+    "stop"
   ]
 }

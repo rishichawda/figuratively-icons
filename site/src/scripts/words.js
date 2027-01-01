@@ -6,7 +6,7 @@ const TOKEN = /[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu;
 /** A word without its ending, so that "trucks" and "truck" are the same. Short words are left alone. */
 function stem(word) {
   let w = word.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
-  if (w.length > 4 && w.endsWith('ies')) w = `${w.slice(0, -3)}y`;
+  if (w.length > 4 && /ie[sd]$/.test(w)) w = `${w.slice(0, -3)}y`;
   else if (/(x|ch|sh|ss|us)es$/.test(w)) w = w.slice(0, -2);
   else if (w.length > 3 && /[^s]s$/.test(w)) w = w.slice(0, -1);
   const short = w.replace(/(ing|ed)$/, '');

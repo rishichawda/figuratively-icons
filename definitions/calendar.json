@@ -11,6 +11,7 @@
     "date",
     "schedule",
     "event",
-    "deadline"
+    "deadline",
+    "month"
   ]
 }

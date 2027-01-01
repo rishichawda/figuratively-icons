@@ -11,6 +11,7 @@
     "email",
     "envelope",
     "message",
-    "letter"
+    "letter",
+    "send"
   ]
 }

@@ -33,6 +33,18 @@ test('endings do not matter, and short words keep theirs', () => {
   for (const wrong of ['doctor', 'hospital', 'heart']) assert.ok(!car.includes(wrong), wrong);
 });
 
+test('a word does not find the icon of its opposite', () => {
+  for (const [word, opposite] of [['show', 'calendar-cancelled'], ['charge', 'battery-empty'], ['reading', 'sensor-offline'], ['redundancy', 'single-point-of-failure'], ['connection', 'router-offline']]) {
+    assert.ok(!words.read(index, word!).some(hit => hit.icons.includes(opposite!)), word);
+  }
+  assert.deepEqual(read('no charge, no-show'), ['no charge = battery-empty', 'no-show = calendar-cancelled']);
+});
+
+test('the verbs of everyday sentences have a drawing', () => {
+  const verbs = { delivers: 'truck', stops: 'stop-sign', sends: 'mail', eats: 'cutlery', grows: 'sprout', decides: 'signpost', explains: 'teacher', examines: 'stethoscope', prescribes: 'medicine-bottle', celebrates: 'cake', encrypted: 'key-pair', restored: 'rollback', copied: 'printer' };
+  assert.deepEqual(Object.keys(verbs).map(verb => read(verb)[0]), Object.entries(verbs).map(([verb, icon]) => `${verb} = ${icon}`));
+});
+
 test('commas end a phrase, and letters with accents stay in their word', () => {
   assert.deepEqual(read('low, battery'), ['battery = battery']);
   assert.deepEqual(words.read(index, 'trucké'), []);
@@ -43,7 +55,7 @@ test('among icons with the same tag, the one that names it earlier comes first',
 });
 
 test('nothing is found in small words, marks or an empty text', () => {
-  for (const text of ['', '   ', 'the and of', '?!', '\n']) assert.deepEqual(words.read(index, text), []);
+  for (const text of ['', '   ', 'the and of', 'them while', '?!', '\n']) assert.deepEqual(words.read(index, text), []);
 });
 
 test('one unfinished word is guessed, a sentence is not', () => {
