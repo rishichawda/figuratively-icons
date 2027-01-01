@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 14V7M34 90V83M110 90V83" stroke="slate" stroke-width="3" data-area=""/>
+  <circle cx="72" cy="6" r="4" fill="rose"/>
+  <circle cx="34" cy="82" r="4" fill="rose"/>
+  <circle cx="110" cy="82" r="4" fill="rose"/>
+  <path d="M62 56L40 88M82 56l22 32M62 108h20" stroke="steel.d" stroke-width="5.5" class="act"/>
+  <rect x="46" y="14" width="52" height="40" rx="11" fill="violet" stroke="violet" stroke-width="2.5"/>
+  <rect x="53" y="22" width="38" height="19" rx="7" fill="slate" stroke="slate" stroke-width="2.5"/>
+  <circle cx="64" cy="31.5" r="4.500" fill="paper"/>
+  <circle cx="80" cy="31.5" r="4.500" fill="paper"/>
+  <rect x="8" y="88" width="52" height="40" rx="11" fill="blue" stroke="blue" stroke-width="2.5"/>
+  <rect x="15" y="96" width="38" height="19" rx="7" fill="slate" stroke="slate" stroke-width="2.5"/>
+  <circle cx="26" cy="105.5" r="4.500" fill="paper"/>
+  <circle cx="42" cy="105.5" r="4.500" fill="paper"/>
+  <rect x="84" y="88" width="52" height="40" rx="11" fill="green" stroke="green" stroke-width="2.5"/>
+  <rect x="91" y="96" width="38" height="19" rx="7" fill="slate" stroke="slate" stroke-width="2.5"/>
+  <circle cx="102" cy="105.5" r="4.500" fill="paper"/>
+  <circle cx="118" cy="105.5" r="4.500" fill="paper"/>
+  <path d="M122 10c1.500 11 4.500 14 15.500 15.500-11 1.500-14 4.500-15.500 15.500-1.500-11-4.500-14-15.500-15.500 11-1.500 14-4.500 15.500-15.500z" fill="amber" stroke="amber" stroke-width="2.5"/>
+</svg>

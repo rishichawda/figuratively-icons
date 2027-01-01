@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "a limit that keeps something on course",
+  "use": "Use it for rules around a model, a budget or a process that may move freely up to a line. For a gate that stops you, use `checkpoint`.",
+  "mustShow": "safety rail beside a bend in a road",
+  "moves": "the rail",
+  "not": {
+    "checkpoint": "it steers, it does not stop",
+    "road": "the edge of it, not the way",
+    "fence": "it runs along a way, not around a place"
+  },
+  "tags": [
+    "safety limits",
+    "policy",
+    "ai safety",
+    "constraint"
+  ]
+}

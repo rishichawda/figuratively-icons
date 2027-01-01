@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "an AI agent doing work",
+  "use": "Put it on the step where a language model picks tools and acts by itself. For a model that only returns an answer, use `model`; for a physical machine, use `robot`.",
+  "mustShow": "robot head with a spark beside it and a wrench in front",
+  "moves": "the spark",
+  "not": {
+    "robot": "software that acts through tools, not a physical machine",
+    "robot-chat": "it acts, it does not only answer",
+    "model": "it decides and acts, not only predicts"
+  },
+  "tags": [
+    "ai",
+    "assistant",
+    "llm agent",
+    "tool use"
+  ]
+}

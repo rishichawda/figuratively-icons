@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "a trained model",
+  "use": "Put it on the box where a trained network turns input into a prediction or text. If that box also takes actions, use `agent`.",
+  "mustShow": "three columns of joined nodes",
+  "moves": "output node",
+  "not": {
+    "brain": "a trained network",
+    "agent": "it predicts, does not act"
+  },
+  "tags": [
+    "neural network",
+    "ml",
+    "llm",
+    "inference"
+  ]
+}

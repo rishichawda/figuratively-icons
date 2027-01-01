@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "the instructions given to a model",
+  "use": "Show what a person or a program writes to steer an answer. For the trained thing that answers, use `model`.",
+  "mustShow": "text box with a cursor and a spark",
+  "moves": "the cursor",
+  "not": {
+    "terminal": "plain words, not commands",
+    "chat": "one side's request, not a talk"
+  },
+  "tags": [
+    "instruction",
+    "system message",
+    "prompt engineering",
+    "ask ai"
+  ]
+}

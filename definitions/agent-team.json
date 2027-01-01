@@ -1,0 +1,15 @@
+{
+  "variantOf": "agent",
+  "differsBy": "addition",
+  "standsFor": "several AI agents that share a task",
+  "use": "Use it for a planner with helpers, or agents that check each other's work. For one agent, use `agent`.",
+  "mustShow": "three robot heads joined by lines, with a spark",
+  "moves": "the lines between them",
+  "not": {},
+  "tags": [
+    "multi-agent",
+    "agents",
+    "swarm",
+    "delegation"
+  ]
+}
