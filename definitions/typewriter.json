@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "writing the old way",
+  "use": "Use it for an author, a manuscript or text with a voice of its own. For typing today, use `keyboard`. For a note by hand, use `pen`.",
+  "mustShow": "typewriter with a sheet of paper and round keys",
+  "moves": "the keys",
+  "not": {
+    "keyboard": "writes on paper",
+    "printer": "a person writes, letter by letter"
+  },
+  "tags": [
+    "author",
+    "novelist",
+    "manuscript",
+    "vintage writing"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "area": "media",
+  "standsFor": "drama and comedy",
+  "use": "Use it for a play, a role someone performs or a story with highs and lows. For a disease mask, use `face-mask`.",
+  "mustShow": "two masks, one happy and one sad",
+  "moves": "the happy mask",
+  "not": {
+    "face-mask": "art, not health",
+    "hat": "a role on a stage"
+  },
+  "tags": [
+    "theatre",
+    "drama",
+    "stage play",
+    "acting"
+  ]
+}
