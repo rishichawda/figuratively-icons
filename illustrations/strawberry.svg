@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M72 40c26-14 56-2 56 30 0 30-32 66-56 66S16 100 16 70c0-32 30-44 56-30z" fill="rose.d" stroke="rose.d" stroke-width="2.5"/>
+  <path d="M72 40c-10 14-22 16-34 10 6-2 8-8 6-14-8 0-14-4-18-10 14-6 28-4 36 4V8h20v22c8-8 22-10 36-4-4 6-10 10-18 10-2 6 0 12 6 14-12 6-24 4-34-10z" fill="green" stroke="green" stroke-width="2.5"/>
+  <g class="act">
+    <ellipse cx="40" cy="72" rx="3.500" ry="5" fill="lemon"/>
+    <ellipse cx="62" cy="70" rx="3.500" ry="5" fill="lemon"/>
+    <ellipse cx="84" cy="70" rx="3.500" ry="5" fill="lemon"/>
+    <ellipse cx="106" cy="72" rx="3.500" ry="5" fill="lemon"/>
+    <ellipse cx="50" cy="92" rx="3.500" ry="5" fill="lemon"/>
+    <ellipse cx="73" cy="92" rx="3.500" ry="5" fill="lemon"/>
+    <ellipse cx="96" cy="92" rx="3.500" ry="5" fill="lemon"/>
+    <ellipse cx="62" cy="112" rx="3.500" ry="5" fill="lemon"/>
+    <ellipse cx="84" cy="112" rx="3.500" ry="5" fill="lemon"/>
+  </g>
+  <path d="M23 66C22 82 30 98 41 110C44 113 47 109 45 106C36 96 31 84 32 68C32 62 23 60 23 66Z" fill="rose.s"/>
+  <path d="M72 34V44M58 40Q50 46 44 46M86 40Q94 46 100 46" stroke="green.d" stroke-width="2.6" data-area=""/>
+</svg>

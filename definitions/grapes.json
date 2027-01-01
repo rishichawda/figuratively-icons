@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "grapes, or the harvest of a vineyard",
+  "use": "Show wine country, a harvest or fruit on a plate. For one piece of fruit, use `apple`. For the drink, use `wine-glass`.",
+  "mustShow": "bunch of grapes with a leaf",
+  "moves": "the leaf",
+  "not": {
+    "wine-glass": "before it is wine",
+    "cluster": "fruit, not machines"
+  },
+  "tags": [
+    "bunch",
+    "vineyard",
+    "harvest fruit",
+    "winery"
+  ]
+}

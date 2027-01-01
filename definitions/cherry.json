@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "the best bit on top",
+  "use": "Use it for a small extra, the pick of a list or summer fruit. For the cake below, use `cupcake`. For any fruit, use `apple`.",
+  "mustShow": "two cherries on their stalks with a leaf",
+  "moves": "the shine",
+  "not": {
+    "apple": "small, and comes in pairs",
+    "strawberry": "a pair on stalks"
+  },
+  "tags": [
+    "cherry pick",
+    "topping",
+    "summer",
+    "the best part"
+  ]
+}

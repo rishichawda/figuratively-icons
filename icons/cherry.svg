@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="6.8" cy="17" r="5" fill="rose.d"/>
+  <circle cx="17.3" cy="17.3" r="4.7" fill="rose.d"/>
+  <path d="M4.300 16.300c.3-1 .9-1.600 1.900-1.800M15 16.800c.2-.9.8-1.500 1.700-1.700" stroke="rose.s" stroke-width="1.5" data-area="" class="act"/>
+  <path d="M6.700 13c.5-4.700 3.500-8.500 8.500-10.200M17.300 13.800c.4-4.700-.4-8.100-2.100-11" stroke="green.d" stroke-width="1.6" data-area=""/>
+  <path d="M15 2.700c-1.700-1.500-5.700-1.200-8 .8 2.300 1.900 6.300 1.700 8-.8z" fill="green"/>
+</svg>

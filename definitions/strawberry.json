@@ -1,0 +1,17 @@
+{
+  "area": "food",
+  "standsFor": "sweet and in season",
+  "use": "Use it for early summer, jam or a product that is sold only for a short time. For fruit on stalks, use `cherry`. For any fruit, use `apple`.",
+  "mustShow": "red berry with a green crown and seeds",
+  "moves": "the seeds",
+  "not": {
+    "cherry": "one, with seeds outside",
+    "apple": "only for a season"
+  },
+  "tags": [
+    "berry",
+    "seasonal",
+    "jam",
+    "summer fruit"
+  ]
+}
