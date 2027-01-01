@@ -1,0 +1,16 @@
+{
+  "area": "places",
+  "standsFor": "a short stay outdoors",
+  "use": "Mark a campsite, a festival or a temporary shelter after a disaster. People stay for a while and then move on.",
+  "mustShow": "cloth sides meeting at the top, with an open door flap",
+  "moves": "door flap",
+  "not": {
+    "home": "cloth and poles, for a short stay"
+  },
+  "tags": [
+    "camping",
+    "campsite",
+    "shelter",
+    "festival"
+  ]
+}

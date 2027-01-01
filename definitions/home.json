@@ -1,0 +1,16 @@
+{
+  "area": "places",
+  "standsFor": "where someone lives, or a start page",
+  "use": "Mark a private address, a start page or life outside work. In a delivery flow it is the last stop, at the customer's door.",
+  "mustShow": "small house with a pitched roof, door and chimney",
+  "moves": "window light",
+  "not": {
+    "office": "one storey with a pitched roof"
+  },
+  "tags": [
+    "house",
+    "residence",
+    "start",
+    "property"
+  ]
+}

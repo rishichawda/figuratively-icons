@@ -1,0 +1,15 @@
+{
+  "variantOf": "home",
+  "differsBy": "addition",
+  "standsFor": "a house that makes its own power",
+  "use": "Use it for private energy, an owner who feeds the grid or a home with lower bills. For the panel itself, use `solar-panel`.",
+  "mustShow": "house with panels on its roof and a sun",
+  "moves": "the panels",
+  "not": {},
+  "tags": [
+    "solar roof",
+    "prosumer",
+    "green home",
+    "self-sufficient"
+  ]
+}

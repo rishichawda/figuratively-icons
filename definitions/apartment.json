@@ -1,0 +1,17 @@
+{
+  "area": "places",
+  "standsFor": "many homes in one building",
+  "use": "Use it for a flat, a block of tenants or city housing. For one house, use `home`. For the place of work, use `office`.",
+  "mustShow": "block of flats with balconies and lit windows",
+  "moves": "the lit window",
+  "not": {
+    "home": "many homes, not one",
+    "office": "people live here, they do not work here"
+  },
+  "tags": [
+    "flat",
+    "block of flats",
+    "tenants",
+    "condominium"
+  ]
+}
