@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 66L52 7C45 17 47 30 56 43L78 70Z" fill="steel" class="act"/>
+  <path d="M96 64L57 14C53 22 55 30 62 40L84 68Z" fill="steel.l"/>
+  <path d="M64 30L73 41" stroke="steel.d" stroke-width="2.5" data-area=""/>
+  <path d="M108 68V28L104 24V14H109V19H115V14H120V24L117 28V68Z" fill="steel.s"/>
+  <path d="M20 78C8 70 4 78 5 88" stroke="steel.d" stroke-width="4" data-area=""/>
+  <path d="M44 102V114C36 117 36 121 44 123C52 125 52 129 44 131Q40 132 41 137" stroke="steel.d" stroke-width="4" data-area=""/>
+  <path d="M76 98V124L73 131L82 137L91 131L88 124V98Z" fill="steel.s"/>
+  <path d="M31 59H123Q128 59 128 64V64Q128 69 123 69H31Q26 69 26 64V64Q26 59 31 59Z" fill="steel.d"/>
+  <path d="M38 62H116C130 62 139 72 139 84.500S130 107 116 107H38C24 107 15 97 15 84.500S24 62 38 62Z" fill="steel"/>
+  <path d="M16 90H138C135 100.500 127 107 116 107H38C27 107 19 100.500 16 90Z" fill="steel.s"/>
+  <path d="M23 76C26 71 31 68.500 37 68.500M119 68.500H122" stroke="steel.l" stroke-width="3.5" data-area=""/>
+  <path d="M44 62H110Q103 84 110 107H44Q51 84 44 62Z" fill="cocoa.s"/>
+  <path d="M44 62H110Q108 67 107.200 72H46.800Q46 67 44 62Z" fill="cocoa"/>
+  <path d="M46.400 98H107.600Q108.500 102.500 110 107H44Q45.500 102.500 46.400 98Z" fill="cocoa.d"/>
+  <path d="M53 77.500Q76 74 101 77.500M55 92Q77 95 100 92" stroke="cocoa.d" stroke-width="2.5" data-area=""/>
+  <circle cx="56" cy="85" r="2.6" fill="amber"/>
+  <circle cx="77" cy="85" r="2.6" fill="amber"/>
+  <circle cx="98" cy="85" r="2.6" fill="amber"/>
+  <circle cx="28" cy="85" r="3.5" fill="steel.d"/>
+  <circle cx="126" cy="85" r="3.5" fill="steel.d"/>
+  <circle cx="13" cy="97" r="7" stroke="steel.d" stroke-width="4"/>
+</svg>

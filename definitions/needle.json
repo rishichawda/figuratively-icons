@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "mending or joining by hand",
+  "use": "Use it for a repair with care, tailoring or parts sewn together. For cutting, use `scissors`.",
+  "mustShow": "needle with thread beside a spool",
+  "moves": "the thread",
+  "not": {
+    "scissors": "it joins, it does not cut",
+    "syringe": "thread, not medicine"
+  },
+  "tags": [
+    "sewing",
+    "thread",
+    "tailor",
+    "stitch"
+  ]
+}

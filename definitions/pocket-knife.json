@@ -1,0 +1,17 @@
+{
+  "area": "home",
+  "standsFor": "one thing that does many jobs",
+  "use": "Use it for a versatile tool, a person of many skills or gear for a trip. For a set of separate tools, use `toolbox`.",
+  "mustShow": "folding knife with several tools out",
+  "moves": "the blade",
+  "not": {
+    "scissors": "many tools in one",
+    "toolbox": "it fits a pocket"
+  },
+  "tags": [
+    "multi-tool",
+    "versatile",
+    "all-rounder",
+    "swiss army knife"
+  ]
+}

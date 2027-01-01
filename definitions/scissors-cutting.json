@@ -1,0 +1,17 @@
+{
+  "variantOf": "scissors",
+  "differsBy": "state",
+  "standsFor": "a cut along a marked line",
+  "use": "Show exactly where something gets separated: a coupon, a pattern, or a clip in a video. The tool or the idea of cutting is `scissors`.",
+  "mustShow": "crossed blades with loop handles over a dashed line",
+  "moves": "dashed line",
+  "not": {
+    "ticket": "the cutting, not the coupon"
+  },
+  "tags": [
+    "cut here",
+    "dashed line",
+    "coupon",
+    "trim clip"
+  ]
+}

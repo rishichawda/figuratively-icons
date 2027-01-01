@@ -1,0 +1,16 @@
+{
+  "area": "home",
+  "standsFor": "cutting something apart or out",
+  "use": "Mark a cut in a video, a budget reduction or a craft step. It also stands for a hairdresser on a map.",
+  "mustShow": "two crossed blades with loop handles",
+  "moves": "pivot",
+  "not": {
+    "cutlery": "one tool with two loops"
+  },
+  "tags": [
+    "cut",
+    "trim",
+    "split",
+    "crop"
+  ]
+}
