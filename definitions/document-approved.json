@@ -1,0 +1,15 @@
+{
+  "variantOf": "document",
+  "differsBy": "state",
+  "mark": "check",
+  "standsFor": "a paper somebody has accepted",
+  "use": "Use it for a request that was granted, a reviewed text or a form that is complete. For a paper without a decision, use `document`.",
+  "mustShow": "page with the check mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "accepted",
+    "reviewed",
+    "signed off"
+  ]
+}

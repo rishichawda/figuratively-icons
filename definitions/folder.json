@@ -1,0 +1,25 @@
+{
+  "area": "work",
+  "standsFor": "a named place that groups files",
+  "use": "Show a project directory, a case file or a category that holds many documents. Put its name in the text place or in the label.",
+  "mustShow": "closed folder with a tab",
+  "moves": "front",
+  "not": {
+    "archive": "one group, not a cabinet of them"
+  },
+  "tags": [
+    "directory",
+    "project",
+    "collection",
+    "files"
+  ],
+  "slots": [
+    {
+      "x": 22,
+      "y": 108,
+      "max": 100,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}

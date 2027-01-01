@@ -1,0 +1,15 @@
+{
+  "variantOf": "document",
+  "differsBy": "addition",
+  "standsFor": "several files that belong together",
+  "use": "Use it for a set of papers, a batch or copies of the same form. For one file, use `document`.",
+  "mustShow": "pages lying behind each other",
+  "moves": "the front page",
+  "not": {},
+  "tags": [
+    "multiple files",
+    "batch",
+    "papers",
+    "copies"
+  ]
+}

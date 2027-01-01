@@ -1,0 +1,18 @@
+{
+  "area": "work",
+  "standsFor": "records kept for the long term",
+  "use": "Show where finished records go when nobody edits them any more, such as closed cases or old invoices. Pair it with a retention period in the label.",
+  "mustShow": "cabinet with labelled drawers, one ajar",
+  "moves": "the open drawer",
+  "not": {
+    "folder": "many groups in one cabinet",
+    "inbox": "stored, not arriving"
+  },
+  "tags": [
+    "records",
+    "cabinet",
+    "retention",
+    "history",
+    "cold storage"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "area": "work",
+  "standsFor": "a file, report or page",
+  "use": "Use it for a file with running text, such as a report, a policy or a specification. It is the plain choice when no closer paper icon fits.",
+  "mustShow": "page with a folded corner and lines",
+  "moves": "last line writing",
+  "not": {
+    "contract": "no signature or seal",
+    "form": "no fields"
+  },
+  "tags": [
+    "file",
+    "page",
+    "report",
+    "text"
+  ],
+  "slots": [
+    {
+      "x": 42,
+      "y": 43,
+      "max": 46,
+      "anchor": "start",
+      "fill": "ink"
+    }
+  ]
+}

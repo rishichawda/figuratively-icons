@@ -1,0 +1,17 @@
+{
+  "area": "work",
+  "standsFor": "papers kept in order in one cover",
+  "use": "Show a handbook, a case file or the documents of one project. For many drawers of records, use `archive`.",
+  "mustShow": "upright ring binder with a label and a finger hole",
+  "moves": "the label",
+  "not": {
+    "book": "pages come and go",
+    "archive": "one binder, not the cabinet"
+  },
+  "tags": [
+    "ring binder",
+    "case file",
+    "handbook",
+    "dossier"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "document",
+  "differsBy": "state",
+  "mark": "cross",
+  "standsFor": "a paper somebody has turned down",
+  "use": "Use it for a request that was refused, a file that failed a check or a draft sent back. For a paper without a decision, use `document`.",
+  "mustShow": "page with the cross mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "refused",
+    "denied",
+    "invalid file"
+  ]
+}

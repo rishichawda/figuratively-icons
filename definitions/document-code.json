@@ -1,0 +1,15 @@
+{
+  "variantOf": "document",
+  "differsBy": "addition",
+  "standsFor": "a file that a machine reads",
+  "use": "Use it for a configuration, a script or data in a text format. For source code in general, use `code`.",
+  "mustShow": "page with angle brackets",
+  "moves": "the brackets",
+  "not": {},
+  "tags": [
+    "config file",
+    "json file",
+    "script file",
+    "yaml"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variantOf": "document",
+  "differsBy": "state",
+  "mark": "lock",
+  "standsFor": "a paper that only some people may open",
+  "use": "Use it for confidential text, a final version or a file with a password. For an open one, use `document`.",
+  "mustShow": "page with the lock mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "confidential",
+    "read-only",
+    "protected file"
+  ]
+}

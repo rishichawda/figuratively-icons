@@ -1,0 +1,17 @@
+{
+  "variantOf": "folder",
+  "differsBy": "state",
+  "standsFor": "the contents of a group of files",
+  "use": "Show that somebody is working in a project or looking through a case file. A folder that is only named or listed stays `folder`.",
+  "mustShow": "folder with its front tilted open and a paper inside",
+  "moves": "the paper",
+  "not": {
+    "archive": "files in use, not put away"
+  },
+  "tags": [
+    "open folder",
+    "browse files",
+    "contents",
+    "current project"
+  ]
+}

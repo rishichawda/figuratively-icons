@@ -1,0 +1,15 @@
+{
+  "variantOf": "folder",
+  "differsBy": "state",
+  "mark": "lock",
+  "standsFor": "files that only some people may see",
+  "use": "Use it for a private project, restricted access or records kept closed. For shared files, use `folder`.",
+  "mustShow": "folder with the lock mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "private files",
+    "restricted",
+    "secure folder"
+  ]
+}
