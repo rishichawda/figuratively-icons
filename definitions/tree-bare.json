@@ -1,0 +1,15 @@
+{
+  "variantOf": "tree",
+  "differsBy": "state",
+  "standsFor": "growth that has stopped for now",
+  "use": "Use it for winter, a dry year or a pause before new growth. For a tree in leaf, use `tree`. For less money to spend, use `scissors`.",
+  "mustShow": "trunk with bare branches",
+  "moves": "the branches",
+  "not": {},
+  "tags": [
+    "winter tree",
+    "leafless",
+    "dormant",
+    "bare branches"
+  ]
+}

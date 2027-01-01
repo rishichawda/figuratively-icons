@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "a tree that stays green all year",
+  "use": "Use it for a forest, winter or a walk in the hills. For a living tree in general, use `tree`. For a version that is looked after for years, use `long-term-support`.",
+  "mustShow": "layers of drooping branches on a trunk, pointed at the top",
+  "moves": "the top",
+  "not": {
+    "tree": "always the same",
+    "mountain": "what grows on it"
+  },
+  "tags": [
+    "evergreen",
+    "conifer",
+    "forest walk",
+    "christmas tree"
+  ]
+}

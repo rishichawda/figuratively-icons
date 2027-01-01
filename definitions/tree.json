@@ -1,0 +1,16 @@
+{
+  "area": "nature",
+  "standsFor": "a living tree, or land kept green",
+  "use": "Show a forest, a park or a planting project. It can also stand for something long established that has grown over the years.",
+  "mustShow": "round crown on a trunk",
+  "moves": "a leaf cluster",
+  "not": {
+    "sprout": "fully grown"
+  },
+  "tags": [
+    "forest",
+    "nature",
+    "park",
+    "growth"
+  ]
+}

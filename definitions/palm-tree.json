@@ -1,0 +1,17 @@
+{
+  "area": "nature",
+  "standsFor": "a warm place far away",
+  "use": "Show a holiday, a warm climate or an oasis. For land kept green, use `tree`.",
+  "mustShow": "bent trunk with a crown of long leaves",
+  "moves": "the crown",
+  "not": {
+    "tree": "for a holiday, not for growth",
+    "island": "the tree alone"
+  },
+  "tags": [
+    "tropical",
+    "vacation",
+    "oasis",
+    "palm"
+  ]
+}
