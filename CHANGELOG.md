@@ -4,6 +4,8 @@ The versions follow [Semantic Versioning](https://semver.org). A new icon, varia
 
 ## Unreleased
 
+`contrast: 'more'` works for illustrations too. It now gives a drawing a darker outline and leaves the inside alone. Rays, steam and other thin lines take the darker colour themselves.
+
 Sixteen icons have more search words, mostly verbs such as "send", "eat" and "explain".
 
 ## 0.1.0-alpha.2

@@ -57,7 +57,7 @@ export const art = (name: IconName, { hue, mark, set = 'illustrations', size }: 
 export const again = (name: IconName, mark?: Mark, set: IconSet = 'illustrations'): string => show.again(name, mark, set, markAt(name, mark));
 /** The marks for both sets. */
 export const markStore = MARKS.flatMap(mark => [`<g id="m-${mark}">${markShapes(mark)}</g>`, `<g id="n-${mark}">${markShapes(mark, 'icons')}</g>`]).join('');
-const strongMarks = MARKS.map(mark => `<g id="o-${mark}">${themed(drawnMarks[mark].strong ?? drawnMarks[mark][24])}</g>`).join('');
+const strongMarks = MARKS.map(mark => `<g id="o-${mark}">${themed(drawnMarks[mark].strong?.[24] ?? drawnMarks[mark][24])}</g>`).join('');
 const smallOf = (name: IconName): string => `<g id="s-${name}">${drawingOf(name, undefined, 'icons')}</g>`;
 const strongOf = (name: IconName): string => `<g id="x-${name}">${themed(icons[name].strong ?? icons[name].drawing)}</g>`;
 /** The shapes that the page of an icon keeps: its small drawing for the marks, and what `contrast` needs. */

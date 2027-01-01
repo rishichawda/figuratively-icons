@@ -204,8 +204,8 @@ test('the lines of the contrast option reach 3:1 on a white page, and the moving
   }
 });
 
-test('contrast changes every icon that has a pale part at its edge', () => {
-  for (const set of ['icons'] as const) for (const name of ['bell', 'cloud', 'star-empty', 'tooth', 'firework'] as const) assert.ok(packed[set][name].strong, `${set}/${name}`);
+test('contrast changes every drawing that has a pale part at its edge, in both sets', () => {
+  for (const set of SETS) for (const name of ['bell', 'cloud', 'star-empty', 'tooth', 'firework'] as const) assert.ok(packed[set][name].strong, `${set}/${name}`);
 });
 
 test('a finer line is asked for by the name of an icon', () => {

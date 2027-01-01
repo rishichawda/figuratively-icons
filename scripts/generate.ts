@@ -30,23 +30,26 @@ export function modules(icons: Record<string, Entry>, marks: Record<string, Mark
   const from = <T>(file: string, make: () => T): T => {
     try { return make(); } catch (error) { throw new Error(`${file}: ${(error as Error).message}`, { cause: error }); }
   };
+  /** A drawing with its gaps cut, and with the lines of the contrast option where that differs. */
+  const both = (own: string, canvas: 24 | 144, name: string, clear: boolean) => {
+    const drawing = cut(own, clear), more = fitted(strong(own, canvas, name), canvas);
+    return { drawing, ...(more !== drawing && { strong: more }) };
+  };
   /** What a set draws for a name. Text has no room in the small one, so only an illustration has places for it. */
   const drawn = {
-    icons: (name: string, icon: Entry) => {
-      const own = iconDrawing(icon), clear = icon.mark !== undefined, drawing = cut(own, clear), more = fitted(strong(own, 24, name), 24);
-      return { canvas: 24, drawing, ...(more !== drawing && { strong: more }), markAt: icon.markAt };
-    },
-    illustrations: (_: string, { slots, drawing, mark, markAt }: Entry) => ({ canvas: 144, slots, drawing: cut(drawing, mark !== undefined), markAt }),
+    icons: (name: string, icon: Entry) => ({ canvas: 24, ...both(iconDrawing(icon), 24, name, icon.mark !== undefined), markAt: icon.markAt }),
+    illustrations: (name: string, { slots, drawing, mark, markAt }: Entry) => ({ canvas: 144, slots, ...both(drawing, 144, name, mark !== undefined), markAt }),
   };
   /** A mark keeps its ring, because nobody knows yet what it will lie on. */
   const marked = ({ small, drawing, corner }: MarkEntry) => {
-    const ring = (small.match(/<[^>]*"page"[^>]*>/g) ?? []).join(''), more = ring + strong(small, 24);
-    return { 24: small, 144: drawing, ...(more !== small && { strong: more }), corner };
+    const own = { 24: small, 144: drawing };
+    const more = ([24, 144] as const).map(canvas => [canvas, (own[canvas].match(/<[^>]*"page"[^>]*>/g) ?? []).join('') + strong(own[canvas], canvas)] as const).filter(([canvas, text]) => text !== own[canvas]);
+    return { ...own, ...(more.length > 0 && { strong: Object.fromEntries(more) }), corner };
   };
   const sets = Object.keys(drawn) as (keyof typeof drawn)[];
   return {
     'theme.ts': themeModule(theme),
-    'marks.ts': `/** A small state that goes over any icon. */\nexport type Mark = ${union(Object.keys(marks))};\n\n/** Each mark for both canvases. */\nexport const marks: Record<Mark, Record<24 | 144, string> & { strong?: string; corner?: true }> = ${JSON.stringify(Object.fromEntries(Object.entries(marks).map(([name, mark]) => [name, from(`marks/${name}`, () => marked(mark))])))};\n`,
+    'marks.ts': `/** A small state that goes over any icon. */\nexport type Mark = ${union(Object.keys(marks))};\n\n/** Each mark for both canvases. */\nexport const marks: Record<Mark, Record<24 | 144, string> & { strong?: Partial<Record<24 | 144, string>>; corner?: true }> = ${JSON.stringify(Object.fromEntries(Object.entries(marks).map(([name, mark]) => [name, from(`marks/${name}`, () => marked(mark))])))};\n`,
     ...Object.fromEntries(sets.flatMap(set => [
       ...names.map(name => [`${set}/${name}.ts`, `import type { Drawing } from '../../draw.ts';\n\nconst drawing: Drawing = ${JSON.stringify(from(`${set}/${name}`, () => drawn[set](name, icons[name]!)))};\nexport default drawing;\n`]),
       ...old.map(([was, name]) => [`${set}/${was}.ts`, `import drawing from './${name}.ts';\n\n/** @deprecated The icon is now named \`${name}\`. */\nexport default drawing;\n`]),

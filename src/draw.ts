@@ -39,7 +39,7 @@ export interface DrawOptions extends PaintOptions {
   mark?: Mark;
   /** `soft` gives every area a slight gradient. Left out, the drawing is flat. */
   finish?: 'flat' | 'soft';
-  /** `more` puts a line round the pale parts of an icon, for a white page. It changes nothing in dusk or in an illustration. */
+  /** `more` puts a line round the pale parts of a drawing, for a white page. It changes nothing in dusk. */
   contrast?: 'more';
   /** The colour behind the drawing, for the ring that keeps a mark clear of it. Left out, it is the page colour of the theme. */
   page?: string;
@@ -61,10 +61,10 @@ function painted(icon: Drawing, { mark, finish, contrast, ...options }: DrawOpti
   if (mark !== undefined && !Object.hasOwn(marks, mark)) throw new RangeError(`no mark is named "${mark}"`);
   if (finish !== undefined && finish !== 'flat' && finish !== 'soft') throw new RangeError(`no finish is named "${finish}"`);
   if (contrast !== undefined && contrast !== 'more') throw new RangeError(`no contrast is named "${contrast}"`);
-  const { canvas, markAt } = icon, more = contrast && canvas === 24 && options.theme !== 'dusk';
+  const { canvas, markAt } = icon, more = contrast && options.theme !== 'dusk';
   const drawing = more && icon.strong || icon.drawing;
   const sign = mark && marks[mark];
-  const over = sign ? placed(more && sign.strong || sign[canvas], canvas, sign.corner && markAt) : '';
+  const over = sign ? placed(more && sign.strong?.[canvas] || sign[canvas], canvas, sign.corner && markAt) : '';
   return applyPaint((bars ? drawing : drawing.replace(/<[a-z]+ data-slot="[^>]*\/>/g, '')) + over, { ...options, soft: finish === 'soft', contrast: Boolean(more) });
 }
 

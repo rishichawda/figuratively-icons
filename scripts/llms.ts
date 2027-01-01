@@ -24,7 +24,7 @@ export function llms(all: Record<string, Icon>, written: Record<string, { use: s
 - Put a label next to the drawing.
 - Finished files: \`figuratively-icons/svg/<set>/<theme>/<name>.svg\`. Themes: light, dusk, mono.
 - From code: \`import { svg } from 'figuratively-icons'; svg('truck', { theme: 'dusk', hue: 'green', size: 96, title: 'Delivery' })\` gives the illustration, and \`svg('truck', { set: 'icons' })\` the icon.
-- Without any options, a drawing is flat and has the colours of the real thing. \`hue\` (blue, violet, green, rose, amber, steel) turns the whole drawing into one tone. \`skin\` (light, medium-light, medium, medium-dark, dark) gives every person the same skin. \`finish: 'soft'\` adds a slight shading. \`contrast: 'more'\` puts a darker line round pale parts of the set \`icons\` on a light page.
+- Without any options, a drawing is flat and has the colours of the real thing. \`hue\` (blue, violet, green, rose, amber, steel) turns the whole drawing into one tone. \`skin\` (light, medium-light, medium, medium-dark, dark) gives every person the same skin. \`finish: 'soft'\` adds a slight shading. \`contrast: 'more'\` gives pale parts a darker outline on a light page.
 - One drawing in an app: \`import truck from 'figuratively-icons/icons/truck'\` or \`import truck from 'figuratively-icons/illustrations/truck'\`, then \`import { svg } from 'figuratively-icons/draw'; svg(truck)\`. Without a size, an icon is 24 px and an illustration 96 px.
 - There are no arrows, menu symbols, actions or brand marks.
 

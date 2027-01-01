@@ -26,7 +26,7 @@ test('svg gives a finished file in every theme', () => {
 test('both sets have the same names and definitions, each with a drawing, a canvas, a line and a size of its own', () => {
   assert.deepEqual(Object.keys(illustrations), names);
   for (const name of names) {
-    const { canvas: small, drawing: simple, strong: _s, ...icon } = icons[name], { canvas: large, drawing: full, slots: _, ...illustration } = illustrations[name];
+    const { canvas: small, drawing: simple, strong: _s, ...icon } = icons[name], { canvas: large, drawing: full, strong: _t, slots: _, ...illustration } = illustrations[name];
     assert.deepEqual([small, large], [24, 144], name);
     assert.notEqual(simple, full, name);
     // an icon has no room for text, so it has no `slots`
@@ -85,10 +85,13 @@ test('soft shades every area with a gradient of its own colours, and leaves line
   assert.equal(svg('person', { finish: 'flat' }), svg('person'));
 });
 
-test('contrast draws lines in a small icon on a white page, and nowhere else', () => {
-  for (const theme of ['light', 'mono'] as const) assert.notEqual(svg('truck', { set: 'icons', theme, contrast: 'more' }), svg('truck', { set: 'icons', theme }));
-  assert.equal(svg('truck', { set: 'icons', theme: 'dusk', contrast: 'more' }), svg('truck', { set: 'icons', theme: 'dusk' }));
-  assert.equal(svg('truck', { contrast: 'more' }), svg('truck'));
+test('contrast draws lines on a white page, in both sets and round a mark, and changes nothing in dusk', () => {
+  for (const set of SETS) for (const mark of [undefined, 'warning'] as const) {
+    for (const theme of ['light', 'mono'] as const) assert.notEqual(svg('truck', { set, theme, mark, contrast: 'more' }), svg('truck', { set, theme, mark }));
+    assert.equal(svg('truck', { set, theme: 'dusk', mark, contrast: 'more' }), svg('truck', { set, theme: 'dusk', mark }));
+  }
+  const over = (set: 'icons' | 'illustrations'): string => svg('music', { set, mark: 'warning', contrast: 'more' }).replace(svg('music', { set, contrast: 'more' }).replace('</svg>', ''), '');
+  for (const set of SETS) assert.ok(over(set).includes(paint('amber.d')), `the line of the mark in ${set}`);
 });
 
 test('page is the colour of the ring round a mark, and cannot add markup', () => {
@@ -240,7 +243,7 @@ test('an app that draws one name ships that drawing only', async () => {
     const drawn = SETS.flatMap(own => names.filter(name => code.includes({ icons, illustrations }[own][name].drawing)).map(name => `${own}/${name}`));
     assert.deepEqual(drawn, [`${set}/truck`]);
     const size = gzipSync(code).length;
-    assert.ok(size < 6400, `${set}: ${size} bytes`);
+    assert.ok(size < 6600, `${set}: ${size} bytes`);
   }
 });
 

@@ -58,7 +58,7 @@ svg(truck, { hue: 'green' });                              // the whole drawing 
 | `hue` | `blue`, `violet`, `green`, `rose`, `amber`, `steel` | one tone in place of the drawing's own colours |
 | `skin` | `light`, `medium-light`, `medium`, `medium-dark`, `dark` | the same skin for every person and hand |
 | `finish` | `flat`, `soft` | `soft` adds a slight shading |
-| `contrast` | `more` | a darker line round pale parts, for `icons` on a light page |
+| `contrast` | `more` | a darker outline for pale parts, on a light page |
 | `mark` | see [Variants and marks](#variants-and-marks) | a small state over the drawing |
 | `page` | a colour such as `#F6C453` | the ring round a `mark`, on a page that is not white or dark |
 | `size`, `title` | px, text | the size, and the name for screen readers |
