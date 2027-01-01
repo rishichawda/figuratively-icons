@@ -1,0 +1,16 @@
+{
+  "area": "health",
+  "standsFor": "genes, or inherited traits",
+  "use": "Label genetics, ancestry or a test that reads genes. For a sample on its way to the lab, use `test-tube`.",
+  "mustShow": "two strands twisting with rungs",
+  "moves": "rungs",
+  "not": {
+    "link": "strands and rungs"
+  },
+  "tags": [
+    "genetics",
+    "genome",
+    "biology",
+    "heredity"
+  ]
+}

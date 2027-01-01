@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "keeping others safe from what you carry",
+  "use": "Use it for infection control, clean air at work or surgery. For protection of a system, use `shield`.",
+  "mustShow": "pleated mask with ear loops",
+  "moves": "the pleats",
+  "not": {
+    "theatre-masks": "for health, not a play",
+    "shield": "worn on the face"
+  },
+  "tags": [
+    "surgical mask",
+    "infection control",
+    "hygiene mask",
+    "respirator"
+  ]
+}

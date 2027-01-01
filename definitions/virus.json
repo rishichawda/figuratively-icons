@@ -1,0 +1,17 @@
+{
+  "area": "health",
+  "standsFor": "an infectious agent",
+  "use": "Show an infection, an outbreak or malware on a computer. A mistake that developers made themselves is `bug`.",
+  "mustShow": "ball with knobbed spikes",
+  "moves": "spots",
+  "not": {
+    "bug": "an infection, not a software fault",
+    "sun": "knobs on spikes"
+  },
+  "tags": [
+    "pathogen",
+    "infection",
+    "malware",
+    "microbe"
+  ]
+}
