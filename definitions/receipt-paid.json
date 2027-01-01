@@ -1,0 +1,15 @@
+{
+  "variantOf": "receipt",
+  "differsBy": "state",
+  "mark": "check",
+  "standsFor": "a bill that is settled",
+  "use": "Use it for money received, a closed invoice or an expense that was approved. For a bill in general, use `receipt`.",
+  "mustShow": "receipt with the check mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "invoice paid",
+    "settled",
+    "expense approved"
+  ]
+}

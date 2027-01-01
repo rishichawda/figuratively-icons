@@ -1,0 +1,16 @@
+{
+  "area": "money",
+  "standsFor": "what was bought and what is owed or paid",
+  "use": "Mark an invoice, a proof of purchase or an expense claim. It fits the step after payment, when the customer gets a record.",
+  "mustShow": "paper with a zigzag end, item lines and a total",
+  "moves": "the total",
+  "not": {
+    "document": "zigzag end and a total"
+  },
+  "tags": [
+    "invoice",
+    "bill",
+    "purchase",
+    "expense"
+  ]
+}

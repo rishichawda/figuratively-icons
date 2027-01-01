@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 42a5 5 0 0 1 5-5h82v70H13a5 5 0 0 1-5-5V86a14 14 0 0 0 0-28z" fill="amber" stroke="amber" stroke-width="2.604" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <path d="M95 37h36a5 5 0 0 1 5 5v16a14 14 0 0 0 0 28v16a5 5 0 0 1-5 5H95z" fill="orange" stroke="orange" stroke-width="2.604" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)" class="act"/>
+  <rect x="106" y="58" width="16" height="5" rx="2.5" fill="cocoa.d" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <rect x="106" y="70" width="16" height="5" rx="2.5" fill="cocoa.d" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <rect x="106" y="82" width="16" height="5" rx="2.5" fill="cocoa.d" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <circle cx="95" cy="47" r="2.5" fill="paper" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <circle cx="95" cy="59" r="2.5" fill="paper" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <circle cx="95" cy="71" r="2.5" fill="paper" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <circle cx="95" cy="83" r="2.5" fill="paper" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <circle cx="95" cy="95" r="2.5" fill="paper" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <rect x="30" y="69" width="36" height="6" rx="3" fill="cocoa.d" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <rect x="30" y="84" width="24" height="7" rx="3.5" fill="cocoa.d" transform="matrix(0.939 -0.1996 0.1996 0.939 -9.8604 18.8813)"/>
+  <g transform="rotate(-12 72 72)">
+    <path d="M36.7 53H65.3Q69.5 53 69.5 57.2V57.3Q69.5 61.5 65.3 61.5H36.7Q32.5 61.5 32.5 57.3V57.2Q32.5 53 36.7 53Z" fill="cocoa.d"/>
+    <path d="M81.6 52.92Q82 52 82.4 52.92L83.8 56.08Q84.2 57 85.2 57.09L88.5 57.41Q89.5 57.5 88.75 58.16L86.25 60.34Q85.5 61 85.72 61.98L86.48 65.32Q86.7 66.3 85.84 65.79L82.86 64.01Q82 63.5 81.14 64.01L78.16 65.79Q77.3 66.3 77.52 65.32L78.28 61.98Q78.5 61 77.75 60.34L75.25 58.16Q74.5 57.5 75.5 57.41L78.8 57.09Q79.8 57 80.2 56.08Z" fill="orange.d"/>
+  </g>
+</svg>

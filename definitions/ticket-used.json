@@ -1,0 +1,15 @@
+{
+  "variantOf": "ticket",
+  "differsBy": "state",
+  "mark": "check",
+  "standsFor": "an entry that was checked",
+  "use": "Use it for a guest who is inside, a voucher that was redeemed or a trip that has begun. For a valid entry, use `ticket`.",
+  "mustShow": "ticket with the check mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "redeemed",
+    "admitted",
+    "scanned ticket"
+  ]
+}

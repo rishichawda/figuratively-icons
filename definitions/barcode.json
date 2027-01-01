@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "a number a scanner can read",
+  "use": "Show a product code, a tracking number or a label on a shelf. For a code that opens a link, use `qr-code`.",
+  "mustShow": "label with upright bars and digits",
+  "moves": "the bars",
+  "not": {
+    "qr-code": "a number, not a link",
+    "barcode-scanner": "the label, not the reader"
+  },
+  "tags": [
+    "product code",
+    "ean",
+    "sku",
+    "tracking number"
+  ]
+}

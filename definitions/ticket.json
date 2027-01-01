@@ -1,0 +1,17 @@
+{
+  "area": "money",
+  "standsFor": "the right to enter or be served once",
+  "use": "Show admission to an event, a train fare or a support case with a number. It is used once and then it is spent.",
+  "mustShow": "slip with notched sides and a tear line",
+  "moves": "stub",
+  "not": {
+    "banknote": "notches and a tear line",
+    "price-tag": "no string"
+  },
+  "tags": [
+    "event",
+    "pass",
+    "admission",
+    "support ticket"
+  ]
+}

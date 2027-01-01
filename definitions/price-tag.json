@@ -1,0 +1,15 @@
+{
+  "area": "money",
+  "standsFor": "the price or label of one item",
+  "use": "Show the price of a product, a discount or a label that sorts items. It also suits a pricing page or a category filter.",
+  "mustShow": "tag with a hole and string",
+  "moves": "string",
+  "not": {
+    "ticket": "a string and a pointed end, stays with the item"
+  },
+  "tags": [
+    "price",
+    "label",
+    "offer"
+  ]
+}

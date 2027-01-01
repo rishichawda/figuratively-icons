@@ -1,0 +1,16 @@
+{
+  "variantOf": "price-tag",
+  "differsBy": "state",
+  "standsFor": "a lower price than before",
+  "use": "Use it for a sale, a voucher or a special offer. For the normal price, use `price-tag`.",
+  "mustShow": "tag with a percent sign",
+  "moves": "the percent sign",
+  "not": {},
+  "tags": [
+    "discount",
+    "sale",
+    "percent off",
+    "special offer",
+    "voucher"
+  ]
+}

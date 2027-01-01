@@ -1,0 +1,15 @@
+{
+  "variantOf": "receipt",
+  "differsBy": "state",
+  "mark": "warning",
+  "standsFor": "a bill that should have been paid",
+  "use": "Use it for a late payment, a reminder or an amount in dispute. For a bill in general, use `receipt`.",
+  "mustShow": "receipt with the warning mark",
+  "moves": "the mark",
+  "not": {},
+  "tags": [
+    "invoice overdue",
+    "payment reminder",
+    "unpaid"
+  ]
+}
