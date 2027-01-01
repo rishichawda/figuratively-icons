@@ -1,0 +1,39 @@
+---
+import Art from '../../components/Art.astro';
+import Take from '../../components/Take.astro';
+import differs from '../../data/differs.json';
+import Shell from '../../layouts/Shell.astro';
+import { THEMES, above, again, areas, art, data, defaults, drawingOf, skinned, icons, illustrations, markAt, names, sentence, sets, storeOf, written, type IconName, type Mark } from '../../lib/pack.ts';
+import * as show from '../../scripts/show.js';
+
+export const getStaticPaths = () => names.map(name => ({ params: { name }, props: { name } }));
+const { name } = Astro.props as { name: IconName };
+const { area, standsFor, mustShow, not, differsBy } = icons[name], { slots } = illustrations[name];
+const title = (areas as Record<string, string>)[area]!, parent = above(name);
+const first = show.root(data.icons, name) as IconName, family = show.family(data.icons, first) as IconName[];
+/** The icons it can be confused with. The reason belongs to the icon whose definition has it. */
+const alike = [
+  ...Object.entries(not).map(([other, why]) => [other, `What sets ${name} apart: ${why}`]),
+  ...names.filter(other => name in icons[other].not && !(other in not)).map(other => [other, `What sets it apart: ${icons[other].not[name]}`]),
+] as [IconName, string][];
+const near = defaults.filter(other => icons[other].area === area && other !== first);
+const use = written[name]!.use.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/`([^`]+)`/g, '<a href="../$1/">$1</a>');
+---
+<Shell title={`${name} icon: ${standsFor}`} description={`${sentence(standsFor)}, drawn as ${mustShow}. Take it as a free SVG or PNG, small or large, in light, dark or grey.`} depth={2}>
+<main id="top">
+<section class="zone icon" data-view="one" aria-label={name}><div class="result"><div class="see">
+{sets.toReversed().map(({ id, shown }) => <Fragment set:html={show.stage(drawingOf(name, undefined, id), { set: id, theme: 'light', sizes: shown })} />)}
+<div class="means"><h1>{name}</h1><p><strong>{sentence(standsFor)}</strong></p><p set:html={use} />
+{parent && <p>This is a variant of <a href={`../${parent}/`}>{parent}</a>, the same thing {differs[differsBy!]}.</p>}
+{slots?.length ? <p>You can write <a href="../../use/#javascript">your own words</a> on the illustration{slots.length === 1 ? '' : `, in ${slots.length} places`}.</p> : ''}
+<p><a href={`../../#${name}`}>Try it in a sentence</a></p><noscript>{sets.map(set => <p>{set.one} as SVG: {THEMES.map((theme, i) => <Fragment>{i ? ', ' : ''}<a href={`../../svg/${set.id}/${theme}/${name}.svg`} download={`${name}-${theme}.svg`}>{theme}</a></Fragment>)}</p>)}</noscript></div></div></div>
+<Take base="../../" one skin={skinned(name)} code={show.code('react', [{ name, word: name.replace(/-/g, ' ') }], 'light')} marks={show.marked(name, { marks: data.marks, art: again, at: (mark: Mark) => markAt(name, mark) })} variants={show.variants(name, { icons: data.icons, art, folder: '../', current: 'page' })} /></section>
+<div class="more">
+{family.length > 1 && <section class="variants"><h2>{first} and its variants</h2><ul>{family.map(other => <li><a href={`../${other}/`} aria-current={other === name ? 'page' : undefined}><Art name={other} /><strong>{other}</strong><span>{sentence(icons[other].standsFor)}</span></a></li>)}</ul></section>}
+{alike.length > 0 && <section><h2>Easy to mix up with</h2><ul class="unlike">{alike.map(([other, why]) => <li><a href={`../${other}/`}><Art name={other} /><span><strong>{other}</strong>{why}</span></a></li>)}</ul></section>}
+<section><h2>More in <a href={`../../areas/${area}/`}>{title}</a></h2><ul class="near">{near.map(other => <li><a href={`../${other}/`}><Art name={other} /><span>{other}</span></a></li>)}</ul><p><a href={`../../#area-${area}`}>See them with all the other icons</a></p></section>
+</div>
+</main>
+<svg hidden set:html={storeOf(name)} />
+</Shell>
+<script>import '../../scripts/icon.js';</script>
