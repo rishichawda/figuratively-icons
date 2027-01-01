@@ -1,0 +1,17 @@
+{
+  "variantOf": "fingerprint",
+  "differsBy": "state",
+  "standsFor": "an identity check in progress",
+  "use": "Show the moment a finger is on the reader, as in a phone login or a border control. The method in general is `fingerprint`.",
+  "mustShow": "ridged print in a scan frame",
+  "moves": "a ridge",
+  "not": {
+    "qr-code": "a person is read, not a printed code"
+  },
+  "tags": [
+    "scan",
+    "touch id",
+    "biometric login",
+    "reader"
+  ]
+}

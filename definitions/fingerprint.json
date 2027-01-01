@@ -1,0 +1,16 @@
+{
+  "area": "security",
+  "standsFor": "proof that it is really this person",
+  "use": "Show a login by touch, a forensic match or an identity check on the body itself. It fits a second factor in a sign-in flow.",
+  "mustShow": "ridged print",
+  "moves": "a ridge",
+  "not": {
+    "id-card": "the body itself, not a card"
+  },
+  "tags": [
+    "biometric",
+    "identity",
+    "touch id",
+    "verify"
+  ]
+}

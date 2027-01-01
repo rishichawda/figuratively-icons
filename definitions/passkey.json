@@ -1,0 +1,17 @@
+{
+  "area": "security",
+  "standsFor": "sign-in with a device in place of a password",
+  "use": "Use it where a phone or laptop proves who someone is by touch or face, with nothing to type. For the touch alone, use `fingerprint`. For a typed secret, use `password`.",
+  "mustShow": "key with a fingerprint in its head",
+  "moves": "the fingerprint",
+  "not": {
+    "key": "the print in its head ties it to a person",
+    "fingerprint": "a key made from it, not the check itself"
+  },
+  "tags": [
+    "passwordless",
+    "webauthn",
+    "fido",
+    "device sign-in"
+  ]
+}
