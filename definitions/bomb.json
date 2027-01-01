@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "something that will go wrong soon",
+  "use": "Use it for a risk with a deadline, a danger that was found in time or a problem left too long. For a risk in general, use `warning`. For an update that breaks others, use `breaking-change`.",
+  "mustShow": "round bomb with a burning fuse",
+  "moves": "the burning end",
+  "not": {
+    "warning": "it has a deadline",
+    "fire": "not yet, but soon"
+  },
+  "tags": [
+    "time bomb",
+    "explosive",
+    "ticking",
+    "defuse"
+  ]
+}

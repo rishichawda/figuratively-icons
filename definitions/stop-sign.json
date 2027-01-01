@@ -1,0 +1,18 @@
+{
+  "area": "signs",
+  "standsFor": "do not go on",
+  "use": "Put it where a process must halt, such as a failed check or a banned action. If people may continue with care, use `warning`.",
+  "mustShow": "red octagon with a white bar",
+  "moves": "bar",
+  "not": {
+    "warning": "do not go",
+    "traffic-light": "always stop"
+  },
+  "tags": [
+    "halt",
+    "blocked",
+    "forbidden",
+    "error",
+    "cancelled"
+  ]
+}

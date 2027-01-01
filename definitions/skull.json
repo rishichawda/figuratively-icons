@@ -1,0 +1,17 @@
+{
+  "area": "signs",
+  "standsFor": "deadly, or no longer alive",
+  "use": "Show poison, a deadly danger or a project that has ended. For a risk to watch, use `warning`. For an address that leads nowhere, use `link-broken`.",
+  "mustShow": "skull above two crossed bones",
+  "moves": "the skull",
+  "not": {
+    "warning": "the worst case",
+    "bone": "death, not the body"
+  },
+  "tags": [
+    "poison",
+    "toxic",
+    "deprecated",
+    "end of life"
+  ]
+}

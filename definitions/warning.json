@@ -1,0 +1,16 @@
+{
+  "area": "signs",
+  "standsFor": "a risk to watch for",
+  "use": "Put it beside a step that can cause harm or data loss if done carelessly. Say in the label what the danger is.",
+  "mustShow": "rounded triangle with an exclamation mark",
+  "moves": "mark",
+  "not": {
+    "stop-sign": "go with care"
+  },
+  "tags": [
+    "caution",
+    "alert",
+    "risk",
+    "danger"
+  ]
+}
