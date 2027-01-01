@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "one system telling another that something happened",
+  "use": "Use it where a service calls yours after an event, such as a payment that went through. If your side asks first, use `api`.",
+  "mustShow": "three open loops that hook into each other, each in its own colour",
+  "moves": "one loop",
+  "not": {
+    "api": "it is called when an event happens",
+    "link": "three open loops, not a chain"
+  },
+  "tags": [
+    "callback",
+    "event",
+    "trigger",
+    "notify"
+  ]
+}

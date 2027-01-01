@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "the part that steers all the others",
+  "use": "Use it for the scheduler of a cluster, an orchestrator or the settings service that tells other services what to do. For the machines it steers, use `cluster`.",
+  "mustShow": "control desk with sliders, wired to three boxes",
+  "moves": "the sliders",
+  "not": {
+    "sliders": "a desk that is wired to other machines",
+    "cluster": "the one in charge, not the group"
+  },
+  "tags": [
+    "orchestrator",
+    "scheduler",
+    "management layer",
+    "kubernetes master"
+  ]
+}

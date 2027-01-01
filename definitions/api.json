@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "the agreed way to call a service",
+  "use": "Label the contract between two services with it, on the line or box where requests cross. It also marks an API product or its reference documentation.",
+  "mustShow": "socket and plug about to join, with pins matching",
+  "moves": "contacts",
+  "not": {
+    "plug": "two matching halves",
+    "webhook": "you call it"
+  },
+  "tags": [
+    "interface",
+    "endpoint",
+    "integration",
+    "rest"
+  ]
+}
