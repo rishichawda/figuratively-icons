@@ -8,6 +8,8 @@ The versions follow [Semantic Versioning](https://semver.org). A new icon, varia
 
 Twenty-five icons have more search words, such as "send", "eat", "audit log" and "runbook".
 
+The text place of `folder-locked` now ends before the lock.
+
 ## 0.1.0-alpha.2
 
 The pictures in the README now show on npm.

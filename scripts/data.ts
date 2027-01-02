@@ -40,7 +40,7 @@ export function readMarks(): Record<string, MarkEntry> {
 
 /**
  * A complete icon. A variant takes its area from the icon it is a variant of.
- * One that is made with a mark takes the drawings too, and its moving part is the mark.
+ * One that is made with a mark takes the drawings too, and its moving part is the mark. It takes the text slots as well, unless it names its own.
  */
 export function resolve(name: string, own: Record<string, Entry>, marks: Record<string, MarkEntry>, below: string[] = []): Entry {
   const icon = own[name]!;
@@ -54,7 +54,8 @@ export function resolve(name: string, own: Record<string, Entry>, marks: Record<
   const put = (below: string, mark: string): string => `${below.replace(' class="act"', '')}<g class="act">${mark}</g>`;
   const { drawing, small, corner } = marks[icon.mark]!;
   const at = corner ? above.markAt : undefined;
-  return { ...whole, ...(above.slots && { slots: above.slots }), drawing: put(above.drawing, placed(drawing, 144, at)), ...(above.small && { small: put(above.small, placed(small, 24, at)) }) };
+  const slots = icon.slots ?? above.slots;
+  return { ...whole, ...(slots && { slots }), drawing: put(above.drawing, placed(drawing, 144, at)), ...(above.small && { small: put(above.small, placed(small, 24, at)) }) };
 }
 
 export function readIcons(): Record<string, Entry> {

@@ -11,5 +11,14 @@
     "private files",
     "restricted",
     "secure folder"
+  ],
+  "slots": [
+    {
+      "x": 22,
+      "y": 108,
+      "max": 74,
+      "anchor": "start",
+      "fill": "ink"
+    }
   ]
 }

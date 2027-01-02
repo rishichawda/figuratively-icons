@@ -182,6 +182,21 @@ test('each text slot has its bar, at its place on the canvas', () => {
   }
 });
 
+test('a corner mark leaves the whole width of a text slot free', () => {
+  for (const [name, icon] of entries) {
+    if (icon.mark === undefined || !marks[icon.mark]!.corner) continue;
+    const at = icons[icon.variantOf!]!.markAt ?? '';
+    // the gap of a corner mark: a circle of 22 round 117 117. Only the triangle of `warning` is wider, at its foot, where no icon has text
+    const x = at.includes('left') ? 27 : 117, y = at.includes('top') ? 27 : 117;
+    for (const [i, slot] of (icon.slots ?? []).entries()) {
+      const left = slot.anchor === 'middle' ? slot.x - slot.max / 2 : slot.x;
+      // the nearest point of the text, which is about 10 units high and stands on `y`
+      const near = Math.hypot(Math.max(left - x, 0, x - left - slot.max), Math.max(slot.y - 10 - y, 0, y - slot.y));
+      assert.ok(near >= 22, `${name}: the mark covers the end of slot ${i + 1}, so it needs \`slots\` of its own with a smaller max`);
+    }
+  }
+});
+
 test('an icon names a corner for marks only when it needs another one, and only corner marks say so', () => {
   for (const [name, icon] of entries) if (icon.markAt !== undefined) assert.ok(CORNERS.includes(icon.markAt), `${name}: ${icon.markAt}`);
   for (const [name, mark] of Object.entries(marks)) assert.ok(mark.corner === undefined || mark.corner === true, name);
