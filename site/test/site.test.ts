@@ -250,6 +250,12 @@ test('every page has the tab icon as SVG and as PNG, and the icon for a home scr
   assert.deepEqual([size(local['favicon.png']!), size(local['apple-touch-icon.png']!)], [[96, 96], [180, 180]]);
 });
 
+test('the picture of a shared link says the same line as the first page', () => {
+  const said = local['index.html']!.match(/<div class="hero"><p>([^<]+)<\/p>/)![1]!;
+  const alt = local['index.html']!.match(/<meta property="og:image:alt" content="([^"]+)"/)![1]!;
+  assert.ok(alt.includes(said), `"${alt}" does not say "${said}"`);
+});
+
 test('a link to any page shows the banner, in the size and the type that the page names', () => {
   const { homepage } = JSON.parse(readFileSync(new URL('../../package.json', import.meta.url), 'utf8')) as { homepage: string };
   for (const [path, html] of Object.entries(local)) if (path.endsWith('.html')) {
