@@ -1,0 +1,19 @@
+{
+  "area": "devices",
+  "standsFor": "a disk that several machines share",
+  "use": "Show shared folders, a home or office file server, or file storage that many machines open at once. For a disk inside one machine, use `hard-drive`. For files reached by address in a cloud, use `storage-bucket`.",
+  "mustShow": "case with drive bays on a network line",
+  "moves": "the lights",
+  "not": {
+    "hard-drive": "shared over a network, not inside one machine",
+    "server": "keeps files, does not run programs"
+  },
+  "tags": [
+    "nas",
+    "file server",
+    "file storage",
+    "shared drive",
+    "shared folder",
+    "nfs"
+  ]
+}

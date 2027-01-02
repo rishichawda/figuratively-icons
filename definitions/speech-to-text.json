@@ -1,0 +1,19 @@
+{
+  "area": "communication",
+  "standsFor": "spoken words written down",
+  "use": "Use it for dictation, subtitles, or a service that turns a recording into a transcript. For the recording itself, use `microphone`. For a text that is read out, use `text-to-speech`.",
+  "mustShow": "page where sound becomes lines of text, with a microphone",
+  "moves": "the last line of text",
+  "not": {
+    "text-to-speech": "from sound to text, not the other way",
+    "microphone": "the text, not the recording"
+  },
+  "tags": [
+    "transcription",
+    "transcribe",
+    "dictation",
+    "speech recognition",
+    "subtitles",
+    "transcript"
+  ]
+}

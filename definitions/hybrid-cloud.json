@@ -1,0 +1,17 @@
+{
+  "area": "software",
+  "standsFor": "one system, partly in the cloud and partly in your own building",
+  "use": "Use it when the same system runs on your own machines and on rented ones at the same time. If everything is rented, use `cloud-hosting`. If everything is in your own hall, use `data-center`.",
+  "mustShow": "server rows that reach from a building into a cloud",
+  "moves": "the lights on the cloud side",
+  "not": {
+    "cloud-hosting": "half of it stays in your own building",
+    "dedicated-line": "one system in two places, not the line between them"
+  },
+  "tags": [
+    "on-premises and cloud",
+    "multi cloud",
+    "outposts",
+    "hybrid"
+  ]
+}

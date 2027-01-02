@@ -53,851 +53,862 @@ import a50 from './icons/barn.ts';
 import a51 from './icons/barrel.ts';
 import a52 from './icons/baseball.ts';
 import a53 from './icons/basketball.ts';
-import a54 from './icons/bath.ts';
-import a55 from './icons/battery.ts';
-import a56 from './icons/battery-charging.ts';
-import a57 from './icons/battery-empty.ts';
-import a58 from './icons/battery-low.ts';
-import a59 from './icons/battery-low-charging.ts';
-import a60 from './icons/bear.ts';
-import a61 from './icons/bed.ts';
-import a62 from './icons/bed-bunk.ts';
-import a63 from './icons/bee.ts';
-import a64 from './icons/beehive.ts';
-import a65 from './icons/beer.ts';
-import a66 from './icons/bell.ts';
-import a67 from './icons/bell-notification.ts';
-import a68 from './icons/bell-off.ts';
-import a69 from './icons/bell-ringing.ts';
-import a70 from './icons/bicycle.ts';
-import a71 from './icons/binder.ts';
-import a72 from './icons/binoculars.ts';
-import a73 from './icons/biohazard.ts';
-import a74 from './icons/bird.ts';
-import a75 from './icons/blackboard.ts';
-import a76 from './icons/blender.ts';
-import a77 from './icons/blockchain.ts';
-import a78 from './icons/blood-bag.ts';
-import a79 from './icons/blueprint.ts';
-import a80 from './icons/bolt.ts';
-import a81 from './icons/bomb.ts';
-import a82 from './icons/bone.ts';
-import a83 from './icons/book.ts';
-import a84 from './icons/book-closed.ts';
-import a85 from './icons/book-stack.ts';
-import a86 from './icons/bookmark.ts';
-import a87 from './icons/bottle.ts';
-import a88 from './icons/bottle-empty.ts';
-import a89 from './icons/bottleneck.ts';
-import a90 from './icons/bow-tie.ts';
-import a91 from './icons/bowling.ts';
-import a92 from './icons/boxing-glove.ts';
-import a93 from './icons/brain.ts';
-import a94 from './icons/bread.ts';
-import a95 from './icons/bread-slice.ts';
-import a96 from './icons/breaking-change.ts';
-import a97 from './icons/bricks.ts';
-import a98 from './icons/bridge.ts';
-import a99 from './icons/bridge-broken.ts';
-import a100 from './icons/briefcase.ts';
-import a101 from './icons/broccoli.ts';
-import a102 from './icons/broom.ts';
-import a103 from './icons/browser.ts';
-import a104 from './icons/browser-error.ts';
-import a105 from './icons/browser-extension.ts';
-import a106 from './icons/browser-loading.ts';
-import a107 from './icons/browser-login.ts';
-import a108 from './icons/bucket.ts';
-import a109 from './icons/bucket-empty.ts';
-import a110 from './icons/bug.ts';
-import a111 from './icons/bug-fixed.ts';
-import a112 from './icons/bulb.ts';
-import a113 from './icons/bulb-unlit.ts';
-import a114 from './icons/bulldozer.ts';
-import a115 from './icons/burger.ts';
-import a116 from './icons/bus.ts';
-import a117 from './icons/bus-stop.ts';
-import a118 from './icons/butterfly.ts';
-import a119 from './icons/cable.ts';
-import a120 from './icons/cable-car.ts';
-import a121 from './icons/cache.ts';
-import a122 from './icons/cactus.ts';
-import a123 from './icons/cake.ts';
-import a124 from './icons/cake-slice.ts';
-import a125 from './icons/calculator.ts';
-import a126 from './icons/calendar.ts';
-import a127 from './icons/calendar-cancelled.ts';
-import a128 from './icons/calendar-done.ts';
-import a129 from './icons/calendar-locked.ts';
-import a130 from './icons/calendar-overdue.ts';
-import a131 from './icons/call.ts';
-import a132 from './icons/camera.ts';
-import a133 from './icons/camera-off.ts';
-import a134 from './icons/campfire.ts';
-import a135 from './icons/canary-release.ts';
-import a136 from './icons/candle.ts';
-import a137 from './icons/candle-unlit.ts';
-import a138 from './icons/candy.ts';
-import a139 from './icons/canoe.ts';
-import a140 from './icons/captcha.ts';
-import a141 from './icons/car.ts';
-import a142 from './icons/car-electric.ts';
-import a143 from './icons/car-front.ts';
-import a144 from './icons/car-taxi.ts';
-import a145 from './icons/caravan.ts';
-import a146 from './icons/card.ts';
-import a147 from './icons/card-declined.ts';
-import a148 from './icons/card-expired.ts';
-import a149 from './icons/carrot.ts';
-import a150 from './icons/cart.ts';
-import a151 from './icons/cart-full.ts';
-import a152 from './icons/cash-register.ts';
-import a153 from './icons/cassette.ts';
-import a154 from './icons/castle.ts';
-import a155 from './icons/castle-ruined.ts';
-import a156 from './icons/cat.ts';
-import a157 from './icons/certificate.ts';
-import a158 from './icons/certificate-expired.ts';
-import a159 from './icons/chair.ts';
-import a160 from './icons/charging-station.ts';
-import a161 from './icons/chart.ts';
-import a162 from './icons/chat.ts';
-import a163 from './icons/check-seal.ts';
-import a164 from './icons/checklist.ts';
-import a165 from './icons/checklist-done.ts';
-import a166 from './icons/checkpoint.ts';
-import a167 from './icons/cheese.ts';
-import a168 from './icons/chef.ts';
-import a169 from './icons/cherry.ts';
-import a170 from './icons/chess.ts';
-import a171 from './icons/chess-bishop.ts';
-import a172 from './icons/chess-king.ts';
-import a173 from './icons/chess-pawn.ts';
-import a174 from './icons/chess-queen.ts';
-import a175 from './icons/chess-rook.ts';
-import a176 from './icons/chicken.ts';
-import a177 from './icons/child.ts';
-import a178 from './icons/chip.ts';
-import a179 from './icons/chocolate.ts';
-import a180 from './icons/church.ts';
-import a181 from './icons/circuit-board.ts';
-import a182 from './icons/circuit-breaker.ts';
-import a183 from './icons/circuit-breaker-tripped.ts';
-import a184 from './icons/city.ts';
-import a185 from './icons/clapperboard.ts';
-import a186 from './icons/cleaner.ts';
-import a187 from './icons/clock.ts';
-import a188 from './icons/cloud.ts';
-import a189 from './icons/cloud-hosting.ts';
-import a190 from './icons/cloud-offline.ts';
-import a191 from './icons/cloud-synced.ts';
-import a192 from './icons/clover.ts';
-import a193 from './icons/cluster.ts';
-import a194 from './icons/cluster-warning.ts';
-import a195 from './icons/code.ts';
-import a196 from './icons/code-review.ts';
-import a197 from './icons/code-tangled.ts';
-import a198 from './icons/coffee.ts';
-import a199 from './icons/coffee-empty.ts';
-import a200 from './icons/coins.ts';
-import a201 from './icons/cold-start.ts';
-import a202 from './icons/community.ts';
-import a203 from './icons/compass.ts';
-import a204 from './icons/component.ts';
-import a205 from './icons/container.ts';
-import a206 from './icons/container-open.ts';
-import a207 from './icons/container-stack.ts';
-import a208 from './icons/contract.ts';
-import a209 from './icons/control-plane.ts';
-import a210 from './icons/control-tower.ts';
-import a211 from './icons/conveyor.ts';
-import a212 from './icons/cookie.ts';
-import a213 from './icons/cookie-consent.ts';
-import a214 from './icons/cooking-pot.ts';
-import a215 from './icons/corn.ts';
-import a216 from './icons/cow.ts';
-import a217 from './icons/crab.ts';
-import a218 from './icons/crane.ts';
-import a219 from './icons/croissant.ts';
-import a220 from './icons/cron-job.ts';
-import a221 from './icons/crowd.ts';
-import a222 from './icons/crown.ts';
-import a223 from './icons/crutches.ts';
-import a224 from './icons/crystal-ball.ts';
-import a225 from './icons/cupcake.ts';
-import a226 from './icons/cutlery.ts';
-import a227 from './icons/dam.ts';
-import a228 from './icons/dashboard.ts';
-import a229 from './icons/data-catalog.ts';
-import a230 from './icons/data-center.ts';
-import a231 from './icons/data-lake.ts';
-import a232 from './icons/data-privacy.ts';
-import a233 from './icons/data-stream.ts';
-import a234 from './icons/data-stream-stopped.ts';
-import a235 from './icons/data-table.ts';
-import a236 from './icons/data-warehouse.ts';
-import a237 from './icons/database.ts';
-import a238 from './icons/database-locked.ts';
-import a239 from './icons/database-replica.ts';
-import a240 from './icons/database-search.ts';
-import a241 from './icons/database-verified.ts';
-import a242 from './icons/database-warning.ts';
-import a243 from './icons/desk.ts';
-import a244 from './icons/desktop.ts';
-import a245 from './icons/dice.ts';
-import a246 from './icons/digital-twin.ts';
-import a247 from './icons/dna.ts';
-import a248 from './icons/dns.ts';
-import a249 from './icons/doctor.ts';
-import a250 from './icons/document.ts';
-import a251 from './icons/document-approved.ts';
-import a252 from './icons/document-code.ts';
-import a253 from './icons/document-locked.ts';
-import a254 from './icons/document-rejected.ts';
-import a255 from './icons/document-stack.ts';
-import a256 from './icons/dog.ts';
-import a257 from './icons/dolphin.ts';
-import a258 from './icons/domino.ts';
-import a259 from './icons/donut.ts';
-import a260 from './icons/donut-bitten.ts';
-import a261 from './icons/door.ts';
-import a262 from './icons/door-open.ts';
-import a263 from './icons/dress.ts';
-import a264 from './icons/drill.ts';
-import a265 from './icons/drill-down.ts';
-import a266 from './icons/driver.ts';
-import a267 from './icons/drone.ts';
-import a268 from './icons/drop.ts';
-import a269 from './icons/drum.ts';
-import a270 from './icons/duck.ts';
-import a271 from './icons/dumbbell.ts';
-import a272 from './icons/ear.ts';
-import a273 from './icons/earbuds.ts';
-import a274 from './icons/easel.ts';
-import a275 from './icons/edge-server.ts';
-import a276 from './icons/egg.ts';
-import a277 from './icons/egg-cracked.ts';
-import a278 from './icons/egg-fried.ts';
-import a279 from './icons/elephant.ts';
-import a280 from './icons/elevator.ts';
-import a281 from './icons/elevator-open.ts';
-import a282 from './icons/emergency-exit.ts';
-import a283 from './icons/engine.ts';
-import a284 from './icons/eraser.ts';
-import a285 from './icons/event-bus.ts';
-import a286 from './icons/event-log.ts';
-import a287 from './icons/excavator.ts';
-import a288 from './icons/eye.ts';
-import a289 from './icons/eye-closed.ts';
-import a290 from './icons/face-mask.ts';
-import a291 from './icons/factory.ts';
-import a292 from './icons/failover.ts';
-import a293 from './icons/fan.ts';
-import a294 from './icons/farmer.ts';
-import a295 from './icons/feather.ts';
-import a296 from './icons/fence.ts';
-import a297 from './icons/ferris-wheel.ts';
-import a298 from './icons/ferry.ts';
-import a299 from './icons/film-reel.ts';
-import a300 from './icons/fingerprint.ts';
-import a301 from './icons/fingerprint-scan.ts';
-import a302 from './icons/fire.ts';
-import a303 from './icons/fire-engine.ts';
-import a304 from './icons/fire-extinguisher.ts';
-import a305 from './icons/firefighter.ts';
-import a306 from './icons/firewall.ts';
-import a307 from './icons/firewall-breached.ts';
-import a308 from './icons/firework.ts';
-import a309 from './icons/first-aid.ts';
-import a310 from './icons/fish.ts';
-import a311 from './icons/fishing-rod.ts';
-import a312 from './icons/flag.ts';
-import a313 from './icons/flag-finish.ts';
-import a314 from './icons/flashlight.ts';
-import a315 from './icons/flask.ts';
-import a316 from './icons/flask-reaction.ts';
-import a317 from './icons/floppy-disk.ts';
-import a318 from './icons/flowchart.ts';
-import a319 from './icons/flower.ts';
-import a320 from './icons/flower-wilted.ts';
-import a321 from './icons/flute.ts';
-import a322 from './icons/flywheel.ts';
-import a323 from './icons/fog.ts';
-import a324 from './icons/folder.ts';
-import a325 from './icons/folder-locked.ts';
-import a326 from './icons/folder-open.ts';
-import a327 from './icons/football.ts';
-import a328 from './icons/forklift.ts';
-import a329 from './icons/form.ts';
-import a330 from './icons/fountain.ts';
-import a331 from './icons/french-fries.ts';
-import a332 from './icons/fridge.ts';
-import a333 from './icons/fridge-open.ts';
-import a334 from './icons/frog.ts';
-import a335 from './icons/fuel-pump.ts';
-import a336 from './icons/function.ts';
-import a337 from './icons/funnel.ts';
-import a338 from './icons/galaxy.ts';
-import a339 from './icons/game-controller.ts';
-import a340 from './icons/garage.ts';
-import a341 from './icons/garbage-truck.ts';
-import a342 from './icons/gate.ts';
-import a343 from './icons/gateway.ts';
-import a344 from './icons/gauge.ts';
-import a345 from './icons/gauge-high.ts';
-import a346 from './icons/gauge-low.ts';
-import a347 from './icons/gavel.ts';
-import a348 from './icons/gear.ts';
-import a349 from './icons/gear-pair.ts';
-import a350 from './icons/gem.ts';
-import a351 from './icons/generator.ts';
-import a352 from './icons/ghost.ts';
-import a353 from './icons/gift.ts';
-import a354 from './icons/gift-open.ts';
-import a355 from './icons/git-branch.ts';
-import a356 from './icons/git-branch-conflict.ts';
-import a357 from './icons/git-branch-merged.ts';
-import a358 from './icons/git-commit.ts';
-import a359 from './icons/glasses.ts';
-import a360 from './icons/globe.ts';
-import a361 from './icons/globe-network.ts';
-import a362 from './icons/glove.ts';
-import a363 from './icons/glove-leather.ts';
-import a364 from './icons/glove-leather-pair.ts';
-import a365 from './icons/glove-pair.ts';
-import a366 from './icons/gold-bar.ts';
-import a367 from './icons/golf.ts';
-import a368 from './icons/graduation-cap.ts';
-import a369 from './icons/grapes.ts';
-import a370 from './icons/graphics-card.ts';
-import a371 from './icons/greenhouse.ts';
-import a372 from './icons/guardrail.ts';
-import a373 from './icons/guitar.ts';
-import a374 from './icons/hammer.ts';
-import a375 from './icons/hammer-nail.ts';
-import a376 from './icons/hand.ts';
-import a377 from './icons/hand-pointing.ts';
-import a378 from './icons/hand-truck.ts';
-import a379 from './icons/handbag.ts';
-import a380 from './icons/handcuffs.ts';
-import a381 from './icons/handshake.ts';
-import a382 from './icons/hard-drive.ts';
-import a383 from './icons/hard-hat.ts';
-import a384 from './icons/hat.ts';
-import a385 from './icons/headphones.ts';
-import a386 from './icons/headphones-muted.ts';
-import a387 from './icons/headset.ts';
-import a388 from './icons/hearing-aid.ts';
-import a389 from './icons/heart.ts';
-import a390 from './icons/heart-broken.ts';
-import a391 from './icons/heatmap.ts';
-import a392 from './icons/helicopter.ts';
-import a393 from './icons/hockey.ts';
-import a394 from './icons/home.ts';
-import a395 from './icons/home-solar.ts';
-import a396 from './icons/honey-pot.ts';
-import a397 from './icons/hook.ts';
-import a398 from './icons/horse.ts';
-import a399 from './icons/horseshoe.ts';
-import a400 from './icons/hospital.ts';
-import a401 from './icons/hospital-bed.ts';
-import a402 from './icons/hot-air-balloon.ts';
-import a403 from './icons/hotel.ts';
-import a404 from './icons/hourglass.ts';
-import a405 from './icons/hourglass-finished.ts';
-import a406 from './icons/house-of-cards.ts';
-import a407 from './icons/human-in-the-loop.ts';
-import a408 from './icons/ice-cream.ts';
-import a409 from './icons/ice-skate.ts';
-import a410 from './icons/iceberg.ts';
-import a411 from './icons/id-card.ts';
-import a412 from './icons/image-recognition.ts';
-import a413 from './icons/inbox.ts';
-import a414 from './icons/inbox-empty.ts';
-import a415 from './icons/infinity.ts';
-import a416 from './icons/iron.ts';
-import a417 from './icons/island.ts';
-import a418 from './icons/kanban-board.ts';
-import a419 from './icons/kettle.ts';
-import a420 from './icons/key.ts';
-import a421 from './icons/key-card.ts';
-import a422 from './icons/key-expired.ts';
-import a423 from './icons/key-pair.ts';
-import a424 from './icons/keyboard.ts';
-import a425 from './icons/kidney.ts';
-import a426 from './icons/kiosk.ts';
-import a427 from './icons/kite.ts';
-import a428 from './icons/knowledge-graph.ts';
-import a429 from './icons/ladder.ts';
-import a430 from './icons/lamp.ts';
-import a431 from './icons/lamp-unlit.ts';
-import a432 from './icons/laptop.ts';
-import a433 from './icons/laptop-closed.ts';
-import a434 from './icons/laptop-code.ts';
-import a435 from './icons/lawyer.ts';
-import a436 from './icons/layers.ts';
-import a437 from './icons/leaf.ts';
-import a438 from './icons/lectern.ts';
-import a439 from './icons/legacy-system.ts';
-import a440 from './icons/lemon.ts';
-import a441 from './icons/lemon-slice.ts';
-import a442 from './icons/licence.ts';
-import a443 from './icons/life-buoy.ts';
-import a444 from './icons/lighthouse.ts';
-import a445 from './icons/lightning.ts';
-import a446 from './icons/line-chart.ts';
-import a447 from './icons/line-chart-falling.ts';
-import a448 from './icons/link.ts';
-import a449 from './icons/link-broken.ts';
-import a450 from './icons/load-balancer.ts';
-import a451 from './icons/load-test.ts';
-import a452 from './icons/loan.ts';
-import a453 from './icons/lock.ts';
-import a454 from './icons/lock-open.ts';
-import a455 from './icons/long-term-support.ts';
-import a456 from './icons/loyalty-card.ts';
-import a457 from './icons/luggage.ts';
-import a458 from './icons/lungs.ts';
-import a459 from './icons/magic-wand.ts';
-import a460 from './icons/magnet.ts';
-import a461 from './icons/magnifier.ts';
-import a462 from './icons/magnifier-document.ts';
-import a463 from './icons/mail.ts';
-import a464 from './icons/mail-notification.ts';
-import a465 from './icons/mail-open.ts';
-import a466 from './icons/mail-scheduled.ts';
-import a467 from './icons/mainframe.ts';
-import a468 from './icons/maintenance-window.ts';
-import a469 from './icons/map.ts';
-import a470 from './icons/map-pin.ts';
-import a471 from './icons/map-pin-off.ts';
-import a472 from './icons/market-stall.ts';
-import a473 from './icons/maze.ts';
-import a474 from './icons/medal.ts';
-import a475 from './icons/medicine-bottle.ts';
-import a476 from './icons/meeting.ts';
-import a477 from './icons/megaphone.ts';
-import a478 from './icons/memory-card.ts';
-import a479 from './icons/message-in-a-bottle.ts';
-import a480 from './icons/meteor.ts';
-import a481 from './icons/meter.ts';
-import a482 from './icons/metronome.ts';
-import a483 from './icons/microphone.ts';
-import a484 from './icons/microphone-muted.ts';
-import a485 from './icons/microscope.ts';
-import a486 from './icons/microwave.ts';
-import a487 from './icons/migration.ts';
-import a488 from './icons/milk.ts';
-import a489 from './icons/mind-map.ts';
-import a490 from './icons/mirror.ts';
-import a491 from './icons/model.ts';
-import a492 from './icons/molecule.ts';
-import a493 from './icons/monkey.ts';
-import a494 from './icons/monolith.ts';
-import a495 from './icons/moon.ts';
-import a496 from './icons/moon-full.ts';
-import a497 from './icons/mortgage.ts';
-import a498 from './icons/mosque.ts';
-import a499 from './icons/motorcycle.ts';
-import a500 from './icons/mountain.ts';
-import a501 from './icons/mountain-flag.ts';
-import a502 from './icons/mouse.ts';
-import a503 from './icons/mouth.ts';
-import a504 from './icons/multi-tenancy.ts';
-import a505 from './icons/museum.ts';
-import a506 from './icons/mushroom.ts';
-import a507 from './icons/music.ts';
-import a508 from './icons/needle.ts';
-import a509 from './icons/newspaper.ts';
-import a510 from './icons/noodles.ts';
-import a511 from './icons/nose.ts';
-import a512 from './icons/notebook.ts';
-import a513 from './icons/notebook-code.ts';
-import a514 from './icons/notebook-open.ts';
-import a515 from './icons/nut.ts';
-import a516 from './icons/octopus.ts';
-import a517 from './icons/office.ts';
-import a518 from './icons/office-chair.ts';
-import a519 from './icons/oil-barrel.ts';
-import a520 from './icons/onion.ts';
-import a521 from './icons/orange-slice.ts';
-import a522 from './icons/org-chart.ts';
-import a523 from './icons/oven.ts';
-import a524 from './icons/owl.ts';
-import a525 from './icons/paint-brush.ts';
-import a526 from './icons/paint-roller.ts';
-import a527 from './icons/palette.ts';
-import a528 from './icons/pallet.ts';
-import a529 from './icons/palm-tree.ts';
-import a530 from './icons/panda.ts';
-import a531 from './icons/paperclip.ts';
-import a532 from './icons/paperclip-document.ts';
-import a533 from './icons/parachute.ts';
-import a534 from './icons/parcel.ts';
-import a535 from './icons/parcel-delivered.ts';
-import a536 from './icons/parcel-open.ts';
-import a537 from './icons/parcel-returned.ts';
-import a538 from './icons/parliament.ts';
-import a539 from './icons/passkey.ts';
-import a540 from './icons/passport.ts';
-import a541 from './icons/password.ts';
-import a542 from './icons/password-manager.ts';
-import a543 from './icons/paw.ts';
-import a544 from './icons/payment-terminal.ts';
-import a545 from './icons/payslip.ts';
-import a546 from './icons/pen.ts';
-import a547 from './icons/pencil-ruler.ts';
-import a548 from './icons/penguin.ts';
-import a549 from './icons/pepper.ts';
-import a550 from './icons/person.ts';
-import a551 from './icons/person-away.ts';
-import a552 from './icons/person-blocked.ts';
-import a553 from './icons/person-running.ts';
-import a554 from './icons/person-verified.ts';
-import a555 from './icons/person-walking.ts';
-import a556 from './icons/petri-dish.ts';
-import a557 from './icons/phone.ts';
-import a558 from './icons/phone-off.ts';
-import a559 from './icons/phone-ringing.ts';
-import a560 from './icons/photo.ts';
-import a561 from './icons/photo-missing.ts';
-import a562 from './icons/photo-stack.ts';
-import a563 from './icons/piano.ts';
-import a564 from './icons/pie-chart.ts';
-import a565 from './icons/pie-chart-donut.ts';
-import a566 from './icons/pig.ts';
-import a567 from './icons/piggy-bank.ts';
-import a568 from './icons/piggy-bank-broken.ts';
-import a569 from './icons/pill.ts';
-import a570 from './icons/pilot.ts';
-import a571 from './icons/pine-tree.ts';
-import a572 from './icons/pineapple.ts';
-import a573 from './icons/pipeline.ts';
-import a574 from './icons/pipeline-failed.ts';
-import a575 from './icons/pizza.ts';
-import a576 from './icons/pizza-whole.ts';
-import a577 from './icons/plane.ts';
-import a578 from './icons/plane-landing.ts';
-import a579 from './icons/plane-takeoff.ts';
-import a580 from './icons/planet.ts';
-import a581 from './icons/platform.ts';
-import a582 from './icons/playing-cards.ts';
-import a583 from './icons/pliers.ts';
-import a584 from './icons/plug.ts';
-import a585 from './icons/plug-connected.ts';
-import a586 from './icons/pocket-knife.ts';
-import a587 from './icons/pod.ts';
-import a588 from './icons/pod-crashed.ts';
-import a589 from './icons/podium.ts';
-import a590 from './icons/polaroid.ts';
-import a591 from './icons/police-badge.ts';
-import a592 from './icons/police-car.ts';
-import a593 from './icons/police-officer.ts';
-import a594 from './icons/popcorn.ts';
-import a595 from './icons/postbox.ts';
-import a596 from './icons/power-plant.ts';
-import a597 from './icons/power-tower.ts';
-import a598 from './icons/presentation.ts';
-import a599 from './icons/price-tag.ts';
-import a600 from './icons/price-tag-discount.ts';
-import a601 from './icons/printer.ts';
-import a602 from './icons/printer-error.ts';
-import a603 from './icons/prism.ts';
-import a604 from './icons/prison.ts';
-import a605 from './icons/progress-bar.ts';
-import a606 from './icons/projector.ts';
-import a607 from './icons/prompt.ts';
-import a608 from './icons/pushpin.ts';
-import a609 from './icons/puzzle.ts';
-import a610 from './icons/puzzle-complete.ts';
-import a611 from './icons/pyramid.ts';
-import a612 from './icons/qr-code.ts';
-import a613 from './icons/quantum-computer.ts';
-import a614 from './icons/question.ts';
-import a615 from './icons/queue.ts';
-import a616 from './icons/queue-empty.ts';
-import a617 from './icons/queue-failed.ts';
-import a618 from './icons/queue-full.ts';
-import a619 from './icons/rabbit.ts';
-import a620 from './icons/radar.ts';
-import a621 from './icons/radar-chart.ts';
-import a622 from './icons/radiation.ts';
-import a623 from './icons/radio.ts';
-import a624 from './icons/railway-track.ts';
-import a625 from './icons/rain.ts';
-import a626 from './icons/rainbow.ts';
-import a627 from './icons/ransomware.ts';
-import a628 from './icons/razor.ts';
-import a629 from './icons/receipt.ts';
-import a630 from './icons/receipt-overdue.ts';
-import a631 from './icons/receipt-paid.ts';
-import a632 from './icons/recycle.ts';
-import a633 from './icons/relay-baton.ts';
-import a634 from './icons/release-notes.ts';
-import a635 from './icons/remote-control.ts';
-import a636 from './icons/repository.ts';
-import a637 from './icons/repository-locked.ts';
-import a638 from './icons/resume.ts';
-import a639 from './icons/rice.ts';
-import a640 from './icons/road.ts';
-import a641 from './icons/roadmap.ts';
-import a642 from './icons/robot.ts';
-import a643 from './icons/robot-arm.ts';
-import a644 from './icons/robot-chat.ts';
-import a645 from './icons/rocket.ts';
-import a646 from './icons/rocket-launch.ts';
-import a647 from './icons/role.ts';
-import a648 from './icons/rollback.ts';
-import a649 from './icons/roller-coaster.ts';
-import a650 from './icons/rope.ts';
-import a651 from './icons/rose.ts';
-import a652 from './icons/rota.ts';
-import a653 from './icons/router.ts';
-import a654 from './icons/router-offline.ts';
-import a655 from './icons/rubber-duck.ts';
-import a656 from './icons/rugby.ts';
-import a657 from './icons/ruler.ts';
-import a658 from './icons/safe.ts';
-import a659 from './icons/safe-open.ts';
-import a660 from './icons/sailboat.ts';
-import a661 from './icons/salad.ts';
-import a662 from './icons/sandbox.ts';
-import a663 from './icons/satellite.ts';
-import a664 from './icons/satellite-dish.ts';
-import a665 from './icons/saw.ts';
-import a666 from './icons/saxophone.ts';
-import a667 from './icons/scale.ts';
-import a668 from './icons/scale-tipped.ts';
-import a669 from './icons/scanner.ts';
-import a670 from './icons/scatter-plot.ts';
-import a671 from './icons/schema.ts';
-import a672 from './icons/school.ts';
-import a673 from './icons/scientist.ts';
-import a674 from './icons/scissors.ts';
-import a675 from './icons/scissors-cutting.ts';
-import a676 from './icons/scooter.ts';
-import a677 from './icons/scope.ts';
-import a678 from './icons/scoreboard.ts';
-import a679 from './icons/screw.ts';
-import a680 from './icons/screwdriver.ts';
-import a681 from './icons/scroll.ts';
-import a682 from './icons/scroll-sealed.ts';
-import a683 from './icons/search-index.ts';
-import a684 from './icons/security-camera.ts';
-import a685 from './icons/sensor.ts';
-import a686 from './icons/sensor-offline.ts';
-import a687 from './icons/server.ts';
-import a688 from './icons/server-down.ts';
-import a689 from './icons/server-warning.ts';
-import a690 from './icons/service.ts';
-import a691 from './icons/service-down.ts';
-import a692 from './icons/service-healthy.ts';
-import a693 from './icons/session.ts';
-import a694 from './icons/set-square.ts';
-import a695 from './icons/shark.ts';
-import a696 from './icons/shelf.ts';
-import a697 from './icons/shelf-empty.ts';
-import a698 from './icons/shield.ts';
-import a699 from './icons/shield-broken.ts';
-import a700 from './icons/shield-warning.ts';
-import a701 from './icons/ship.ts';
-import a702 from './icons/shirt.ts';
-import a703 from './icons/shoe.ts';
-import a704 from './icons/shopping-bag.ts';
-import a705 from './icons/shopping-basket.ts';
-import a706 from './icons/shopping-basket-full.ts';
-import a707 from './icons/shovel.ts';
-import a708 from './icons/shredder.ts';
-import a709 from './icons/signpost.ts';
-import a710 from './icons/silo.ts';
-import a711 from './icons/sim-card.ts';
-import a712 from './icons/single-point-of-failure.ts';
-import a713 from './icons/single-sign-on.ts';
-import a714 from './icons/siren.ts';
-import a715 from './icons/siren-unlit.ts';
-import a716 from './icons/skateboard.ts';
-import a717 from './icons/ski.ts';
-import a718 from './icons/skull.ts';
-import a719 from './icons/sliders.ts';
-import a720 from './icons/slot-machine.ts';
-import a721 from './icons/smart-speaker.ts';
-import a722 from './icons/smartwatch.ts';
-import a723 from './icons/smoke-detector.ts';
-import a724 from './icons/snail.ts';
-import a725 from './icons/snake.ts';
-import a726 from './icons/snowball.ts';
-import a727 from './icons/snowflake.ts';
-import a728 from './icons/soap.ts';
-import a729 from './icons/social-post.ts';
-import a730 from './icons/sock.ts';
-import a731 from './icons/sofa.ts';
-import a732 from './icons/solar-panel.ts';
-import a733 from './icons/spam.ts';
-import a734 from './icons/sparkles.ts';
-import a735 from './icons/speaker.ts';
-import a736 from './icons/spider.ts';
-import a737 from './icons/spotlight.ts';
-import a738 from './icons/spray-can.ts';
-import a739 from './icons/spreadsheet.ts';
-import a740 from './icons/sprout.ts';
-import a741 from './icons/spy.ts';
-import a742 from './icons/stadium.ts';
-import a743 from './icons/stairs.ts';
-import a744 from './icons/stamp.ts';
-import a745 from './icons/stamp-approved.ts';
-import a746 from './icons/stapler.ts';
-import a747 from './icons/star.ts';
-import a748 from './icons/star-empty.ts';
-import a749 from './icons/star-half.ts';
-import a750 from './icons/state-machine.ts';
-import a751 from './icons/steering-wheel.ts';
-import a752 from './icons/stethoscope.ts';
-import a753 from './icons/sticky-note.ts';
-import a754 from './icons/stomach.ts';
-import a755 from './icons/stop-sign.ts';
-import a756 from './icons/storage-bucket.ts';
-import a757 from './icons/store.ts';
-import a758 from './icons/store-closed.ts';
-import a759 from './icons/storm.ts';
-import a760 from './icons/strawberry.ts';
-import a761 from './icons/street-lamp.ts';
-import a762 from './icons/stroller.ts';
-import a763 from './icons/student.ts';
-import a764 from './icons/submarine.ts';
-import a765 from './icons/suggestion-box.ts';
-import a766 from './icons/sun.ts';
-import a767 from './icons/sun-cloudy.ts';
-import a768 from './icons/sun-rising.ts';
-import a769 from './icons/supply-chain-attack.ts';
-import a770 from './icons/sushi.ts';
-import a771 from './icons/swimming-pool.ts';
-import a772 from './icons/switch.ts';
-import a773 from './icons/sword.ts';
-import a774 from './icons/synagogue.ts';
-import a775 from './icons/syringe.ts';
-import a776 from './icons/table-tennis.ts';
-import a777 from './icons/tablet.ts';
-import a778 from './icons/tap.ts';
-import a779 from './icons/tap-closed.ts';
-import a780 from './icons/tape-measure.ts';
-import a781 from './icons/target.ts';
-import a782 from './icons/target-hit.ts';
-import a783 from './icons/target-missed.ts';
-import a784 from './icons/tax.ts';
-import a785 from './icons/teacher.ts';
-import a786 from './icons/team.ts';
-import a787 from './icons/teapot.ts';
-import a788 from './icons/tech-debt.ts';
-import a789 from './icons/teddy-bear.ts';
-import a790 from './icons/telephone.ts';
-import a791 from './icons/telescope.ts';
-import a792 from './icons/temple.ts';
-import a793 from './icons/tennis.ts';
-import a794 from './icons/tent.ts';
-import a795 from './icons/terminal.ts';
-import a796 from './icons/test-tube.ts';
-import a797 from './icons/test-tube-rack.ts';
-import a798 from './icons/theatre-masks.ts';
-import a799 from './icons/thermometer.ts';
-import a800 from './icons/thermometer-cold.ts';
-import a801 from './icons/thermometer-hot.ts';
-import a802 from './icons/thermostat.ts';
-import a803 from './icons/ticket.ts';
-import a804 from './icons/ticket-used.ts';
-import a805 from './icons/tightrope.ts';
-import a806 from './icons/timer.ts';
-import a807 from './icons/timesheet.ts';
-import a808 from './icons/tire.ts';
-import a809 from './icons/toaster.ts';
-import a810 from './icons/toggle.ts';
-import a811 from './icons/toggle-off.ts';
-import a812 from './icons/toilet.ts';
-import a813 from './icons/tomato.ts';
-import a814 from './icons/toolbox.ts';
-import a815 from './icons/tooth.ts';
-import a816 from './icons/tooth-cavity.ts';
-import a817 from './icons/toothbrush.ts';
-import a818 from './icons/tornado.ts';
-import a819 from './icons/toy-blocks.ts';
-import a820 from './icons/trace.ts';
-import a821 from './icons/tractor.ts';
-import a822 from './icons/traffic-cone.ts';
-import a823 from './icons/traffic-light.ts';
-import a824 from './icons/traffic-light-amber.ts';
-import a825 from './icons/traffic-light-red.ts';
-import a826 from './icons/train.ts';
-import a827 from './icons/translate.ts';
-import a828 from './icons/trash.ts';
-import a829 from './icons/trash-full.ts';
-import a830 from './icons/treasure-chest.ts';
-import a831 from './icons/treasure-chest-closed.ts';
-import a832 from './icons/tree.ts';
-import a833 from './icons/tree-bare.ts';
-import a834 from './icons/trojan-horse.ts';
-import a835 from './icons/trophy.ts';
-import a836 from './icons/truck.ts';
-import a837 from './icons/truck-delayed.ts';
-import a838 from './icons/truck-front.ts';
-import a839 from './icons/truck-open.ts';
-import a840 from './icons/trumpet.ts';
-import a841 from './icons/tug-of-war.ts';
-import a842 from './icons/tunnel.ts';
-import a843 from './icons/turnstile.ts';
-import a844 from './icons/turtle.ts';
-import a845 from './icons/tv.ts';
-import a846 from './icons/tv-offline.ts';
-import a847 from './icons/two-factor.ts';
-import a848 from './icons/typewriter.ts';
-import a849 from './icons/umbrella.ts';
-import a850 from './icons/umbrella-closed.ts';
-import a851 from './icons/umbrella-rain.ts';
-import a852 from './icons/usb-stick.ts';
-import a853 from './icons/vacuum-cleaner.ts';
-import a854 from './icons/valve.ts';
-import a855 from './icons/van.ts';
-import a856 from './icons/vector-store.ts';
-import a857 from './icons/vending-machine.ts';
-import a858 from './icons/vendor-lock-in.ts';
-import a859 from './icons/venn-diagram.ts';
-import a860 from './icons/video.ts';
-import a861 from './icons/video-off.ts';
-import a862 from './icons/vinyl-record.ts';
-import a863 from './icons/violin.ts';
-import a864 from './icons/virtual-machine.ts';
-import a865 from './icons/virus.ts';
-import a866 from './icons/vital-signs.ts';
-import a867 from './icons/volcano.ts';
-import a868 from './icons/volcano-dormant.ts';
-import a869 from './icons/volleyball.ts';
-import a870 from './icons/vpn.ts';
-import a871 from './icons/vr-headset.ts';
-import a872 from './icons/walkie-talkie.ts';
-import a873 from './icons/wallet.ts';
-import a874 from './icons/warehouse.ts';
-import a875 from './icons/warning.ts';
-import a876 from './icons/washing-machine.ts';
-import a877 from './icons/watermelon.ts';
-import a878 from './icons/wave.ts';
-import a879 from './icons/webcam.ts';
-import a880 from './icons/webhook.ts';
-import a881 from './icons/whale.ts';
-import a882 from './icons/wheat.ts';
-import a883 from './icons/wheelbarrow.ts';
-import a884 from './icons/wheelchair.ts';
-import a885 from './icons/whistle.ts';
-import a886 from './icons/whiteboard.ts';
-import a887 from './icons/wind.ts';
-import a888 from './icons/wind-turbine.ts';
-import a889 from './icons/window.ts';
-import a890 from './icons/window-locked.ts';
-import a891 from './icons/window-open.ts';
-import a892 from './icons/wine-glass.ts';
-import a893 from './icons/wireframe.ts';
-import a894 from './icons/work-in-progress.ts';
-import a895 from './icons/worker.ts';
-import a896 from './icons/wrecking-ball.ts';
-import a897 from './icons/wrench.ts';
-import a898 from './icons/zero-trust.ts';
+import a54 from './icons/bastion-host.ts';
+import a55 from './icons/bath.ts';
+import a56 from './icons/battery.ts';
+import a57 from './icons/battery-charging.ts';
+import a58 from './icons/battery-empty.ts';
+import a59 from './icons/battery-low.ts';
+import a60 from './icons/battery-low-charging.ts';
+import a61 from './icons/bear.ts';
+import a62 from './icons/bed.ts';
+import a63 from './icons/bed-bunk.ts';
+import a64 from './icons/bee.ts';
+import a65 from './icons/beehive.ts';
+import a66 from './icons/beer.ts';
+import a67 from './icons/bell.ts';
+import a68 from './icons/bell-notification.ts';
+import a69 from './icons/bell-off.ts';
+import a70 from './icons/bell-ringing.ts';
+import a71 from './icons/bicycle.ts';
+import a72 from './icons/binder.ts';
+import a73 from './icons/binoculars.ts';
+import a74 from './icons/biohazard.ts';
+import a75 from './icons/bird.ts';
+import a76 from './icons/blackboard.ts';
+import a77 from './icons/blender.ts';
+import a78 from './icons/blockchain.ts';
+import a79 from './icons/blood-bag.ts';
+import a80 from './icons/blueprint.ts';
+import a81 from './icons/bolt.ts';
+import a82 from './icons/bomb.ts';
+import a83 from './icons/bone.ts';
+import a84 from './icons/book.ts';
+import a85 from './icons/book-closed.ts';
+import a86 from './icons/book-stack.ts';
+import a87 from './icons/bookmark.ts';
+import a88 from './icons/bottle.ts';
+import a89 from './icons/bottle-empty.ts';
+import a90 from './icons/bottleneck.ts';
+import a91 from './icons/bow-tie.ts';
+import a92 from './icons/bowling.ts';
+import a93 from './icons/boxing-glove.ts';
+import a94 from './icons/brain.ts';
+import a95 from './icons/bread.ts';
+import a96 from './icons/bread-slice.ts';
+import a97 from './icons/breaking-change.ts';
+import a98 from './icons/bricks.ts';
+import a99 from './icons/bridge.ts';
+import a100 from './icons/bridge-broken.ts';
+import a101 from './icons/briefcase.ts';
+import a102 from './icons/broccoli.ts';
+import a103 from './icons/broom.ts';
+import a104 from './icons/browser.ts';
+import a105 from './icons/browser-error.ts';
+import a106 from './icons/browser-extension.ts';
+import a107 from './icons/browser-loading.ts';
+import a108 from './icons/browser-login.ts';
+import a109 from './icons/bucket.ts';
+import a110 from './icons/bucket-empty.ts';
+import a111 from './icons/bug.ts';
+import a112 from './icons/bug-fixed.ts';
+import a113 from './icons/bulb.ts';
+import a114 from './icons/bulb-unlit.ts';
+import a115 from './icons/bulldozer.ts';
+import a116 from './icons/burger.ts';
+import a117 from './icons/bus.ts';
+import a118 from './icons/bus-stop.ts';
+import a119 from './icons/butterfly.ts';
+import a120 from './icons/cable.ts';
+import a121 from './icons/cable-car.ts';
+import a122 from './icons/cache.ts';
+import a123 from './icons/cactus.ts';
+import a124 from './icons/cake.ts';
+import a125 from './icons/cake-slice.ts';
+import a126 from './icons/calculator.ts';
+import a127 from './icons/calendar.ts';
+import a128 from './icons/calendar-cancelled.ts';
+import a129 from './icons/calendar-done.ts';
+import a130 from './icons/calendar-locked.ts';
+import a131 from './icons/calendar-overdue.ts';
+import a132 from './icons/call.ts';
+import a133 from './icons/camera.ts';
+import a134 from './icons/camera-off.ts';
+import a135 from './icons/campfire.ts';
+import a136 from './icons/canary-release.ts';
+import a137 from './icons/candle.ts';
+import a138 from './icons/candle-unlit.ts';
+import a139 from './icons/candy.ts';
+import a140 from './icons/canoe.ts';
+import a141 from './icons/captcha.ts';
+import a142 from './icons/car.ts';
+import a143 from './icons/car-electric.ts';
+import a144 from './icons/car-front.ts';
+import a145 from './icons/car-taxi.ts';
+import a146 from './icons/caravan.ts';
+import a147 from './icons/card.ts';
+import a148 from './icons/card-declined.ts';
+import a149 from './icons/card-expired.ts';
+import a150 from './icons/carrot.ts';
+import a151 from './icons/cart.ts';
+import a152 from './icons/cart-full.ts';
+import a153 from './icons/cash-register.ts';
+import a154 from './icons/cassette.ts';
+import a155 from './icons/castle.ts';
+import a156 from './icons/castle-ruined.ts';
+import a157 from './icons/cat.ts';
+import a158 from './icons/certificate.ts';
+import a159 from './icons/certificate-expired.ts';
+import a160 from './icons/chair.ts';
+import a161 from './icons/charging-station.ts';
+import a162 from './icons/chart.ts';
+import a163 from './icons/chat.ts';
+import a164 from './icons/check-seal.ts';
+import a165 from './icons/checklist.ts';
+import a166 from './icons/checklist-done.ts';
+import a167 from './icons/checkpoint.ts';
+import a168 from './icons/cheese.ts';
+import a169 from './icons/chef.ts';
+import a170 from './icons/cherry.ts';
+import a171 from './icons/chess.ts';
+import a172 from './icons/chess-bishop.ts';
+import a173 from './icons/chess-king.ts';
+import a174 from './icons/chess-pawn.ts';
+import a175 from './icons/chess-queen.ts';
+import a176 from './icons/chess-rook.ts';
+import a177 from './icons/chicken.ts';
+import a178 from './icons/child.ts';
+import a179 from './icons/chip.ts';
+import a180 from './icons/chocolate.ts';
+import a181 from './icons/church.ts';
+import a182 from './icons/circuit-board.ts';
+import a183 from './icons/circuit-breaker.ts';
+import a184 from './icons/circuit-breaker-tripped.ts';
+import a185 from './icons/city.ts';
+import a186 from './icons/clapperboard.ts';
+import a187 from './icons/cleaner.ts';
+import a188 from './icons/clock.ts';
+import a189 from './icons/cloud.ts';
+import a190 from './icons/cloud-hosting.ts';
+import a191 from './icons/cloud-offline.ts';
+import a192 from './icons/cloud-synced.ts';
+import a193 from './icons/clover.ts';
+import a194 from './icons/cluster.ts';
+import a195 from './icons/cluster-warning.ts';
+import a196 from './icons/code.ts';
+import a197 from './icons/code-review.ts';
+import a198 from './icons/code-tangled.ts';
+import a199 from './icons/coffee.ts';
+import a200 from './icons/coffee-empty.ts';
+import a201 from './icons/coins.ts';
+import a202 from './icons/cold-start.ts';
+import a203 from './icons/community.ts';
+import a204 from './icons/compass.ts';
+import a205 from './icons/component.ts';
+import a206 from './icons/container.ts';
+import a207 from './icons/container-open.ts';
+import a208 from './icons/container-registry.ts';
+import a209 from './icons/container-stack.ts';
+import a210 from './icons/contract.ts';
+import a211 from './icons/control-plane.ts';
+import a212 from './icons/control-tower.ts';
+import a213 from './icons/conveyor.ts';
+import a214 from './icons/cookie.ts';
+import a215 from './icons/cookie-consent.ts';
+import a216 from './icons/cooking-pot.ts';
+import a217 from './icons/corn.ts';
+import a218 from './icons/cow.ts';
+import a219 from './icons/crab.ts';
+import a220 from './icons/crane.ts';
+import a221 from './icons/croissant.ts';
+import a222 from './icons/cron-job.ts';
+import a223 from './icons/crowd.ts';
+import a224 from './icons/crown.ts';
+import a225 from './icons/crutches.ts';
+import a226 from './icons/crystal-ball.ts';
+import a227 from './icons/cupcake.ts';
+import a228 from './icons/cutlery.ts';
+import a229 from './icons/dam.ts';
+import a230 from './icons/dashboard.ts';
+import a231 from './icons/data-catalog.ts';
+import a232 from './icons/data-center.ts';
+import a233 from './icons/data-lake.ts';
+import a234 from './icons/data-privacy.ts';
+import a235 from './icons/data-stream.ts';
+import a236 from './icons/data-stream-stopped.ts';
+import a237 from './icons/data-table.ts';
+import a238 from './icons/data-warehouse.ts';
+import a239 from './icons/database.ts';
+import a240 from './icons/database-locked.ts';
+import a241 from './icons/database-replica.ts';
+import a242 from './icons/database-search.ts';
+import a243 from './icons/database-verified.ts';
+import a244 from './icons/database-warning.ts';
+import a245 from './icons/dedicated-line.ts';
+import a246 from './icons/denial-of-service.ts';
+import a247 from './icons/desk.ts';
+import a248 from './icons/desktop.ts';
+import a249 from './icons/dice.ts';
+import a250 from './icons/digital-twin.ts';
+import a251 from './icons/dna.ts';
+import a252 from './icons/dns.ts';
+import a253 from './icons/doctor.ts';
+import a254 from './icons/document.ts';
+import a255 from './icons/document-approved.ts';
+import a256 from './icons/document-code.ts';
+import a257 from './icons/document-locked.ts';
+import a258 from './icons/document-rejected.ts';
+import a259 from './icons/document-stack.ts';
+import a260 from './icons/dog.ts';
+import a261 from './icons/dolphin.ts';
+import a262 from './icons/domino.ts';
+import a263 from './icons/donut.ts';
+import a264 from './icons/donut-bitten.ts';
+import a265 from './icons/door.ts';
+import a266 from './icons/door-open.ts';
+import a267 from './icons/dress.ts';
+import a268 from './icons/drill.ts';
+import a269 from './icons/drill-down.ts';
+import a270 from './icons/driver.ts';
+import a271 from './icons/drone.ts';
+import a272 from './icons/drop.ts';
+import a273 from './icons/drum.ts';
+import a274 from './icons/duck.ts';
+import a275 from './icons/dumbbell.ts';
+import a276 from './icons/ear.ts';
+import a277 from './icons/earbuds.ts';
+import a278 from './icons/easel.ts';
+import a279 from './icons/edge-server.ts';
+import a280 from './icons/egg.ts';
+import a281 from './icons/egg-cracked.ts';
+import a282 from './icons/egg-fried.ts';
+import a283 from './icons/elephant.ts';
+import a284 from './icons/elevator.ts';
+import a285 from './icons/elevator-open.ts';
+import a286 from './icons/emergency-exit.ts';
+import a287 from './icons/engine.ts';
+import a288 from './icons/eraser.ts';
+import a289 from './icons/event-bus.ts';
+import a290 from './icons/event-log.ts';
+import a291 from './icons/excavator.ts';
+import a292 from './icons/eye.ts';
+import a293 from './icons/eye-closed.ts';
+import a294 from './icons/face-mask.ts';
+import a295 from './icons/factory.ts';
+import a296 from './icons/failover.ts';
+import a297 from './icons/fan.ts';
+import a298 from './icons/farmer.ts';
+import a299 from './icons/feather.ts';
+import a300 from './icons/fence.ts';
+import a301 from './icons/ferris-wheel.ts';
+import a302 from './icons/ferry.ts';
+import a303 from './icons/film-reel.ts';
+import a304 from './icons/fingerprint.ts';
+import a305 from './icons/fingerprint-scan.ts';
+import a306 from './icons/fire.ts';
+import a307 from './icons/fire-engine.ts';
+import a308 from './icons/fire-extinguisher.ts';
+import a309 from './icons/firefighter.ts';
+import a310 from './icons/firewall.ts';
+import a311 from './icons/firewall-breached.ts';
+import a312 from './icons/firework.ts';
+import a313 from './icons/first-aid.ts';
+import a314 from './icons/fish.ts';
+import a315 from './icons/fishing-rod.ts';
+import a316 from './icons/flag.ts';
+import a317 from './icons/flag-finish.ts';
+import a318 from './icons/flashlight.ts';
+import a319 from './icons/flask.ts';
+import a320 from './icons/flask-reaction.ts';
+import a321 from './icons/floppy-disk.ts';
+import a322 from './icons/flowchart.ts';
+import a323 from './icons/flower.ts';
+import a324 from './icons/flower-wilted.ts';
+import a325 from './icons/flute.ts';
+import a326 from './icons/flywheel.ts';
+import a327 from './icons/fog.ts';
+import a328 from './icons/folder.ts';
+import a329 from './icons/folder-locked.ts';
+import a330 from './icons/folder-open.ts';
+import a331 from './icons/football.ts';
+import a332 from './icons/forklift.ts';
+import a333 from './icons/form.ts';
+import a334 from './icons/fountain.ts';
+import a335 from './icons/french-fries.ts';
+import a336 from './icons/fridge.ts';
+import a337 from './icons/fridge-open.ts';
+import a338 from './icons/frog.ts';
+import a339 from './icons/fuel-pump.ts';
+import a340 from './icons/function.ts';
+import a341 from './icons/funnel.ts';
+import a342 from './icons/galaxy.ts';
+import a343 from './icons/game-controller.ts';
+import a344 from './icons/garage.ts';
+import a345 from './icons/garbage-truck.ts';
+import a346 from './icons/gate.ts';
+import a347 from './icons/gateway.ts';
+import a348 from './icons/gauge.ts';
+import a349 from './icons/gauge-high.ts';
+import a350 from './icons/gauge-low.ts';
+import a351 from './icons/gavel.ts';
+import a352 from './icons/gear.ts';
+import a353 from './icons/gear-pair.ts';
+import a354 from './icons/gem.ts';
+import a355 from './icons/generator.ts';
+import a356 from './icons/ghost.ts';
+import a357 from './icons/gift.ts';
+import a358 from './icons/gift-open.ts';
+import a359 from './icons/git-branch.ts';
+import a360 from './icons/git-branch-conflict.ts';
+import a361 from './icons/git-branch-merged.ts';
+import a362 from './icons/git-commit.ts';
+import a363 from './icons/glasses.ts';
+import a364 from './icons/globe.ts';
+import a365 from './icons/globe-network.ts';
+import a366 from './icons/glove.ts';
+import a367 from './icons/glove-leather.ts';
+import a368 from './icons/glove-leather-pair.ts';
+import a369 from './icons/glove-pair.ts';
+import a370 from './icons/gold-bar.ts';
+import a371 from './icons/golf.ts';
+import a372 from './icons/graduation-cap.ts';
+import a373 from './icons/grapes.ts';
+import a374 from './icons/graphics-card.ts';
+import a375 from './icons/greenhouse.ts';
+import a376 from './icons/guardrail.ts';
+import a377 from './icons/guitar.ts';
+import a378 from './icons/hammer.ts';
+import a379 from './icons/hammer-nail.ts';
+import a380 from './icons/hand.ts';
+import a381 from './icons/hand-pointing.ts';
+import a382 from './icons/hand-truck.ts';
+import a383 from './icons/handbag.ts';
+import a384 from './icons/handcuffs.ts';
+import a385 from './icons/handshake.ts';
+import a386 from './icons/hard-drive.ts';
+import a387 from './icons/hard-hat.ts';
+import a388 from './icons/hat.ts';
+import a389 from './icons/headphones.ts';
+import a390 from './icons/headphones-muted.ts';
+import a391 from './icons/headset.ts';
+import a392 from './icons/hearing-aid.ts';
+import a393 from './icons/heart.ts';
+import a394 from './icons/heart-broken.ts';
+import a395 from './icons/heatmap.ts';
+import a396 from './icons/helicopter.ts';
+import a397 from './icons/hockey.ts';
+import a398 from './icons/home.ts';
+import a399 from './icons/home-solar.ts';
+import a400 from './icons/honey-pot.ts';
+import a401 from './icons/hook.ts';
+import a402 from './icons/horse.ts';
+import a403 from './icons/horseshoe.ts';
+import a404 from './icons/hospital.ts';
+import a405 from './icons/hospital-bed.ts';
+import a406 from './icons/hot-air-balloon.ts';
+import a407 from './icons/hotel.ts';
+import a408 from './icons/hourglass.ts';
+import a409 from './icons/hourglass-finished.ts';
+import a410 from './icons/house-of-cards.ts';
+import a411 from './icons/human-in-the-loop.ts';
+import a412 from './icons/hybrid-cloud.ts';
+import a413 from './icons/ice-cream.ts';
+import a414 from './icons/ice-skate.ts';
+import a415 from './icons/iceberg.ts';
+import a416 from './icons/id-card.ts';
+import a417 from './icons/image-recognition.ts';
+import a418 from './icons/inbox.ts';
+import a419 from './icons/inbox-empty.ts';
+import a420 from './icons/infinity.ts';
+import a421 from './icons/iron.ts';
+import a422 from './icons/island.ts';
+import a423 from './icons/kanban-board.ts';
+import a424 from './icons/kettle.ts';
+import a425 from './icons/key.ts';
+import a426 from './icons/key-card.ts';
+import a427 from './icons/key-expired.ts';
+import a428 from './icons/key-pair.ts';
+import a429 from './icons/keyboard.ts';
+import a430 from './icons/kidney.ts';
+import a431 from './icons/kiosk.ts';
+import a432 from './icons/kite.ts';
+import a433 from './icons/knowledge-graph.ts';
+import a434 from './icons/ladder.ts';
+import a435 from './icons/lamp.ts';
+import a436 from './icons/lamp-unlit.ts';
+import a437 from './icons/laptop.ts';
+import a438 from './icons/laptop-closed.ts';
+import a439 from './icons/laptop-code.ts';
+import a440 from './icons/lawyer.ts';
+import a441 from './icons/layers.ts';
+import a442 from './icons/leaf.ts';
+import a443 from './icons/lectern.ts';
+import a444 from './icons/legacy-system.ts';
+import a445 from './icons/lemon.ts';
+import a446 from './icons/lemon-slice.ts';
+import a447 from './icons/licence.ts';
+import a448 from './icons/life-buoy.ts';
+import a449 from './icons/lighthouse.ts';
+import a450 from './icons/lightning.ts';
+import a451 from './icons/line-chart.ts';
+import a452 from './icons/line-chart-falling.ts';
+import a453 from './icons/link.ts';
+import a454 from './icons/link-broken.ts';
+import a455 from './icons/load-balancer.ts';
+import a456 from './icons/load-test.ts';
+import a457 from './icons/loan.ts';
+import a458 from './icons/lock.ts';
+import a459 from './icons/lock-open.ts';
+import a460 from './icons/long-term-support.ts';
+import a461 from './icons/loyalty-card.ts';
+import a462 from './icons/luggage.ts';
+import a463 from './icons/lungs.ts';
+import a464 from './icons/magic-wand.ts';
+import a465 from './icons/magnet.ts';
+import a466 from './icons/magnifier.ts';
+import a467 from './icons/magnifier-document.ts';
+import a468 from './icons/mail.ts';
+import a469 from './icons/mail-notification.ts';
+import a470 from './icons/mail-open.ts';
+import a471 from './icons/mail-scheduled.ts';
+import a472 from './icons/mainframe.ts';
+import a473 from './icons/maintenance-window.ts';
+import a474 from './icons/map.ts';
+import a475 from './icons/map-pin.ts';
+import a476 from './icons/map-pin-off.ts';
+import a477 from './icons/market-stall.ts';
+import a478 from './icons/maze.ts';
+import a479 from './icons/medal.ts';
+import a480 from './icons/medicine-bottle.ts';
+import a481 from './icons/meeting.ts';
+import a482 from './icons/megaphone.ts';
+import a483 from './icons/memory-card.ts';
+import a484 from './icons/message-in-a-bottle.ts';
+import a485 from './icons/meteor.ts';
+import a486 from './icons/meter.ts';
+import a487 from './icons/metronome.ts';
+import a488 from './icons/microphone.ts';
+import a489 from './icons/microphone-muted.ts';
+import a490 from './icons/microscope.ts';
+import a491 from './icons/microwave.ts';
+import a492 from './icons/migration.ts';
+import a493 from './icons/milk.ts';
+import a494 from './icons/mind-map.ts';
+import a495 from './icons/mirror.ts';
+import a496 from './icons/model.ts';
+import a497 from './icons/model-training.ts';
+import a498 from './icons/molecule.ts';
+import a499 from './icons/monkey.ts';
+import a500 from './icons/monolith.ts';
+import a501 from './icons/moon.ts';
+import a502 from './icons/moon-full.ts';
+import a503 from './icons/mortgage.ts';
+import a504 from './icons/mosque.ts';
+import a505 from './icons/motorcycle.ts';
+import a506 from './icons/mountain.ts';
+import a507 from './icons/mountain-flag.ts';
+import a508 from './icons/mouse.ts';
+import a509 from './icons/mouth.ts';
+import a510 from './icons/multi-tenancy.ts';
+import a511 from './icons/museum.ts';
+import a512 from './icons/mushroom.ts';
+import a513 from './icons/music.ts';
+import a514 from './icons/needle.ts';
+import a515 from './icons/network-drive.ts';
+import a516 from './icons/newspaper.ts';
+import a517 from './icons/noodles.ts';
+import a518 from './icons/nose.ts';
+import a519 from './icons/notebook.ts';
+import a520 from './icons/notebook-code.ts';
+import a521 from './icons/notebook-open.ts';
+import a522 from './icons/nut.ts';
+import a523 from './icons/octopus.ts';
+import a524 from './icons/office.ts';
+import a525 from './icons/office-chair.ts';
+import a526 from './icons/oil-barrel.ts';
+import a527 from './icons/onion.ts';
+import a528 from './icons/orange-slice.ts';
+import a529 from './icons/org-chart.ts';
+import a530 from './icons/oven.ts';
+import a531 from './icons/owl.ts';
+import a532 from './icons/paint-brush.ts';
+import a533 from './icons/paint-roller.ts';
+import a534 from './icons/palette.ts';
+import a535 from './icons/pallet.ts';
+import a536 from './icons/palm-tree.ts';
+import a537 from './icons/panda.ts';
+import a538 from './icons/paperclip.ts';
+import a539 from './icons/paperclip-document.ts';
+import a540 from './icons/parachute.ts';
+import a541 from './icons/parcel.ts';
+import a542 from './icons/parcel-delivered.ts';
+import a543 from './icons/parcel-open.ts';
+import a544 from './icons/parcel-returned.ts';
+import a545 from './icons/parliament.ts';
+import a546 from './icons/passkey.ts';
+import a547 from './icons/passport.ts';
+import a548 from './icons/password.ts';
+import a549 from './icons/password-manager.ts';
+import a550 from './icons/paw.ts';
+import a551 from './icons/payment-terminal.ts';
+import a552 from './icons/payslip.ts';
+import a553 from './icons/pen.ts';
+import a554 from './icons/pencil-ruler.ts';
+import a555 from './icons/penguin.ts';
+import a556 from './icons/pepper.ts';
+import a557 from './icons/person.ts';
+import a558 from './icons/person-away.ts';
+import a559 from './icons/person-blocked.ts';
+import a560 from './icons/person-running.ts';
+import a561 from './icons/person-verified.ts';
+import a562 from './icons/person-walking.ts';
+import a563 from './icons/petri-dish.ts';
+import a564 from './icons/phone.ts';
+import a565 from './icons/phone-off.ts';
+import a566 from './icons/phone-ringing.ts';
+import a567 from './icons/photo.ts';
+import a568 from './icons/photo-missing.ts';
+import a569 from './icons/photo-stack.ts';
+import a570 from './icons/piano.ts';
+import a571 from './icons/pie-chart.ts';
+import a572 from './icons/pie-chart-donut.ts';
+import a573 from './icons/pig.ts';
+import a574 from './icons/piggy-bank.ts';
+import a575 from './icons/piggy-bank-broken.ts';
+import a576 from './icons/pill.ts';
+import a577 from './icons/pilot.ts';
+import a578 from './icons/pine-tree.ts';
+import a579 from './icons/pineapple.ts';
+import a580 from './icons/pipeline.ts';
+import a581 from './icons/pipeline-failed.ts';
+import a582 from './icons/pizza.ts';
+import a583 from './icons/pizza-whole.ts';
+import a584 from './icons/plane.ts';
+import a585 from './icons/plane-landing.ts';
+import a586 from './icons/plane-takeoff.ts';
+import a587 from './icons/planet.ts';
+import a588 from './icons/platform.ts';
+import a589 from './icons/playing-cards.ts';
+import a590 from './icons/pliers.ts';
+import a591 from './icons/plug.ts';
+import a592 from './icons/plug-connected.ts';
+import a593 from './icons/pocket-knife.ts';
+import a594 from './icons/pod.ts';
+import a595 from './icons/pod-crashed.ts';
+import a596 from './icons/podium.ts';
+import a597 from './icons/polaroid.ts';
+import a598 from './icons/police-badge.ts';
+import a599 from './icons/police-car.ts';
+import a600 from './icons/police-officer.ts';
+import a601 from './icons/popcorn.ts';
+import a602 from './icons/postbox.ts';
+import a603 from './icons/power-plant.ts';
+import a604 from './icons/power-tower.ts';
+import a605 from './icons/presentation.ts';
+import a606 from './icons/price-tag.ts';
+import a607 from './icons/price-tag-discount.ts';
+import a608 from './icons/printer.ts';
+import a609 from './icons/printer-error.ts';
+import a610 from './icons/prism.ts';
+import a611 from './icons/prison.ts';
+import a612 from './icons/private-network.ts';
+import a613 from './icons/progress-bar.ts';
+import a614 from './icons/projector.ts';
+import a615 from './icons/prompt.ts';
+import a616 from './icons/pushpin.ts';
+import a617 from './icons/puzzle.ts';
+import a618 from './icons/puzzle-complete.ts';
+import a619 from './icons/pyramid.ts';
+import a620 from './icons/qr-code.ts';
+import a621 from './icons/quantum-computer.ts';
+import a622 from './icons/question.ts';
+import a623 from './icons/queue.ts';
+import a624 from './icons/queue-empty.ts';
+import a625 from './icons/queue-failed.ts';
+import a626 from './icons/queue-full.ts';
+import a627 from './icons/rabbit.ts';
+import a628 from './icons/radar.ts';
+import a629 from './icons/radar-chart.ts';
+import a630 from './icons/radiation.ts';
+import a631 from './icons/radio.ts';
+import a632 from './icons/railway-track.ts';
+import a633 from './icons/rain.ts';
+import a634 from './icons/rainbow.ts';
+import a635 from './icons/ransomware.ts';
+import a636 from './icons/razor.ts';
+import a637 from './icons/receipt.ts';
+import a638 from './icons/receipt-overdue.ts';
+import a639 from './icons/receipt-paid.ts';
+import a640 from './icons/recycle.ts';
+import a641 from './icons/relay-baton.ts';
+import a642 from './icons/release-notes.ts';
+import a643 from './icons/remote-control.ts';
+import a644 from './icons/repository.ts';
+import a645 from './icons/repository-locked.ts';
+import a646 from './icons/resume.ts';
+import a647 from './icons/rice.ts';
+import a648 from './icons/road.ts';
+import a649 from './icons/roadmap.ts';
+import a650 from './icons/robot.ts';
+import a651 from './icons/robot-arm.ts';
+import a652 from './icons/robot-chat.ts';
+import a653 from './icons/rocket.ts';
+import a654 from './icons/rocket-launch.ts';
+import a655 from './icons/role.ts';
+import a656 from './icons/rollback.ts';
+import a657 from './icons/roller-coaster.ts';
+import a658 from './icons/rope.ts';
+import a659 from './icons/rose.ts';
+import a660 from './icons/rota.ts';
+import a661 from './icons/router.ts';
+import a662 from './icons/router-offline.ts';
+import a663 from './icons/rubber-duck.ts';
+import a664 from './icons/rugby.ts';
+import a665 from './icons/ruler.ts';
+import a666 from './icons/safe.ts';
+import a667 from './icons/safe-open.ts';
+import a668 from './icons/sailboat.ts';
+import a669 from './icons/salad.ts';
+import a670 from './icons/sandbox.ts';
+import a671 from './icons/satellite.ts';
+import a672 from './icons/satellite-dish.ts';
+import a673 from './icons/saw.ts';
+import a674 from './icons/saxophone.ts';
+import a675 from './icons/scale.ts';
+import a676 from './icons/scale-tipped.ts';
+import a677 from './icons/scanner.ts';
+import a678 from './icons/scatter-plot.ts';
+import a679 from './icons/schema.ts';
+import a680 from './icons/school.ts';
+import a681 from './icons/scientist.ts';
+import a682 from './icons/scissors.ts';
+import a683 from './icons/scissors-cutting.ts';
+import a684 from './icons/scooter.ts';
+import a685 from './icons/scope.ts';
+import a686 from './icons/scoreboard.ts';
+import a687 from './icons/screw.ts';
+import a688 from './icons/screwdriver.ts';
+import a689 from './icons/scroll.ts';
+import a690 from './icons/scroll-sealed.ts';
+import a691 from './icons/search-index.ts';
+import a692 from './icons/security-camera.ts';
+import a693 from './icons/sensor.ts';
+import a694 from './icons/sensor-offline.ts';
+import a695 from './icons/server.ts';
+import a696 from './icons/server-down.ts';
+import a697 from './icons/server-warning.ts';
+import a698 from './icons/service.ts';
+import a699 from './icons/service-down.ts';
+import a700 from './icons/service-healthy.ts';
+import a701 from './icons/service-mesh.ts';
+import a702 from './icons/session.ts';
+import a703 from './icons/set-square.ts';
+import a704 from './icons/shark.ts';
+import a705 from './icons/shelf.ts';
+import a706 from './icons/shelf-empty.ts';
+import a707 from './icons/shield.ts';
+import a708 from './icons/shield-broken.ts';
+import a709 from './icons/shield-warning.ts';
+import a710 from './icons/ship.ts';
+import a711 from './icons/shirt.ts';
+import a712 from './icons/shoe.ts';
+import a713 from './icons/shopping-bag.ts';
+import a714 from './icons/shopping-basket.ts';
+import a715 from './icons/shopping-basket-full.ts';
+import a716 from './icons/shovel.ts';
+import a717 from './icons/shredder.ts';
+import a718 from './icons/signpost.ts';
+import a719 from './icons/silo.ts';
+import a720 from './icons/sim-card.ts';
+import a721 from './icons/single-point-of-failure.ts';
+import a722 from './icons/single-sign-on.ts';
+import a723 from './icons/siren.ts';
+import a724 from './icons/siren-unlit.ts';
+import a725 from './icons/skateboard.ts';
+import a726 from './icons/ski.ts';
+import a727 from './icons/skull.ts';
+import a728 from './icons/sliders.ts';
+import a729 from './icons/slot-machine.ts';
+import a730 from './icons/smart-speaker.ts';
+import a731 from './icons/smartwatch.ts';
+import a732 from './icons/smoke-detector.ts';
+import a733 from './icons/snail.ts';
+import a734 from './icons/snake.ts';
+import a735 from './icons/snowball.ts';
+import a736 from './icons/snowflake.ts';
+import a737 from './icons/soap.ts';
+import a738 from './icons/social-post.ts';
+import a739 from './icons/sock.ts';
+import a740 from './icons/sofa.ts';
+import a741 from './icons/solar-panel.ts';
+import a742 from './icons/spam.ts';
+import a743 from './icons/sparkles.ts';
+import a744 from './icons/speaker.ts';
+import a745 from './icons/speech-to-text.ts';
+import a746 from './icons/spider.ts';
+import a747 from './icons/spotlight.ts';
+import a748 from './icons/spray-can.ts';
+import a749 from './icons/spreadsheet.ts';
+import a750 from './icons/sprout.ts';
+import a751 from './icons/spy.ts';
+import a752 from './icons/stadium.ts';
+import a753 from './icons/stairs.ts';
+import a754 from './icons/stamp.ts';
+import a755 from './icons/stamp-approved.ts';
+import a756 from './icons/stapler.ts';
+import a757 from './icons/star.ts';
+import a758 from './icons/star-empty.ts';
+import a759 from './icons/star-half.ts';
+import a760 from './icons/state-machine.ts';
+import a761 from './icons/steering-wheel.ts';
+import a762 from './icons/stethoscope.ts';
+import a763 from './icons/sticky-note.ts';
+import a764 from './icons/stomach.ts';
+import a765 from './icons/stop-sign.ts';
+import a766 from './icons/storage-bucket.ts';
+import a767 from './icons/store.ts';
+import a768 from './icons/store-closed.ts';
+import a769 from './icons/storm.ts';
+import a770 from './icons/strawberry.ts';
+import a771 from './icons/street-lamp.ts';
+import a772 from './icons/stroller.ts';
+import a773 from './icons/student.ts';
+import a774 from './icons/submarine.ts';
+import a775 from './icons/suggestion-box.ts';
+import a776 from './icons/sun.ts';
+import a777 from './icons/sun-cloudy.ts';
+import a778 from './icons/sun-rising.ts';
+import a779 from './icons/supply-chain-attack.ts';
+import a780 from './icons/sushi.ts';
+import a781 from './icons/swimming-pool.ts';
+import a782 from './icons/switch.ts';
+import a783 from './icons/sword.ts';
+import a784 from './icons/synagogue.ts';
+import a785 from './icons/syringe.ts';
+import a786 from './icons/table-tennis.ts';
+import a787 from './icons/tablet.ts';
+import a788 from './icons/tap.ts';
+import a789 from './icons/tap-closed.ts';
+import a790 from './icons/tape-measure.ts';
+import a791 from './icons/target.ts';
+import a792 from './icons/target-hit.ts';
+import a793 from './icons/target-missed.ts';
+import a794 from './icons/tax.ts';
+import a795 from './icons/teacher.ts';
+import a796 from './icons/team.ts';
+import a797 from './icons/teapot.ts';
+import a798 from './icons/tech-debt.ts';
+import a799 from './icons/teddy-bear.ts';
+import a800 from './icons/telephone.ts';
+import a801 from './icons/telescope.ts';
+import a802 from './icons/temple.ts';
+import a803 from './icons/tennis.ts';
+import a804 from './icons/tent.ts';
+import a805 from './icons/terminal.ts';
+import a806 from './icons/test-tube.ts';
+import a807 from './icons/test-tube-rack.ts';
+import a808 from './icons/text-to-speech.ts';
+import a809 from './icons/theatre-masks.ts';
+import a810 from './icons/thermometer.ts';
+import a811 from './icons/thermometer-cold.ts';
+import a812 from './icons/thermometer-hot.ts';
+import a813 from './icons/thermostat.ts';
+import a814 from './icons/ticket.ts';
+import a815 from './icons/ticket-used.ts';
+import a816 from './icons/tightrope.ts';
+import a817 from './icons/timer.ts';
+import a818 from './icons/timesheet.ts';
+import a819 from './icons/tire.ts';
+import a820 from './icons/toaster.ts';
+import a821 from './icons/toggle.ts';
+import a822 from './icons/toggle-off.ts';
+import a823 from './icons/toilet.ts';
+import a824 from './icons/tomato.ts';
+import a825 from './icons/toolbox.ts';
+import a826 from './icons/tooth.ts';
+import a827 from './icons/tooth-cavity.ts';
+import a828 from './icons/toothbrush.ts';
+import a829 from './icons/tornado.ts';
+import a830 from './icons/toy-blocks.ts';
+import a831 from './icons/trace.ts';
+import a832 from './icons/tractor.ts';
+import a833 from './icons/traffic-cone.ts';
+import a834 from './icons/traffic-light.ts';
+import a835 from './icons/traffic-light-amber.ts';
+import a836 from './icons/traffic-light-red.ts';
+import a837 from './icons/train.ts';
+import a838 from './icons/translate.ts';
+import a839 from './icons/trash.ts';
+import a840 from './icons/trash-full.ts';
+import a841 from './icons/treasure-chest.ts';
+import a842 from './icons/treasure-chest-closed.ts';
+import a843 from './icons/tree.ts';
+import a844 from './icons/tree-bare.ts';
+import a845 from './icons/trojan-horse.ts';
+import a846 from './icons/trophy.ts';
+import a847 from './icons/truck.ts';
+import a848 from './icons/truck-delayed.ts';
+import a849 from './icons/truck-front.ts';
+import a850 from './icons/truck-open.ts';
+import a851 from './icons/trumpet.ts';
+import a852 from './icons/tug-of-war.ts';
+import a853 from './icons/tunnel.ts';
+import a854 from './icons/turnstile.ts';
+import a855 from './icons/turtle.ts';
+import a856 from './icons/tv.ts';
+import a857 from './icons/tv-offline.ts';
+import a858 from './icons/two-factor.ts';
+import a859 from './icons/typewriter.ts';
+import a860 from './icons/umbrella.ts';
+import a861 from './icons/umbrella-closed.ts';
+import a862 from './icons/umbrella-rain.ts';
+import a863 from './icons/usb-stick.ts';
+import a864 from './icons/vacuum-cleaner.ts';
+import a865 from './icons/valve.ts';
+import a866 from './icons/van.ts';
+import a867 from './icons/vector-store.ts';
+import a868 from './icons/vending-machine.ts';
+import a869 from './icons/vendor-lock-in.ts';
+import a870 from './icons/venn-diagram.ts';
+import a871 from './icons/video.ts';
+import a872 from './icons/video-off.ts';
+import a873 from './icons/vinyl-record.ts';
+import a874 from './icons/violin.ts';
+import a875 from './icons/virtual-machine.ts';
+import a876 from './icons/virus.ts';
+import a877 from './icons/vital-signs.ts';
+import a878 from './icons/volcano.ts';
+import a879 from './icons/volcano-dormant.ts';
+import a880 from './icons/volleyball.ts';
+import a881 from './icons/vpn.ts';
+import a882 from './icons/vr-headset.ts';
+import a883 from './icons/walkie-talkie.ts';
+import a884 from './icons/wallet.ts';
+import a885 from './icons/warehouse.ts';
+import a886 from './icons/warning.ts';
+import a887 from './icons/washing-machine.ts';
+import a888 from './icons/watermelon.ts';
+import a889 from './icons/wave.ts';
+import a890 from './icons/webcam.ts';
+import a891 from './icons/webhook.ts';
+import a892 from './icons/whale.ts';
+import a893 from './icons/wheat.ts';
+import a894 from './icons/wheelbarrow.ts';
+import a895 from './icons/wheelchair.ts';
+import a896 from './icons/whistle.ts';
+import a897 from './icons/whiteboard.ts';
+import a898 from './icons/wind.ts';
+import a899 from './icons/wind-turbine.ts';
+import a900 from './icons/window.ts';
+import a901 from './icons/window-locked.ts';
+import a902 from './icons/window-open.ts';
+import a903 from './icons/wine-glass.ts';
+import a904 from './icons/wireframe.ts';
+import a905 from './icons/work-in-progress.ts';
+import a906 from './icons/worker.ts';
+import a907 from './icons/wrecking-ball.ts';
+import a908 from './icons/wrench.ts';
+import a909 from './icons/zero-trust.ts';
 import b0 from './illustrations/ab-test.ts';
 import b1 from './illustrations/abacus.ts';
 import b2 from './illustrations/adviser.ts';
@@ -952,853 +963,864 @@ import b50 from './illustrations/barn.ts';
 import b51 from './illustrations/barrel.ts';
 import b52 from './illustrations/baseball.ts';
 import b53 from './illustrations/basketball.ts';
-import b54 from './illustrations/bath.ts';
-import b55 from './illustrations/battery.ts';
-import b56 from './illustrations/battery-charging.ts';
-import b57 from './illustrations/battery-empty.ts';
-import b58 from './illustrations/battery-low.ts';
-import b59 from './illustrations/battery-low-charging.ts';
-import b60 from './illustrations/bear.ts';
-import b61 from './illustrations/bed.ts';
-import b62 from './illustrations/bed-bunk.ts';
-import b63 from './illustrations/bee.ts';
-import b64 from './illustrations/beehive.ts';
-import b65 from './illustrations/beer.ts';
-import b66 from './illustrations/bell.ts';
-import b67 from './illustrations/bell-notification.ts';
-import b68 from './illustrations/bell-off.ts';
-import b69 from './illustrations/bell-ringing.ts';
-import b70 from './illustrations/bicycle.ts';
-import b71 from './illustrations/binder.ts';
-import b72 from './illustrations/binoculars.ts';
-import b73 from './illustrations/biohazard.ts';
-import b74 from './illustrations/bird.ts';
-import b75 from './illustrations/blackboard.ts';
-import b76 from './illustrations/blender.ts';
-import b77 from './illustrations/blockchain.ts';
-import b78 from './illustrations/blood-bag.ts';
-import b79 from './illustrations/blueprint.ts';
-import b80 from './illustrations/bolt.ts';
-import b81 from './illustrations/bomb.ts';
-import b82 from './illustrations/bone.ts';
-import b83 from './illustrations/book.ts';
-import b84 from './illustrations/book-closed.ts';
-import b85 from './illustrations/book-stack.ts';
-import b86 from './illustrations/bookmark.ts';
-import b87 from './illustrations/bottle.ts';
-import b88 from './illustrations/bottle-empty.ts';
-import b89 from './illustrations/bottleneck.ts';
-import b90 from './illustrations/bow-tie.ts';
-import b91 from './illustrations/bowling.ts';
-import b92 from './illustrations/boxing-glove.ts';
-import b93 from './illustrations/brain.ts';
-import b94 from './illustrations/bread.ts';
-import b95 from './illustrations/bread-slice.ts';
-import b96 from './illustrations/breaking-change.ts';
-import b97 from './illustrations/bricks.ts';
-import b98 from './illustrations/bridge.ts';
-import b99 from './illustrations/bridge-broken.ts';
-import b100 from './illustrations/briefcase.ts';
-import b101 from './illustrations/broccoli.ts';
-import b102 from './illustrations/broom.ts';
-import b103 from './illustrations/browser.ts';
-import b104 from './illustrations/browser-error.ts';
-import b105 from './illustrations/browser-extension.ts';
-import b106 from './illustrations/browser-loading.ts';
-import b107 from './illustrations/browser-login.ts';
-import b108 from './illustrations/bucket.ts';
-import b109 from './illustrations/bucket-empty.ts';
-import b110 from './illustrations/bug.ts';
-import b111 from './illustrations/bug-fixed.ts';
-import b112 from './illustrations/bulb.ts';
-import b113 from './illustrations/bulb-unlit.ts';
-import b114 from './illustrations/bulldozer.ts';
-import b115 from './illustrations/burger.ts';
-import b116 from './illustrations/bus.ts';
-import b117 from './illustrations/bus-stop.ts';
-import b118 from './illustrations/butterfly.ts';
-import b119 from './illustrations/cable.ts';
-import b120 from './illustrations/cable-car.ts';
-import b121 from './illustrations/cache.ts';
-import b122 from './illustrations/cactus.ts';
-import b123 from './illustrations/cake.ts';
-import b124 from './illustrations/cake-slice.ts';
-import b125 from './illustrations/calculator.ts';
-import b126 from './illustrations/calendar.ts';
-import b127 from './illustrations/calendar-cancelled.ts';
-import b128 from './illustrations/calendar-done.ts';
-import b129 from './illustrations/calendar-locked.ts';
-import b130 from './illustrations/calendar-overdue.ts';
-import b131 from './illustrations/call.ts';
-import b132 from './illustrations/camera.ts';
-import b133 from './illustrations/camera-off.ts';
-import b134 from './illustrations/campfire.ts';
-import b135 from './illustrations/canary-release.ts';
-import b136 from './illustrations/candle.ts';
-import b137 from './illustrations/candle-unlit.ts';
-import b138 from './illustrations/candy.ts';
-import b139 from './illustrations/canoe.ts';
-import b140 from './illustrations/captcha.ts';
-import b141 from './illustrations/car.ts';
-import b142 from './illustrations/car-electric.ts';
-import b143 from './illustrations/car-front.ts';
-import b144 from './illustrations/car-taxi.ts';
-import b145 from './illustrations/caravan.ts';
-import b146 from './illustrations/card.ts';
-import b147 from './illustrations/card-declined.ts';
-import b148 from './illustrations/card-expired.ts';
-import b149 from './illustrations/carrot.ts';
-import b150 from './illustrations/cart.ts';
-import b151 from './illustrations/cart-full.ts';
-import b152 from './illustrations/cash-register.ts';
-import b153 from './illustrations/cassette.ts';
-import b154 from './illustrations/castle.ts';
-import b155 from './illustrations/castle-ruined.ts';
-import b156 from './illustrations/cat.ts';
-import b157 from './illustrations/certificate.ts';
-import b158 from './illustrations/certificate-expired.ts';
-import b159 from './illustrations/chair.ts';
-import b160 from './illustrations/charging-station.ts';
-import b161 from './illustrations/chart.ts';
-import b162 from './illustrations/chat.ts';
-import b163 from './illustrations/check-seal.ts';
-import b164 from './illustrations/checklist.ts';
-import b165 from './illustrations/checklist-done.ts';
-import b166 from './illustrations/checkpoint.ts';
-import b167 from './illustrations/cheese.ts';
-import b168 from './illustrations/chef.ts';
-import b169 from './illustrations/cherry.ts';
-import b170 from './illustrations/chess.ts';
-import b171 from './illustrations/chess-bishop.ts';
-import b172 from './illustrations/chess-king.ts';
-import b173 from './illustrations/chess-pawn.ts';
-import b174 from './illustrations/chess-queen.ts';
-import b175 from './illustrations/chess-rook.ts';
-import b176 from './illustrations/chicken.ts';
-import b177 from './illustrations/child.ts';
-import b178 from './illustrations/chip.ts';
-import b179 from './illustrations/chocolate.ts';
-import b180 from './illustrations/church.ts';
-import b181 from './illustrations/circuit-board.ts';
-import b182 from './illustrations/circuit-breaker.ts';
-import b183 from './illustrations/circuit-breaker-tripped.ts';
-import b184 from './illustrations/city.ts';
-import b185 from './illustrations/clapperboard.ts';
-import b186 from './illustrations/cleaner.ts';
-import b187 from './illustrations/clock.ts';
-import b188 from './illustrations/cloud.ts';
-import b189 from './illustrations/cloud-hosting.ts';
-import b190 from './illustrations/cloud-offline.ts';
-import b191 from './illustrations/cloud-synced.ts';
-import b192 from './illustrations/clover.ts';
-import b193 from './illustrations/cluster.ts';
-import b194 from './illustrations/cluster-warning.ts';
-import b195 from './illustrations/code.ts';
-import b196 from './illustrations/code-review.ts';
-import b197 from './illustrations/code-tangled.ts';
-import b198 from './illustrations/coffee.ts';
-import b199 from './illustrations/coffee-empty.ts';
-import b200 from './illustrations/coins.ts';
-import b201 from './illustrations/cold-start.ts';
-import b202 from './illustrations/community.ts';
-import b203 from './illustrations/compass.ts';
-import b204 from './illustrations/component.ts';
-import b205 from './illustrations/container.ts';
-import b206 from './illustrations/container-open.ts';
-import b207 from './illustrations/container-stack.ts';
-import b208 from './illustrations/contract.ts';
-import b209 from './illustrations/control-plane.ts';
-import b210 from './illustrations/control-tower.ts';
-import b211 from './illustrations/conveyor.ts';
-import b212 from './illustrations/cookie.ts';
-import b213 from './illustrations/cookie-consent.ts';
-import b214 from './illustrations/cooking-pot.ts';
-import b215 from './illustrations/corn.ts';
-import b216 from './illustrations/cow.ts';
-import b217 from './illustrations/crab.ts';
-import b218 from './illustrations/crane.ts';
-import b219 from './illustrations/croissant.ts';
-import b220 from './illustrations/cron-job.ts';
-import b221 from './illustrations/crowd.ts';
-import b222 from './illustrations/crown.ts';
-import b223 from './illustrations/crutches.ts';
-import b224 from './illustrations/crystal-ball.ts';
-import b225 from './illustrations/cupcake.ts';
-import b226 from './illustrations/cutlery.ts';
-import b227 from './illustrations/dam.ts';
-import b228 from './illustrations/dashboard.ts';
-import b229 from './illustrations/data-catalog.ts';
-import b230 from './illustrations/data-center.ts';
-import b231 from './illustrations/data-lake.ts';
-import b232 from './illustrations/data-privacy.ts';
-import b233 from './illustrations/data-stream.ts';
-import b234 from './illustrations/data-stream-stopped.ts';
-import b235 from './illustrations/data-table.ts';
-import b236 from './illustrations/data-warehouse.ts';
-import b237 from './illustrations/database.ts';
-import b238 from './illustrations/database-locked.ts';
-import b239 from './illustrations/database-replica.ts';
-import b240 from './illustrations/database-search.ts';
-import b241 from './illustrations/database-verified.ts';
-import b242 from './illustrations/database-warning.ts';
-import b243 from './illustrations/desk.ts';
-import b244 from './illustrations/desktop.ts';
-import b245 from './illustrations/dice.ts';
-import b246 from './illustrations/digital-twin.ts';
-import b247 from './illustrations/dna.ts';
-import b248 from './illustrations/dns.ts';
-import b249 from './illustrations/doctor.ts';
-import b250 from './illustrations/document.ts';
-import b251 from './illustrations/document-approved.ts';
-import b252 from './illustrations/document-code.ts';
-import b253 from './illustrations/document-locked.ts';
-import b254 from './illustrations/document-rejected.ts';
-import b255 from './illustrations/document-stack.ts';
-import b256 from './illustrations/dog.ts';
-import b257 from './illustrations/dolphin.ts';
-import b258 from './illustrations/domino.ts';
-import b259 from './illustrations/donut.ts';
-import b260 from './illustrations/donut-bitten.ts';
-import b261 from './illustrations/door.ts';
-import b262 from './illustrations/door-open.ts';
-import b263 from './illustrations/dress.ts';
-import b264 from './illustrations/drill.ts';
-import b265 from './illustrations/drill-down.ts';
-import b266 from './illustrations/driver.ts';
-import b267 from './illustrations/drone.ts';
-import b268 from './illustrations/drop.ts';
-import b269 from './illustrations/drum.ts';
-import b270 from './illustrations/duck.ts';
-import b271 from './illustrations/dumbbell.ts';
-import b272 from './illustrations/ear.ts';
-import b273 from './illustrations/earbuds.ts';
-import b274 from './illustrations/easel.ts';
-import b275 from './illustrations/edge-server.ts';
-import b276 from './illustrations/egg.ts';
-import b277 from './illustrations/egg-cracked.ts';
-import b278 from './illustrations/egg-fried.ts';
-import b279 from './illustrations/elephant.ts';
-import b280 from './illustrations/elevator.ts';
-import b281 from './illustrations/elevator-open.ts';
-import b282 from './illustrations/emergency-exit.ts';
-import b283 from './illustrations/engine.ts';
-import b284 from './illustrations/eraser.ts';
-import b285 from './illustrations/event-bus.ts';
-import b286 from './illustrations/event-log.ts';
-import b287 from './illustrations/excavator.ts';
-import b288 from './illustrations/eye.ts';
-import b289 from './illustrations/eye-closed.ts';
-import b290 from './illustrations/face-mask.ts';
-import b291 from './illustrations/factory.ts';
-import b292 from './illustrations/failover.ts';
-import b293 from './illustrations/fan.ts';
-import b294 from './illustrations/farmer.ts';
-import b295 from './illustrations/feather.ts';
-import b296 from './illustrations/fence.ts';
-import b297 from './illustrations/ferris-wheel.ts';
-import b298 from './illustrations/ferry.ts';
-import b299 from './illustrations/film-reel.ts';
-import b300 from './illustrations/fingerprint.ts';
-import b301 from './illustrations/fingerprint-scan.ts';
-import b302 from './illustrations/fire.ts';
-import b303 from './illustrations/fire-engine.ts';
-import b304 from './illustrations/fire-extinguisher.ts';
-import b305 from './illustrations/firefighter.ts';
-import b306 from './illustrations/firewall.ts';
-import b307 from './illustrations/firewall-breached.ts';
-import b308 from './illustrations/firework.ts';
-import b309 from './illustrations/first-aid.ts';
-import b310 from './illustrations/fish.ts';
-import b311 from './illustrations/fishing-rod.ts';
-import b312 from './illustrations/flag.ts';
-import b313 from './illustrations/flag-finish.ts';
-import b314 from './illustrations/flashlight.ts';
-import b315 from './illustrations/flask.ts';
-import b316 from './illustrations/flask-reaction.ts';
-import b317 from './illustrations/floppy-disk.ts';
-import b318 from './illustrations/flowchart.ts';
-import b319 from './illustrations/flower.ts';
-import b320 from './illustrations/flower-wilted.ts';
-import b321 from './illustrations/flute.ts';
-import b322 from './illustrations/flywheel.ts';
-import b323 from './illustrations/fog.ts';
-import b324 from './illustrations/folder.ts';
-import b325 from './illustrations/folder-locked.ts';
-import b326 from './illustrations/folder-open.ts';
-import b327 from './illustrations/football.ts';
-import b328 from './illustrations/forklift.ts';
-import b329 from './illustrations/form.ts';
-import b330 from './illustrations/fountain.ts';
-import b331 from './illustrations/french-fries.ts';
-import b332 from './illustrations/fridge.ts';
-import b333 from './illustrations/fridge-open.ts';
-import b334 from './illustrations/frog.ts';
-import b335 from './illustrations/fuel-pump.ts';
-import b336 from './illustrations/function.ts';
-import b337 from './illustrations/funnel.ts';
-import b338 from './illustrations/galaxy.ts';
-import b339 from './illustrations/game-controller.ts';
-import b340 from './illustrations/garage.ts';
-import b341 from './illustrations/garbage-truck.ts';
-import b342 from './illustrations/gate.ts';
-import b343 from './illustrations/gateway.ts';
-import b344 from './illustrations/gauge.ts';
-import b345 from './illustrations/gauge-high.ts';
-import b346 from './illustrations/gauge-low.ts';
-import b347 from './illustrations/gavel.ts';
-import b348 from './illustrations/gear.ts';
-import b349 from './illustrations/gear-pair.ts';
-import b350 from './illustrations/gem.ts';
-import b351 from './illustrations/generator.ts';
-import b352 from './illustrations/ghost.ts';
-import b353 from './illustrations/gift.ts';
-import b354 from './illustrations/gift-open.ts';
-import b355 from './illustrations/git-branch.ts';
-import b356 from './illustrations/git-branch-conflict.ts';
-import b357 from './illustrations/git-branch-merged.ts';
-import b358 from './illustrations/git-commit.ts';
-import b359 from './illustrations/glasses.ts';
-import b360 from './illustrations/globe.ts';
-import b361 from './illustrations/globe-network.ts';
-import b362 from './illustrations/glove.ts';
-import b363 from './illustrations/glove-leather.ts';
-import b364 from './illustrations/glove-leather-pair.ts';
-import b365 from './illustrations/glove-pair.ts';
-import b366 from './illustrations/gold-bar.ts';
-import b367 from './illustrations/golf.ts';
-import b368 from './illustrations/graduation-cap.ts';
-import b369 from './illustrations/grapes.ts';
-import b370 from './illustrations/graphics-card.ts';
-import b371 from './illustrations/greenhouse.ts';
-import b372 from './illustrations/guardrail.ts';
-import b373 from './illustrations/guitar.ts';
-import b374 from './illustrations/hammer.ts';
-import b375 from './illustrations/hammer-nail.ts';
-import b376 from './illustrations/hand.ts';
-import b377 from './illustrations/hand-pointing.ts';
-import b378 from './illustrations/hand-truck.ts';
-import b379 from './illustrations/handbag.ts';
-import b380 from './illustrations/handcuffs.ts';
-import b381 from './illustrations/handshake.ts';
-import b382 from './illustrations/hard-drive.ts';
-import b383 from './illustrations/hard-hat.ts';
-import b384 from './illustrations/hat.ts';
-import b385 from './illustrations/headphones.ts';
-import b386 from './illustrations/headphones-muted.ts';
-import b387 from './illustrations/headset.ts';
-import b388 from './illustrations/hearing-aid.ts';
-import b389 from './illustrations/heart.ts';
-import b390 from './illustrations/heart-broken.ts';
-import b391 from './illustrations/heatmap.ts';
-import b392 from './illustrations/helicopter.ts';
-import b393 from './illustrations/hockey.ts';
-import b394 from './illustrations/home.ts';
-import b395 from './illustrations/home-solar.ts';
-import b396 from './illustrations/honey-pot.ts';
-import b397 from './illustrations/hook.ts';
-import b398 from './illustrations/horse.ts';
-import b399 from './illustrations/horseshoe.ts';
-import b400 from './illustrations/hospital.ts';
-import b401 from './illustrations/hospital-bed.ts';
-import b402 from './illustrations/hot-air-balloon.ts';
-import b403 from './illustrations/hotel.ts';
-import b404 from './illustrations/hourglass.ts';
-import b405 from './illustrations/hourglass-finished.ts';
-import b406 from './illustrations/house-of-cards.ts';
-import b407 from './illustrations/human-in-the-loop.ts';
-import b408 from './illustrations/ice-cream.ts';
-import b409 from './illustrations/ice-skate.ts';
-import b410 from './illustrations/iceberg.ts';
-import b411 from './illustrations/id-card.ts';
-import b412 from './illustrations/image-recognition.ts';
-import b413 from './illustrations/inbox.ts';
-import b414 from './illustrations/inbox-empty.ts';
-import b415 from './illustrations/infinity.ts';
-import b416 from './illustrations/iron.ts';
-import b417 from './illustrations/island.ts';
-import b418 from './illustrations/kanban-board.ts';
-import b419 from './illustrations/kettle.ts';
-import b420 from './illustrations/key.ts';
-import b421 from './illustrations/key-card.ts';
-import b422 from './illustrations/key-expired.ts';
-import b423 from './illustrations/key-pair.ts';
-import b424 from './illustrations/keyboard.ts';
-import b425 from './illustrations/kidney.ts';
-import b426 from './illustrations/kiosk.ts';
-import b427 from './illustrations/kite.ts';
-import b428 from './illustrations/knowledge-graph.ts';
-import b429 from './illustrations/ladder.ts';
-import b430 from './illustrations/lamp.ts';
-import b431 from './illustrations/lamp-unlit.ts';
-import b432 from './illustrations/laptop.ts';
-import b433 from './illustrations/laptop-closed.ts';
-import b434 from './illustrations/laptop-code.ts';
-import b435 from './illustrations/lawyer.ts';
-import b436 from './illustrations/layers.ts';
-import b437 from './illustrations/leaf.ts';
-import b438 from './illustrations/lectern.ts';
-import b439 from './illustrations/legacy-system.ts';
-import b440 from './illustrations/lemon.ts';
-import b441 from './illustrations/lemon-slice.ts';
-import b442 from './illustrations/licence.ts';
-import b443 from './illustrations/life-buoy.ts';
-import b444 from './illustrations/lighthouse.ts';
-import b445 from './illustrations/lightning.ts';
-import b446 from './illustrations/line-chart.ts';
-import b447 from './illustrations/line-chart-falling.ts';
-import b448 from './illustrations/link.ts';
-import b449 from './illustrations/link-broken.ts';
-import b450 from './illustrations/load-balancer.ts';
-import b451 from './illustrations/load-test.ts';
-import b452 from './illustrations/loan.ts';
-import b453 from './illustrations/lock.ts';
-import b454 from './illustrations/lock-open.ts';
-import b455 from './illustrations/long-term-support.ts';
-import b456 from './illustrations/loyalty-card.ts';
-import b457 from './illustrations/luggage.ts';
-import b458 from './illustrations/lungs.ts';
-import b459 from './illustrations/magic-wand.ts';
-import b460 from './illustrations/magnet.ts';
-import b461 from './illustrations/magnifier.ts';
-import b462 from './illustrations/magnifier-document.ts';
-import b463 from './illustrations/mail.ts';
-import b464 from './illustrations/mail-notification.ts';
-import b465 from './illustrations/mail-open.ts';
-import b466 from './illustrations/mail-scheduled.ts';
-import b467 from './illustrations/mainframe.ts';
-import b468 from './illustrations/maintenance-window.ts';
-import b469 from './illustrations/map.ts';
-import b470 from './illustrations/map-pin.ts';
-import b471 from './illustrations/map-pin-off.ts';
-import b472 from './illustrations/market-stall.ts';
-import b473 from './illustrations/maze.ts';
-import b474 from './illustrations/medal.ts';
-import b475 from './illustrations/medicine-bottle.ts';
-import b476 from './illustrations/meeting.ts';
-import b477 from './illustrations/megaphone.ts';
-import b478 from './illustrations/memory-card.ts';
-import b479 from './illustrations/message-in-a-bottle.ts';
-import b480 from './illustrations/meteor.ts';
-import b481 from './illustrations/meter.ts';
-import b482 from './illustrations/metronome.ts';
-import b483 from './illustrations/microphone.ts';
-import b484 from './illustrations/microphone-muted.ts';
-import b485 from './illustrations/microscope.ts';
-import b486 from './illustrations/microwave.ts';
-import b487 from './illustrations/migration.ts';
-import b488 from './illustrations/milk.ts';
-import b489 from './illustrations/mind-map.ts';
-import b490 from './illustrations/mirror.ts';
-import b491 from './illustrations/model.ts';
-import b492 from './illustrations/molecule.ts';
-import b493 from './illustrations/monkey.ts';
-import b494 from './illustrations/monolith.ts';
-import b495 from './illustrations/moon.ts';
-import b496 from './illustrations/moon-full.ts';
-import b497 from './illustrations/mortgage.ts';
-import b498 from './illustrations/mosque.ts';
-import b499 from './illustrations/motorcycle.ts';
-import b500 from './illustrations/mountain.ts';
-import b501 from './illustrations/mountain-flag.ts';
-import b502 from './illustrations/mouse.ts';
-import b503 from './illustrations/mouth.ts';
-import b504 from './illustrations/multi-tenancy.ts';
-import b505 from './illustrations/museum.ts';
-import b506 from './illustrations/mushroom.ts';
-import b507 from './illustrations/music.ts';
-import b508 from './illustrations/needle.ts';
-import b509 from './illustrations/newspaper.ts';
-import b510 from './illustrations/noodles.ts';
-import b511 from './illustrations/nose.ts';
-import b512 from './illustrations/notebook.ts';
-import b513 from './illustrations/notebook-code.ts';
-import b514 from './illustrations/notebook-open.ts';
-import b515 from './illustrations/nut.ts';
-import b516 from './illustrations/octopus.ts';
-import b517 from './illustrations/office.ts';
-import b518 from './illustrations/office-chair.ts';
-import b519 from './illustrations/oil-barrel.ts';
-import b520 from './illustrations/onion.ts';
-import b521 from './illustrations/orange-slice.ts';
-import b522 from './illustrations/org-chart.ts';
-import b523 from './illustrations/oven.ts';
-import b524 from './illustrations/owl.ts';
-import b525 from './illustrations/paint-brush.ts';
-import b526 from './illustrations/paint-roller.ts';
-import b527 from './illustrations/palette.ts';
-import b528 from './illustrations/pallet.ts';
-import b529 from './illustrations/palm-tree.ts';
-import b530 from './illustrations/panda.ts';
-import b531 from './illustrations/paperclip.ts';
-import b532 from './illustrations/paperclip-document.ts';
-import b533 from './illustrations/parachute.ts';
-import b534 from './illustrations/parcel.ts';
-import b535 from './illustrations/parcel-delivered.ts';
-import b536 from './illustrations/parcel-open.ts';
-import b537 from './illustrations/parcel-returned.ts';
-import b538 from './illustrations/parliament.ts';
-import b539 from './illustrations/passkey.ts';
-import b540 from './illustrations/passport.ts';
-import b541 from './illustrations/password.ts';
-import b542 from './illustrations/password-manager.ts';
-import b543 from './illustrations/paw.ts';
-import b544 from './illustrations/payment-terminal.ts';
-import b545 from './illustrations/payslip.ts';
-import b546 from './illustrations/pen.ts';
-import b547 from './illustrations/pencil-ruler.ts';
-import b548 from './illustrations/penguin.ts';
-import b549 from './illustrations/pepper.ts';
-import b550 from './illustrations/person.ts';
-import b551 from './illustrations/person-away.ts';
-import b552 from './illustrations/person-blocked.ts';
-import b553 from './illustrations/person-running.ts';
-import b554 from './illustrations/person-verified.ts';
-import b555 from './illustrations/person-walking.ts';
-import b556 from './illustrations/petri-dish.ts';
-import b557 from './illustrations/phone.ts';
-import b558 from './illustrations/phone-off.ts';
-import b559 from './illustrations/phone-ringing.ts';
-import b560 from './illustrations/photo.ts';
-import b561 from './illustrations/photo-missing.ts';
-import b562 from './illustrations/photo-stack.ts';
-import b563 from './illustrations/piano.ts';
-import b564 from './illustrations/pie-chart.ts';
-import b565 from './illustrations/pie-chart-donut.ts';
-import b566 from './illustrations/pig.ts';
-import b567 from './illustrations/piggy-bank.ts';
-import b568 from './illustrations/piggy-bank-broken.ts';
-import b569 from './illustrations/pill.ts';
-import b570 from './illustrations/pilot.ts';
-import b571 from './illustrations/pine-tree.ts';
-import b572 from './illustrations/pineapple.ts';
-import b573 from './illustrations/pipeline.ts';
-import b574 from './illustrations/pipeline-failed.ts';
-import b575 from './illustrations/pizza.ts';
-import b576 from './illustrations/pizza-whole.ts';
-import b577 from './illustrations/plane.ts';
-import b578 from './illustrations/plane-landing.ts';
-import b579 from './illustrations/plane-takeoff.ts';
-import b580 from './illustrations/planet.ts';
-import b581 from './illustrations/platform.ts';
-import b582 from './illustrations/playing-cards.ts';
-import b583 from './illustrations/pliers.ts';
-import b584 from './illustrations/plug.ts';
-import b585 from './illustrations/plug-connected.ts';
-import b586 from './illustrations/pocket-knife.ts';
-import b587 from './illustrations/pod.ts';
-import b588 from './illustrations/pod-crashed.ts';
-import b589 from './illustrations/podium.ts';
-import b590 from './illustrations/polaroid.ts';
-import b591 from './illustrations/police-badge.ts';
-import b592 from './illustrations/police-car.ts';
-import b593 from './illustrations/police-officer.ts';
-import b594 from './illustrations/popcorn.ts';
-import b595 from './illustrations/postbox.ts';
-import b596 from './illustrations/power-plant.ts';
-import b597 from './illustrations/power-tower.ts';
-import b598 from './illustrations/presentation.ts';
-import b599 from './illustrations/price-tag.ts';
-import b600 from './illustrations/price-tag-discount.ts';
-import b601 from './illustrations/printer.ts';
-import b602 from './illustrations/printer-error.ts';
-import b603 from './illustrations/prism.ts';
-import b604 from './illustrations/prison.ts';
-import b605 from './illustrations/progress-bar.ts';
-import b606 from './illustrations/projector.ts';
-import b607 from './illustrations/prompt.ts';
-import b608 from './illustrations/pushpin.ts';
-import b609 from './illustrations/puzzle.ts';
-import b610 from './illustrations/puzzle-complete.ts';
-import b611 from './illustrations/pyramid.ts';
-import b612 from './illustrations/qr-code.ts';
-import b613 from './illustrations/quantum-computer.ts';
-import b614 from './illustrations/question.ts';
-import b615 from './illustrations/queue.ts';
-import b616 from './illustrations/queue-empty.ts';
-import b617 from './illustrations/queue-failed.ts';
-import b618 from './illustrations/queue-full.ts';
-import b619 from './illustrations/rabbit.ts';
-import b620 from './illustrations/radar.ts';
-import b621 from './illustrations/radar-chart.ts';
-import b622 from './illustrations/radiation.ts';
-import b623 from './illustrations/radio.ts';
-import b624 from './illustrations/railway-track.ts';
-import b625 from './illustrations/rain.ts';
-import b626 from './illustrations/rainbow.ts';
-import b627 from './illustrations/ransomware.ts';
-import b628 from './illustrations/razor.ts';
-import b629 from './illustrations/receipt.ts';
-import b630 from './illustrations/receipt-overdue.ts';
-import b631 from './illustrations/receipt-paid.ts';
-import b632 from './illustrations/recycle.ts';
-import b633 from './illustrations/relay-baton.ts';
-import b634 from './illustrations/release-notes.ts';
-import b635 from './illustrations/remote-control.ts';
-import b636 from './illustrations/repository.ts';
-import b637 from './illustrations/repository-locked.ts';
-import b638 from './illustrations/resume.ts';
-import b639 from './illustrations/rice.ts';
-import b640 from './illustrations/road.ts';
-import b641 from './illustrations/roadmap.ts';
-import b642 from './illustrations/robot.ts';
-import b643 from './illustrations/robot-arm.ts';
-import b644 from './illustrations/robot-chat.ts';
-import b645 from './illustrations/rocket.ts';
-import b646 from './illustrations/rocket-launch.ts';
-import b647 from './illustrations/role.ts';
-import b648 from './illustrations/rollback.ts';
-import b649 from './illustrations/roller-coaster.ts';
-import b650 from './illustrations/rope.ts';
-import b651 from './illustrations/rose.ts';
-import b652 from './illustrations/rota.ts';
-import b653 from './illustrations/router.ts';
-import b654 from './illustrations/router-offline.ts';
-import b655 from './illustrations/rubber-duck.ts';
-import b656 from './illustrations/rugby.ts';
-import b657 from './illustrations/ruler.ts';
-import b658 from './illustrations/safe.ts';
-import b659 from './illustrations/safe-open.ts';
-import b660 from './illustrations/sailboat.ts';
-import b661 from './illustrations/salad.ts';
-import b662 from './illustrations/sandbox.ts';
-import b663 from './illustrations/satellite.ts';
-import b664 from './illustrations/satellite-dish.ts';
-import b665 from './illustrations/saw.ts';
-import b666 from './illustrations/saxophone.ts';
-import b667 from './illustrations/scale.ts';
-import b668 from './illustrations/scale-tipped.ts';
-import b669 from './illustrations/scanner.ts';
-import b670 from './illustrations/scatter-plot.ts';
-import b671 from './illustrations/schema.ts';
-import b672 from './illustrations/school.ts';
-import b673 from './illustrations/scientist.ts';
-import b674 from './illustrations/scissors.ts';
-import b675 from './illustrations/scissors-cutting.ts';
-import b676 from './illustrations/scooter.ts';
-import b677 from './illustrations/scope.ts';
-import b678 from './illustrations/scoreboard.ts';
-import b679 from './illustrations/screw.ts';
-import b680 from './illustrations/screwdriver.ts';
-import b681 from './illustrations/scroll.ts';
-import b682 from './illustrations/scroll-sealed.ts';
-import b683 from './illustrations/search-index.ts';
-import b684 from './illustrations/security-camera.ts';
-import b685 from './illustrations/sensor.ts';
-import b686 from './illustrations/sensor-offline.ts';
-import b687 from './illustrations/server.ts';
-import b688 from './illustrations/server-down.ts';
-import b689 from './illustrations/server-warning.ts';
-import b690 from './illustrations/service.ts';
-import b691 from './illustrations/service-down.ts';
-import b692 from './illustrations/service-healthy.ts';
-import b693 from './illustrations/session.ts';
-import b694 from './illustrations/set-square.ts';
-import b695 from './illustrations/shark.ts';
-import b696 from './illustrations/shelf.ts';
-import b697 from './illustrations/shelf-empty.ts';
-import b698 from './illustrations/shield.ts';
-import b699 from './illustrations/shield-broken.ts';
-import b700 from './illustrations/shield-warning.ts';
-import b701 from './illustrations/ship.ts';
-import b702 from './illustrations/shirt.ts';
-import b703 from './illustrations/shoe.ts';
-import b704 from './illustrations/shopping-bag.ts';
-import b705 from './illustrations/shopping-basket.ts';
-import b706 from './illustrations/shopping-basket-full.ts';
-import b707 from './illustrations/shovel.ts';
-import b708 from './illustrations/shredder.ts';
-import b709 from './illustrations/signpost.ts';
-import b710 from './illustrations/silo.ts';
-import b711 from './illustrations/sim-card.ts';
-import b712 from './illustrations/single-point-of-failure.ts';
-import b713 from './illustrations/single-sign-on.ts';
-import b714 from './illustrations/siren.ts';
-import b715 from './illustrations/siren-unlit.ts';
-import b716 from './illustrations/skateboard.ts';
-import b717 from './illustrations/ski.ts';
-import b718 from './illustrations/skull.ts';
-import b719 from './illustrations/sliders.ts';
-import b720 from './illustrations/slot-machine.ts';
-import b721 from './illustrations/smart-speaker.ts';
-import b722 from './illustrations/smartwatch.ts';
-import b723 from './illustrations/smoke-detector.ts';
-import b724 from './illustrations/snail.ts';
-import b725 from './illustrations/snake.ts';
-import b726 from './illustrations/snowball.ts';
-import b727 from './illustrations/snowflake.ts';
-import b728 from './illustrations/soap.ts';
-import b729 from './illustrations/social-post.ts';
-import b730 from './illustrations/sock.ts';
-import b731 from './illustrations/sofa.ts';
-import b732 from './illustrations/solar-panel.ts';
-import b733 from './illustrations/spam.ts';
-import b734 from './illustrations/sparkles.ts';
-import b735 from './illustrations/speaker.ts';
-import b736 from './illustrations/spider.ts';
-import b737 from './illustrations/spotlight.ts';
-import b738 from './illustrations/spray-can.ts';
-import b739 from './illustrations/spreadsheet.ts';
-import b740 from './illustrations/sprout.ts';
-import b741 from './illustrations/spy.ts';
-import b742 from './illustrations/stadium.ts';
-import b743 from './illustrations/stairs.ts';
-import b744 from './illustrations/stamp.ts';
-import b745 from './illustrations/stamp-approved.ts';
-import b746 from './illustrations/stapler.ts';
-import b747 from './illustrations/star.ts';
-import b748 from './illustrations/star-empty.ts';
-import b749 from './illustrations/star-half.ts';
-import b750 from './illustrations/state-machine.ts';
-import b751 from './illustrations/steering-wheel.ts';
-import b752 from './illustrations/stethoscope.ts';
-import b753 from './illustrations/sticky-note.ts';
-import b754 from './illustrations/stomach.ts';
-import b755 from './illustrations/stop-sign.ts';
-import b756 from './illustrations/storage-bucket.ts';
-import b757 from './illustrations/store.ts';
-import b758 from './illustrations/store-closed.ts';
-import b759 from './illustrations/storm.ts';
-import b760 from './illustrations/strawberry.ts';
-import b761 from './illustrations/street-lamp.ts';
-import b762 from './illustrations/stroller.ts';
-import b763 from './illustrations/student.ts';
-import b764 from './illustrations/submarine.ts';
-import b765 from './illustrations/suggestion-box.ts';
-import b766 from './illustrations/sun.ts';
-import b767 from './illustrations/sun-cloudy.ts';
-import b768 from './illustrations/sun-rising.ts';
-import b769 from './illustrations/supply-chain-attack.ts';
-import b770 from './illustrations/sushi.ts';
-import b771 from './illustrations/swimming-pool.ts';
-import b772 from './illustrations/switch.ts';
-import b773 from './illustrations/sword.ts';
-import b774 from './illustrations/synagogue.ts';
-import b775 from './illustrations/syringe.ts';
-import b776 from './illustrations/table-tennis.ts';
-import b777 from './illustrations/tablet.ts';
-import b778 from './illustrations/tap.ts';
-import b779 from './illustrations/tap-closed.ts';
-import b780 from './illustrations/tape-measure.ts';
-import b781 from './illustrations/target.ts';
-import b782 from './illustrations/target-hit.ts';
-import b783 from './illustrations/target-missed.ts';
-import b784 from './illustrations/tax.ts';
-import b785 from './illustrations/teacher.ts';
-import b786 from './illustrations/team.ts';
-import b787 from './illustrations/teapot.ts';
-import b788 from './illustrations/tech-debt.ts';
-import b789 from './illustrations/teddy-bear.ts';
-import b790 from './illustrations/telephone.ts';
-import b791 from './illustrations/telescope.ts';
-import b792 from './illustrations/temple.ts';
-import b793 from './illustrations/tennis.ts';
-import b794 from './illustrations/tent.ts';
-import b795 from './illustrations/terminal.ts';
-import b796 from './illustrations/test-tube.ts';
-import b797 from './illustrations/test-tube-rack.ts';
-import b798 from './illustrations/theatre-masks.ts';
-import b799 from './illustrations/thermometer.ts';
-import b800 from './illustrations/thermometer-cold.ts';
-import b801 from './illustrations/thermometer-hot.ts';
-import b802 from './illustrations/thermostat.ts';
-import b803 from './illustrations/ticket.ts';
-import b804 from './illustrations/ticket-used.ts';
-import b805 from './illustrations/tightrope.ts';
-import b806 from './illustrations/timer.ts';
-import b807 from './illustrations/timesheet.ts';
-import b808 from './illustrations/tire.ts';
-import b809 from './illustrations/toaster.ts';
-import b810 from './illustrations/toggle.ts';
-import b811 from './illustrations/toggle-off.ts';
-import b812 from './illustrations/toilet.ts';
-import b813 from './illustrations/tomato.ts';
-import b814 from './illustrations/toolbox.ts';
-import b815 from './illustrations/tooth.ts';
-import b816 from './illustrations/tooth-cavity.ts';
-import b817 from './illustrations/toothbrush.ts';
-import b818 from './illustrations/tornado.ts';
-import b819 from './illustrations/toy-blocks.ts';
-import b820 from './illustrations/trace.ts';
-import b821 from './illustrations/tractor.ts';
-import b822 from './illustrations/traffic-cone.ts';
-import b823 from './illustrations/traffic-light.ts';
-import b824 from './illustrations/traffic-light-amber.ts';
-import b825 from './illustrations/traffic-light-red.ts';
-import b826 from './illustrations/train.ts';
-import b827 from './illustrations/translate.ts';
-import b828 from './illustrations/trash.ts';
-import b829 from './illustrations/trash-full.ts';
-import b830 from './illustrations/treasure-chest.ts';
-import b831 from './illustrations/treasure-chest-closed.ts';
-import b832 from './illustrations/tree.ts';
-import b833 from './illustrations/tree-bare.ts';
-import b834 from './illustrations/trojan-horse.ts';
-import b835 from './illustrations/trophy.ts';
-import b836 from './illustrations/truck.ts';
-import b837 from './illustrations/truck-delayed.ts';
-import b838 from './illustrations/truck-front.ts';
-import b839 from './illustrations/truck-open.ts';
-import b840 from './illustrations/trumpet.ts';
-import b841 from './illustrations/tug-of-war.ts';
-import b842 from './illustrations/tunnel.ts';
-import b843 from './illustrations/turnstile.ts';
-import b844 from './illustrations/turtle.ts';
-import b845 from './illustrations/tv.ts';
-import b846 from './illustrations/tv-offline.ts';
-import b847 from './illustrations/two-factor.ts';
-import b848 from './illustrations/typewriter.ts';
-import b849 from './illustrations/umbrella.ts';
-import b850 from './illustrations/umbrella-closed.ts';
-import b851 from './illustrations/umbrella-rain.ts';
-import b852 from './illustrations/usb-stick.ts';
-import b853 from './illustrations/vacuum-cleaner.ts';
-import b854 from './illustrations/valve.ts';
-import b855 from './illustrations/van.ts';
-import b856 from './illustrations/vector-store.ts';
-import b857 from './illustrations/vending-machine.ts';
-import b858 from './illustrations/vendor-lock-in.ts';
-import b859 from './illustrations/venn-diagram.ts';
-import b860 from './illustrations/video.ts';
-import b861 from './illustrations/video-off.ts';
-import b862 from './illustrations/vinyl-record.ts';
-import b863 from './illustrations/violin.ts';
-import b864 from './illustrations/virtual-machine.ts';
-import b865 from './illustrations/virus.ts';
-import b866 from './illustrations/vital-signs.ts';
-import b867 from './illustrations/volcano.ts';
-import b868 from './illustrations/volcano-dormant.ts';
-import b869 from './illustrations/volleyball.ts';
-import b870 from './illustrations/vpn.ts';
-import b871 from './illustrations/vr-headset.ts';
-import b872 from './illustrations/walkie-talkie.ts';
-import b873 from './illustrations/wallet.ts';
-import b874 from './illustrations/warehouse.ts';
-import b875 from './illustrations/warning.ts';
-import b876 from './illustrations/washing-machine.ts';
-import b877 from './illustrations/watermelon.ts';
-import b878 from './illustrations/wave.ts';
-import b879 from './illustrations/webcam.ts';
-import b880 from './illustrations/webhook.ts';
-import b881 from './illustrations/whale.ts';
-import b882 from './illustrations/wheat.ts';
-import b883 from './illustrations/wheelbarrow.ts';
-import b884 from './illustrations/wheelchair.ts';
-import b885 from './illustrations/whistle.ts';
-import b886 from './illustrations/whiteboard.ts';
-import b887 from './illustrations/wind.ts';
-import b888 from './illustrations/wind-turbine.ts';
-import b889 from './illustrations/window.ts';
-import b890 from './illustrations/window-locked.ts';
-import b891 from './illustrations/window-open.ts';
-import b892 from './illustrations/wine-glass.ts';
-import b893 from './illustrations/wireframe.ts';
-import b894 from './illustrations/work-in-progress.ts';
-import b895 from './illustrations/worker.ts';
-import b896 from './illustrations/wrecking-ball.ts';
-import b897 from './illustrations/wrench.ts';
-import b898 from './illustrations/zero-trust.ts';
+import b54 from './illustrations/bastion-host.ts';
+import b55 from './illustrations/bath.ts';
+import b56 from './illustrations/battery.ts';
+import b57 from './illustrations/battery-charging.ts';
+import b58 from './illustrations/battery-empty.ts';
+import b59 from './illustrations/battery-low.ts';
+import b60 from './illustrations/battery-low-charging.ts';
+import b61 from './illustrations/bear.ts';
+import b62 from './illustrations/bed.ts';
+import b63 from './illustrations/bed-bunk.ts';
+import b64 from './illustrations/bee.ts';
+import b65 from './illustrations/beehive.ts';
+import b66 from './illustrations/beer.ts';
+import b67 from './illustrations/bell.ts';
+import b68 from './illustrations/bell-notification.ts';
+import b69 from './illustrations/bell-off.ts';
+import b70 from './illustrations/bell-ringing.ts';
+import b71 from './illustrations/bicycle.ts';
+import b72 from './illustrations/binder.ts';
+import b73 from './illustrations/binoculars.ts';
+import b74 from './illustrations/biohazard.ts';
+import b75 from './illustrations/bird.ts';
+import b76 from './illustrations/blackboard.ts';
+import b77 from './illustrations/blender.ts';
+import b78 from './illustrations/blockchain.ts';
+import b79 from './illustrations/blood-bag.ts';
+import b80 from './illustrations/blueprint.ts';
+import b81 from './illustrations/bolt.ts';
+import b82 from './illustrations/bomb.ts';
+import b83 from './illustrations/bone.ts';
+import b84 from './illustrations/book.ts';
+import b85 from './illustrations/book-closed.ts';
+import b86 from './illustrations/book-stack.ts';
+import b87 from './illustrations/bookmark.ts';
+import b88 from './illustrations/bottle.ts';
+import b89 from './illustrations/bottle-empty.ts';
+import b90 from './illustrations/bottleneck.ts';
+import b91 from './illustrations/bow-tie.ts';
+import b92 from './illustrations/bowling.ts';
+import b93 from './illustrations/boxing-glove.ts';
+import b94 from './illustrations/brain.ts';
+import b95 from './illustrations/bread.ts';
+import b96 from './illustrations/bread-slice.ts';
+import b97 from './illustrations/breaking-change.ts';
+import b98 from './illustrations/bricks.ts';
+import b99 from './illustrations/bridge.ts';
+import b100 from './illustrations/bridge-broken.ts';
+import b101 from './illustrations/briefcase.ts';
+import b102 from './illustrations/broccoli.ts';
+import b103 from './illustrations/broom.ts';
+import b104 from './illustrations/browser.ts';
+import b105 from './illustrations/browser-error.ts';
+import b106 from './illustrations/browser-extension.ts';
+import b107 from './illustrations/browser-loading.ts';
+import b108 from './illustrations/browser-login.ts';
+import b109 from './illustrations/bucket.ts';
+import b110 from './illustrations/bucket-empty.ts';
+import b111 from './illustrations/bug.ts';
+import b112 from './illustrations/bug-fixed.ts';
+import b113 from './illustrations/bulb.ts';
+import b114 from './illustrations/bulb-unlit.ts';
+import b115 from './illustrations/bulldozer.ts';
+import b116 from './illustrations/burger.ts';
+import b117 from './illustrations/bus.ts';
+import b118 from './illustrations/bus-stop.ts';
+import b119 from './illustrations/butterfly.ts';
+import b120 from './illustrations/cable.ts';
+import b121 from './illustrations/cable-car.ts';
+import b122 from './illustrations/cache.ts';
+import b123 from './illustrations/cactus.ts';
+import b124 from './illustrations/cake.ts';
+import b125 from './illustrations/cake-slice.ts';
+import b126 from './illustrations/calculator.ts';
+import b127 from './illustrations/calendar.ts';
+import b128 from './illustrations/calendar-cancelled.ts';
+import b129 from './illustrations/calendar-done.ts';
+import b130 from './illustrations/calendar-locked.ts';
+import b131 from './illustrations/calendar-overdue.ts';
+import b132 from './illustrations/call.ts';
+import b133 from './illustrations/camera.ts';
+import b134 from './illustrations/camera-off.ts';
+import b135 from './illustrations/campfire.ts';
+import b136 from './illustrations/canary-release.ts';
+import b137 from './illustrations/candle.ts';
+import b138 from './illustrations/candle-unlit.ts';
+import b139 from './illustrations/candy.ts';
+import b140 from './illustrations/canoe.ts';
+import b141 from './illustrations/captcha.ts';
+import b142 from './illustrations/car.ts';
+import b143 from './illustrations/car-electric.ts';
+import b144 from './illustrations/car-front.ts';
+import b145 from './illustrations/car-taxi.ts';
+import b146 from './illustrations/caravan.ts';
+import b147 from './illustrations/card.ts';
+import b148 from './illustrations/card-declined.ts';
+import b149 from './illustrations/card-expired.ts';
+import b150 from './illustrations/carrot.ts';
+import b151 from './illustrations/cart.ts';
+import b152 from './illustrations/cart-full.ts';
+import b153 from './illustrations/cash-register.ts';
+import b154 from './illustrations/cassette.ts';
+import b155 from './illustrations/castle.ts';
+import b156 from './illustrations/castle-ruined.ts';
+import b157 from './illustrations/cat.ts';
+import b158 from './illustrations/certificate.ts';
+import b159 from './illustrations/certificate-expired.ts';
+import b160 from './illustrations/chair.ts';
+import b161 from './illustrations/charging-station.ts';
+import b162 from './illustrations/chart.ts';
+import b163 from './illustrations/chat.ts';
+import b164 from './illustrations/check-seal.ts';
+import b165 from './illustrations/checklist.ts';
+import b166 from './illustrations/checklist-done.ts';
+import b167 from './illustrations/checkpoint.ts';
+import b168 from './illustrations/cheese.ts';
+import b169 from './illustrations/chef.ts';
+import b170 from './illustrations/cherry.ts';
+import b171 from './illustrations/chess.ts';
+import b172 from './illustrations/chess-bishop.ts';
+import b173 from './illustrations/chess-king.ts';
+import b174 from './illustrations/chess-pawn.ts';
+import b175 from './illustrations/chess-queen.ts';
+import b176 from './illustrations/chess-rook.ts';
+import b177 from './illustrations/chicken.ts';
+import b178 from './illustrations/child.ts';
+import b179 from './illustrations/chip.ts';
+import b180 from './illustrations/chocolate.ts';
+import b181 from './illustrations/church.ts';
+import b182 from './illustrations/circuit-board.ts';
+import b183 from './illustrations/circuit-breaker.ts';
+import b184 from './illustrations/circuit-breaker-tripped.ts';
+import b185 from './illustrations/city.ts';
+import b186 from './illustrations/clapperboard.ts';
+import b187 from './illustrations/cleaner.ts';
+import b188 from './illustrations/clock.ts';
+import b189 from './illustrations/cloud.ts';
+import b190 from './illustrations/cloud-hosting.ts';
+import b191 from './illustrations/cloud-offline.ts';
+import b192 from './illustrations/cloud-synced.ts';
+import b193 from './illustrations/clover.ts';
+import b194 from './illustrations/cluster.ts';
+import b195 from './illustrations/cluster-warning.ts';
+import b196 from './illustrations/code.ts';
+import b197 from './illustrations/code-review.ts';
+import b198 from './illustrations/code-tangled.ts';
+import b199 from './illustrations/coffee.ts';
+import b200 from './illustrations/coffee-empty.ts';
+import b201 from './illustrations/coins.ts';
+import b202 from './illustrations/cold-start.ts';
+import b203 from './illustrations/community.ts';
+import b204 from './illustrations/compass.ts';
+import b205 from './illustrations/component.ts';
+import b206 from './illustrations/container.ts';
+import b207 from './illustrations/container-open.ts';
+import b208 from './illustrations/container-registry.ts';
+import b209 from './illustrations/container-stack.ts';
+import b210 from './illustrations/contract.ts';
+import b211 from './illustrations/control-plane.ts';
+import b212 from './illustrations/control-tower.ts';
+import b213 from './illustrations/conveyor.ts';
+import b214 from './illustrations/cookie.ts';
+import b215 from './illustrations/cookie-consent.ts';
+import b216 from './illustrations/cooking-pot.ts';
+import b217 from './illustrations/corn.ts';
+import b218 from './illustrations/cow.ts';
+import b219 from './illustrations/crab.ts';
+import b220 from './illustrations/crane.ts';
+import b221 from './illustrations/croissant.ts';
+import b222 from './illustrations/cron-job.ts';
+import b223 from './illustrations/crowd.ts';
+import b224 from './illustrations/crown.ts';
+import b225 from './illustrations/crutches.ts';
+import b226 from './illustrations/crystal-ball.ts';
+import b227 from './illustrations/cupcake.ts';
+import b228 from './illustrations/cutlery.ts';
+import b229 from './illustrations/dam.ts';
+import b230 from './illustrations/dashboard.ts';
+import b231 from './illustrations/data-catalog.ts';
+import b232 from './illustrations/data-center.ts';
+import b233 from './illustrations/data-lake.ts';
+import b234 from './illustrations/data-privacy.ts';
+import b235 from './illustrations/data-stream.ts';
+import b236 from './illustrations/data-stream-stopped.ts';
+import b237 from './illustrations/data-table.ts';
+import b238 from './illustrations/data-warehouse.ts';
+import b239 from './illustrations/database.ts';
+import b240 from './illustrations/database-locked.ts';
+import b241 from './illustrations/database-replica.ts';
+import b242 from './illustrations/database-search.ts';
+import b243 from './illustrations/database-verified.ts';
+import b244 from './illustrations/database-warning.ts';
+import b245 from './illustrations/dedicated-line.ts';
+import b246 from './illustrations/denial-of-service.ts';
+import b247 from './illustrations/desk.ts';
+import b248 from './illustrations/desktop.ts';
+import b249 from './illustrations/dice.ts';
+import b250 from './illustrations/digital-twin.ts';
+import b251 from './illustrations/dna.ts';
+import b252 from './illustrations/dns.ts';
+import b253 from './illustrations/doctor.ts';
+import b254 from './illustrations/document.ts';
+import b255 from './illustrations/document-approved.ts';
+import b256 from './illustrations/document-code.ts';
+import b257 from './illustrations/document-locked.ts';
+import b258 from './illustrations/document-rejected.ts';
+import b259 from './illustrations/document-stack.ts';
+import b260 from './illustrations/dog.ts';
+import b261 from './illustrations/dolphin.ts';
+import b262 from './illustrations/domino.ts';
+import b263 from './illustrations/donut.ts';
+import b264 from './illustrations/donut-bitten.ts';
+import b265 from './illustrations/door.ts';
+import b266 from './illustrations/door-open.ts';
+import b267 from './illustrations/dress.ts';
+import b268 from './illustrations/drill.ts';
+import b269 from './illustrations/drill-down.ts';
+import b270 from './illustrations/driver.ts';
+import b271 from './illustrations/drone.ts';
+import b272 from './illustrations/drop.ts';
+import b273 from './illustrations/drum.ts';
+import b274 from './illustrations/duck.ts';
+import b275 from './illustrations/dumbbell.ts';
+import b276 from './illustrations/ear.ts';
+import b277 from './illustrations/earbuds.ts';
+import b278 from './illustrations/easel.ts';
+import b279 from './illustrations/edge-server.ts';
+import b280 from './illustrations/egg.ts';
+import b281 from './illustrations/egg-cracked.ts';
+import b282 from './illustrations/egg-fried.ts';
+import b283 from './illustrations/elephant.ts';
+import b284 from './illustrations/elevator.ts';
+import b285 from './illustrations/elevator-open.ts';
+import b286 from './illustrations/emergency-exit.ts';
+import b287 from './illustrations/engine.ts';
+import b288 from './illustrations/eraser.ts';
+import b289 from './illustrations/event-bus.ts';
+import b290 from './illustrations/event-log.ts';
+import b291 from './illustrations/excavator.ts';
+import b292 from './illustrations/eye.ts';
+import b293 from './illustrations/eye-closed.ts';
+import b294 from './illustrations/face-mask.ts';
+import b295 from './illustrations/factory.ts';
+import b296 from './illustrations/failover.ts';
+import b297 from './illustrations/fan.ts';
+import b298 from './illustrations/farmer.ts';
+import b299 from './illustrations/feather.ts';
+import b300 from './illustrations/fence.ts';
+import b301 from './illustrations/ferris-wheel.ts';
+import b302 from './illustrations/ferry.ts';
+import b303 from './illustrations/film-reel.ts';
+import b304 from './illustrations/fingerprint.ts';
+import b305 from './illustrations/fingerprint-scan.ts';
+import b306 from './illustrations/fire.ts';
+import b307 from './illustrations/fire-engine.ts';
+import b308 from './illustrations/fire-extinguisher.ts';
+import b309 from './illustrations/firefighter.ts';
+import b310 from './illustrations/firewall.ts';
+import b311 from './illustrations/firewall-breached.ts';
+import b312 from './illustrations/firework.ts';
+import b313 from './illustrations/first-aid.ts';
+import b314 from './illustrations/fish.ts';
+import b315 from './illustrations/fishing-rod.ts';
+import b316 from './illustrations/flag.ts';
+import b317 from './illustrations/flag-finish.ts';
+import b318 from './illustrations/flashlight.ts';
+import b319 from './illustrations/flask.ts';
+import b320 from './illustrations/flask-reaction.ts';
+import b321 from './illustrations/floppy-disk.ts';
+import b322 from './illustrations/flowchart.ts';
+import b323 from './illustrations/flower.ts';
+import b324 from './illustrations/flower-wilted.ts';
+import b325 from './illustrations/flute.ts';
+import b326 from './illustrations/flywheel.ts';
+import b327 from './illustrations/fog.ts';
+import b328 from './illustrations/folder.ts';
+import b329 from './illustrations/folder-locked.ts';
+import b330 from './illustrations/folder-open.ts';
+import b331 from './illustrations/football.ts';
+import b332 from './illustrations/forklift.ts';
+import b333 from './illustrations/form.ts';
+import b334 from './illustrations/fountain.ts';
+import b335 from './illustrations/french-fries.ts';
+import b336 from './illustrations/fridge.ts';
+import b337 from './illustrations/fridge-open.ts';
+import b338 from './illustrations/frog.ts';
+import b339 from './illustrations/fuel-pump.ts';
+import b340 from './illustrations/function.ts';
+import b341 from './illustrations/funnel.ts';
+import b342 from './illustrations/galaxy.ts';
+import b343 from './illustrations/game-controller.ts';
+import b344 from './illustrations/garage.ts';
+import b345 from './illustrations/garbage-truck.ts';
+import b346 from './illustrations/gate.ts';
+import b347 from './illustrations/gateway.ts';
+import b348 from './illustrations/gauge.ts';
+import b349 from './illustrations/gauge-high.ts';
+import b350 from './illustrations/gauge-low.ts';
+import b351 from './illustrations/gavel.ts';
+import b352 from './illustrations/gear.ts';
+import b353 from './illustrations/gear-pair.ts';
+import b354 from './illustrations/gem.ts';
+import b355 from './illustrations/generator.ts';
+import b356 from './illustrations/ghost.ts';
+import b357 from './illustrations/gift.ts';
+import b358 from './illustrations/gift-open.ts';
+import b359 from './illustrations/git-branch.ts';
+import b360 from './illustrations/git-branch-conflict.ts';
+import b361 from './illustrations/git-branch-merged.ts';
+import b362 from './illustrations/git-commit.ts';
+import b363 from './illustrations/glasses.ts';
+import b364 from './illustrations/globe.ts';
+import b365 from './illustrations/globe-network.ts';
+import b366 from './illustrations/glove.ts';
+import b367 from './illustrations/glove-leather.ts';
+import b368 from './illustrations/glove-leather-pair.ts';
+import b369 from './illustrations/glove-pair.ts';
+import b370 from './illustrations/gold-bar.ts';
+import b371 from './illustrations/golf.ts';
+import b372 from './illustrations/graduation-cap.ts';
+import b373 from './illustrations/grapes.ts';
+import b374 from './illustrations/graphics-card.ts';
+import b375 from './illustrations/greenhouse.ts';
+import b376 from './illustrations/guardrail.ts';
+import b377 from './illustrations/guitar.ts';
+import b378 from './illustrations/hammer.ts';
+import b379 from './illustrations/hammer-nail.ts';
+import b380 from './illustrations/hand.ts';
+import b381 from './illustrations/hand-pointing.ts';
+import b382 from './illustrations/hand-truck.ts';
+import b383 from './illustrations/handbag.ts';
+import b384 from './illustrations/handcuffs.ts';
+import b385 from './illustrations/handshake.ts';
+import b386 from './illustrations/hard-drive.ts';
+import b387 from './illustrations/hard-hat.ts';
+import b388 from './illustrations/hat.ts';
+import b389 from './illustrations/headphones.ts';
+import b390 from './illustrations/headphones-muted.ts';
+import b391 from './illustrations/headset.ts';
+import b392 from './illustrations/hearing-aid.ts';
+import b393 from './illustrations/heart.ts';
+import b394 from './illustrations/heart-broken.ts';
+import b395 from './illustrations/heatmap.ts';
+import b396 from './illustrations/helicopter.ts';
+import b397 from './illustrations/hockey.ts';
+import b398 from './illustrations/home.ts';
+import b399 from './illustrations/home-solar.ts';
+import b400 from './illustrations/honey-pot.ts';
+import b401 from './illustrations/hook.ts';
+import b402 from './illustrations/horse.ts';
+import b403 from './illustrations/horseshoe.ts';
+import b404 from './illustrations/hospital.ts';
+import b405 from './illustrations/hospital-bed.ts';
+import b406 from './illustrations/hot-air-balloon.ts';
+import b407 from './illustrations/hotel.ts';
+import b408 from './illustrations/hourglass.ts';
+import b409 from './illustrations/hourglass-finished.ts';
+import b410 from './illustrations/house-of-cards.ts';
+import b411 from './illustrations/human-in-the-loop.ts';
+import b412 from './illustrations/hybrid-cloud.ts';
+import b413 from './illustrations/ice-cream.ts';
+import b414 from './illustrations/ice-skate.ts';
+import b415 from './illustrations/iceberg.ts';
+import b416 from './illustrations/id-card.ts';
+import b417 from './illustrations/image-recognition.ts';
+import b418 from './illustrations/inbox.ts';
+import b419 from './illustrations/inbox-empty.ts';
+import b420 from './illustrations/infinity.ts';
+import b421 from './illustrations/iron.ts';
+import b422 from './illustrations/island.ts';
+import b423 from './illustrations/kanban-board.ts';
+import b424 from './illustrations/kettle.ts';
+import b425 from './illustrations/key.ts';
+import b426 from './illustrations/key-card.ts';
+import b427 from './illustrations/key-expired.ts';
+import b428 from './illustrations/key-pair.ts';
+import b429 from './illustrations/keyboard.ts';
+import b430 from './illustrations/kidney.ts';
+import b431 from './illustrations/kiosk.ts';
+import b432 from './illustrations/kite.ts';
+import b433 from './illustrations/knowledge-graph.ts';
+import b434 from './illustrations/ladder.ts';
+import b435 from './illustrations/lamp.ts';
+import b436 from './illustrations/lamp-unlit.ts';
+import b437 from './illustrations/laptop.ts';
+import b438 from './illustrations/laptop-closed.ts';
+import b439 from './illustrations/laptop-code.ts';
+import b440 from './illustrations/lawyer.ts';
+import b441 from './illustrations/layers.ts';
+import b442 from './illustrations/leaf.ts';
+import b443 from './illustrations/lectern.ts';
+import b444 from './illustrations/legacy-system.ts';
+import b445 from './illustrations/lemon.ts';
+import b446 from './illustrations/lemon-slice.ts';
+import b447 from './illustrations/licence.ts';
+import b448 from './illustrations/life-buoy.ts';
+import b449 from './illustrations/lighthouse.ts';
+import b450 from './illustrations/lightning.ts';
+import b451 from './illustrations/line-chart.ts';
+import b452 from './illustrations/line-chart-falling.ts';
+import b453 from './illustrations/link.ts';
+import b454 from './illustrations/link-broken.ts';
+import b455 from './illustrations/load-balancer.ts';
+import b456 from './illustrations/load-test.ts';
+import b457 from './illustrations/loan.ts';
+import b458 from './illustrations/lock.ts';
+import b459 from './illustrations/lock-open.ts';
+import b460 from './illustrations/long-term-support.ts';
+import b461 from './illustrations/loyalty-card.ts';
+import b462 from './illustrations/luggage.ts';
+import b463 from './illustrations/lungs.ts';
+import b464 from './illustrations/magic-wand.ts';
+import b465 from './illustrations/magnet.ts';
+import b466 from './illustrations/magnifier.ts';
+import b467 from './illustrations/magnifier-document.ts';
+import b468 from './illustrations/mail.ts';
+import b469 from './illustrations/mail-notification.ts';
+import b470 from './illustrations/mail-open.ts';
+import b471 from './illustrations/mail-scheduled.ts';
+import b472 from './illustrations/mainframe.ts';
+import b473 from './illustrations/maintenance-window.ts';
+import b474 from './illustrations/map.ts';
+import b475 from './illustrations/map-pin.ts';
+import b476 from './illustrations/map-pin-off.ts';
+import b477 from './illustrations/market-stall.ts';
+import b478 from './illustrations/maze.ts';
+import b479 from './illustrations/medal.ts';
+import b480 from './illustrations/medicine-bottle.ts';
+import b481 from './illustrations/meeting.ts';
+import b482 from './illustrations/megaphone.ts';
+import b483 from './illustrations/memory-card.ts';
+import b484 from './illustrations/message-in-a-bottle.ts';
+import b485 from './illustrations/meteor.ts';
+import b486 from './illustrations/meter.ts';
+import b487 from './illustrations/metronome.ts';
+import b488 from './illustrations/microphone.ts';
+import b489 from './illustrations/microphone-muted.ts';
+import b490 from './illustrations/microscope.ts';
+import b491 from './illustrations/microwave.ts';
+import b492 from './illustrations/migration.ts';
+import b493 from './illustrations/milk.ts';
+import b494 from './illustrations/mind-map.ts';
+import b495 from './illustrations/mirror.ts';
+import b496 from './illustrations/model.ts';
+import b497 from './illustrations/model-training.ts';
+import b498 from './illustrations/molecule.ts';
+import b499 from './illustrations/monkey.ts';
+import b500 from './illustrations/monolith.ts';
+import b501 from './illustrations/moon.ts';
+import b502 from './illustrations/moon-full.ts';
+import b503 from './illustrations/mortgage.ts';
+import b504 from './illustrations/mosque.ts';
+import b505 from './illustrations/motorcycle.ts';
+import b506 from './illustrations/mountain.ts';
+import b507 from './illustrations/mountain-flag.ts';
+import b508 from './illustrations/mouse.ts';
+import b509 from './illustrations/mouth.ts';
+import b510 from './illustrations/multi-tenancy.ts';
+import b511 from './illustrations/museum.ts';
+import b512 from './illustrations/mushroom.ts';
+import b513 from './illustrations/music.ts';
+import b514 from './illustrations/needle.ts';
+import b515 from './illustrations/network-drive.ts';
+import b516 from './illustrations/newspaper.ts';
+import b517 from './illustrations/noodles.ts';
+import b518 from './illustrations/nose.ts';
+import b519 from './illustrations/notebook.ts';
+import b520 from './illustrations/notebook-code.ts';
+import b521 from './illustrations/notebook-open.ts';
+import b522 from './illustrations/nut.ts';
+import b523 from './illustrations/octopus.ts';
+import b524 from './illustrations/office.ts';
+import b525 from './illustrations/office-chair.ts';
+import b526 from './illustrations/oil-barrel.ts';
+import b527 from './illustrations/onion.ts';
+import b528 from './illustrations/orange-slice.ts';
+import b529 from './illustrations/org-chart.ts';
+import b530 from './illustrations/oven.ts';
+import b531 from './illustrations/owl.ts';
+import b532 from './illustrations/paint-brush.ts';
+import b533 from './illustrations/paint-roller.ts';
+import b534 from './illustrations/palette.ts';
+import b535 from './illustrations/pallet.ts';
+import b536 from './illustrations/palm-tree.ts';
+import b537 from './illustrations/panda.ts';
+import b538 from './illustrations/paperclip.ts';
+import b539 from './illustrations/paperclip-document.ts';
+import b540 from './illustrations/parachute.ts';
+import b541 from './illustrations/parcel.ts';
+import b542 from './illustrations/parcel-delivered.ts';
+import b543 from './illustrations/parcel-open.ts';
+import b544 from './illustrations/parcel-returned.ts';
+import b545 from './illustrations/parliament.ts';
+import b546 from './illustrations/passkey.ts';
+import b547 from './illustrations/passport.ts';
+import b548 from './illustrations/password.ts';
+import b549 from './illustrations/password-manager.ts';
+import b550 from './illustrations/paw.ts';
+import b551 from './illustrations/payment-terminal.ts';
+import b552 from './illustrations/payslip.ts';
+import b553 from './illustrations/pen.ts';
+import b554 from './illustrations/pencil-ruler.ts';
+import b555 from './illustrations/penguin.ts';
+import b556 from './illustrations/pepper.ts';
+import b557 from './illustrations/person.ts';
+import b558 from './illustrations/person-away.ts';
+import b559 from './illustrations/person-blocked.ts';
+import b560 from './illustrations/person-running.ts';
+import b561 from './illustrations/person-verified.ts';
+import b562 from './illustrations/person-walking.ts';
+import b563 from './illustrations/petri-dish.ts';
+import b564 from './illustrations/phone.ts';
+import b565 from './illustrations/phone-off.ts';
+import b566 from './illustrations/phone-ringing.ts';
+import b567 from './illustrations/photo.ts';
+import b568 from './illustrations/photo-missing.ts';
+import b569 from './illustrations/photo-stack.ts';
+import b570 from './illustrations/piano.ts';
+import b571 from './illustrations/pie-chart.ts';
+import b572 from './illustrations/pie-chart-donut.ts';
+import b573 from './illustrations/pig.ts';
+import b574 from './illustrations/piggy-bank.ts';
+import b575 from './illustrations/piggy-bank-broken.ts';
+import b576 from './illustrations/pill.ts';
+import b577 from './illustrations/pilot.ts';
+import b578 from './illustrations/pine-tree.ts';
+import b579 from './illustrations/pineapple.ts';
+import b580 from './illustrations/pipeline.ts';
+import b581 from './illustrations/pipeline-failed.ts';
+import b582 from './illustrations/pizza.ts';
+import b583 from './illustrations/pizza-whole.ts';
+import b584 from './illustrations/plane.ts';
+import b585 from './illustrations/plane-landing.ts';
+import b586 from './illustrations/plane-takeoff.ts';
+import b587 from './illustrations/planet.ts';
+import b588 from './illustrations/platform.ts';
+import b589 from './illustrations/playing-cards.ts';
+import b590 from './illustrations/pliers.ts';
+import b591 from './illustrations/plug.ts';
+import b592 from './illustrations/plug-connected.ts';
+import b593 from './illustrations/pocket-knife.ts';
+import b594 from './illustrations/pod.ts';
+import b595 from './illustrations/pod-crashed.ts';
+import b596 from './illustrations/podium.ts';
+import b597 from './illustrations/polaroid.ts';
+import b598 from './illustrations/police-badge.ts';
+import b599 from './illustrations/police-car.ts';
+import b600 from './illustrations/police-officer.ts';
+import b601 from './illustrations/popcorn.ts';
+import b602 from './illustrations/postbox.ts';
+import b603 from './illustrations/power-plant.ts';
+import b604 from './illustrations/power-tower.ts';
+import b605 from './illustrations/presentation.ts';
+import b606 from './illustrations/price-tag.ts';
+import b607 from './illustrations/price-tag-discount.ts';
+import b608 from './illustrations/printer.ts';
+import b609 from './illustrations/printer-error.ts';
+import b610 from './illustrations/prism.ts';
+import b611 from './illustrations/prison.ts';
+import b612 from './illustrations/private-network.ts';
+import b613 from './illustrations/progress-bar.ts';
+import b614 from './illustrations/projector.ts';
+import b615 from './illustrations/prompt.ts';
+import b616 from './illustrations/pushpin.ts';
+import b617 from './illustrations/puzzle.ts';
+import b618 from './illustrations/puzzle-complete.ts';
+import b619 from './illustrations/pyramid.ts';
+import b620 from './illustrations/qr-code.ts';
+import b621 from './illustrations/quantum-computer.ts';
+import b622 from './illustrations/question.ts';
+import b623 from './illustrations/queue.ts';
+import b624 from './illustrations/queue-empty.ts';
+import b625 from './illustrations/queue-failed.ts';
+import b626 from './illustrations/queue-full.ts';
+import b627 from './illustrations/rabbit.ts';
+import b628 from './illustrations/radar.ts';
+import b629 from './illustrations/radar-chart.ts';
+import b630 from './illustrations/radiation.ts';
+import b631 from './illustrations/radio.ts';
+import b632 from './illustrations/railway-track.ts';
+import b633 from './illustrations/rain.ts';
+import b634 from './illustrations/rainbow.ts';
+import b635 from './illustrations/ransomware.ts';
+import b636 from './illustrations/razor.ts';
+import b637 from './illustrations/receipt.ts';
+import b638 from './illustrations/receipt-overdue.ts';
+import b639 from './illustrations/receipt-paid.ts';
+import b640 from './illustrations/recycle.ts';
+import b641 from './illustrations/relay-baton.ts';
+import b642 from './illustrations/release-notes.ts';
+import b643 from './illustrations/remote-control.ts';
+import b644 from './illustrations/repository.ts';
+import b645 from './illustrations/repository-locked.ts';
+import b646 from './illustrations/resume.ts';
+import b647 from './illustrations/rice.ts';
+import b648 from './illustrations/road.ts';
+import b649 from './illustrations/roadmap.ts';
+import b650 from './illustrations/robot.ts';
+import b651 from './illustrations/robot-arm.ts';
+import b652 from './illustrations/robot-chat.ts';
+import b653 from './illustrations/rocket.ts';
+import b654 from './illustrations/rocket-launch.ts';
+import b655 from './illustrations/role.ts';
+import b656 from './illustrations/rollback.ts';
+import b657 from './illustrations/roller-coaster.ts';
+import b658 from './illustrations/rope.ts';
+import b659 from './illustrations/rose.ts';
+import b660 from './illustrations/rota.ts';
+import b661 from './illustrations/router.ts';
+import b662 from './illustrations/router-offline.ts';
+import b663 from './illustrations/rubber-duck.ts';
+import b664 from './illustrations/rugby.ts';
+import b665 from './illustrations/ruler.ts';
+import b666 from './illustrations/safe.ts';
+import b667 from './illustrations/safe-open.ts';
+import b668 from './illustrations/sailboat.ts';
+import b669 from './illustrations/salad.ts';
+import b670 from './illustrations/sandbox.ts';
+import b671 from './illustrations/satellite.ts';
+import b672 from './illustrations/satellite-dish.ts';
+import b673 from './illustrations/saw.ts';
+import b674 from './illustrations/saxophone.ts';
+import b675 from './illustrations/scale.ts';
+import b676 from './illustrations/scale-tipped.ts';
+import b677 from './illustrations/scanner.ts';
+import b678 from './illustrations/scatter-plot.ts';
+import b679 from './illustrations/schema.ts';
+import b680 from './illustrations/school.ts';
+import b681 from './illustrations/scientist.ts';
+import b682 from './illustrations/scissors.ts';
+import b683 from './illustrations/scissors-cutting.ts';
+import b684 from './illustrations/scooter.ts';
+import b685 from './illustrations/scope.ts';
+import b686 from './illustrations/scoreboard.ts';
+import b687 from './illustrations/screw.ts';
+import b688 from './illustrations/screwdriver.ts';
+import b689 from './illustrations/scroll.ts';
+import b690 from './illustrations/scroll-sealed.ts';
+import b691 from './illustrations/search-index.ts';
+import b692 from './illustrations/security-camera.ts';
+import b693 from './illustrations/sensor.ts';
+import b694 from './illustrations/sensor-offline.ts';
+import b695 from './illustrations/server.ts';
+import b696 from './illustrations/server-down.ts';
+import b697 from './illustrations/server-warning.ts';
+import b698 from './illustrations/service.ts';
+import b699 from './illustrations/service-down.ts';
+import b700 from './illustrations/service-healthy.ts';
+import b701 from './illustrations/service-mesh.ts';
+import b702 from './illustrations/session.ts';
+import b703 from './illustrations/set-square.ts';
+import b704 from './illustrations/shark.ts';
+import b705 from './illustrations/shelf.ts';
+import b706 from './illustrations/shelf-empty.ts';
+import b707 from './illustrations/shield.ts';
+import b708 from './illustrations/shield-broken.ts';
+import b709 from './illustrations/shield-warning.ts';
+import b710 from './illustrations/ship.ts';
+import b711 from './illustrations/shirt.ts';
+import b712 from './illustrations/shoe.ts';
+import b713 from './illustrations/shopping-bag.ts';
+import b714 from './illustrations/shopping-basket.ts';
+import b715 from './illustrations/shopping-basket-full.ts';
+import b716 from './illustrations/shovel.ts';
+import b717 from './illustrations/shredder.ts';
+import b718 from './illustrations/signpost.ts';
+import b719 from './illustrations/silo.ts';
+import b720 from './illustrations/sim-card.ts';
+import b721 from './illustrations/single-point-of-failure.ts';
+import b722 from './illustrations/single-sign-on.ts';
+import b723 from './illustrations/siren.ts';
+import b724 from './illustrations/siren-unlit.ts';
+import b725 from './illustrations/skateboard.ts';
+import b726 from './illustrations/ski.ts';
+import b727 from './illustrations/skull.ts';
+import b728 from './illustrations/sliders.ts';
+import b729 from './illustrations/slot-machine.ts';
+import b730 from './illustrations/smart-speaker.ts';
+import b731 from './illustrations/smartwatch.ts';
+import b732 from './illustrations/smoke-detector.ts';
+import b733 from './illustrations/snail.ts';
+import b734 from './illustrations/snake.ts';
+import b735 from './illustrations/snowball.ts';
+import b736 from './illustrations/snowflake.ts';
+import b737 from './illustrations/soap.ts';
+import b738 from './illustrations/social-post.ts';
+import b739 from './illustrations/sock.ts';
+import b740 from './illustrations/sofa.ts';
+import b741 from './illustrations/solar-panel.ts';
+import b742 from './illustrations/spam.ts';
+import b743 from './illustrations/sparkles.ts';
+import b744 from './illustrations/speaker.ts';
+import b745 from './illustrations/speech-to-text.ts';
+import b746 from './illustrations/spider.ts';
+import b747 from './illustrations/spotlight.ts';
+import b748 from './illustrations/spray-can.ts';
+import b749 from './illustrations/spreadsheet.ts';
+import b750 from './illustrations/sprout.ts';
+import b751 from './illustrations/spy.ts';
+import b752 from './illustrations/stadium.ts';
+import b753 from './illustrations/stairs.ts';
+import b754 from './illustrations/stamp.ts';
+import b755 from './illustrations/stamp-approved.ts';
+import b756 from './illustrations/stapler.ts';
+import b757 from './illustrations/star.ts';
+import b758 from './illustrations/star-empty.ts';
+import b759 from './illustrations/star-half.ts';
+import b760 from './illustrations/state-machine.ts';
+import b761 from './illustrations/steering-wheel.ts';
+import b762 from './illustrations/stethoscope.ts';
+import b763 from './illustrations/sticky-note.ts';
+import b764 from './illustrations/stomach.ts';
+import b765 from './illustrations/stop-sign.ts';
+import b766 from './illustrations/storage-bucket.ts';
+import b767 from './illustrations/store.ts';
+import b768 from './illustrations/store-closed.ts';
+import b769 from './illustrations/storm.ts';
+import b770 from './illustrations/strawberry.ts';
+import b771 from './illustrations/street-lamp.ts';
+import b772 from './illustrations/stroller.ts';
+import b773 from './illustrations/student.ts';
+import b774 from './illustrations/submarine.ts';
+import b775 from './illustrations/suggestion-box.ts';
+import b776 from './illustrations/sun.ts';
+import b777 from './illustrations/sun-cloudy.ts';
+import b778 from './illustrations/sun-rising.ts';
+import b779 from './illustrations/supply-chain-attack.ts';
+import b780 from './illustrations/sushi.ts';
+import b781 from './illustrations/swimming-pool.ts';
+import b782 from './illustrations/switch.ts';
+import b783 from './illustrations/sword.ts';
+import b784 from './illustrations/synagogue.ts';
+import b785 from './illustrations/syringe.ts';
+import b786 from './illustrations/table-tennis.ts';
+import b787 from './illustrations/tablet.ts';
+import b788 from './illustrations/tap.ts';
+import b789 from './illustrations/tap-closed.ts';
+import b790 from './illustrations/tape-measure.ts';
+import b791 from './illustrations/target.ts';
+import b792 from './illustrations/target-hit.ts';
+import b793 from './illustrations/target-missed.ts';
+import b794 from './illustrations/tax.ts';
+import b795 from './illustrations/teacher.ts';
+import b796 from './illustrations/team.ts';
+import b797 from './illustrations/teapot.ts';
+import b798 from './illustrations/tech-debt.ts';
+import b799 from './illustrations/teddy-bear.ts';
+import b800 from './illustrations/telephone.ts';
+import b801 from './illustrations/telescope.ts';
+import b802 from './illustrations/temple.ts';
+import b803 from './illustrations/tennis.ts';
+import b804 from './illustrations/tent.ts';
+import b805 from './illustrations/terminal.ts';
+import b806 from './illustrations/test-tube.ts';
+import b807 from './illustrations/test-tube-rack.ts';
+import b808 from './illustrations/text-to-speech.ts';
+import b809 from './illustrations/theatre-masks.ts';
+import b810 from './illustrations/thermometer.ts';
+import b811 from './illustrations/thermometer-cold.ts';
+import b812 from './illustrations/thermometer-hot.ts';
+import b813 from './illustrations/thermostat.ts';
+import b814 from './illustrations/ticket.ts';
+import b815 from './illustrations/ticket-used.ts';
+import b816 from './illustrations/tightrope.ts';
+import b817 from './illustrations/timer.ts';
+import b818 from './illustrations/timesheet.ts';
+import b819 from './illustrations/tire.ts';
+import b820 from './illustrations/toaster.ts';
+import b821 from './illustrations/toggle.ts';
+import b822 from './illustrations/toggle-off.ts';
+import b823 from './illustrations/toilet.ts';
+import b824 from './illustrations/tomato.ts';
+import b825 from './illustrations/toolbox.ts';
+import b826 from './illustrations/tooth.ts';
+import b827 from './illustrations/tooth-cavity.ts';
+import b828 from './illustrations/toothbrush.ts';
+import b829 from './illustrations/tornado.ts';
+import b830 from './illustrations/toy-blocks.ts';
+import b831 from './illustrations/trace.ts';
+import b832 from './illustrations/tractor.ts';
+import b833 from './illustrations/traffic-cone.ts';
+import b834 from './illustrations/traffic-light.ts';
+import b835 from './illustrations/traffic-light-amber.ts';
+import b836 from './illustrations/traffic-light-red.ts';
+import b837 from './illustrations/train.ts';
+import b838 from './illustrations/translate.ts';
+import b839 from './illustrations/trash.ts';
+import b840 from './illustrations/trash-full.ts';
+import b841 from './illustrations/treasure-chest.ts';
+import b842 from './illustrations/treasure-chest-closed.ts';
+import b843 from './illustrations/tree.ts';
+import b844 from './illustrations/tree-bare.ts';
+import b845 from './illustrations/trojan-horse.ts';
+import b846 from './illustrations/trophy.ts';
+import b847 from './illustrations/truck.ts';
+import b848 from './illustrations/truck-delayed.ts';
+import b849 from './illustrations/truck-front.ts';
+import b850 from './illustrations/truck-open.ts';
+import b851 from './illustrations/trumpet.ts';
+import b852 from './illustrations/tug-of-war.ts';
+import b853 from './illustrations/tunnel.ts';
+import b854 from './illustrations/turnstile.ts';
+import b855 from './illustrations/turtle.ts';
+import b856 from './illustrations/tv.ts';
+import b857 from './illustrations/tv-offline.ts';
+import b858 from './illustrations/two-factor.ts';
+import b859 from './illustrations/typewriter.ts';
+import b860 from './illustrations/umbrella.ts';
+import b861 from './illustrations/umbrella-closed.ts';
+import b862 from './illustrations/umbrella-rain.ts';
+import b863 from './illustrations/usb-stick.ts';
+import b864 from './illustrations/vacuum-cleaner.ts';
+import b865 from './illustrations/valve.ts';
+import b866 from './illustrations/van.ts';
+import b867 from './illustrations/vector-store.ts';
+import b868 from './illustrations/vending-machine.ts';
+import b869 from './illustrations/vendor-lock-in.ts';
+import b870 from './illustrations/venn-diagram.ts';
+import b871 from './illustrations/video.ts';
+import b872 from './illustrations/video-off.ts';
+import b873 from './illustrations/vinyl-record.ts';
+import b874 from './illustrations/violin.ts';
+import b875 from './illustrations/virtual-machine.ts';
+import b876 from './illustrations/virus.ts';
+import b877 from './illustrations/vital-signs.ts';
+import b878 from './illustrations/volcano.ts';
+import b879 from './illustrations/volcano-dormant.ts';
+import b880 from './illustrations/volleyball.ts';
+import b881 from './illustrations/vpn.ts';
+import b882 from './illustrations/vr-headset.ts';
+import b883 from './illustrations/walkie-talkie.ts';
+import b884 from './illustrations/wallet.ts';
+import b885 from './illustrations/warehouse.ts';
+import b886 from './illustrations/warning.ts';
+import b887 from './illustrations/washing-machine.ts';
+import b888 from './illustrations/watermelon.ts';
+import b889 from './illustrations/wave.ts';
+import b890 from './illustrations/webcam.ts';
+import b891 from './illustrations/webhook.ts';
+import b892 from './illustrations/whale.ts';
+import b893 from './illustrations/wheat.ts';
+import b894 from './illustrations/wheelbarrow.ts';
+import b895 from './illustrations/wheelchair.ts';
+import b896 from './illustrations/whistle.ts';
+import b897 from './illustrations/whiteboard.ts';
+import b898 from './illustrations/wind.ts';
+import b899 from './illustrations/wind-turbine.ts';
+import b900 from './illustrations/window.ts';
+import b901 from './illustrations/window-locked.ts';
+import b902 from './illustrations/window-open.ts';
+import b903 from './illustrations/wine-glass.ts';
+import b904 from './illustrations/wireframe.ts';
+import b905 from './illustrations/work-in-progress.ts';
+import b906 from './illustrations/worker.ts';
+import b907 from './illustrations/wrecking-ball.ts';
+import b908 from './illustrations/wrench.ts';
+import b909 from './illustrations/zero-trust.ts';
 
-export type IconName = 'ab-test' | 'abacus' | 'adviser' | 'adviser-business' | 'adviser-financial' | 'adviser-legal' | 'adviser-study' | 'adviser-technical' | 'agenda' | 'agent' | 'agent-team' | 'alarm' | 'alarm-ringing' | 'alien' | 'ambulance' | 'anchor' | 'anomaly' | 'antenna' | 'anvil' | 'apartment' | 'api' | 'app' | 'app-mobile' | 'apple' | 'apple-bitten' | 'archive' | 'armchair' | 'artist' | 'astronaut' | 'atm' | 'atom' | 'auction' | 'autoscaling' | 'avocado' | 'axe' | 'baby' | 'baby-bottle' | 'backpack' | 'badminton' | 'balloon' | 'balloon-bunch' | 'ballot' | 'banana' | 'banana-peel' | 'bandage' | 'bank' | 'banknote' | 'banknote-stack' | 'barcode' | 'barcode-scanner' | 'barn' | 'barrel' | 'baseball' | 'basketball' | 'bath' | 'battery' | 'battery-charging' | 'battery-empty' | 'battery-low' | 'battery-low-charging' | 'bear' | 'bed' | 'bed-bunk' | 'bee' | 'beehive' | 'beer' | 'bell' | 'bell-notification' | 'bell-off' | 'bell-ringing' | 'bicycle' | 'binder' | 'binoculars' | 'biohazard' | 'bird' | 'blackboard' | 'blender' | 'blockchain' | 'blood-bag' | 'blueprint' | 'bolt' | 'bomb' | 'bone' | 'book' | 'book-closed' | 'book-stack' | 'bookmark' | 'bottle' | 'bottle-empty' | 'bottleneck' | 'bow-tie' | 'bowling' | 'boxing-glove' | 'brain' | 'bread' | 'bread-slice' | 'breaking-change' | 'bricks' | 'bridge' | 'bridge-broken' | 'briefcase' | 'broccoli' | 'broom' | 'browser' | 'browser-error' | 'browser-extension' | 'browser-loading' | 'browser-login' | 'bucket' | 'bucket-empty' | 'bug' | 'bug-fixed' | 'bulb' | 'bulb-unlit' | 'bulldozer' | 'burger' | 'bus' | 'bus-stop' | 'butterfly' | 'cable' | 'cable-car' | 'cache' | 'cactus' | 'cake' | 'cake-slice' | 'calculator' | 'calendar' | 'calendar-cancelled' | 'calendar-done' | 'calendar-locked' | 'calendar-overdue' | 'call' | 'camera' | 'camera-off' | 'campfire' | 'canary-release' | 'candle' | 'candle-unlit' | 'candy' | 'canoe' | 'captcha' | 'car' | 'car-electric' | 'car-front' | 'car-taxi' | 'caravan' | 'card' | 'card-declined' | 'card-expired' | 'carrot' | 'cart' | 'cart-full' | 'cash-register' | 'cassette' | 'castle' | 'castle-ruined' | 'cat' | 'certificate' | 'certificate-expired' | 'chair' | 'charging-station' | 'chart' | 'chat' | 'check-seal' | 'checklist' | 'checklist-done' | 'checkpoint' | 'cheese' | 'chef' | 'cherry' | 'chess' | 'chess-bishop' | 'chess-king' | 'chess-pawn' | 'chess-queen' | 'chess-rook' | 'chicken' | 'child' | 'chip' | 'chocolate' | 'church' | 'circuit-board' | 'circuit-breaker' | 'circuit-breaker-tripped' | 'city' | 'clapperboard' | 'cleaner' | 'clock' | 'cloud' | 'cloud-hosting' | 'cloud-offline' | 'cloud-synced' | 'clover' | 'cluster' | 'cluster-warning' | 'code' | 'code-review' | 'code-tangled' | 'coffee' | 'coffee-empty' | 'coins' | 'cold-start' | 'community' | 'compass' | 'component' | 'container' | 'container-open' | 'container-stack' | 'contract' | 'control-plane' | 'control-tower' | 'conveyor' | 'cookie' | 'cookie-consent' | 'cooking-pot' | 'corn' | 'cow' | 'crab' | 'crane' | 'croissant' | 'cron-job' | 'crowd' | 'crown' | 'crutches' | 'crystal-ball' | 'cupcake' | 'cutlery' | 'dam' | 'dashboard' | 'data-catalog' | 'data-center' | 'data-lake' | 'data-privacy' | 'data-stream' | 'data-stream-stopped' | 'data-table' | 'data-warehouse' | 'database' | 'database-locked' | 'database-replica' | 'database-search' | 'database-verified' | 'database-warning' | 'desk' | 'desktop' | 'dice' | 'digital-twin' | 'dna' | 'dns' | 'doctor' | 'document' | 'document-approved' | 'document-code' | 'document-locked' | 'document-rejected' | 'document-stack' | 'dog' | 'dolphin' | 'domino' | 'donut' | 'donut-bitten' | 'door' | 'door-open' | 'dress' | 'drill' | 'drill-down' | 'driver' | 'drone' | 'drop' | 'drum' | 'duck' | 'dumbbell' | 'ear' | 'earbuds' | 'easel' | 'edge-server' | 'egg' | 'egg-cracked' | 'egg-fried' | 'elephant' | 'elevator' | 'elevator-open' | 'emergency-exit' | 'engine' | 'eraser' | 'event-bus' | 'event-log' | 'excavator' | 'eye' | 'eye-closed' | 'face-mask' | 'factory' | 'failover' | 'fan' | 'farmer' | 'feather' | 'fence' | 'ferris-wheel' | 'ferry' | 'film-reel' | 'fingerprint' | 'fingerprint-scan' | 'fire' | 'fire-engine' | 'fire-extinguisher' | 'firefighter' | 'firewall' | 'firewall-breached' | 'firework' | 'first-aid' | 'fish' | 'fishing-rod' | 'flag' | 'flag-finish' | 'flashlight' | 'flask' | 'flask-reaction' | 'floppy-disk' | 'flowchart' | 'flower' | 'flower-wilted' | 'flute' | 'flywheel' | 'fog' | 'folder' | 'folder-locked' | 'folder-open' | 'football' | 'forklift' | 'form' | 'fountain' | 'french-fries' | 'fridge' | 'fridge-open' | 'frog' | 'fuel-pump' | 'function' | 'funnel' | 'galaxy' | 'game-controller' | 'garage' | 'garbage-truck' | 'gate' | 'gateway' | 'gauge' | 'gauge-high' | 'gauge-low' | 'gavel' | 'gear' | 'gear-pair' | 'gem' | 'generator' | 'ghost' | 'gift' | 'gift-open' | 'git-branch' | 'git-branch-conflict' | 'git-branch-merged' | 'git-commit' | 'glasses' | 'globe' | 'globe-network' | 'glove' | 'glove-leather' | 'glove-leather-pair' | 'glove-pair' | 'gold-bar' | 'golf' | 'graduation-cap' | 'grapes' | 'graphics-card' | 'greenhouse' | 'guardrail' | 'guitar' | 'hammer' | 'hammer-nail' | 'hand' | 'hand-pointing' | 'hand-truck' | 'handbag' | 'handcuffs' | 'handshake' | 'hard-drive' | 'hard-hat' | 'hat' | 'headphones' | 'headphones-muted' | 'headset' | 'hearing-aid' | 'heart' | 'heart-broken' | 'heatmap' | 'helicopter' | 'hockey' | 'home' | 'home-solar' | 'honey-pot' | 'hook' | 'horse' | 'horseshoe' | 'hospital' | 'hospital-bed' | 'hot-air-balloon' | 'hotel' | 'hourglass' | 'hourglass-finished' | 'house-of-cards' | 'human-in-the-loop' | 'ice-cream' | 'ice-skate' | 'iceberg' | 'id-card' | 'image-recognition' | 'inbox' | 'inbox-empty' | 'infinity' | 'iron' | 'island' | 'kanban-board' | 'kettle' | 'key' | 'key-card' | 'key-expired' | 'key-pair' | 'keyboard' | 'kidney' | 'kiosk' | 'kite' | 'knowledge-graph' | 'ladder' | 'lamp' | 'lamp-unlit' | 'laptop' | 'laptop-closed' | 'laptop-code' | 'lawyer' | 'layers' | 'leaf' | 'lectern' | 'legacy-system' | 'lemon' | 'lemon-slice' | 'licence' | 'life-buoy' | 'lighthouse' | 'lightning' | 'line-chart' | 'line-chart-falling' | 'link' | 'link-broken' | 'load-balancer' | 'load-test' | 'loan' | 'lock' | 'lock-open' | 'long-term-support' | 'loyalty-card' | 'luggage' | 'lungs' | 'magic-wand' | 'magnet' | 'magnifier' | 'magnifier-document' | 'mail' | 'mail-notification' | 'mail-open' | 'mail-scheduled' | 'mainframe' | 'maintenance-window' | 'map' | 'map-pin' | 'map-pin-off' | 'market-stall' | 'maze' | 'medal' | 'medicine-bottle' | 'meeting' | 'megaphone' | 'memory-card' | 'message-in-a-bottle' | 'meteor' | 'meter' | 'metronome' | 'microphone' | 'microphone-muted' | 'microscope' | 'microwave' | 'migration' | 'milk' | 'mind-map' | 'mirror' | 'model' | 'molecule' | 'monkey' | 'monolith' | 'moon' | 'moon-full' | 'mortgage' | 'mosque' | 'motorcycle' | 'mountain' | 'mountain-flag' | 'mouse' | 'mouth' | 'multi-tenancy' | 'museum' | 'mushroom' | 'music' | 'needle' | 'newspaper' | 'noodles' | 'nose' | 'notebook' | 'notebook-code' | 'notebook-open' | 'nut' | 'octopus' | 'office' | 'office-chair' | 'oil-barrel' | 'onion' | 'orange-slice' | 'org-chart' | 'oven' | 'owl' | 'paint-brush' | 'paint-roller' | 'palette' | 'pallet' | 'palm-tree' | 'panda' | 'paperclip' | 'paperclip-document' | 'parachute' | 'parcel' | 'parcel-delivered' | 'parcel-open' | 'parcel-returned' | 'parliament' | 'passkey' | 'passport' | 'password' | 'password-manager' | 'paw' | 'payment-terminal' | 'payslip' | 'pen' | 'pencil-ruler' | 'penguin' | 'pepper' | 'person' | 'person-away' | 'person-blocked' | 'person-running' | 'person-verified' | 'person-walking' | 'petri-dish' | 'phone' | 'phone-off' | 'phone-ringing' | 'photo' | 'photo-missing' | 'photo-stack' | 'piano' | 'pie-chart' | 'pie-chart-donut' | 'pig' | 'piggy-bank' | 'piggy-bank-broken' | 'pill' | 'pilot' | 'pine-tree' | 'pineapple' | 'pipeline' | 'pipeline-failed' | 'pizza' | 'pizza-whole' | 'plane' | 'plane-landing' | 'plane-takeoff' | 'planet' | 'platform' | 'playing-cards' | 'pliers' | 'plug' | 'plug-connected' | 'pocket-knife' | 'pod' | 'pod-crashed' | 'podium' | 'polaroid' | 'police-badge' | 'police-car' | 'police-officer' | 'popcorn' | 'postbox' | 'power-plant' | 'power-tower' | 'presentation' | 'price-tag' | 'price-tag-discount' | 'printer' | 'printer-error' | 'prism' | 'prison' | 'progress-bar' | 'projector' | 'prompt' | 'pushpin' | 'puzzle' | 'puzzle-complete' | 'pyramid' | 'qr-code' | 'quantum-computer' | 'question' | 'queue' | 'queue-empty' | 'queue-failed' | 'queue-full' | 'rabbit' | 'radar' | 'radar-chart' | 'radiation' | 'radio' | 'railway-track' | 'rain' | 'rainbow' | 'ransomware' | 'razor' | 'receipt' | 'receipt-overdue' | 'receipt-paid' | 'recycle' | 'relay-baton' | 'release-notes' | 'remote-control' | 'repository' | 'repository-locked' | 'resume' | 'rice' | 'road' | 'roadmap' | 'robot' | 'robot-arm' | 'robot-chat' | 'rocket' | 'rocket-launch' | 'role' | 'rollback' | 'roller-coaster' | 'rope' | 'rose' | 'rota' | 'router' | 'router-offline' | 'rubber-duck' | 'rugby' | 'ruler' | 'safe' | 'safe-open' | 'sailboat' | 'salad' | 'sandbox' | 'satellite' | 'satellite-dish' | 'saw' | 'saxophone' | 'scale' | 'scale-tipped' | 'scanner' | 'scatter-plot' | 'schema' | 'school' | 'scientist' | 'scissors' | 'scissors-cutting' | 'scooter' | 'scope' | 'scoreboard' | 'screw' | 'screwdriver' | 'scroll' | 'scroll-sealed' | 'search-index' | 'security-camera' | 'sensor' | 'sensor-offline' | 'server' | 'server-down' | 'server-warning' | 'service' | 'service-down' | 'service-healthy' | 'session' | 'set-square' | 'shark' | 'shelf' | 'shelf-empty' | 'shield' | 'shield-broken' | 'shield-warning' | 'ship' | 'shirt' | 'shoe' | 'shopping-bag' | 'shopping-basket' | 'shopping-basket-full' | 'shovel' | 'shredder' | 'signpost' | 'silo' | 'sim-card' | 'single-point-of-failure' | 'single-sign-on' | 'siren' | 'siren-unlit' | 'skateboard' | 'ski' | 'skull' | 'sliders' | 'slot-machine' | 'smart-speaker' | 'smartwatch' | 'smoke-detector' | 'snail' | 'snake' | 'snowball' | 'snowflake' | 'soap' | 'social-post' | 'sock' | 'sofa' | 'solar-panel' | 'spam' | 'sparkles' | 'speaker' | 'spider' | 'spotlight' | 'spray-can' | 'spreadsheet' | 'sprout' | 'spy' | 'stadium' | 'stairs' | 'stamp' | 'stamp-approved' | 'stapler' | 'star' | 'star-empty' | 'star-half' | 'state-machine' | 'steering-wheel' | 'stethoscope' | 'sticky-note' | 'stomach' | 'stop-sign' | 'storage-bucket' | 'store' | 'store-closed' | 'storm' | 'strawberry' | 'street-lamp' | 'stroller' | 'student' | 'submarine' | 'suggestion-box' | 'sun' | 'sun-cloudy' | 'sun-rising' | 'supply-chain-attack' | 'sushi' | 'swimming-pool' | 'switch' | 'sword' | 'synagogue' | 'syringe' | 'table-tennis' | 'tablet' | 'tap' | 'tap-closed' | 'tape-measure' | 'target' | 'target-hit' | 'target-missed' | 'tax' | 'teacher' | 'team' | 'teapot' | 'tech-debt' | 'teddy-bear' | 'telephone' | 'telescope' | 'temple' | 'tennis' | 'tent' | 'terminal' | 'test-tube' | 'test-tube-rack' | 'theatre-masks' | 'thermometer' | 'thermometer-cold' | 'thermometer-hot' | 'thermostat' | 'ticket' | 'ticket-used' | 'tightrope' | 'timer' | 'timesheet' | 'tire' | 'toaster' | 'toggle' | 'toggle-off' | 'toilet' | 'tomato' | 'toolbox' | 'tooth' | 'tooth-cavity' | 'toothbrush' | 'tornado' | 'toy-blocks' | 'trace' | 'tractor' | 'traffic-cone' | 'traffic-light' | 'traffic-light-amber' | 'traffic-light-red' | 'train' | 'translate' | 'trash' | 'trash-full' | 'treasure-chest' | 'treasure-chest-closed' | 'tree' | 'tree-bare' | 'trojan-horse' | 'trophy' | 'truck' | 'truck-delayed' | 'truck-front' | 'truck-open' | 'trumpet' | 'tug-of-war' | 'tunnel' | 'turnstile' | 'turtle' | 'tv' | 'tv-offline' | 'two-factor' | 'typewriter' | 'umbrella' | 'umbrella-closed' | 'umbrella-rain' | 'usb-stick' | 'vacuum-cleaner' | 'valve' | 'van' | 'vector-store' | 'vending-machine' | 'vendor-lock-in' | 'venn-diagram' | 'video' | 'video-off' | 'vinyl-record' | 'violin' | 'virtual-machine' | 'virus' | 'vital-signs' | 'volcano' | 'volcano-dormant' | 'volleyball' | 'vpn' | 'vr-headset' | 'walkie-talkie' | 'wallet' | 'warehouse' | 'warning' | 'washing-machine' | 'watermelon' | 'wave' | 'webcam' | 'webhook' | 'whale' | 'wheat' | 'wheelbarrow' | 'wheelchair' | 'whistle' | 'whiteboard' | 'wind' | 'wind-turbine' | 'window' | 'window-locked' | 'window-open' | 'wine-glass' | 'wireframe' | 'work-in-progress' | 'worker' | 'wrecking-ball' | 'wrench' | 'zero-trust';
+export type IconName = 'ab-test' | 'abacus' | 'adviser' | 'adviser-business' | 'adviser-financial' | 'adviser-legal' | 'adviser-study' | 'adviser-technical' | 'agenda' | 'agent' | 'agent-team' | 'alarm' | 'alarm-ringing' | 'alien' | 'ambulance' | 'anchor' | 'anomaly' | 'antenna' | 'anvil' | 'apartment' | 'api' | 'app' | 'app-mobile' | 'apple' | 'apple-bitten' | 'archive' | 'armchair' | 'artist' | 'astronaut' | 'atm' | 'atom' | 'auction' | 'autoscaling' | 'avocado' | 'axe' | 'baby' | 'baby-bottle' | 'backpack' | 'badminton' | 'balloon' | 'balloon-bunch' | 'ballot' | 'banana' | 'banana-peel' | 'bandage' | 'bank' | 'banknote' | 'banknote-stack' | 'barcode' | 'barcode-scanner' | 'barn' | 'barrel' | 'baseball' | 'basketball' | 'bastion-host' | 'bath' | 'battery' | 'battery-charging' | 'battery-empty' | 'battery-low' | 'battery-low-charging' | 'bear' | 'bed' | 'bed-bunk' | 'bee' | 'beehive' | 'beer' | 'bell' | 'bell-notification' | 'bell-off' | 'bell-ringing' | 'bicycle' | 'binder' | 'binoculars' | 'biohazard' | 'bird' | 'blackboard' | 'blender' | 'blockchain' | 'blood-bag' | 'blueprint' | 'bolt' | 'bomb' | 'bone' | 'book' | 'book-closed' | 'book-stack' | 'bookmark' | 'bottle' | 'bottle-empty' | 'bottleneck' | 'bow-tie' | 'bowling' | 'boxing-glove' | 'brain' | 'bread' | 'bread-slice' | 'breaking-change' | 'bricks' | 'bridge' | 'bridge-broken' | 'briefcase' | 'broccoli' | 'broom' | 'browser' | 'browser-error' | 'browser-extension' | 'browser-loading' | 'browser-login' | 'bucket' | 'bucket-empty' | 'bug' | 'bug-fixed' | 'bulb' | 'bulb-unlit' | 'bulldozer' | 'burger' | 'bus' | 'bus-stop' | 'butterfly' | 'cable' | 'cable-car' | 'cache' | 'cactus' | 'cake' | 'cake-slice' | 'calculator' | 'calendar' | 'calendar-cancelled' | 'calendar-done' | 'calendar-locked' | 'calendar-overdue' | 'call' | 'camera' | 'camera-off' | 'campfire' | 'canary-release' | 'candle' | 'candle-unlit' | 'candy' | 'canoe' | 'captcha' | 'car' | 'car-electric' | 'car-front' | 'car-taxi' | 'caravan' | 'card' | 'card-declined' | 'card-expired' | 'carrot' | 'cart' | 'cart-full' | 'cash-register' | 'cassette' | 'castle' | 'castle-ruined' | 'cat' | 'certificate' | 'certificate-expired' | 'chair' | 'charging-station' | 'chart' | 'chat' | 'check-seal' | 'checklist' | 'checklist-done' | 'checkpoint' | 'cheese' | 'chef' | 'cherry' | 'chess' | 'chess-bishop' | 'chess-king' | 'chess-pawn' | 'chess-queen' | 'chess-rook' | 'chicken' | 'child' | 'chip' | 'chocolate' | 'church' | 'circuit-board' | 'circuit-breaker' | 'circuit-breaker-tripped' | 'city' | 'clapperboard' | 'cleaner' | 'clock' | 'cloud' | 'cloud-hosting' | 'cloud-offline' | 'cloud-synced' | 'clover' | 'cluster' | 'cluster-warning' | 'code' | 'code-review' | 'code-tangled' | 'coffee' | 'coffee-empty' | 'coins' | 'cold-start' | 'community' | 'compass' | 'component' | 'container' | 'container-open' | 'container-registry' | 'container-stack' | 'contract' | 'control-plane' | 'control-tower' | 'conveyor' | 'cookie' | 'cookie-consent' | 'cooking-pot' | 'corn' | 'cow' | 'crab' | 'crane' | 'croissant' | 'cron-job' | 'crowd' | 'crown' | 'crutches' | 'crystal-ball' | 'cupcake' | 'cutlery' | 'dam' | 'dashboard' | 'data-catalog' | 'data-center' | 'data-lake' | 'data-privacy' | 'data-stream' | 'data-stream-stopped' | 'data-table' | 'data-warehouse' | 'database' | 'database-locked' | 'database-replica' | 'database-search' | 'database-verified' | 'database-warning' | 'dedicated-line' | 'denial-of-service' | 'desk' | 'desktop' | 'dice' | 'digital-twin' | 'dna' | 'dns' | 'doctor' | 'document' | 'document-approved' | 'document-code' | 'document-locked' | 'document-rejected' | 'document-stack' | 'dog' | 'dolphin' | 'domino' | 'donut' | 'donut-bitten' | 'door' | 'door-open' | 'dress' | 'drill' | 'drill-down' | 'driver' | 'drone' | 'drop' | 'drum' | 'duck' | 'dumbbell' | 'ear' | 'earbuds' | 'easel' | 'edge-server' | 'egg' | 'egg-cracked' | 'egg-fried' | 'elephant' | 'elevator' | 'elevator-open' | 'emergency-exit' | 'engine' | 'eraser' | 'event-bus' | 'event-log' | 'excavator' | 'eye' | 'eye-closed' | 'face-mask' | 'factory' | 'failover' | 'fan' | 'farmer' | 'feather' | 'fence' | 'ferris-wheel' | 'ferry' | 'film-reel' | 'fingerprint' | 'fingerprint-scan' | 'fire' | 'fire-engine' | 'fire-extinguisher' | 'firefighter' | 'firewall' | 'firewall-breached' | 'firework' | 'first-aid' | 'fish' | 'fishing-rod' | 'flag' | 'flag-finish' | 'flashlight' | 'flask' | 'flask-reaction' | 'floppy-disk' | 'flowchart' | 'flower' | 'flower-wilted' | 'flute' | 'flywheel' | 'fog' | 'folder' | 'folder-locked' | 'folder-open' | 'football' | 'forklift' | 'form' | 'fountain' | 'french-fries' | 'fridge' | 'fridge-open' | 'frog' | 'fuel-pump' | 'function' | 'funnel' | 'galaxy' | 'game-controller' | 'garage' | 'garbage-truck' | 'gate' | 'gateway' | 'gauge' | 'gauge-high' | 'gauge-low' | 'gavel' | 'gear' | 'gear-pair' | 'gem' | 'generator' | 'ghost' | 'gift' | 'gift-open' | 'git-branch' | 'git-branch-conflict' | 'git-branch-merged' | 'git-commit' | 'glasses' | 'globe' | 'globe-network' | 'glove' | 'glove-leather' | 'glove-leather-pair' | 'glove-pair' | 'gold-bar' | 'golf' | 'graduation-cap' | 'grapes' | 'graphics-card' | 'greenhouse' | 'guardrail' | 'guitar' | 'hammer' | 'hammer-nail' | 'hand' | 'hand-pointing' | 'hand-truck' | 'handbag' | 'handcuffs' | 'handshake' | 'hard-drive' | 'hard-hat' | 'hat' | 'headphones' | 'headphones-muted' | 'headset' | 'hearing-aid' | 'heart' | 'heart-broken' | 'heatmap' | 'helicopter' | 'hockey' | 'home' | 'home-solar' | 'honey-pot' | 'hook' | 'horse' | 'horseshoe' | 'hospital' | 'hospital-bed' | 'hot-air-balloon' | 'hotel' | 'hourglass' | 'hourglass-finished' | 'house-of-cards' | 'human-in-the-loop' | 'hybrid-cloud' | 'ice-cream' | 'ice-skate' | 'iceberg' | 'id-card' | 'image-recognition' | 'inbox' | 'inbox-empty' | 'infinity' | 'iron' | 'island' | 'kanban-board' | 'kettle' | 'key' | 'key-card' | 'key-expired' | 'key-pair' | 'keyboard' | 'kidney' | 'kiosk' | 'kite' | 'knowledge-graph' | 'ladder' | 'lamp' | 'lamp-unlit' | 'laptop' | 'laptop-closed' | 'laptop-code' | 'lawyer' | 'layers' | 'leaf' | 'lectern' | 'legacy-system' | 'lemon' | 'lemon-slice' | 'licence' | 'life-buoy' | 'lighthouse' | 'lightning' | 'line-chart' | 'line-chart-falling' | 'link' | 'link-broken' | 'load-balancer' | 'load-test' | 'loan' | 'lock' | 'lock-open' | 'long-term-support' | 'loyalty-card' | 'luggage' | 'lungs' | 'magic-wand' | 'magnet' | 'magnifier' | 'magnifier-document' | 'mail' | 'mail-notification' | 'mail-open' | 'mail-scheduled' | 'mainframe' | 'maintenance-window' | 'map' | 'map-pin' | 'map-pin-off' | 'market-stall' | 'maze' | 'medal' | 'medicine-bottle' | 'meeting' | 'megaphone' | 'memory-card' | 'message-in-a-bottle' | 'meteor' | 'meter' | 'metronome' | 'microphone' | 'microphone-muted' | 'microscope' | 'microwave' | 'migration' | 'milk' | 'mind-map' | 'mirror' | 'model' | 'model-training' | 'molecule' | 'monkey' | 'monolith' | 'moon' | 'moon-full' | 'mortgage' | 'mosque' | 'motorcycle' | 'mountain' | 'mountain-flag' | 'mouse' | 'mouth' | 'multi-tenancy' | 'museum' | 'mushroom' | 'music' | 'needle' | 'network-drive' | 'newspaper' | 'noodles' | 'nose' | 'notebook' | 'notebook-code' | 'notebook-open' | 'nut' | 'octopus' | 'office' | 'office-chair' | 'oil-barrel' | 'onion' | 'orange-slice' | 'org-chart' | 'oven' | 'owl' | 'paint-brush' | 'paint-roller' | 'palette' | 'pallet' | 'palm-tree' | 'panda' | 'paperclip' | 'paperclip-document' | 'parachute' | 'parcel' | 'parcel-delivered' | 'parcel-open' | 'parcel-returned' | 'parliament' | 'passkey' | 'passport' | 'password' | 'password-manager' | 'paw' | 'payment-terminal' | 'payslip' | 'pen' | 'pencil-ruler' | 'penguin' | 'pepper' | 'person' | 'person-away' | 'person-blocked' | 'person-running' | 'person-verified' | 'person-walking' | 'petri-dish' | 'phone' | 'phone-off' | 'phone-ringing' | 'photo' | 'photo-missing' | 'photo-stack' | 'piano' | 'pie-chart' | 'pie-chart-donut' | 'pig' | 'piggy-bank' | 'piggy-bank-broken' | 'pill' | 'pilot' | 'pine-tree' | 'pineapple' | 'pipeline' | 'pipeline-failed' | 'pizza' | 'pizza-whole' | 'plane' | 'plane-landing' | 'plane-takeoff' | 'planet' | 'platform' | 'playing-cards' | 'pliers' | 'plug' | 'plug-connected' | 'pocket-knife' | 'pod' | 'pod-crashed' | 'podium' | 'polaroid' | 'police-badge' | 'police-car' | 'police-officer' | 'popcorn' | 'postbox' | 'power-plant' | 'power-tower' | 'presentation' | 'price-tag' | 'price-tag-discount' | 'printer' | 'printer-error' | 'prism' | 'prison' | 'private-network' | 'progress-bar' | 'projector' | 'prompt' | 'pushpin' | 'puzzle' | 'puzzle-complete' | 'pyramid' | 'qr-code' | 'quantum-computer' | 'question' | 'queue' | 'queue-empty' | 'queue-failed' | 'queue-full' | 'rabbit' | 'radar' | 'radar-chart' | 'radiation' | 'radio' | 'railway-track' | 'rain' | 'rainbow' | 'ransomware' | 'razor' | 'receipt' | 'receipt-overdue' | 'receipt-paid' | 'recycle' | 'relay-baton' | 'release-notes' | 'remote-control' | 'repository' | 'repository-locked' | 'resume' | 'rice' | 'road' | 'roadmap' | 'robot' | 'robot-arm' | 'robot-chat' | 'rocket' | 'rocket-launch' | 'role' | 'rollback' | 'roller-coaster' | 'rope' | 'rose' | 'rota' | 'router' | 'router-offline' | 'rubber-duck' | 'rugby' | 'ruler' | 'safe' | 'safe-open' | 'sailboat' | 'salad' | 'sandbox' | 'satellite' | 'satellite-dish' | 'saw' | 'saxophone' | 'scale' | 'scale-tipped' | 'scanner' | 'scatter-plot' | 'schema' | 'school' | 'scientist' | 'scissors' | 'scissors-cutting' | 'scooter' | 'scope' | 'scoreboard' | 'screw' | 'screwdriver' | 'scroll' | 'scroll-sealed' | 'search-index' | 'security-camera' | 'sensor' | 'sensor-offline' | 'server' | 'server-down' | 'server-warning' | 'service' | 'service-down' | 'service-healthy' | 'service-mesh' | 'session' | 'set-square' | 'shark' | 'shelf' | 'shelf-empty' | 'shield' | 'shield-broken' | 'shield-warning' | 'ship' | 'shirt' | 'shoe' | 'shopping-bag' | 'shopping-basket' | 'shopping-basket-full' | 'shovel' | 'shredder' | 'signpost' | 'silo' | 'sim-card' | 'single-point-of-failure' | 'single-sign-on' | 'siren' | 'siren-unlit' | 'skateboard' | 'ski' | 'skull' | 'sliders' | 'slot-machine' | 'smart-speaker' | 'smartwatch' | 'smoke-detector' | 'snail' | 'snake' | 'snowball' | 'snowflake' | 'soap' | 'social-post' | 'sock' | 'sofa' | 'solar-panel' | 'spam' | 'sparkles' | 'speaker' | 'speech-to-text' | 'spider' | 'spotlight' | 'spray-can' | 'spreadsheet' | 'sprout' | 'spy' | 'stadium' | 'stairs' | 'stamp' | 'stamp-approved' | 'stapler' | 'star' | 'star-empty' | 'star-half' | 'state-machine' | 'steering-wheel' | 'stethoscope' | 'sticky-note' | 'stomach' | 'stop-sign' | 'storage-bucket' | 'store' | 'store-closed' | 'storm' | 'strawberry' | 'street-lamp' | 'stroller' | 'student' | 'submarine' | 'suggestion-box' | 'sun' | 'sun-cloudy' | 'sun-rising' | 'supply-chain-attack' | 'sushi' | 'swimming-pool' | 'switch' | 'sword' | 'synagogue' | 'syringe' | 'table-tennis' | 'tablet' | 'tap' | 'tap-closed' | 'tape-measure' | 'target' | 'target-hit' | 'target-missed' | 'tax' | 'teacher' | 'team' | 'teapot' | 'tech-debt' | 'teddy-bear' | 'telephone' | 'telescope' | 'temple' | 'tennis' | 'tent' | 'terminal' | 'test-tube' | 'test-tube-rack' | 'text-to-speech' | 'theatre-masks' | 'thermometer' | 'thermometer-cold' | 'thermometer-hot' | 'thermostat' | 'ticket' | 'ticket-used' | 'tightrope' | 'timer' | 'timesheet' | 'tire' | 'toaster' | 'toggle' | 'toggle-off' | 'toilet' | 'tomato' | 'toolbox' | 'tooth' | 'tooth-cavity' | 'toothbrush' | 'tornado' | 'toy-blocks' | 'trace' | 'tractor' | 'traffic-cone' | 'traffic-light' | 'traffic-light-amber' | 'traffic-light-red' | 'train' | 'translate' | 'trash' | 'trash-full' | 'treasure-chest' | 'treasure-chest-closed' | 'tree' | 'tree-bare' | 'trojan-horse' | 'trophy' | 'truck' | 'truck-delayed' | 'truck-front' | 'truck-open' | 'trumpet' | 'tug-of-war' | 'tunnel' | 'turnstile' | 'turtle' | 'tv' | 'tv-offline' | 'two-factor' | 'typewriter' | 'umbrella' | 'umbrella-closed' | 'umbrella-rain' | 'usb-stick' | 'vacuum-cleaner' | 'valve' | 'van' | 'vector-store' | 'vending-machine' | 'vendor-lock-in' | 'venn-diagram' | 'video' | 'video-off' | 'vinyl-record' | 'violin' | 'virtual-machine' | 'virus' | 'vital-signs' | 'volcano' | 'volcano-dormant' | 'volleyball' | 'vpn' | 'vr-headset' | 'walkie-talkie' | 'wallet' | 'warehouse' | 'warning' | 'washing-machine' | 'watermelon' | 'wave' | 'webcam' | 'webhook' | 'whale' | 'wheat' | 'wheelbarrow' | 'wheelchair' | 'whistle' | 'whiteboard' | 'wind' | 'wind-turbine' | 'window' | 'window-locked' | 'window-open' | 'wine-glass' | 'wireframe' | 'work-in-progress' | 'worker' | 'wrecking-ball' | 'wrench' | 'zero-trust';
 /** Names from earlier versions. They still work. */
 export type OldName = never;
 
@@ -1858,6 +1880,7 @@ const definitions: Record<IconName, Omit<Icon, 'canvas' | 'slots' | 'drawing' | 
   'barrel': {"area":"energy","standsFor":"wine or beer by the cask","mustShow":"wooden barrel with iron hoops and a tap","moves":"the drop at the tap","not":{"oil-barrel":"wood, for wine or beer","bucket":"closed and stored"},"tags":["cask","keg","wine cellar","brewery","aged"]},
   'baseball': {"area":"sport","standsFor":"three strikes and out","mustShow":"white ball with red seams and a wooden bat","moves":"the ball","not":{"tennis":"hit with a bat, not a racket"},"tags":["bat and ball","home run","softball","pitcher"]},
   'basketball': {"area":"sport","standsFor":"team sport played indoors on a court","mustShow":"ball with curved seams","moves":"seams","not":{"football":"curved seams"},"tags":["sport","court","match","nba"]},
+  'bastion-host': {"area":"security","standsFor":"the one guarded machine that administrators go through","mustShow":"servers behind a wall with one gate, and a terminal prompt in the gate","moves":"the prompt","not":{"castle":"a machine, not a place","gateway":"for administrators, not for requests"},"tags":["jump host","jump server","jump box","bastion","admin access"]},
   'bath': {"area":"home","standsFor":"time to wash or to relax","mustShow":"tub on feet with foam and a tap","moves":"the foam","not":{"washing-machine":"for people","tap":"a tub, not running water"},"tags":["bathtub","bathroom","hygiene","relax"]},
   'battery': {"area":"energy","standsFor":"stored energy","mustShow":"cell with a terminal and charge bars","moves":"last bar","not":{"memory-card":"a terminal and charge bars"},"tags":["charge","power","energy","storage"]},
   'battery-charging': {"variantOf":"battery","differsBy":"state","standsFor":"energy being stored now","mustShow":"cell with a terminal, bars and a bolt","moves":"bolt","not":{"plug":"the filling, not the connection"},"tags":["charging","recharge","ev charging","refill"],"area":"energy"},
@@ -2011,6 +2034,7 @@ const definitions: Record<IconName, Omit<Icon, 'canvas' | 'slots' | 'drawing' | 
   'component': {"area":"software","standsFor":"a part built once and used in many places","mustShow":"four equal diamonds set in a diamond, one in another colour","moves":"the diamond in another colour","not":{"puzzle":"equal parts, not a part that completes","layers":"side by side, not stacked"},"tags":["reusable part","design system","ui kit","shared module"]},
   'container': {"area":"transport","standsFor":"a sealed standard unit moved whole: freight or software","mustShow":"ribbed steel box with door bars","moves":"the door bars","not":{"parcel":"ribs and bars, not tape","server":"no drives"},"tags":["shipping container","docker image","freight","unit"]},
   'container-open': {"variantOf":"container","differsBy":"state","standsFor":"a sealed unit being filled or emptied","mustShow":"container with open doors and boxes inside","moves":"the boxes","not":{},"tags":["unsealed","loading a container","customs check","unpack image"],"area":"transport"},
+  'container-registry': {"area":"software","standsFor":"the place where finished containers wait to be fetched","mustShow":"storage rack full of labelled containers","moves":"one container","not":{"container-stack":"stored on shelves, not in use","warehouse":"holds containers only"},"tags":["image registry","artifact registry","docker registry","artifacts","image store"]},
   'container-stack': {"variantOf":"container","differsBy":"addition","standsFor":"many units handled as one load","mustShow":"three containers stacked","moves":"the top container","not":{},"tags":["terminal yard","many containers","cargo stack","container fleet"],"area":"transport"},
   'contract': {"area":"work","standsFor":"an agreement two sides are bound by","mustShow":"page with a signature line and a ribboned seal","moves":"signature","not":{"certificate":"signed terms, not an award","document":"signature and seal"},"tags":["agreement","signature","terms","deal"]},
   'control-plane': {"area":"software","standsFor":"the part that steers all the others","mustShow":"control desk with sliders, wired to three boxes","moves":"the sliders","not":{"sliders":"a desk that is wired to other machines","cluster":"the one in charge, not the group"},"tags":["orchestrator","scheduler","management layer","kubernetes master"]},
@@ -2047,6 +2071,8 @@ const definitions: Record<IconName, Omit<Icon, 'canvas' | 'slots' | 'drawing' | 
   'database-search': {"variantOf":"database","differsBy":"addition","standsFor":"looking for a record","mustShow":"cylinder with a magnifying glass","moves":"the magnifying glass","not":{},"tags":["query","select","find records","explore data","data mining"],"area":"software"},
   'database-verified': {"variantOf":"database","differsBy":"state","mark":"check","standsFor":"records that are sound","mustShow":"cylinder with the check mark","moves":"the mark","not":{},"tags":["import done","backup verified","data quality"],"area":"software"},
   'database-warning': {"variantOf":"database","differsBy":"state","mark":"warning","standsFor":"records that need attention","mustShow":"cylinder with the warning mark","moves":"the mark","not":{},"tags":["slow query","disk full","replication lag"],"area":"software"},
+  'dedicated-line': {"area":"software","standsFor":"a cable of your own to the provider","mustShow":"building and cloud joined by one thick cable","moves":"the cable","not":{"vpn":"a line of its own, not a closed path through the internet","cable":"joins two places, not two devices"},"tags":["leased line","direct connect","interconnect","expressroute","private line","fiber"]},
+  'denial-of-service': {"area":"security","standsFor":"a machine under more requests than it can take","mustShow":"server that tips over under a flood of requests","moves":"the warning lights","not":{"load-test":"an attack, not a trial","server-down":"still standing, but overrun"},"tags":["ddos","dos attack","flood","botnet","overload"]},
   'desk': {"area":"work","standsFor":"the spot where somebody works","mustShow":"table top on a leg and a chest of drawers, with a lamp","moves":"the lamp","not":{"office-chair":"the table, not the seat","desktop":"the furniture, not the computer"},"tags":["writing table","home office","desk booking","worktop"]},
   'desktop': {"area":"devices","standsFor":"a computer that stays at a desk","mustShow":"monitor on a stand with a tower beside it","moves":"tower light","not":{"laptop":"a stand and a tower","tv":"no aerials"},"tags":["computer","monitor","workstation","pc"]},
   'dice': {"area":"sport","standsFor":"chance","mustShow":"two dice seen from the front with pips","moves":"pips","not":{"puzzle":"pips, luck not fit"},"tags":["random","probability","luck","game"]},
@@ -2212,6 +2238,7 @@ const definitions: Record<IconName, Omit<Icon, 'canvas' | 'slots' | 'drawing' | 
   'hourglass-finished': {"variantOf":"hourglass","differsBy":"state","standsFor":"time that has run out","mustShow":"glass with all its sand at the bottom","moves":"the sand","not":{},"tags":["timeout","expired","time is up","overdue"],"area":"time"},
   'house-of-cards': {"area":"signs","standsFor":"falls when one part is touched","mustShow":"playing cards leaned together in two storeys","moves":"the card on top","not":{"single-point-of-failure":"any part can bring it down","domino":"it has not started to fall"},"tags":["fragile structure","unstable","collapse","leaning on each other"]},
   'human-in-the-loop': {"area":"software","standsFor":"a person who decides before the machine goes on","mustShow":"person inside a loop that starts and ends at a machine","moves":"the person","not":{"agent":"a person has the last word","person":"inside a loop, not an actor on their own"},"tags":["human approval","manual check","supervised automation","person in control"]},
+  'hybrid-cloud': {"area":"software","standsFor":"one system, partly in the cloud and partly in your own building","mustShow":"server rows that reach from a building into a cloud","moves":"the lights on the cloud side","not":{"cloud-hosting":"half of it stays in your own building","dedicated-line":"one system in two places, not the line between them"},"tags":["on-premises and cloud","multi cloud","outposts","hybrid"]},
   'ice-cream': {"area":"food","standsFor":"a treat","mustShow":"cone with two scoops","moves":"the top scoop","not":{"cake":"for no reason at all","snowflake":"a pleasure, not the cold"},"tags":["gelato","treat","summer","flavours"]},
   'ice-skate': {"area":"sport","standsFor":"gliding on a thin edge","mustShow":"white boot with laces on a steel blade","moves":"the blade","not":{"hockey":"a dance, not a game","ski":"on ice, not on snow"},"tags":["ice skating","figure skating","ice rink","skates"]},
   'iceberg': {"area":"nature","standsFor":"far more hidden than seen","mustShow":"small tip above the water and a large mass below","moves":"the part below","not":{"mountain":"most of it is hidden","snowflake":"a warning, not the weather"},"tags":["hidden complexity","tip of the iceberg","hidden cost","below the surface","shadow it","hidden work"]},
@@ -2296,6 +2323,7 @@ const definitions: Record<IconName, Omit<Icon, 'canvas' | 'slots' | 'drawing' | 
   'mind-map': {"area":"work","standsFor":"ideas that branch from one in the middle","mustShow":"one large bubble with curved branches to smaller ones","moves":"the bubble in the middle","not":{"knowledge-graph":"all lines start in the middle","org-chart":"ideas, not ranks"},"tags":["brainstorming","idea map","topics","collecting ideas"]},
   'mirror': {"area":"home","standsFor":"seeing yourself","mustShow":"round mirror on a stand with two lines of light","moves":"the light in the glass","not":{"database-replica":"shows a likeness, keeps nothing","photo":"changes with who looks"},"tags":["reflection","self-assessment","looking glass","vanity"]},
   'model': {"area":"software","standsFor":"a trained model","mustShow":"three columns of joined nodes","moves":"output node","not":{"brain":"a trained network","agent":"it predicts, does not act"},"tags":["neural network","ml","llm","inference"]},
+  'model-training': {"area":"software","standsFor":"a model that learns from examples","mustShow":"the network of `model` inside two arrows that go round, with a graduation cap in the corner","moves":"the output node","not":{"model":"still learning, not in use yet","graduation-cap":"a network learns, not a person"},"tags":["machine learning","training","fine-tuning","deep learning","training job"]},
   'molecule': {"area":"science","standsFor":"atoms bound into something new","mustShow":"balls of different sizes joined by bars","moves":"the central ball","not":{"atom":"several bound together","knowledge-graph":"matter, not facts"},"tags":["chemistry compound","chemical","compound","formula structure"]},
   'monkey': {"area":"nature","standsFor":"curious, and full of tricks","mustShow":"monkey's head with large ears and a light face","moves":"the ears","not":{"cat":"climbs and copies","bear":"clever, not strong"},"tags":["ape","chimp","monkey test","playful","mischief"]},
   'monolith': {"area":"software","standsFor":"one large program that does everything","mustShow":"one tall block with every function inside it","moves":"the light in the block","not":{"service":"everything in one","legacy-system":"large, not old"},"tags":["single codebase","one big application","monolithic"]},
@@ -2313,6 +2341,7 @@ const definitions: Record<IconName, Omit<Icon, 'canvas' | 'slots' | 'drawing' | 
   'mushroom': {"area":"food","standsFor":"the forest and what grows on its floor","mustShow":"brown cap on a thick pale stem in the grass","moves":"the cap","not":{"sprout":"grown, with a cap","umbrella":"it grows"},"tags":["fungus","mycelium","forest floor","foraging"]},
   'music': {"area":"media","standsFor":"a tune or song","mustShow":"two joined notes","moves":"notes","not":{"speaker":"the tune, not the device"},"tags":["song","audio","melody","playlist"]},
   'needle': {"area":"home","standsFor":"mending or joining by hand","mustShow":"needle with thread beside a spool","moves":"the thread","not":{"scissors":"it joins, it does not cut","syringe":"thread, not medicine"},"tags":["sewing","thread","tailor","stitch"]},
+  'network-drive': {"area":"devices","standsFor":"a disk that several machines share","mustShow":"case with drive bays on a network line","moves":"the lights","not":{"hard-drive":"shared over a network, not inside one machine","server":"keeps files, does not run programs"},"tags":["nas","file server","file storage","shared drive","shared folder","nfs"]},
   'newspaper': {"area":"communication","standsFor":"published news","mustShow":"folded front page with a masthead, picture and columns","moves":"the picture","not":{"document":"masthead and columns, no folded corner"},"tags":["news","press","article","media"]},
   'noodles': {"area":"food","standsFor":"a hot bowl to share","mustShow":"bowl of noodles with chopsticks and an egg","moves":"the noodles","not":{"cooking-pot":"ready to eat","cutlery":"one dish, not a meal in general"},"tags":["ramen","noodle soup","udon","soup bowl"]},
   'nose': {"area":"health","standsFor":"the sense of smell","mustShow":"nose from the front with a scent that reaches it","moves":"the scent","not":{"ear":"smells, does not hear","mouth":"from a distance, not by taste"},"tags":["smell","scent","sniff","code smell","odour"]},
@@ -2409,6 +2438,7 @@ const definitions: Record<IconName, Omit<Icon, 'canvas' | 'slots' | 'drawing' | 
   'printer-error': {"variantOf":"printer","differsBy":"state","mark":"warning","standsFor":"printing that is stuck","mustShow":"printer with the warning mark","moves":"the mark","not":{},"tags":["paper jam","out of ink","printing problem"],"area":"work"},
   'prism': {"area":"science","standsFor":"one thing split into its parts","mustShow":"glass triangle with a ray going in and colours coming out","moves":"the colours","not":{"pie-chart":"it splits, it does not measure","rainbow":"made on purpose"},"tags":["refraction","spectrum","breakdown","analysis"]},
   'prison': {"area":"places","standsFor":"where someone is kept as a punishment","mustShow":"block with barred windows beside a guard tower","moves":"the guard tower","not":{"handcuffs":"the place, not the arrest","lock":"holds people, not things"},"tags":["jail","cell","sentence","behind bars","detention"]},
+  'private-network': {"area":"software","standsFor":"machines that only see each other","mustShow":"computers joined by a line inside a closed frame with a padlock","moves":"the padlock","not":{"vpn":"a closed space, not a way into one","cluster":"machines that share a network, not one job"},"tags":["vpc","virtual network","vnet","subnet","lan","intranet"]},
   'progress-bar': {"area":"software","standsFor":"something partly done or partly used","mustShow":"one long bar, filled for three fifths, with slanted stripes in the filled part","moves":"the end of the filled part","not":{"gauge":"how much is done, not how high a value is","hourglass":"shows how far, not only that it takes time"},"tags":["percent complete","partly used","download state","completion"]},
   'projector': {"area":"media","standsFor":"a picture thrown on a wall","mustShow":"box with a lens and a beam","moves":"the beam","not":{"presentation":"the device, not the talk","flashlight":"a picture, not just light"},"tags":["beamer","projection","home cinema","screening"]},
   'prompt': {"area":"software","standsFor":"the instructions given to a model","mustShow":"text box with a cursor and a spark","moves":"the cursor","not":{"terminal":"plain words, not commands","chat":"one side's request, not a talk"},"tags":["instruction","system message","prompt engineering","ask ai"]},
@@ -2497,6 +2527,7 @@ const definitions: Record<IconName, Omit<Icon, 'canvas' | 'slots' | 'drawing' | 
   'service': {"area":"software","standsFor":"a running service","mustShow":"hexagon with two request rows","moves":"row lines","not":{"server":"the software, not the machine","app":"answers other programs, not a person"},"tags":["microservice","backend","api server","process"]},
   'service-down': {"variantOf":"service","differsBy":"state","mark":"cross","standsFor":"a service that does not answer","mustShow":"service with the cross mark","moves":"the mark","not":{},"tags":["incident","unavailable","service outage"],"area":"software"},
   'service-healthy': {"variantOf":"service","differsBy":"state","mark":"check","standsFor":"a service that answers as it should","mustShow":"service with the check mark","moves":"the mark","not":{},"tags":["health check","available","up and running"],"area":"software"},
+  'service-mesh': {"area":"software","standsFor":"services that talk through small helpers beside them","mustShow":"four services with a small helper each, and lines between the helpers only","moves":"the helpers","not":{"gateway":"a helper at every service, not one entrance","cluster":"different services, not copies of a machine"},"tags":["sidecar","proxy mesh","microservices","service to service","mesh"]},
   'session': {"area":"software","standsFor":"the time a person stays signed in","mustShow":"browser window with a person and a clock","moves":"the hands of the clock","not":{"browser-login":"how long it lasts, not how it starts","timer":"a person's visit, not a measured task"},"tags":["signed in","session timeout","user visit","login duration"]},
   'set-square': {"area":"science","standsFor":"drawing angles and shapes exactly","mustShow":"triangle with a cut-out beside a protractor arc","moves":"the arc","not":{"ruler":"angles, not lengths","blueprint":"the tool, not the plan"},"tags":["geometry","angle","protractor","drafting"]},
   'shark': {"area":"nature","standsFor":"a danger that circles","mustShow":"grey-blue shark with a high fin and open teeth","moves":"the teeth","not":{"dolphin":"bites, does not play","fish":"hunts the others"},"tags":["predator","shark attack","ruthless","jaws"]},
@@ -2540,6 +2571,7 @@ const definitions: Record<IconName, Omit<Icon, 'canvas' | 'slots' | 'drawing' | 
   'spam': {"area":"security","standsFor":"messages nobody asked for","mustShow":"pile of letters with a stop sign on it","moves":"the stop sign","not":{"mail":"many, and unwanted","inbox":"what should not get in"},"tags":["junk mail","unwanted email","bulk mail","mail filter"]},
   'sparkles': {"area":"signs","standsFor":"something new or made better","mustShow":"one large spark and two small ones","moves":"the large spark","not":{"star":"a sign of newness, not of rank","sun":"a glint, not light"},"tags":["new feature","ai generated","shiny","clean result"]},
   'speaker': {"area":"media","standsFor":"sound played out loud","mustShow":"cabinet with a small and a large cone","moves":"large cone","not":{"megaphone":"stands and plays","microphone":"sound out"},"tags":["audio","volume","sound","output"]},
+  'speech-to-text': {"area":"communication","standsFor":"spoken words written down","mustShow":"page where sound becomes lines of text, with a microphone","moves":"the last line of text","not":{"text-to-speech":"from sound to text, not the other way","microphone":"the text, not the recording"},"tags":["transcription","transcribe","dictation","speech recognition","subtitles","transcript"]},
   'spider': {"area":"nature","standsFor":"something that follows every link","mustShow":"spider hanging in its web","moves":"the spider","not":{"bug":"it searches, it is no fault","search-index":"it gathers, it does not store"},"tags":["crawler","web crawler","scraper","cobweb"]},
   'spotlight': {"area":"media","standsFor":"everyone looks at one thing","mustShow":"stage lamp with a cone of light on the floor","moves":"the light","not":{"flashlight":"to show, not to find","star":"attention, not a rating"},"tags":["featured","stage light","highlight","focus on"]},
   'spray-can': {"area":"media","standsFor":"colour from a can","mustShow":"can with a cap and a cloud of colour","moves":"the cloud","not":{"paint-brush":"sprayed, not brushed","fire-extinguisher":"holds colour, not foam"},"tags":["graffiti","street art","aerosol","spray paint"]},
@@ -2602,6 +2634,7 @@ const definitions: Record<IconName, Omit<Icon, 'canvas' | 'slots' | 'drawing' | 
   'terminal': {"area":"software","standsFor":"a command line: whoever types or calls","mustShow":"dark window with three dots and lines of output","moves":"cursor bar","not":{"function":"a session, not one piece of code"},"tags":["shell","console","cli","command"]},
   'test-tube': {"area":"science","standsFor":"a sample taken for testing","mustShow":"tilted glass tube with a cap and a label, part full","moves":"the sample","not":{"flask":"a straight tube that holds one sample","thermometer":"holds a sample, no scale"},"tags":["specimen","lab test","blood test","assay"]},
   'test-tube-rack': {"variantOf":"test-tube","differsBy":"addition","standsFor":"many samples side by side","mustShow":"three tubes in a stand","moves":"the middle tube","not":{},"tags":["samples","series of tests","batch testing","lab rack"],"area":"science"},
+  'text-to-speech': {"area":"communication","standsFor":"a text read out by a machine","mustShow":"page with one line lit, and a loudspeaker with sound waves","moves":"the sound waves","not":{"speech-to-text":"from text to sound, not the other way","speaker":"reads a text, not any sound"},"tags":["read aloud","speech synthesis","voice output","screen reader","narration","tts"]},
   'theatre-masks': {"area":"media","standsFor":"drama and comedy","mustShow":"two masks, one happy and one sad","moves":"the happy mask","not":{"face-mask":"art, not health","hat":"a role on a stage"},"tags":["theatre","drama","stage play","acting"]},
   'thermometer': {"area":"health","standsFor":"a temperature","mustShow":"glass tube with a bulb and marks","moves":"column","not":{"syringe":"a bulb, sealed, no plunger"},"tags":["temperature","fever","heat","climate"]},
   'thermometer-cold': {"variantOf":"thermometer","differsBy":"state","standsFor":"a low temperature","mustShow":"short column with a snowflake","moves":"the column","not":{},"tags":["freezing point","frost","chill","below zero"],"area":"health"},
@@ -2760,851 +2793,862 @@ export const icons: Record<IconName, Icon> = {
   'barrel': { ...a51, ...definitions['barrel'] },
   'baseball': { ...a52, ...definitions['baseball'] },
   'basketball': { ...a53, ...definitions['basketball'] },
-  'bath': { ...a54, ...definitions['bath'] },
-  'battery': { ...a55, ...definitions['battery'] },
-  'battery-charging': { ...a56, ...definitions['battery-charging'] },
-  'battery-empty': { ...a57, ...definitions['battery-empty'] },
-  'battery-low': { ...a58, ...definitions['battery-low'] },
-  'battery-low-charging': { ...a59, ...definitions['battery-low-charging'] },
-  'bear': { ...a60, ...definitions['bear'] },
-  'bed': { ...a61, ...definitions['bed'] },
-  'bed-bunk': { ...a62, ...definitions['bed-bunk'] },
-  'bee': { ...a63, ...definitions['bee'] },
-  'beehive': { ...a64, ...definitions['beehive'] },
-  'beer': { ...a65, ...definitions['beer'] },
-  'bell': { ...a66, ...definitions['bell'] },
-  'bell-notification': { ...a67, ...definitions['bell-notification'] },
-  'bell-off': { ...a68, ...definitions['bell-off'] },
-  'bell-ringing': { ...a69, ...definitions['bell-ringing'] },
-  'bicycle': { ...a70, ...definitions['bicycle'] },
-  'binder': { ...a71, ...definitions['binder'] },
-  'binoculars': { ...a72, ...definitions['binoculars'] },
-  'biohazard': { ...a73, ...definitions['biohazard'] },
-  'bird': { ...a74, ...definitions['bird'] },
-  'blackboard': { ...a75, ...definitions['blackboard'] },
-  'blender': { ...a76, ...definitions['blender'] },
-  'blockchain': { ...a77, ...definitions['blockchain'] },
-  'blood-bag': { ...a78, ...definitions['blood-bag'] },
-  'blueprint': { ...a79, ...definitions['blueprint'] },
-  'bolt': { ...a80, ...definitions['bolt'] },
-  'bomb': { ...a81, ...definitions['bomb'] },
-  'bone': { ...a82, ...definitions['bone'] },
-  'book': { ...a83, ...definitions['book'] },
-  'book-closed': { ...a84, ...definitions['book-closed'] },
-  'book-stack': { ...a85, ...definitions['book-stack'] },
-  'bookmark': { ...a86, ...definitions['bookmark'] },
-  'bottle': { ...a87, ...definitions['bottle'] },
-  'bottle-empty': { ...a88, ...definitions['bottle-empty'] },
-  'bottleneck': { ...a89, ...definitions['bottleneck'] },
-  'bow-tie': { ...a90, ...definitions['bow-tie'] },
-  'bowling': { ...a91, ...definitions['bowling'] },
-  'boxing-glove': { ...a92, ...definitions['boxing-glove'] },
-  'brain': { ...a93, ...definitions['brain'] },
-  'bread': { ...a94, ...definitions['bread'] },
-  'bread-slice': { ...a95, ...definitions['bread-slice'] },
-  'breaking-change': { ...a96, ...definitions['breaking-change'] },
-  'bricks': { ...a97, ...definitions['bricks'] },
-  'bridge': { ...a98, ...definitions['bridge'] },
-  'bridge-broken': { ...a99, ...definitions['bridge-broken'] },
-  'briefcase': { ...a100, ...definitions['briefcase'] },
-  'broccoli': { ...a101, ...definitions['broccoli'] },
-  'broom': { ...a102, ...definitions['broom'] },
-  'browser': { ...a103, ...definitions['browser'] },
-  'browser-error': { ...a104, ...definitions['browser-error'] },
-  'browser-extension': { ...a105, ...definitions['browser-extension'] },
-  'browser-loading': { ...a106, ...definitions['browser-loading'] },
-  'browser-login': { ...a107, ...definitions['browser-login'] },
-  'bucket': { ...a108, ...definitions['bucket'] },
-  'bucket-empty': { ...a109, ...definitions['bucket-empty'] },
-  'bug': { ...a110, ...definitions['bug'] },
-  'bug-fixed': { ...a111, ...definitions['bug-fixed'] },
-  'bulb': { ...a112, ...definitions['bulb'] },
-  'bulb-unlit': { ...a113, ...definitions['bulb-unlit'] },
-  'bulldozer': { ...a114, ...definitions['bulldozer'] },
-  'burger': { ...a115, ...definitions['burger'] },
-  'bus': { ...a116, ...definitions['bus'] },
-  'bus-stop': { ...a117, ...definitions['bus-stop'] },
-  'butterfly': { ...a118, ...definitions['butterfly'] },
-  'cable': { ...a119, ...definitions['cable'] },
-  'cable-car': { ...a120, ...definitions['cable-car'] },
-  'cache': { ...a121, ...definitions['cache'] },
-  'cactus': { ...a122, ...definitions['cactus'] },
-  'cake': { ...a123, ...definitions['cake'] },
-  'cake-slice': { ...a124, ...definitions['cake-slice'] },
-  'calculator': { ...a125, ...definitions['calculator'] },
-  'calendar': { ...a126, ...definitions['calendar'] },
-  'calendar-cancelled': { ...a127, ...definitions['calendar-cancelled'] },
-  'calendar-done': { ...a128, ...definitions['calendar-done'] },
-  'calendar-locked': { ...a129, ...definitions['calendar-locked'] },
-  'calendar-overdue': { ...a130, ...definitions['calendar-overdue'] },
-  'call': { ...a131, ...definitions['call'] },
-  'camera': { ...a132, ...definitions['camera'] },
-  'camera-off': { ...a133, ...definitions['camera-off'] },
-  'campfire': { ...a134, ...definitions['campfire'] },
-  'canary-release': { ...a135, ...definitions['canary-release'] },
-  'candle': { ...a136, ...definitions['candle'] },
-  'candle-unlit': { ...a137, ...definitions['candle-unlit'] },
-  'candy': { ...a138, ...definitions['candy'] },
-  'canoe': { ...a139, ...definitions['canoe'] },
-  'captcha': { ...a140, ...definitions['captcha'] },
-  'car': { ...a141, ...definitions['car'] },
-  'car-electric': { ...a142, ...definitions['car-electric'] },
-  'car-front': { ...a143, ...definitions['car-front'] },
-  'car-taxi': { ...a144, ...definitions['car-taxi'] },
-  'caravan': { ...a145, ...definitions['caravan'] },
-  'card': { ...a146, ...definitions['card'] },
-  'card-declined': { ...a147, ...definitions['card-declined'] },
-  'card-expired': { ...a148, ...definitions['card-expired'] },
-  'carrot': { ...a149, ...definitions['carrot'] },
-  'cart': { ...a150, ...definitions['cart'] },
-  'cart-full': { ...a151, ...definitions['cart-full'] },
-  'cash-register': { ...a152, ...definitions['cash-register'] },
-  'cassette': { ...a153, ...definitions['cassette'] },
-  'castle': { ...a154, ...definitions['castle'] },
-  'castle-ruined': { ...a155, ...definitions['castle-ruined'] },
-  'cat': { ...a156, ...definitions['cat'] },
-  'certificate': { ...a157, ...definitions['certificate'] },
-  'certificate-expired': { ...a158, ...definitions['certificate-expired'] },
-  'chair': { ...a159, ...definitions['chair'] },
-  'charging-station': { ...a160, ...definitions['charging-station'] },
-  'chart': { ...a161, ...definitions['chart'] },
-  'chat': { ...a162, ...definitions['chat'] },
-  'check-seal': { ...a163, ...definitions['check-seal'] },
-  'checklist': { ...a164, ...definitions['checklist'] },
-  'checklist-done': { ...a165, ...definitions['checklist-done'] },
-  'checkpoint': { ...a166, ...definitions['checkpoint'] },
-  'cheese': { ...a167, ...definitions['cheese'] },
-  'chef': { ...a168, ...definitions['chef'] },
-  'cherry': { ...a169, ...definitions['cherry'] },
-  'chess': { ...a170, ...definitions['chess'] },
-  'chess-bishop': { ...a171, ...definitions['chess-bishop'] },
-  'chess-king': { ...a172, ...definitions['chess-king'] },
-  'chess-pawn': { ...a173, ...definitions['chess-pawn'] },
-  'chess-queen': { ...a174, ...definitions['chess-queen'] },
-  'chess-rook': { ...a175, ...definitions['chess-rook'] },
-  'chicken': { ...a176, ...definitions['chicken'] },
-  'child': { ...a177, ...definitions['child'] },
-  'chip': { ...a178, ...definitions['chip'] },
-  'chocolate': { ...a179, ...definitions['chocolate'] },
-  'church': { ...a180, ...definitions['church'] },
-  'circuit-board': { ...a181, ...definitions['circuit-board'] },
-  'circuit-breaker': { ...a182, ...definitions['circuit-breaker'] },
-  'circuit-breaker-tripped': { ...a183, ...definitions['circuit-breaker-tripped'] },
-  'city': { ...a184, ...definitions['city'] },
-  'clapperboard': { ...a185, ...definitions['clapperboard'] },
-  'cleaner': { ...a186, ...definitions['cleaner'] },
-  'clock': { ...a187, ...definitions['clock'] },
-  'cloud': { ...a188, ...definitions['cloud'] },
-  'cloud-hosting': { ...a189, ...definitions['cloud-hosting'] },
-  'cloud-offline': { ...a190, ...definitions['cloud-offline'] },
-  'cloud-synced': { ...a191, ...definitions['cloud-synced'] },
-  'clover': { ...a192, ...definitions['clover'] },
-  'cluster': { ...a193, ...definitions['cluster'] },
-  'cluster-warning': { ...a194, ...definitions['cluster-warning'] },
-  'code': { ...a195, ...definitions['code'] },
-  'code-review': { ...a196, ...definitions['code-review'] },
-  'code-tangled': { ...a197, ...definitions['code-tangled'] },
-  'coffee': { ...a198, ...definitions['coffee'] },
-  'coffee-empty': { ...a199, ...definitions['coffee-empty'] },
-  'coins': { ...a200, ...definitions['coins'] },
-  'cold-start': { ...a201, ...definitions['cold-start'] },
-  'community': { ...a202, ...definitions['community'] },
-  'compass': { ...a203, ...definitions['compass'] },
-  'component': { ...a204, ...definitions['component'] },
-  'container': { ...a205, ...definitions['container'] },
-  'container-open': { ...a206, ...definitions['container-open'] },
-  'container-stack': { ...a207, ...definitions['container-stack'] },
-  'contract': { ...a208, ...definitions['contract'] },
-  'control-plane': { ...a209, ...definitions['control-plane'] },
-  'control-tower': { ...a210, ...definitions['control-tower'] },
-  'conveyor': { ...a211, ...definitions['conveyor'] },
-  'cookie': { ...a212, ...definitions['cookie'] },
-  'cookie-consent': { ...a213, ...definitions['cookie-consent'] },
-  'cooking-pot': { ...a214, ...definitions['cooking-pot'] },
-  'corn': { ...a215, ...definitions['corn'] },
-  'cow': { ...a216, ...definitions['cow'] },
-  'crab': { ...a217, ...definitions['crab'] },
-  'crane': { ...a218, ...definitions['crane'] },
-  'croissant': { ...a219, ...definitions['croissant'] },
-  'cron-job': { ...a220, ...definitions['cron-job'] },
-  'crowd': { ...a221, ...definitions['crowd'] },
-  'crown': { ...a222, ...definitions['crown'] },
-  'crutches': { ...a223, ...definitions['crutches'] },
-  'crystal-ball': { ...a224, ...definitions['crystal-ball'] },
-  'cupcake': { ...a225, ...definitions['cupcake'] },
-  'cutlery': { ...a226, ...definitions['cutlery'] },
-  'dam': { ...a227, ...definitions['dam'] },
-  'dashboard': { ...a228, ...definitions['dashboard'] },
-  'data-catalog': { ...a229, ...definitions['data-catalog'] },
-  'data-center': { ...a230, ...definitions['data-center'] },
-  'data-lake': { ...a231, ...definitions['data-lake'] },
-  'data-privacy': { ...a232, ...definitions['data-privacy'] },
-  'data-stream': { ...a233, ...definitions['data-stream'] },
-  'data-stream-stopped': { ...a234, ...definitions['data-stream-stopped'] },
-  'data-table': { ...a235, ...definitions['data-table'] },
-  'data-warehouse': { ...a236, ...definitions['data-warehouse'] },
-  'database': { ...a237, ...definitions['database'] },
-  'database-locked': { ...a238, ...definitions['database-locked'] },
-  'database-replica': { ...a239, ...definitions['database-replica'] },
-  'database-search': { ...a240, ...definitions['database-search'] },
-  'database-verified': { ...a241, ...definitions['database-verified'] },
-  'database-warning': { ...a242, ...definitions['database-warning'] },
-  'desk': { ...a243, ...definitions['desk'] },
-  'desktop': { ...a244, ...definitions['desktop'] },
-  'dice': { ...a245, ...definitions['dice'] },
-  'digital-twin': { ...a246, ...definitions['digital-twin'] },
-  'dna': { ...a247, ...definitions['dna'] },
-  'dns': { ...a248, ...definitions['dns'] },
-  'doctor': { ...a249, ...definitions['doctor'] },
-  'document': { ...a250, ...definitions['document'] },
-  'document-approved': { ...a251, ...definitions['document-approved'] },
-  'document-code': { ...a252, ...definitions['document-code'] },
-  'document-locked': { ...a253, ...definitions['document-locked'] },
-  'document-rejected': { ...a254, ...definitions['document-rejected'] },
-  'document-stack': { ...a255, ...definitions['document-stack'] },
-  'dog': { ...a256, ...definitions['dog'] },
-  'dolphin': { ...a257, ...definitions['dolphin'] },
-  'domino': { ...a258, ...definitions['domino'] },
-  'donut': { ...a259, ...definitions['donut'] },
-  'donut-bitten': { ...a260, ...definitions['donut-bitten'] },
-  'door': { ...a261, ...definitions['door'] },
-  'door-open': { ...a262, ...definitions['door-open'] },
-  'dress': { ...a263, ...definitions['dress'] },
-  'drill': { ...a264, ...definitions['drill'] },
-  'drill-down': { ...a265, ...definitions['drill-down'] },
-  'driver': { ...a266, ...definitions['driver'] },
-  'drone': { ...a267, ...definitions['drone'] },
-  'drop': { ...a268, ...definitions['drop'] },
-  'drum': { ...a269, ...definitions['drum'] },
-  'duck': { ...a270, ...definitions['duck'] },
-  'dumbbell': { ...a271, ...definitions['dumbbell'] },
-  'ear': { ...a272, ...definitions['ear'] },
-  'earbuds': { ...a273, ...definitions['earbuds'] },
-  'easel': { ...a274, ...definitions['easel'] },
-  'edge-server': { ...a275, ...definitions['edge-server'] },
-  'egg': { ...a276, ...definitions['egg'] },
-  'egg-cracked': { ...a277, ...definitions['egg-cracked'] },
-  'egg-fried': { ...a278, ...definitions['egg-fried'] },
-  'elephant': { ...a279, ...definitions['elephant'] },
-  'elevator': { ...a280, ...definitions['elevator'] },
-  'elevator-open': { ...a281, ...definitions['elevator-open'] },
-  'emergency-exit': { ...a282, ...definitions['emergency-exit'] },
-  'engine': { ...a283, ...definitions['engine'] },
-  'eraser': { ...a284, ...definitions['eraser'] },
-  'event-bus': { ...a285, ...definitions['event-bus'] },
-  'event-log': { ...a286, ...definitions['event-log'] },
-  'excavator': { ...a287, ...definitions['excavator'] },
-  'eye': { ...a288, ...definitions['eye'] },
-  'eye-closed': { ...a289, ...definitions['eye-closed'] },
-  'face-mask': { ...a290, ...definitions['face-mask'] },
-  'factory': { ...a291, ...definitions['factory'] },
-  'failover': { ...a292, ...definitions['failover'] },
-  'fan': { ...a293, ...definitions['fan'] },
-  'farmer': { ...a294, ...definitions['farmer'] },
-  'feather': { ...a295, ...definitions['feather'] },
-  'fence': { ...a296, ...definitions['fence'] },
-  'ferris-wheel': { ...a297, ...definitions['ferris-wheel'] },
-  'ferry': { ...a298, ...definitions['ferry'] },
-  'film-reel': { ...a299, ...definitions['film-reel'] },
-  'fingerprint': { ...a300, ...definitions['fingerprint'] },
-  'fingerprint-scan': { ...a301, ...definitions['fingerprint-scan'] },
-  'fire': { ...a302, ...definitions['fire'] },
-  'fire-engine': { ...a303, ...definitions['fire-engine'] },
-  'fire-extinguisher': { ...a304, ...definitions['fire-extinguisher'] },
-  'firefighter': { ...a305, ...definitions['firefighter'] },
-  'firewall': { ...a306, ...definitions['firewall'] },
-  'firewall-breached': { ...a307, ...definitions['firewall-breached'] },
-  'firework': { ...a308, ...definitions['firework'] },
-  'first-aid': { ...a309, ...definitions['first-aid'] },
-  'fish': { ...a310, ...definitions['fish'] },
-  'fishing-rod': { ...a311, ...definitions['fishing-rod'] },
-  'flag': { ...a312, ...definitions['flag'] },
-  'flag-finish': { ...a313, ...definitions['flag-finish'] },
-  'flashlight': { ...a314, ...definitions['flashlight'] },
-  'flask': { ...a315, ...definitions['flask'] },
-  'flask-reaction': { ...a316, ...definitions['flask-reaction'] },
-  'floppy-disk': { ...a317, ...definitions['floppy-disk'] },
-  'flowchart': { ...a318, ...definitions['flowchart'] },
-  'flower': { ...a319, ...definitions['flower'] },
-  'flower-wilted': { ...a320, ...definitions['flower-wilted'] },
-  'flute': { ...a321, ...definitions['flute'] },
-  'flywheel': { ...a322, ...definitions['flywheel'] },
-  'fog': { ...a323, ...definitions['fog'] },
-  'folder': { ...a324, ...definitions['folder'] },
-  'folder-locked': { ...a325, ...definitions['folder-locked'] },
-  'folder-open': { ...a326, ...definitions['folder-open'] },
-  'football': { ...a327, ...definitions['football'] },
-  'forklift': { ...a328, ...definitions['forklift'] },
-  'form': { ...a329, ...definitions['form'] },
-  'fountain': { ...a330, ...definitions['fountain'] },
-  'french-fries': { ...a331, ...definitions['french-fries'] },
-  'fridge': { ...a332, ...definitions['fridge'] },
-  'fridge-open': { ...a333, ...definitions['fridge-open'] },
-  'frog': { ...a334, ...definitions['frog'] },
-  'fuel-pump': { ...a335, ...definitions['fuel-pump'] },
-  'function': { ...a336, ...definitions['function'] },
-  'funnel': { ...a337, ...definitions['funnel'] },
-  'galaxy': { ...a338, ...definitions['galaxy'] },
-  'game-controller': { ...a339, ...definitions['game-controller'] },
-  'garage': { ...a340, ...definitions['garage'] },
-  'garbage-truck': { ...a341, ...definitions['garbage-truck'] },
-  'gate': { ...a342, ...definitions['gate'] },
-  'gateway': { ...a343, ...definitions['gateway'] },
-  'gauge': { ...a344, ...definitions['gauge'] },
-  'gauge-high': { ...a345, ...definitions['gauge-high'] },
-  'gauge-low': { ...a346, ...definitions['gauge-low'] },
-  'gavel': { ...a347, ...definitions['gavel'] },
-  'gear': { ...a348, ...definitions['gear'] },
-  'gear-pair': { ...a349, ...definitions['gear-pair'] },
-  'gem': { ...a350, ...definitions['gem'] },
-  'generator': { ...a351, ...definitions['generator'] },
-  'ghost': { ...a352, ...definitions['ghost'] },
-  'gift': { ...a353, ...definitions['gift'] },
-  'gift-open': { ...a354, ...definitions['gift-open'] },
-  'git-branch': { ...a355, ...definitions['git-branch'] },
-  'git-branch-conflict': { ...a356, ...definitions['git-branch-conflict'] },
-  'git-branch-merged': { ...a357, ...definitions['git-branch-merged'] },
-  'git-commit': { ...a358, ...definitions['git-commit'] },
-  'glasses': { ...a359, ...definitions['glasses'] },
-  'globe': { ...a360, ...definitions['globe'] },
-  'globe-network': { ...a361, ...definitions['globe-network'] },
-  'glove': { ...a362, ...definitions['glove'] },
-  'glove-leather': { ...a363, ...definitions['glove-leather'] },
-  'glove-leather-pair': { ...a364, ...definitions['glove-leather-pair'] },
-  'glove-pair': { ...a365, ...definitions['glove-pair'] },
-  'gold-bar': { ...a366, ...definitions['gold-bar'] },
-  'golf': { ...a367, ...definitions['golf'] },
-  'graduation-cap': { ...a368, ...definitions['graduation-cap'] },
-  'grapes': { ...a369, ...definitions['grapes'] },
-  'graphics-card': { ...a370, ...definitions['graphics-card'] },
-  'greenhouse': { ...a371, ...definitions['greenhouse'] },
-  'guardrail': { ...a372, ...definitions['guardrail'] },
-  'guitar': { ...a373, ...definitions['guitar'] },
-  'hammer': { ...a374, ...definitions['hammer'] },
-  'hammer-nail': { ...a375, ...definitions['hammer-nail'] },
-  'hand': { ...a376, ...definitions['hand'] },
-  'hand-pointing': { ...a377, ...definitions['hand-pointing'] },
-  'hand-truck': { ...a378, ...definitions['hand-truck'] },
-  'handbag': { ...a379, ...definitions['handbag'] },
-  'handcuffs': { ...a380, ...definitions['handcuffs'] },
-  'handshake': { ...a381, ...definitions['handshake'] },
-  'hard-drive': { ...a382, ...definitions['hard-drive'] },
-  'hard-hat': { ...a383, ...definitions['hard-hat'] },
-  'hat': { ...a384, ...definitions['hat'] },
-  'headphones': { ...a385, ...definitions['headphones'] },
-  'headphones-muted': { ...a386, ...definitions['headphones-muted'] },
-  'headset': { ...a387, ...definitions['headset'] },
-  'hearing-aid': { ...a388, ...definitions['hearing-aid'] },
-  'heart': { ...a389, ...definitions['heart'] },
-  'heart-broken': { ...a390, ...definitions['heart-broken'] },
-  'heatmap': { ...a391, ...definitions['heatmap'] },
-  'helicopter': { ...a392, ...definitions['helicopter'] },
-  'hockey': { ...a393, ...definitions['hockey'] },
-  'home': { ...a394, ...definitions['home'] },
-  'home-solar': { ...a395, ...definitions['home-solar'] },
-  'honey-pot': { ...a396, ...definitions['honey-pot'] },
-  'hook': { ...a397, ...definitions['hook'] },
-  'horse': { ...a398, ...definitions['horse'] },
-  'horseshoe': { ...a399, ...definitions['horseshoe'] },
-  'hospital': { ...a400, ...definitions['hospital'] },
-  'hospital-bed': { ...a401, ...definitions['hospital-bed'] },
-  'hot-air-balloon': { ...a402, ...definitions['hot-air-balloon'] },
-  'hotel': { ...a403, ...definitions['hotel'] },
-  'hourglass': { ...a404, ...definitions['hourglass'] },
-  'hourglass-finished': { ...a405, ...definitions['hourglass-finished'] },
-  'house-of-cards': { ...a406, ...definitions['house-of-cards'] },
-  'human-in-the-loop': { ...a407, ...definitions['human-in-the-loop'] },
-  'ice-cream': { ...a408, ...definitions['ice-cream'] },
-  'ice-skate': { ...a409, ...definitions['ice-skate'] },
-  'iceberg': { ...a410, ...definitions['iceberg'] },
-  'id-card': { ...a411, ...definitions['id-card'] },
-  'image-recognition': { ...a412, ...definitions['image-recognition'] },
-  'inbox': { ...a413, ...definitions['inbox'] },
-  'inbox-empty': { ...a414, ...definitions['inbox-empty'] },
-  'infinity': { ...a415, ...definitions['infinity'] },
-  'iron': { ...a416, ...definitions['iron'] },
-  'island': { ...a417, ...definitions['island'] },
-  'kanban-board': { ...a418, ...definitions['kanban-board'] },
-  'kettle': { ...a419, ...definitions['kettle'] },
-  'key': { ...a420, ...definitions['key'] },
-  'key-card': { ...a421, ...definitions['key-card'] },
-  'key-expired': { ...a422, ...definitions['key-expired'] },
-  'key-pair': { ...a423, ...definitions['key-pair'] },
-  'keyboard': { ...a424, ...definitions['keyboard'] },
-  'kidney': { ...a425, ...definitions['kidney'] },
-  'kiosk': { ...a426, ...definitions['kiosk'] },
-  'kite': { ...a427, ...definitions['kite'] },
-  'knowledge-graph': { ...a428, ...definitions['knowledge-graph'] },
-  'ladder': { ...a429, ...definitions['ladder'] },
-  'lamp': { ...a430, ...definitions['lamp'] },
-  'lamp-unlit': { ...a431, ...definitions['lamp-unlit'] },
-  'laptop': { ...a432, ...definitions['laptop'] },
-  'laptop-closed': { ...a433, ...definitions['laptop-closed'] },
-  'laptop-code': { ...a434, ...definitions['laptop-code'] },
-  'lawyer': { ...a435, ...definitions['lawyer'] },
-  'layers': { ...a436, ...definitions['layers'] },
-  'leaf': { ...a437, ...definitions['leaf'] },
-  'lectern': { ...a438, ...definitions['lectern'] },
-  'legacy-system': { ...a439, ...definitions['legacy-system'] },
-  'lemon': { ...a440, ...definitions['lemon'] },
-  'lemon-slice': { ...a441, ...definitions['lemon-slice'] },
-  'licence': { ...a442, ...definitions['licence'] },
-  'life-buoy': { ...a443, ...definitions['life-buoy'] },
-  'lighthouse': { ...a444, ...definitions['lighthouse'] },
-  'lightning': { ...a445, ...definitions['lightning'] },
-  'line-chart': { ...a446, ...definitions['line-chart'] },
-  'line-chart-falling': { ...a447, ...definitions['line-chart-falling'] },
-  'link': { ...a448, ...definitions['link'] },
-  'link-broken': { ...a449, ...definitions['link-broken'] },
-  'load-balancer': { ...a450, ...definitions['load-balancer'] },
-  'load-test': { ...a451, ...definitions['load-test'] },
-  'loan': { ...a452, ...definitions['loan'] },
-  'lock': { ...a453, ...definitions['lock'] },
-  'lock-open': { ...a454, ...definitions['lock-open'] },
-  'long-term-support': { ...a455, ...definitions['long-term-support'] },
-  'loyalty-card': { ...a456, ...definitions['loyalty-card'] },
-  'luggage': { ...a457, ...definitions['luggage'] },
-  'lungs': { ...a458, ...definitions['lungs'] },
-  'magic-wand': { ...a459, ...definitions['magic-wand'] },
-  'magnet': { ...a460, ...definitions['magnet'] },
-  'magnifier': { ...a461, ...definitions['magnifier'] },
-  'magnifier-document': { ...a462, ...definitions['magnifier-document'] },
-  'mail': { ...a463, ...definitions['mail'] },
-  'mail-notification': { ...a464, ...definitions['mail-notification'] },
-  'mail-open': { ...a465, ...definitions['mail-open'] },
-  'mail-scheduled': { ...a466, ...definitions['mail-scheduled'] },
-  'mainframe': { ...a467, ...definitions['mainframe'] },
-  'maintenance-window': { ...a468, ...definitions['maintenance-window'] },
-  'map': { ...a469, ...definitions['map'] },
-  'map-pin': { ...a470, ...definitions['map-pin'] },
-  'map-pin-off': { ...a471, ...definitions['map-pin-off'] },
-  'market-stall': { ...a472, ...definitions['market-stall'] },
-  'maze': { ...a473, ...definitions['maze'] },
-  'medal': { ...a474, ...definitions['medal'] },
-  'medicine-bottle': { ...a475, ...definitions['medicine-bottle'] },
-  'meeting': { ...a476, ...definitions['meeting'] },
-  'megaphone': { ...a477, ...definitions['megaphone'] },
-  'memory-card': { ...a478, ...definitions['memory-card'] },
-  'message-in-a-bottle': { ...a479, ...definitions['message-in-a-bottle'] },
-  'meteor': { ...a480, ...definitions['meteor'] },
-  'meter': { ...a481, ...definitions['meter'] },
-  'metronome': { ...a482, ...definitions['metronome'] },
-  'microphone': { ...a483, ...definitions['microphone'] },
-  'microphone-muted': { ...a484, ...definitions['microphone-muted'] },
-  'microscope': { ...a485, ...definitions['microscope'] },
-  'microwave': { ...a486, ...definitions['microwave'] },
-  'migration': { ...a487, ...definitions['migration'] },
-  'milk': { ...a488, ...definitions['milk'] },
-  'mind-map': { ...a489, ...definitions['mind-map'] },
-  'mirror': { ...a490, ...definitions['mirror'] },
-  'model': { ...a491, ...definitions['model'] },
-  'molecule': { ...a492, ...definitions['molecule'] },
-  'monkey': { ...a493, ...definitions['monkey'] },
-  'monolith': { ...a494, ...definitions['monolith'] },
-  'moon': { ...a495, ...definitions['moon'] },
-  'moon-full': { ...a496, ...definitions['moon-full'] },
-  'mortgage': { ...a497, ...definitions['mortgage'] },
-  'mosque': { ...a498, ...definitions['mosque'] },
-  'motorcycle': { ...a499, ...definitions['motorcycle'] },
-  'mountain': { ...a500, ...definitions['mountain'] },
-  'mountain-flag': { ...a501, ...definitions['mountain-flag'] },
-  'mouse': { ...a502, ...definitions['mouse'] },
-  'mouth': { ...a503, ...definitions['mouth'] },
-  'multi-tenancy': { ...a504, ...definitions['multi-tenancy'] },
-  'museum': { ...a505, ...definitions['museum'] },
-  'mushroom': { ...a506, ...definitions['mushroom'] },
-  'music': { ...a507, ...definitions['music'] },
-  'needle': { ...a508, ...definitions['needle'] },
-  'newspaper': { ...a509, ...definitions['newspaper'] },
-  'noodles': { ...a510, ...definitions['noodles'] },
-  'nose': { ...a511, ...definitions['nose'] },
-  'notebook': { ...a512, ...definitions['notebook'] },
-  'notebook-code': { ...a513, ...definitions['notebook-code'] },
-  'notebook-open': { ...a514, ...definitions['notebook-open'] },
-  'nut': { ...a515, ...definitions['nut'] },
-  'octopus': { ...a516, ...definitions['octopus'] },
-  'office': { ...a517, ...definitions['office'] },
-  'office-chair': { ...a518, ...definitions['office-chair'] },
-  'oil-barrel': { ...a519, ...definitions['oil-barrel'] },
-  'onion': { ...a520, ...definitions['onion'] },
-  'orange-slice': { ...a521, ...definitions['orange-slice'] },
-  'org-chart': { ...a522, ...definitions['org-chart'] },
-  'oven': { ...a523, ...definitions['oven'] },
-  'owl': { ...a524, ...definitions['owl'] },
-  'paint-brush': { ...a525, ...definitions['paint-brush'] },
-  'paint-roller': { ...a526, ...definitions['paint-roller'] },
-  'palette': { ...a527, ...definitions['palette'] },
-  'pallet': { ...a528, ...definitions['pallet'] },
-  'palm-tree': { ...a529, ...definitions['palm-tree'] },
-  'panda': { ...a530, ...definitions['panda'] },
-  'paperclip': { ...a531, ...definitions['paperclip'] },
-  'paperclip-document': { ...a532, ...definitions['paperclip-document'] },
-  'parachute': { ...a533, ...definitions['parachute'] },
-  'parcel': { ...a534, ...definitions['parcel'] },
-  'parcel-delivered': { ...a535, ...definitions['parcel-delivered'] },
-  'parcel-open': { ...a536, ...definitions['parcel-open'] },
-  'parcel-returned': { ...a537, ...definitions['parcel-returned'] },
-  'parliament': { ...a538, ...definitions['parliament'] },
-  'passkey': { ...a539, ...definitions['passkey'] },
-  'passport': { ...a540, ...definitions['passport'] },
-  'password': { ...a541, ...definitions['password'] },
-  'password-manager': { ...a542, ...definitions['password-manager'] },
-  'paw': { ...a543, ...definitions['paw'] },
-  'payment-terminal': { ...a544, ...definitions['payment-terminal'] },
-  'payslip': { ...a545, ...definitions['payslip'] },
-  'pen': { ...a546, ...definitions['pen'] },
-  'pencil-ruler': { ...a547, ...definitions['pencil-ruler'] },
-  'penguin': { ...a548, ...definitions['penguin'] },
-  'pepper': { ...a549, ...definitions['pepper'] },
-  'person': { ...a550, ...definitions['person'] },
-  'person-away': { ...a551, ...definitions['person-away'] },
-  'person-blocked': { ...a552, ...definitions['person-blocked'] },
-  'person-running': { ...a553, ...definitions['person-running'] },
-  'person-verified': { ...a554, ...definitions['person-verified'] },
-  'person-walking': { ...a555, ...definitions['person-walking'] },
-  'petri-dish': { ...a556, ...definitions['petri-dish'] },
-  'phone': { ...a557, ...definitions['phone'] },
-  'phone-off': { ...a558, ...definitions['phone-off'] },
-  'phone-ringing': { ...a559, ...definitions['phone-ringing'] },
-  'photo': { ...a560, ...definitions['photo'] },
-  'photo-missing': { ...a561, ...definitions['photo-missing'] },
-  'photo-stack': { ...a562, ...definitions['photo-stack'] },
-  'piano': { ...a563, ...definitions['piano'] },
-  'pie-chart': { ...a564, ...definitions['pie-chart'] },
-  'pie-chart-donut': { ...a565, ...definitions['pie-chart-donut'] },
-  'pig': { ...a566, ...definitions['pig'] },
-  'piggy-bank': { ...a567, ...definitions['piggy-bank'] },
-  'piggy-bank-broken': { ...a568, ...definitions['piggy-bank-broken'] },
-  'pill': { ...a569, ...definitions['pill'] },
-  'pilot': { ...a570, ...definitions['pilot'] },
-  'pine-tree': { ...a571, ...definitions['pine-tree'] },
-  'pineapple': { ...a572, ...definitions['pineapple'] },
-  'pipeline': { ...a573, ...definitions['pipeline'] },
-  'pipeline-failed': { ...a574, ...definitions['pipeline-failed'] },
-  'pizza': { ...a575, ...definitions['pizza'] },
-  'pizza-whole': { ...a576, ...definitions['pizza-whole'] },
-  'plane': { ...a577, ...definitions['plane'] },
-  'plane-landing': { ...a578, ...definitions['plane-landing'] },
-  'plane-takeoff': { ...a579, ...definitions['plane-takeoff'] },
-  'planet': { ...a580, ...definitions['planet'] },
-  'platform': { ...a581, ...definitions['platform'] },
-  'playing-cards': { ...a582, ...definitions['playing-cards'] },
-  'pliers': { ...a583, ...definitions['pliers'] },
-  'plug': { ...a584, ...definitions['plug'] },
-  'plug-connected': { ...a585, ...definitions['plug-connected'] },
-  'pocket-knife': { ...a586, ...definitions['pocket-knife'] },
-  'pod': { ...a587, ...definitions['pod'] },
-  'pod-crashed': { ...a588, ...definitions['pod-crashed'] },
-  'podium': { ...a589, ...definitions['podium'] },
-  'polaroid': { ...a590, ...definitions['polaroid'] },
-  'police-badge': { ...a591, ...definitions['police-badge'] },
-  'police-car': { ...a592, ...definitions['police-car'] },
-  'police-officer': { ...a593, ...definitions['police-officer'] },
-  'popcorn': { ...a594, ...definitions['popcorn'] },
-  'postbox': { ...a595, ...definitions['postbox'] },
-  'power-plant': { ...a596, ...definitions['power-plant'] },
-  'power-tower': { ...a597, ...definitions['power-tower'] },
-  'presentation': { ...a598, ...definitions['presentation'] },
-  'price-tag': { ...a599, ...definitions['price-tag'] },
-  'price-tag-discount': { ...a600, ...definitions['price-tag-discount'] },
-  'printer': { ...a601, ...definitions['printer'] },
-  'printer-error': { ...a602, ...definitions['printer-error'] },
-  'prism': { ...a603, ...definitions['prism'] },
-  'prison': { ...a604, ...definitions['prison'] },
-  'progress-bar': { ...a605, ...definitions['progress-bar'] },
-  'projector': { ...a606, ...definitions['projector'] },
-  'prompt': { ...a607, ...definitions['prompt'] },
-  'pushpin': { ...a608, ...definitions['pushpin'] },
-  'puzzle': { ...a609, ...definitions['puzzle'] },
-  'puzzle-complete': { ...a610, ...definitions['puzzle-complete'] },
-  'pyramid': { ...a611, ...definitions['pyramid'] },
-  'qr-code': { ...a612, ...definitions['qr-code'] },
-  'quantum-computer': { ...a613, ...definitions['quantum-computer'] },
-  'question': { ...a614, ...definitions['question'] },
-  'queue': { ...a615, ...definitions['queue'] },
-  'queue-empty': { ...a616, ...definitions['queue-empty'] },
-  'queue-failed': { ...a617, ...definitions['queue-failed'] },
-  'queue-full': { ...a618, ...definitions['queue-full'] },
-  'rabbit': { ...a619, ...definitions['rabbit'] },
-  'radar': { ...a620, ...definitions['radar'] },
-  'radar-chart': { ...a621, ...definitions['radar-chart'] },
-  'radiation': { ...a622, ...definitions['radiation'] },
-  'radio': { ...a623, ...definitions['radio'] },
-  'railway-track': { ...a624, ...definitions['railway-track'] },
-  'rain': { ...a625, ...definitions['rain'] },
-  'rainbow': { ...a626, ...definitions['rainbow'] },
-  'ransomware': { ...a627, ...definitions['ransomware'] },
-  'razor': { ...a628, ...definitions['razor'] },
-  'receipt': { ...a629, ...definitions['receipt'] },
-  'receipt-overdue': { ...a630, ...definitions['receipt-overdue'] },
-  'receipt-paid': { ...a631, ...definitions['receipt-paid'] },
-  'recycle': { ...a632, ...definitions['recycle'] },
-  'relay-baton': { ...a633, ...definitions['relay-baton'] },
-  'release-notes': { ...a634, ...definitions['release-notes'] },
-  'remote-control': { ...a635, ...definitions['remote-control'] },
-  'repository': { ...a636, ...definitions['repository'] },
-  'repository-locked': { ...a637, ...definitions['repository-locked'] },
-  'resume': { ...a638, ...definitions['resume'] },
-  'rice': { ...a639, ...definitions['rice'] },
-  'road': { ...a640, ...definitions['road'] },
-  'roadmap': { ...a641, ...definitions['roadmap'] },
-  'robot': { ...a642, ...definitions['robot'] },
-  'robot-arm': { ...a643, ...definitions['robot-arm'] },
-  'robot-chat': { ...a644, ...definitions['robot-chat'] },
-  'rocket': { ...a645, ...definitions['rocket'] },
-  'rocket-launch': { ...a646, ...definitions['rocket-launch'] },
-  'role': { ...a647, ...definitions['role'] },
-  'rollback': { ...a648, ...definitions['rollback'] },
-  'roller-coaster': { ...a649, ...definitions['roller-coaster'] },
-  'rope': { ...a650, ...definitions['rope'] },
-  'rose': { ...a651, ...definitions['rose'] },
-  'rota': { ...a652, ...definitions['rota'] },
-  'router': { ...a653, ...definitions['router'] },
-  'router-offline': { ...a654, ...definitions['router-offline'] },
-  'rubber-duck': { ...a655, ...definitions['rubber-duck'] },
-  'rugby': { ...a656, ...definitions['rugby'] },
-  'ruler': { ...a657, ...definitions['ruler'] },
-  'safe': { ...a658, ...definitions['safe'] },
-  'safe-open': { ...a659, ...definitions['safe-open'] },
-  'sailboat': { ...a660, ...definitions['sailboat'] },
-  'salad': { ...a661, ...definitions['salad'] },
-  'sandbox': { ...a662, ...definitions['sandbox'] },
-  'satellite': { ...a663, ...definitions['satellite'] },
-  'satellite-dish': { ...a664, ...definitions['satellite-dish'] },
-  'saw': { ...a665, ...definitions['saw'] },
-  'saxophone': { ...a666, ...definitions['saxophone'] },
-  'scale': { ...a667, ...definitions['scale'] },
-  'scale-tipped': { ...a668, ...definitions['scale-tipped'] },
-  'scanner': { ...a669, ...definitions['scanner'] },
-  'scatter-plot': { ...a670, ...definitions['scatter-plot'] },
-  'schema': { ...a671, ...definitions['schema'] },
-  'school': { ...a672, ...definitions['school'] },
-  'scientist': { ...a673, ...definitions['scientist'] },
-  'scissors': { ...a674, ...definitions['scissors'] },
-  'scissors-cutting': { ...a675, ...definitions['scissors-cutting'] },
-  'scooter': { ...a676, ...definitions['scooter'] },
-  'scope': { ...a677, ...definitions['scope'] },
-  'scoreboard': { ...a678, ...definitions['scoreboard'] },
-  'screw': { ...a679, ...definitions['screw'] },
-  'screwdriver': { ...a680, ...definitions['screwdriver'] },
-  'scroll': { ...a681, ...definitions['scroll'] },
-  'scroll-sealed': { ...a682, ...definitions['scroll-sealed'] },
-  'search-index': { ...a683, ...definitions['search-index'] },
-  'security-camera': { ...a684, ...definitions['security-camera'] },
-  'sensor': { ...a685, ...definitions['sensor'] },
-  'sensor-offline': { ...a686, ...definitions['sensor-offline'] },
-  'server': { ...a687, ...definitions['server'] },
-  'server-down': { ...a688, ...definitions['server-down'] },
-  'server-warning': { ...a689, ...definitions['server-warning'] },
-  'service': { ...a690, ...definitions['service'] },
-  'service-down': { ...a691, ...definitions['service-down'] },
-  'service-healthy': { ...a692, ...definitions['service-healthy'] },
-  'session': { ...a693, ...definitions['session'] },
-  'set-square': { ...a694, ...definitions['set-square'] },
-  'shark': { ...a695, ...definitions['shark'] },
-  'shelf': { ...a696, ...definitions['shelf'] },
-  'shelf-empty': { ...a697, ...definitions['shelf-empty'] },
-  'shield': { ...a698, ...definitions['shield'] },
-  'shield-broken': { ...a699, ...definitions['shield-broken'] },
-  'shield-warning': { ...a700, ...definitions['shield-warning'] },
-  'ship': { ...a701, ...definitions['ship'] },
-  'shirt': { ...a702, ...definitions['shirt'] },
-  'shoe': { ...a703, ...definitions['shoe'] },
-  'shopping-bag': { ...a704, ...definitions['shopping-bag'] },
-  'shopping-basket': { ...a705, ...definitions['shopping-basket'] },
-  'shopping-basket-full': { ...a706, ...definitions['shopping-basket-full'] },
-  'shovel': { ...a707, ...definitions['shovel'] },
-  'shredder': { ...a708, ...definitions['shredder'] },
-  'signpost': { ...a709, ...definitions['signpost'] },
-  'silo': { ...a710, ...definitions['silo'] },
-  'sim-card': { ...a711, ...definitions['sim-card'] },
-  'single-point-of-failure': { ...a712, ...definitions['single-point-of-failure'] },
-  'single-sign-on': { ...a713, ...definitions['single-sign-on'] },
-  'siren': { ...a714, ...definitions['siren'] },
-  'siren-unlit': { ...a715, ...definitions['siren-unlit'] },
-  'skateboard': { ...a716, ...definitions['skateboard'] },
-  'ski': { ...a717, ...definitions['ski'] },
-  'skull': { ...a718, ...definitions['skull'] },
-  'sliders': { ...a719, ...definitions['sliders'] },
-  'slot-machine': { ...a720, ...definitions['slot-machine'] },
-  'smart-speaker': { ...a721, ...definitions['smart-speaker'] },
-  'smartwatch': { ...a722, ...definitions['smartwatch'] },
-  'smoke-detector': { ...a723, ...definitions['smoke-detector'] },
-  'snail': { ...a724, ...definitions['snail'] },
-  'snake': { ...a725, ...definitions['snake'] },
-  'snowball': { ...a726, ...definitions['snowball'] },
-  'snowflake': { ...a727, ...definitions['snowflake'] },
-  'soap': { ...a728, ...definitions['soap'] },
-  'social-post': { ...a729, ...definitions['social-post'] },
-  'sock': { ...a730, ...definitions['sock'] },
-  'sofa': { ...a731, ...definitions['sofa'] },
-  'solar-panel': { ...a732, ...definitions['solar-panel'] },
-  'spam': { ...a733, ...definitions['spam'] },
-  'sparkles': { ...a734, ...definitions['sparkles'] },
-  'speaker': { ...a735, ...definitions['speaker'] },
-  'spider': { ...a736, ...definitions['spider'] },
-  'spotlight': { ...a737, ...definitions['spotlight'] },
-  'spray-can': { ...a738, ...definitions['spray-can'] },
-  'spreadsheet': { ...a739, ...definitions['spreadsheet'] },
-  'sprout': { ...a740, ...definitions['sprout'] },
-  'spy': { ...a741, ...definitions['spy'] },
-  'stadium': { ...a742, ...definitions['stadium'] },
-  'stairs': { ...a743, ...definitions['stairs'] },
-  'stamp': { ...a744, ...definitions['stamp'] },
-  'stamp-approved': { ...a745, ...definitions['stamp-approved'] },
-  'stapler': { ...a746, ...definitions['stapler'] },
-  'star': { ...a747, ...definitions['star'] },
-  'star-empty': { ...a748, ...definitions['star-empty'] },
-  'star-half': { ...a749, ...definitions['star-half'] },
-  'state-machine': { ...a750, ...definitions['state-machine'] },
-  'steering-wheel': { ...a751, ...definitions['steering-wheel'] },
-  'stethoscope': { ...a752, ...definitions['stethoscope'] },
-  'sticky-note': { ...a753, ...definitions['sticky-note'] },
-  'stomach': { ...a754, ...definitions['stomach'] },
-  'stop-sign': { ...a755, ...definitions['stop-sign'] },
-  'storage-bucket': { ...a756, ...definitions['storage-bucket'] },
-  'store': { ...a757, ...definitions['store'] },
-  'store-closed': { ...a758, ...definitions['store-closed'] },
-  'storm': { ...a759, ...definitions['storm'] },
-  'strawberry': { ...a760, ...definitions['strawberry'] },
-  'street-lamp': { ...a761, ...definitions['street-lamp'] },
-  'stroller': { ...a762, ...definitions['stroller'] },
-  'student': { ...a763, ...definitions['student'] },
-  'submarine': { ...a764, ...definitions['submarine'] },
-  'suggestion-box': { ...a765, ...definitions['suggestion-box'] },
-  'sun': { ...a766, ...definitions['sun'] },
-  'sun-cloudy': { ...a767, ...definitions['sun-cloudy'] },
-  'sun-rising': { ...a768, ...definitions['sun-rising'] },
-  'supply-chain-attack': { ...a769, ...definitions['supply-chain-attack'] },
-  'sushi': { ...a770, ...definitions['sushi'] },
-  'swimming-pool': { ...a771, ...definitions['swimming-pool'] },
-  'switch': { ...a772, ...definitions['switch'] },
-  'sword': { ...a773, ...definitions['sword'] },
-  'synagogue': { ...a774, ...definitions['synagogue'] },
-  'syringe': { ...a775, ...definitions['syringe'] },
-  'table-tennis': { ...a776, ...definitions['table-tennis'] },
-  'tablet': { ...a777, ...definitions['tablet'] },
-  'tap': { ...a778, ...definitions['tap'] },
-  'tap-closed': { ...a779, ...definitions['tap-closed'] },
-  'tape-measure': { ...a780, ...definitions['tape-measure'] },
-  'target': { ...a781, ...definitions['target'] },
-  'target-hit': { ...a782, ...definitions['target-hit'] },
-  'target-missed': { ...a783, ...definitions['target-missed'] },
-  'tax': { ...a784, ...definitions['tax'] },
-  'teacher': { ...a785, ...definitions['teacher'] },
-  'team': { ...a786, ...definitions['team'] },
-  'teapot': { ...a787, ...definitions['teapot'] },
-  'tech-debt': { ...a788, ...definitions['tech-debt'] },
-  'teddy-bear': { ...a789, ...definitions['teddy-bear'] },
-  'telephone': { ...a790, ...definitions['telephone'] },
-  'telescope': { ...a791, ...definitions['telescope'] },
-  'temple': { ...a792, ...definitions['temple'] },
-  'tennis': { ...a793, ...definitions['tennis'] },
-  'tent': { ...a794, ...definitions['tent'] },
-  'terminal': { ...a795, ...definitions['terminal'] },
-  'test-tube': { ...a796, ...definitions['test-tube'] },
-  'test-tube-rack': { ...a797, ...definitions['test-tube-rack'] },
-  'theatre-masks': { ...a798, ...definitions['theatre-masks'] },
-  'thermometer': { ...a799, ...definitions['thermometer'] },
-  'thermometer-cold': { ...a800, ...definitions['thermometer-cold'] },
-  'thermometer-hot': { ...a801, ...definitions['thermometer-hot'] },
-  'thermostat': { ...a802, ...definitions['thermostat'] },
-  'ticket': { ...a803, ...definitions['ticket'] },
-  'ticket-used': { ...a804, ...definitions['ticket-used'] },
-  'tightrope': { ...a805, ...definitions['tightrope'] },
-  'timer': { ...a806, ...definitions['timer'] },
-  'timesheet': { ...a807, ...definitions['timesheet'] },
-  'tire': { ...a808, ...definitions['tire'] },
-  'toaster': { ...a809, ...definitions['toaster'] },
-  'toggle': { ...a810, ...definitions['toggle'] },
-  'toggle-off': { ...a811, ...definitions['toggle-off'] },
-  'toilet': { ...a812, ...definitions['toilet'] },
-  'tomato': { ...a813, ...definitions['tomato'] },
-  'toolbox': { ...a814, ...definitions['toolbox'] },
-  'tooth': { ...a815, ...definitions['tooth'] },
-  'tooth-cavity': { ...a816, ...definitions['tooth-cavity'] },
-  'toothbrush': { ...a817, ...definitions['toothbrush'] },
-  'tornado': { ...a818, ...definitions['tornado'] },
-  'toy-blocks': { ...a819, ...definitions['toy-blocks'] },
-  'trace': { ...a820, ...definitions['trace'] },
-  'tractor': { ...a821, ...definitions['tractor'] },
-  'traffic-cone': { ...a822, ...definitions['traffic-cone'] },
-  'traffic-light': { ...a823, ...definitions['traffic-light'] },
-  'traffic-light-amber': { ...a824, ...definitions['traffic-light-amber'] },
-  'traffic-light-red': { ...a825, ...definitions['traffic-light-red'] },
-  'train': { ...a826, ...definitions['train'] },
-  'translate': { ...a827, ...definitions['translate'] },
-  'trash': { ...a828, ...definitions['trash'] },
-  'trash-full': { ...a829, ...definitions['trash-full'] },
-  'treasure-chest': { ...a830, ...definitions['treasure-chest'] },
-  'treasure-chest-closed': { ...a831, ...definitions['treasure-chest-closed'] },
-  'tree': { ...a832, ...definitions['tree'] },
-  'tree-bare': { ...a833, ...definitions['tree-bare'] },
-  'trojan-horse': { ...a834, ...definitions['trojan-horse'] },
-  'trophy': { ...a835, ...definitions['trophy'] },
-  'truck': { ...a836, ...definitions['truck'] },
-  'truck-delayed': { ...a837, ...definitions['truck-delayed'] },
-  'truck-front': { ...a838, ...definitions['truck-front'] },
-  'truck-open': { ...a839, ...definitions['truck-open'] },
-  'trumpet': { ...a840, ...definitions['trumpet'] },
-  'tug-of-war': { ...a841, ...definitions['tug-of-war'] },
-  'tunnel': { ...a842, ...definitions['tunnel'] },
-  'turnstile': { ...a843, ...definitions['turnstile'] },
-  'turtle': { ...a844, ...definitions['turtle'] },
-  'tv': { ...a845, ...definitions['tv'] },
-  'tv-offline': { ...a846, ...definitions['tv-offline'] },
-  'two-factor': { ...a847, ...definitions['two-factor'] },
-  'typewriter': { ...a848, ...definitions['typewriter'] },
-  'umbrella': { ...a849, ...definitions['umbrella'] },
-  'umbrella-closed': { ...a850, ...definitions['umbrella-closed'] },
-  'umbrella-rain': { ...a851, ...definitions['umbrella-rain'] },
-  'usb-stick': { ...a852, ...definitions['usb-stick'] },
-  'vacuum-cleaner': { ...a853, ...definitions['vacuum-cleaner'] },
-  'valve': { ...a854, ...definitions['valve'] },
-  'van': { ...a855, ...definitions['van'] },
-  'vector-store': { ...a856, ...definitions['vector-store'] },
-  'vending-machine': { ...a857, ...definitions['vending-machine'] },
-  'vendor-lock-in': { ...a858, ...definitions['vendor-lock-in'] },
-  'venn-diagram': { ...a859, ...definitions['venn-diagram'] },
-  'video': { ...a860, ...definitions['video'] },
-  'video-off': { ...a861, ...definitions['video-off'] },
-  'vinyl-record': { ...a862, ...definitions['vinyl-record'] },
-  'violin': { ...a863, ...definitions['violin'] },
-  'virtual-machine': { ...a864, ...definitions['virtual-machine'] },
-  'virus': { ...a865, ...definitions['virus'] },
-  'vital-signs': { ...a866, ...definitions['vital-signs'] },
-  'volcano': { ...a867, ...definitions['volcano'] },
-  'volcano-dormant': { ...a868, ...definitions['volcano-dormant'] },
-  'volleyball': { ...a869, ...definitions['volleyball'] },
-  'vpn': { ...a870, ...definitions['vpn'] },
-  'vr-headset': { ...a871, ...definitions['vr-headset'] },
-  'walkie-talkie': { ...a872, ...definitions['walkie-talkie'] },
-  'wallet': { ...a873, ...definitions['wallet'] },
-  'warehouse': { ...a874, ...definitions['warehouse'] },
-  'warning': { ...a875, ...definitions['warning'] },
-  'washing-machine': { ...a876, ...definitions['washing-machine'] },
-  'watermelon': { ...a877, ...definitions['watermelon'] },
-  'wave': { ...a878, ...definitions['wave'] },
-  'webcam': { ...a879, ...definitions['webcam'] },
-  'webhook': { ...a880, ...definitions['webhook'] },
-  'whale': { ...a881, ...definitions['whale'] },
-  'wheat': { ...a882, ...definitions['wheat'] },
-  'wheelbarrow': { ...a883, ...definitions['wheelbarrow'] },
-  'wheelchair': { ...a884, ...definitions['wheelchair'] },
-  'whistle': { ...a885, ...definitions['whistle'] },
-  'whiteboard': { ...a886, ...definitions['whiteboard'] },
-  'wind': { ...a887, ...definitions['wind'] },
-  'wind-turbine': { ...a888, ...definitions['wind-turbine'] },
-  'window': { ...a889, ...definitions['window'] },
-  'window-locked': { ...a890, ...definitions['window-locked'] },
-  'window-open': { ...a891, ...definitions['window-open'] },
-  'wine-glass': { ...a892, ...definitions['wine-glass'] },
-  'wireframe': { ...a893, ...definitions['wireframe'] },
-  'work-in-progress': { ...a894, ...definitions['work-in-progress'] },
-  'worker': { ...a895, ...definitions['worker'] },
-  'wrecking-ball': { ...a896, ...definitions['wrecking-ball'] },
-  'wrench': { ...a897, ...definitions['wrench'] },
-  'zero-trust': { ...a898, ...definitions['zero-trust'] },
+  'bastion-host': { ...a54, ...definitions['bastion-host'] },
+  'bath': { ...a55, ...definitions['bath'] },
+  'battery': { ...a56, ...definitions['battery'] },
+  'battery-charging': { ...a57, ...definitions['battery-charging'] },
+  'battery-empty': { ...a58, ...definitions['battery-empty'] },
+  'battery-low': { ...a59, ...definitions['battery-low'] },
+  'battery-low-charging': { ...a60, ...definitions['battery-low-charging'] },
+  'bear': { ...a61, ...definitions['bear'] },
+  'bed': { ...a62, ...definitions['bed'] },
+  'bed-bunk': { ...a63, ...definitions['bed-bunk'] },
+  'bee': { ...a64, ...definitions['bee'] },
+  'beehive': { ...a65, ...definitions['beehive'] },
+  'beer': { ...a66, ...definitions['beer'] },
+  'bell': { ...a67, ...definitions['bell'] },
+  'bell-notification': { ...a68, ...definitions['bell-notification'] },
+  'bell-off': { ...a69, ...definitions['bell-off'] },
+  'bell-ringing': { ...a70, ...definitions['bell-ringing'] },
+  'bicycle': { ...a71, ...definitions['bicycle'] },
+  'binder': { ...a72, ...definitions['binder'] },
+  'binoculars': { ...a73, ...definitions['binoculars'] },
+  'biohazard': { ...a74, ...definitions['biohazard'] },
+  'bird': { ...a75, ...definitions['bird'] },
+  'blackboard': { ...a76, ...definitions['blackboard'] },
+  'blender': { ...a77, ...definitions['blender'] },
+  'blockchain': { ...a78, ...definitions['blockchain'] },
+  'blood-bag': { ...a79, ...definitions['blood-bag'] },
+  'blueprint': { ...a80, ...definitions['blueprint'] },
+  'bolt': { ...a81, ...definitions['bolt'] },
+  'bomb': { ...a82, ...definitions['bomb'] },
+  'bone': { ...a83, ...definitions['bone'] },
+  'book': { ...a84, ...definitions['book'] },
+  'book-closed': { ...a85, ...definitions['book-closed'] },
+  'book-stack': { ...a86, ...definitions['book-stack'] },
+  'bookmark': { ...a87, ...definitions['bookmark'] },
+  'bottle': { ...a88, ...definitions['bottle'] },
+  'bottle-empty': { ...a89, ...definitions['bottle-empty'] },
+  'bottleneck': { ...a90, ...definitions['bottleneck'] },
+  'bow-tie': { ...a91, ...definitions['bow-tie'] },
+  'bowling': { ...a92, ...definitions['bowling'] },
+  'boxing-glove': { ...a93, ...definitions['boxing-glove'] },
+  'brain': { ...a94, ...definitions['brain'] },
+  'bread': { ...a95, ...definitions['bread'] },
+  'bread-slice': { ...a96, ...definitions['bread-slice'] },
+  'breaking-change': { ...a97, ...definitions['breaking-change'] },
+  'bricks': { ...a98, ...definitions['bricks'] },
+  'bridge': { ...a99, ...definitions['bridge'] },
+  'bridge-broken': { ...a100, ...definitions['bridge-broken'] },
+  'briefcase': { ...a101, ...definitions['briefcase'] },
+  'broccoli': { ...a102, ...definitions['broccoli'] },
+  'broom': { ...a103, ...definitions['broom'] },
+  'browser': { ...a104, ...definitions['browser'] },
+  'browser-error': { ...a105, ...definitions['browser-error'] },
+  'browser-extension': { ...a106, ...definitions['browser-extension'] },
+  'browser-loading': { ...a107, ...definitions['browser-loading'] },
+  'browser-login': { ...a108, ...definitions['browser-login'] },
+  'bucket': { ...a109, ...definitions['bucket'] },
+  'bucket-empty': { ...a110, ...definitions['bucket-empty'] },
+  'bug': { ...a111, ...definitions['bug'] },
+  'bug-fixed': { ...a112, ...definitions['bug-fixed'] },
+  'bulb': { ...a113, ...definitions['bulb'] },
+  'bulb-unlit': { ...a114, ...definitions['bulb-unlit'] },
+  'bulldozer': { ...a115, ...definitions['bulldozer'] },
+  'burger': { ...a116, ...definitions['burger'] },
+  'bus': { ...a117, ...definitions['bus'] },
+  'bus-stop': { ...a118, ...definitions['bus-stop'] },
+  'butterfly': { ...a119, ...definitions['butterfly'] },
+  'cable': { ...a120, ...definitions['cable'] },
+  'cable-car': { ...a121, ...definitions['cable-car'] },
+  'cache': { ...a122, ...definitions['cache'] },
+  'cactus': { ...a123, ...definitions['cactus'] },
+  'cake': { ...a124, ...definitions['cake'] },
+  'cake-slice': { ...a125, ...definitions['cake-slice'] },
+  'calculator': { ...a126, ...definitions['calculator'] },
+  'calendar': { ...a127, ...definitions['calendar'] },
+  'calendar-cancelled': { ...a128, ...definitions['calendar-cancelled'] },
+  'calendar-done': { ...a129, ...definitions['calendar-done'] },
+  'calendar-locked': { ...a130, ...definitions['calendar-locked'] },
+  'calendar-overdue': { ...a131, ...definitions['calendar-overdue'] },
+  'call': { ...a132, ...definitions['call'] },
+  'camera': { ...a133, ...definitions['camera'] },
+  'camera-off': { ...a134, ...definitions['camera-off'] },
+  'campfire': { ...a135, ...definitions['campfire'] },
+  'canary-release': { ...a136, ...definitions['canary-release'] },
+  'candle': { ...a137, ...definitions['candle'] },
+  'candle-unlit': { ...a138, ...definitions['candle-unlit'] },
+  'candy': { ...a139, ...definitions['candy'] },
+  'canoe': { ...a140, ...definitions['canoe'] },
+  'captcha': { ...a141, ...definitions['captcha'] },
+  'car': { ...a142, ...definitions['car'] },
+  'car-electric': { ...a143, ...definitions['car-electric'] },
+  'car-front': { ...a144, ...definitions['car-front'] },
+  'car-taxi': { ...a145, ...definitions['car-taxi'] },
+  'caravan': { ...a146, ...definitions['caravan'] },
+  'card': { ...a147, ...definitions['card'] },
+  'card-declined': { ...a148, ...definitions['card-declined'] },
+  'card-expired': { ...a149, ...definitions['card-expired'] },
+  'carrot': { ...a150, ...definitions['carrot'] },
+  'cart': { ...a151, ...definitions['cart'] },
+  'cart-full': { ...a152, ...definitions['cart-full'] },
+  'cash-register': { ...a153, ...definitions['cash-register'] },
+  'cassette': { ...a154, ...definitions['cassette'] },
+  'castle': { ...a155, ...definitions['castle'] },
+  'castle-ruined': { ...a156, ...definitions['castle-ruined'] },
+  'cat': { ...a157, ...definitions['cat'] },
+  'certificate': { ...a158, ...definitions['certificate'] },
+  'certificate-expired': { ...a159, ...definitions['certificate-expired'] },
+  'chair': { ...a160, ...definitions['chair'] },
+  'charging-station': { ...a161, ...definitions['charging-station'] },
+  'chart': { ...a162, ...definitions['chart'] },
+  'chat': { ...a163, ...definitions['chat'] },
+  'check-seal': { ...a164, ...definitions['check-seal'] },
+  'checklist': { ...a165, ...definitions['checklist'] },
+  'checklist-done': { ...a166, ...definitions['checklist-done'] },
+  'checkpoint': { ...a167, ...definitions['checkpoint'] },
+  'cheese': { ...a168, ...definitions['cheese'] },
+  'chef': { ...a169, ...definitions['chef'] },
+  'cherry': { ...a170, ...definitions['cherry'] },
+  'chess': { ...a171, ...definitions['chess'] },
+  'chess-bishop': { ...a172, ...definitions['chess-bishop'] },
+  'chess-king': { ...a173, ...definitions['chess-king'] },
+  'chess-pawn': { ...a174, ...definitions['chess-pawn'] },
+  'chess-queen': { ...a175, ...definitions['chess-queen'] },
+  'chess-rook': { ...a176, ...definitions['chess-rook'] },
+  'chicken': { ...a177, ...definitions['chicken'] },
+  'child': { ...a178, ...definitions['child'] },
+  'chip': { ...a179, ...definitions['chip'] },
+  'chocolate': { ...a180, ...definitions['chocolate'] },
+  'church': { ...a181, ...definitions['church'] },
+  'circuit-board': { ...a182, ...definitions['circuit-board'] },
+  'circuit-breaker': { ...a183, ...definitions['circuit-breaker'] },
+  'circuit-breaker-tripped': { ...a184, ...definitions['circuit-breaker-tripped'] },
+  'city': { ...a185, ...definitions['city'] },
+  'clapperboard': { ...a186, ...definitions['clapperboard'] },
+  'cleaner': { ...a187, ...definitions['cleaner'] },
+  'clock': { ...a188, ...definitions['clock'] },
+  'cloud': { ...a189, ...definitions['cloud'] },
+  'cloud-hosting': { ...a190, ...definitions['cloud-hosting'] },
+  'cloud-offline': { ...a191, ...definitions['cloud-offline'] },
+  'cloud-synced': { ...a192, ...definitions['cloud-synced'] },
+  'clover': { ...a193, ...definitions['clover'] },
+  'cluster': { ...a194, ...definitions['cluster'] },
+  'cluster-warning': { ...a195, ...definitions['cluster-warning'] },
+  'code': { ...a196, ...definitions['code'] },
+  'code-review': { ...a197, ...definitions['code-review'] },
+  'code-tangled': { ...a198, ...definitions['code-tangled'] },
+  'coffee': { ...a199, ...definitions['coffee'] },
+  'coffee-empty': { ...a200, ...definitions['coffee-empty'] },
+  'coins': { ...a201, ...definitions['coins'] },
+  'cold-start': { ...a202, ...definitions['cold-start'] },
+  'community': { ...a203, ...definitions['community'] },
+  'compass': { ...a204, ...definitions['compass'] },
+  'component': { ...a205, ...definitions['component'] },
+  'container': { ...a206, ...definitions['container'] },
+  'container-open': { ...a207, ...definitions['container-open'] },
+  'container-registry': { ...a208, ...definitions['container-registry'] },
+  'container-stack': { ...a209, ...definitions['container-stack'] },
+  'contract': { ...a210, ...definitions['contract'] },
+  'control-plane': { ...a211, ...definitions['control-plane'] },
+  'control-tower': { ...a212, ...definitions['control-tower'] },
+  'conveyor': { ...a213, ...definitions['conveyor'] },
+  'cookie': { ...a214, ...definitions['cookie'] },
+  'cookie-consent': { ...a215, ...definitions['cookie-consent'] },
+  'cooking-pot': { ...a216, ...definitions['cooking-pot'] },
+  'corn': { ...a217, ...definitions['corn'] },
+  'cow': { ...a218, ...definitions['cow'] },
+  'crab': { ...a219, ...definitions['crab'] },
+  'crane': { ...a220, ...definitions['crane'] },
+  'croissant': { ...a221, ...definitions['croissant'] },
+  'cron-job': { ...a222, ...definitions['cron-job'] },
+  'crowd': { ...a223, ...definitions['crowd'] },
+  'crown': { ...a224, ...definitions['crown'] },
+  'crutches': { ...a225, ...definitions['crutches'] },
+  'crystal-ball': { ...a226, ...definitions['crystal-ball'] },
+  'cupcake': { ...a227, ...definitions['cupcake'] },
+  'cutlery': { ...a228, ...definitions['cutlery'] },
+  'dam': { ...a229, ...definitions['dam'] },
+  'dashboard': { ...a230, ...definitions['dashboard'] },
+  'data-catalog': { ...a231, ...definitions['data-catalog'] },
+  'data-center': { ...a232, ...definitions['data-center'] },
+  'data-lake': { ...a233, ...definitions['data-lake'] },
+  'data-privacy': { ...a234, ...definitions['data-privacy'] },
+  'data-stream': { ...a235, ...definitions['data-stream'] },
+  'data-stream-stopped': { ...a236, ...definitions['data-stream-stopped'] },
+  'data-table': { ...a237, ...definitions['data-table'] },
+  'data-warehouse': { ...a238, ...definitions['data-warehouse'] },
+  'database': { ...a239, ...definitions['database'] },
+  'database-locked': { ...a240, ...definitions['database-locked'] },
+  'database-replica': { ...a241, ...definitions['database-replica'] },
+  'database-search': { ...a242, ...definitions['database-search'] },
+  'database-verified': { ...a243, ...definitions['database-verified'] },
+  'database-warning': { ...a244, ...definitions['database-warning'] },
+  'dedicated-line': { ...a245, ...definitions['dedicated-line'] },
+  'denial-of-service': { ...a246, ...definitions['denial-of-service'] },
+  'desk': { ...a247, ...definitions['desk'] },
+  'desktop': { ...a248, ...definitions['desktop'] },
+  'dice': { ...a249, ...definitions['dice'] },
+  'digital-twin': { ...a250, ...definitions['digital-twin'] },
+  'dna': { ...a251, ...definitions['dna'] },
+  'dns': { ...a252, ...definitions['dns'] },
+  'doctor': { ...a253, ...definitions['doctor'] },
+  'document': { ...a254, ...definitions['document'] },
+  'document-approved': { ...a255, ...definitions['document-approved'] },
+  'document-code': { ...a256, ...definitions['document-code'] },
+  'document-locked': { ...a257, ...definitions['document-locked'] },
+  'document-rejected': { ...a258, ...definitions['document-rejected'] },
+  'document-stack': { ...a259, ...definitions['document-stack'] },
+  'dog': { ...a260, ...definitions['dog'] },
+  'dolphin': { ...a261, ...definitions['dolphin'] },
+  'domino': { ...a262, ...definitions['domino'] },
+  'donut': { ...a263, ...definitions['donut'] },
+  'donut-bitten': { ...a264, ...definitions['donut-bitten'] },
+  'door': { ...a265, ...definitions['door'] },
+  'door-open': { ...a266, ...definitions['door-open'] },
+  'dress': { ...a267, ...definitions['dress'] },
+  'drill': { ...a268, ...definitions['drill'] },
+  'drill-down': { ...a269, ...definitions['drill-down'] },
+  'driver': { ...a270, ...definitions['driver'] },
+  'drone': { ...a271, ...definitions['drone'] },
+  'drop': { ...a272, ...definitions['drop'] },
+  'drum': { ...a273, ...definitions['drum'] },
+  'duck': { ...a274, ...definitions['duck'] },
+  'dumbbell': { ...a275, ...definitions['dumbbell'] },
+  'ear': { ...a276, ...definitions['ear'] },
+  'earbuds': { ...a277, ...definitions['earbuds'] },
+  'easel': { ...a278, ...definitions['easel'] },
+  'edge-server': { ...a279, ...definitions['edge-server'] },
+  'egg': { ...a280, ...definitions['egg'] },
+  'egg-cracked': { ...a281, ...definitions['egg-cracked'] },
+  'egg-fried': { ...a282, ...definitions['egg-fried'] },
+  'elephant': { ...a283, ...definitions['elephant'] },
+  'elevator': { ...a284, ...definitions['elevator'] },
+  'elevator-open': { ...a285, ...definitions['elevator-open'] },
+  'emergency-exit': { ...a286, ...definitions['emergency-exit'] },
+  'engine': { ...a287, ...definitions['engine'] },
+  'eraser': { ...a288, ...definitions['eraser'] },
+  'event-bus': { ...a289, ...definitions['event-bus'] },
+  'event-log': { ...a290, ...definitions['event-log'] },
+  'excavator': { ...a291, ...definitions['excavator'] },
+  'eye': { ...a292, ...definitions['eye'] },
+  'eye-closed': { ...a293, ...definitions['eye-closed'] },
+  'face-mask': { ...a294, ...definitions['face-mask'] },
+  'factory': { ...a295, ...definitions['factory'] },
+  'failover': { ...a296, ...definitions['failover'] },
+  'fan': { ...a297, ...definitions['fan'] },
+  'farmer': { ...a298, ...definitions['farmer'] },
+  'feather': { ...a299, ...definitions['feather'] },
+  'fence': { ...a300, ...definitions['fence'] },
+  'ferris-wheel': { ...a301, ...definitions['ferris-wheel'] },
+  'ferry': { ...a302, ...definitions['ferry'] },
+  'film-reel': { ...a303, ...definitions['film-reel'] },
+  'fingerprint': { ...a304, ...definitions['fingerprint'] },
+  'fingerprint-scan': { ...a305, ...definitions['fingerprint-scan'] },
+  'fire': { ...a306, ...definitions['fire'] },
+  'fire-engine': { ...a307, ...definitions['fire-engine'] },
+  'fire-extinguisher': { ...a308, ...definitions['fire-extinguisher'] },
+  'firefighter': { ...a309, ...definitions['firefighter'] },
+  'firewall': { ...a310, ...definitions['firewall'] },
+  'firewall-breached': { ...a311, ...definitions['firewall-breached'] },
+  'firework': { ...a312, ...definitions['firework'] },
+  'first-aid': { ...a313, ...definitions['first-aid'] },
+  'fish': { ...a314, ...definitions['fish'] },
+  'fishing-rod': { ...a315, ...definitions['fishing-rod'] },
+  'flag': { ...a316, ...definitions['flag'] },
+  'flag-finish': { ...a317, ...definitions['flag-finish'] },
+  'flashlight': { ...a318, ...definitions['flashlight'] },
+  'flask': { ...a319, ...definitions['flask'] },
+  'flask-reaction': { ...a320, ...definitions['flask-reaction'] },
+  'floppy-disk': { ...a321, ...definitions['floppy-disk'] },
+  'flowchart': { ...a322, ...definitions['flowchart'] },
+  'flower': { ...a323, ...definitions['flower'] },
+  'flower-wilted': { ...a324, ...definitions['flower-wilted'] },
+  'flute': { ...a325, ...definitions['flute'] },
+  'flywheel': { ...a326, ...definitions['flywheel'] },
+  'fog': { ...a327, ...definitions['fog'] },
+  'folder': { ...a328, ...definitions['folder'] },
+  'folder-locked': { ...a329, ...definitions['folder-locked'] },
+  'folder-open': { ...a330, ...definitions['folder-open'] },
+  'football': { ...a331, ...definitions['football'] },
+  'forklift': { ...a332, ...definitions['forklift'] },
+  'form': { ...a333, ...definitions['form'] },
+  'fountain': { ...a334, ...definitions['fountain'] },
+  'french-fries': { ...a335, ...definitions['french-fries'] },
+  'fridge': { ...a336, ...definitions['fridge'] },
+  'fridge-open': { ...a337, ...definitions['fridge-open'] },
+  'frog': { ...a338, ...definitions['frog'] },
+  'fuel-pump': { ...a339, ...definitions['fuel-pump'] },
+  'function': { ...a340, ...definitions['function'] },
+  'funnel': { ...a341, ...definitions['funnel'] },
+  'galaxy': { ...a342, ...definitions['galaxy'] },
+  'game-controller': { ...a343, ...definitions['game-controller'] },
+  'garage': { ...a344, ...definitions['garage'] },
+  'garbage-truck': { ...a345, ...definitions['garbage-truck'] },
+  'gate': { ...a346, ...definitions['gate'] },
+  'gateway': { ...a347, ...definitions['gateway'] },
+  'gauge': { ...a348, ...definitions['gauge'] },
+  'gauge-high': { ...a349, ...definitions['gauge-high'] },
+  'gauge-low': { ...a350, ...definitions['gauge-low'] },
+  'gavel': { ...a351, ...definitions['gavel'] },
+  'gear': { ...a352, ...definitions['gear'] },
+  'gear-pair': { ...a353, ...definitions['gear-pair'] },
+  'gem': { ...a354, ...definitions['gem'] },
+  'generator': { ...a355, ...definitions['generator'] },
+  'ghost': { ...a356, ...definitions['ghost'] },
+  'gift': { ...a357, ...definitions['gift'] },
+  'gift-open': { ...a358, ...definitions['gift-open'] },
+  'git-branch': { ...a359, ...definitions['git-branch'] },
+  'git-branch-conflict': { ...a360, ...definitions['git-branch-conflict'] },
+  'git-branch-merged': { ...a361, ...definitions['git-branch-merged'] },
+  'git-commit': { ...a362, ...definitions['git-commit'] },
+  'glasses': { ...a363, ...definitions['glasses'] },
+  'globe': { ...a364, ...definitions['globe'] },
+  'globe-network': { ...a365, ...definitions['globe-network'] },
+  'glove': { ...a366, ...definitions['glove'] },
+  'glove-leather': { ...a367, ...definitions['glove-leather'] },
+  'glove-leather-pair': { ...a368, ...definitions['glove-leather-pair'] },
+  'glove-pair': { ...a369, ...definitions['glove-pair'] },
+  'gold-bar': { ...a370, ...definitions['gold-bar'] },
+  'golf': { ...a371, ...definitions['golf'] },
+  'graduation-cap': { ...a372, ...definitions['graduation-cap'] },
+  'grapes': { ...a373, ...definitions['grapes'] },
+  'graphics-card': { ...a374, ...definitions['graphics-card'] },
+  'greenhouse': { ...a375, ...definitions['greenhouse'] },
+  'guardrail': { ...a376, ...definitions['guardrail'] },
+  'guitar': { ...a377, ...definitions['guitar'] },
+  'hammer': { ...a378, ...definitions['hammer'] },
+  'hammer-nail': { ...a379, ...definitions['hammer-nail'] },
+  'hand': { ...a380, ...definitions['hand'] },
+  'hand-pointing': { ...a381, ...definitions['hand-pointing'] },
+  'hand-truck': { ...a382, ...definitions['hand-truck'] },
+  'handbag': { ...a383, ...definitions['handbag'] },
+  'handcuffs': { ...a384, ...definitions['handcuffs'] },
+  'handshake': { ...a385, ...definitions['handshake'] },
+  'hard-drive': { ...a386, ...definitions['hard-drive'] },
+  'hard-hat': { ...a387, ...definitions['hard-hat'] },
+  'hat': { ...a388, ...definitions['hat'] },
+  'headphones': { ...a389, ...definitions['headphones'] },
+  'headphones-muted': { ...a390, ...definitions['headphones-muted'] },
+  'headset': { ...a391, ...definitions['headset'] },
+  'hearing-aid': { ...a392, ...definitions['hearing-aid'] },
+  'heart': { ...a393, ...definitions['heart'] },
+  'heart-broken': { ...a394, ...definitions['heart-broken'] },
+  'heatmap': { ...a395, ...definitions['heatmap'] },
+  'helicopter': { ...a396, ...definitions['helicopter'] },
+  'hockey': { ...a397, ...definitions['hockey'] },
+  'home': { ...a398, ...definitions['home'] },
+  'home-solar': { ...a399, ...definitions['home-solar'] },
+  'honey-pot': { ...a400, ...definitions['honey-pot'] },
+  'hook': { ...a401, ...definitions['hook'] },
+  'horse': { ...a402, ...definitions['horse'] },
+  'horseshoe': { ...a403, ...definitions['horseshoe'] },
+  'hospital': { ...a404, ...definitions['hospital'] },
+  'hospital-bed': { ...a405, ...definitions['hospital-bed'] },
+  'hot-air-balloon': { ...a406, ...definitions['hot-air-balloon'] },
+  'hotel': { ...a407, ...definitions['hotel'] },
+  'hourglass': { ...a408, ...definitions['hourglass'] },
+  'hourglass-finished': { ...a409, ...definitions['hourglass-finished'] },
+  'house-of-cards': { ...a410, ...definitions['house-of-cards'] },
+  'human-in-the-loop': { ...a411, ...definitions['human-in-the-loop'] },
+  'hybrid-cloud': { ...a412, ...definitions['hybrid-cloud'] },
+  'ice-cream': { ...a413, ...definitions['ice-cream'] },
+  'ice-skate': { ...a414, ...definitions['ice-skate'] },
+  'iceberg': { ...a415, ...definitions['iceberg'] },
+  'id-card': { ...a416, ...definitions['id-card'] },
+  'image-recognition': { ...a417, ...definitions['image-recognition'] },
+  'inbox': { ...a418, ...definitions['inbox'] },
+  'inbox-empty': { ...a419, ...definitions['inbox-empty'] },
+  'infinity': { ...a420, ...definitions['infinity'] },
+  'iron': { ...a421, ...definitions['iron'] },
+  'island': { ...a422, ...definitions['island'] },
+  'kanban-board': { ...a423, ...definitions['kanban-board'] },
+  'kettle': { ...a424, ...definitions['kettle'] },
+  'key': { ...a425, ...definitions['key'] },
+  'key-card': { ...a426, ...definitions['key-card'] },
+  'key-expired': { ...a427, ...definitions['key-expired'] },
+  'key-pair': { ...a428, ...definitions['key-pair'] },
+  'keyboard': { ...a429, ...definitions['keyboard'] },
+  'kidney': { ...a430, ...definitions['kidney'] },
+  'kiosk': { ...a431, ...definitions['kiosk'] },
+  'kite': { ...a432, ...definitions['kite'] },
+  'knowledge-graph': { ...a433, ...definitions['knowledge-graph'] },
+  'ladder': { ...a434, ...definitions['ladder'] },
+  'lamp': { ...a435, ...definitions['lamp'] },
+  'lamp-unlit': { ...a436, ...definitions['lamp-unlit'] },
+  'laptop': { ...a437, ...definitions['laptop'] },
+  'laptop-closed': { ...a438, ...definitions['laptop-closed'] },
+  'laptop-code': { ...a439, ...definitions['laptop-code'] },
+  'lawyer': { ...a440, ...definitions['lawyer'] },
+  'layers': { ...a441, ...definitions['layers'] },
+  'leaf': { ...a442, ...definitions['leaf'] },
+  'lectern': { ...a443, ...definitions['lectern'] },
+  'legacy-system': { ...a444, ...definitions['legacy-system'] },
+  'lemon': { ...a445, ...definitions['lemon'] },
+  'lemon-slice': { ...a446, ...definitions['lemon-slice'] },
+  'licence': { ...a447, ...definitions['licence'] },
+  'life-buoy': { ...a448, ...definitions['life-buoy'] },
+  'lighthouse': { ...a449, ...definitions['lighthouse'] },
+  'lightning': { ...a450, ...definitions['lightning'] },
+  'line-chart': { ...a451, ...definitions['line-chart'] },
+  'line-chart-falling': { ...a452, ...definitions['line-chart-falling'] },
+  'link': { ...a453, ...definitions['link'] },
+  'link-broken': { ...a454, ...definitions['link-broken'] },
+  'load-balancer': { ...a455, ...definitions['load-balancer'] },
+  'load-test': { ...a456, ...definitions['load-test'] },
+  'loan': { ...a457, ...definitions['loan'] },
+  'lock': { ...a458, ...definitions['lock'] },
+  'lock-open': { ...a459, ...definitions['lock-open'] },
+  'long-term-support': { ...a460, ...definitions['long-term-support'] },
+  'loyalty-card': { ...a461, ...definitions['loyalty-card'] },
+  'luggage': { ...a462, ...definitions['luggage'] },
+  'lungs': { ...a463, ...definitions['lungs'] },
+  'magic-wand': { ...a464, ...definitions['magic-wand'] },
+  'magnet': { ...a465, ...definitions['magnet'] },
+  'magnifier': { ...a466, ...definitions['magnifier'] },
+  'magnifier-document': { ...a467, ...definitions['magnifier-document'] },
+  'mail': { ...a468, ...definitions['mail'] },
+  'mail-notification': { ...a469, ...definitions['mail-notification'] },
+  'mail-open': { ...a470, ...definitions['mail-open'] },
+  'mail-scheduled': { ...a471, ...definitions['mail-scheduled'] },
+  'mainframe': { ...a472, ...definitions['mainframe'] },
+  'maintenance-window': { ...a473, ...definitions['maintenance-window'] },
+  'map': { ...a474, ...definitions['map'] },
+  'map-pin': { ...a475, ...definitions['map-pin'] },
+  'map-pin-off': { ...a476, ...definitions['map-pin-off'] },
+  'market-stall': { ...a477, ...definitions['market-stall'] },
+  'maze': { ...a478, ...definitions['maze'] },
+  'medal': { ...a479, ...definitions['medal'] },
+  'medicine-bottle': { ...a480, ...definitions['medicine-bottle'] },
+  'meeting': { ...a481, ...definitions['meeting'] },
+  'megaphone': { ...a482, ...definitions['megaphone'] },
+  'memory-card': { ...a483, ...definitions['memory-card'] },
+  'message-in-a-bottle': { ...a484, ...definitions['message-in-a-bottle'] },
+  'meteor': { ...a485, ...definitions['meteor'] },
+  'meter': { ...a486, ...definitions['meter'] },
+  'metronome': { ...a487, ...definitions['metronome'] },
+  'microphone': { ...a488, ...definitions['microphone'] },
+  'microphone-muted': { ...a489, ...definitions['microphone-muted'] },
+  'microscope': { ...a490, ...definitions['microscope'] },
+  'microwave': { ...a491, ...definitions['microwave'] },
+  'migration': { ...a492, ...definitions['migration'] },
+  'milk': { ...a493, ...definitions['milk'] },
+  'mind-map': { ...a494, ...definitions['mind-map'] },
+  'mirror': { ...a495, ...definitions['mirror'] },
+  'model': { ...a496, ...definitions['model'] },
+  'model-training': { ...a497, ...definitions['model-training'] },
+  'molecule': { ...a498, ...definitions['molecule'] },
+  'monkey': { ...a499, ...definitions['monkey'] },
+  'monolith': { ...a500, ...definitions['monolith'] },
+  'moon': { ...a501, ...definitions['moon'] },
+  'moon-full': { ...a502, ...definitions['moon-full'] },
+  'mortgage': { ...a503, ...definitions['mortgage'] },
+  'mosque': { ...a504, ...definitions['mosque'] },
+  'motorcycle': { ...a505, ...definitions['motorcycle'] },
+  'mountain': { ...a506, ...definitions['mountain'] },
+  'mountain-flag': { ...a507, ...definitions['mountain-flag'] },
+  'mouse': { ...a508, ...definitions['mouse'] },
+  'mouth': { ...a509, ...definitions['mouth'] },
+  'multi-tenancy': { ...a510, ...definitions['multi-tenancy'] },
+  'museum': { ...a511, ...definitions['museum'] },
+  'mushroom': { ...a512, ...definitions['mushroom'] },
+  'music': { ...a513, ...definitions['music'] },
+  'needle': { ...a514, ...definitions['needle'] },
+  'network-drive': { ...a515, ...definitions['network-drive'] },
+  'newspaper': { ...a516, ...definitions['newspaper'] },
+  'noodles': { ...a517, ...definitions['noodles'] },
+  'nose': { ...a518, ...definitions['nose'] },
+  'notebook': { ...a519, ...definitions['notebook'] },
+  'notebook-code': { ...a520, ...definitions['notebook-code'] },
+  'notebook-open': { ...a521, ...definitions['notebook-open'] },
+  'nut': { ...a522, ...definitions['nut'] },
+  'octopus': { ...a523, ...definitions['octopus'] },
+  'office': { ...a524, ...definitions['office'] },
+  'office-chair': { ...a525, ...definitions['office-chair'] },
+  'oil-barrel': { ...a526, ...definitions['oil-barrel'] },
+  'onion': { ...a527, ...definitions['onion'] },
+  'orange-slice': { ...a528, ...definitions['orange-slice'] },
+  'org-chart': { ...a529, ...definitions['org-chart'] },
+  'oven': { ...a530, ...definitions['oven'] },
+  'owl': { ...a531, ...definitions['owl'] },
+  'paint-brush': { ...a532, ...definitions['paint-brush'] },
+  'paint-roller': { ...a533, ...definitions['paint-roller'] },
+  'palette': { ...a534, ...definitions['palette'] },
+  'pallet': { ...a535, ...definitions['pallet'] },
+  'palm-tree': { ...a536, ...definitions['palm-tree'] },
+  'panda': { ...a537, ...definitions['panda'] },
+  'paperclip': { ...a538, ...definitions['paperclip'] },
+  'paperclip-document': { ...a539, ...definitions['paperclip-document'] },
+  'parachute': { ...a540, ...definitions['parachute'] },
+  'parcel': { ...a541, ...definitions['parcel'] },
+  'parcel-delivered': { ...a542, ...definitions['parcel-delivered'] },
+  'parcel-open': { ...a543, ...definitions['parcel-open'] },
+  'parcel-returned': { ...a544, ...definitions['parcel-returned'] },
+  'parliament': { ...a545, ...definitions['parliament'] },
+  'passkey': { ...a546, ...definitions['passkey'] },
+  'passport': { ...a547, ...definitions['passport'] },
+  'password': { ...a548, ...definitions['password'] },
+  'password-manager': { ...a549, ...definitions['password-manager'] },
+  'paw': { ...a550, ...definitions['paw'] },
+  'payment-terminal': { ...a551, ...definitions['payment-terminal'] },
+  'payslip': { ...a552, ...definitions['payslip'] },
+  'pen': { ...a553, ...definitions['pen'] },
+  'pencil-ruler': { ...a554, ...definitions['pencil-ruler'] },
+  'penguin': { ...a555, ...definitions['penguin'] },
+  'pepper': { ...a556, ...definitions['pepper'] },
+  'person': { ...a557, ...definitions['person'] },
+  'person-away': { ...a558, ...definitions['person-away'] },
+  'person-blocked': { ...a559, ...definitions['person-blocked'] },
+  'person-running': { ...a560, ...definitions['person-running'] },
+  'person-verified': { ...a561, ...definitions['person-verified'] },
+  'person-walking': { ...a562, ...definitions['person-walking'] },
+  'petri-dish': { ...a563, ...definitions['petri-dish'] },
+  'phone': { ...a564, ...definitions['phone'] },
+  'phone-off': { ...a565, ...definitions['phone-off'] },
+  'phone-ringing': { ...a566, ...definitions['phone-ringing'] },
+  'photo': { ...a567, ...definitions['photo'] },
+  'photo-missing': { ...a568, ...definitions['photo-missing'] },
+  'photo-stack': { ...a569, ...definitions['photo-stack'] },
+  'piano': { ...a570, ...definitions['piano'] },
+  'pie-chart': { ...a571, ...definitions['pie-chart'] },
+  'pie-chart-donut': { ...a572, ...definitions['pie-chart-donut'] },
+  'pig': { ...a573, ...definitions['pig'] },
+  'piggy-bank': { ...a574, ...definitions['piggy-bank'] },
+  'piggy-bank-broken': { ...a575, ...definitions['piggy-bank-broken'] },
+  'pill': { ...a576, ...definitions['pill'] },
+  'pilot': { ...a577, ...definitions['pilot'] },
+  'pine-tree': { ...a578, ...definitions['pine-tree'] },
+  'pineapple': { ...a579, ...definitions['pineapple'] },
+  'pipeline': { ...a580, ...definitions['pipeline'] },
+  'pipeline-failed': { ...a581, ...definitions['pipeline-failed'] },
+  'pizza': { ...a582, ...definitions['pizza'] },
+  'pizza-whole': { ...a583, ...definitions['pizza-whole'] },
+  'plane': { ...a584, ...definitions['plane'] },
+  'plane-landing': { ...a585, ...definitions['plane-landing'] },
+  'plane-takeoff': { ...a586, ...definitions['plane-takeoff'] },
+  'planet': { ...a587, ...definitions['planet'] },
+  'platform': { ...a588, ...definitions['platform'] },
+  'playing-cards': { ...a589, ...definitions['playing-cards'] },
+  'pliers': { ...a590, ...definitions['pliers'] },
+  'plug': { ...a591, ...definitions['plug'] },
+  'plug-connected': { ...a592, ...definitions['plug-connected'] },
+  'pocket-knife': { ...a593, ...definitions['pocket-knife'] },
+  'pod': { ...a594, ...definitions['pod'] },
+  'pod-crashed': { ...a595, ...definitions['pod-crashed'] },
+  'podium': { ...a596, ...definitions['podium'] },
+  'polaroid': { ...a597, ...definitions['polaroid'] },
+  'police-badge': { ...a598, ...definitions['police-badge'] },
+  'police-car': { ...a599, ...definitions['police-car'] },
+  'police-officer': { ...a600, ...definitions['police-officer'] },
+  'popcorn': { ...a601, ...definitions['popcorn'] },
+  'postbox': { ...a602, ...definitions['postbox'] },
+  'power-plant': { ...a603, ...definitions['power-plant'] },
+  'power-tower': { ...a604, ...definitions['power-tower'] },
+  'presentation': { ...a605, ...definitions['presentation'] },
+  'price-tag': { ...a606, ...definitions['price-tag'] },
+  'price-tag-discount': { ...a607, ...definitions['price-tag-discount'] },
+  'printer': { ...a608, ...definitions['printer'] },
+  'printer-error': { ...a609, ...definitions['printer-error'] },
+  'prism': { ...a610, ...definitions['prism'] },
+  'prison': { ...a611, ...definitions['prison'] },
+  'private-network': { ...a612, ...definitions['private-network'] },
+  'progress-bar': { ...a613, ...definitions['progress-bar'] },
+  'projector': { ...a614, ...definitions['projector'] },
+  'prompt': { ...a615, ...definitions['prompt'] },
+  'pushpin': { ...a616, ...definitions['pushpin'] },
+  'puzzle': { ...a617, ...definitions['puzzle'] },
+  'puzzle-complete': { ...a618, ...definitions['puzzle-complete'] },
+  'pyramid': { ...a619, ...definitions['pyramid'] },
+  'qr-code': { ...a620, ...definitions['qr-code'] },
+  'quantum-computer': { ...a621, ...definitions['quantum-computer'] },
+  'question': { ...a622, ...definitions['question'] },
+  'queue': { ...a623, ...definitions['queue'] },
+  'queue-empty': { ...a624, ...definitions['queue-empty'] },
+  'queue-failed': { ...a625, ...definitions['queue-failed'] },
+  'queue-full': { ...a626, ...definitions['queue-full'] },
+  'rabbit': { ...a627, ...definitions['rabbit'] },
+  'radar': { ...a628, ...definitions['radar'] },
+  'radar-chart': { ...a629, ...definitions['radar-chart'] },
+  'radiation': { ...a630, ...definitions['radiation'] },
+  'radio': { ...a631, ...definitions['radio'] },
+  'railway-track': { ...a632, ...definitions['railway-track'] },
+  'rain': { ...a633, ...definitions['rain'] },
+  'rainbow': { ...a634, ...definitions['rainbow'] },
+  'ransomware': { ...a635, ...definitions['ransomware'] },
+  'razor': { ...a636, ...definitions['razor'] },
+  'receipt': { ...a637, ...definitions['receipt'] },
+  'receipt-overdue': { ...a638, ...definitions['receipt-overdue'] },
+  'receipt-paid': { ...a639, ...definitions['receipt-paid'] },
+  'recycle': { ...a640, ...definitions['recycle'] },
+  'relay-baton': { ...a641, ...definitions['relay-baton'] },
+  'release-notes': { ...a642, ...definitions['release-notes'] },
+  'remote-control': { ...a643, ...definitions['remote-control'] },
+  'repository': { ...a644, ...definitions['repository'] },
+  'repository-locked': { ...a645, ...definitions['repository-locked'] },
+  'resume': { ...a646, ...definitions['resume'] },
+  'rice': { ...a647, ...definitions['rice'] },
+  'road': { ...a648, ...definitions['road'] },
+  'roadmap': { ...a649, ...definitions['roadmap'] },
+  'robot': { ...a650, ...definitions['robot'] },
+  'robot-arm': { ...a651, ...definitions['robot-arm'] },
+  'robot-chat': { ...a652, ...definitions['robot-chat'] },
+  'rocket': { ...a653, ...definitions['rocket'] },
+  'rocket-launch': { ...a654, ...definitions['rocket-launch'] },
+  'role': { ...a655, ...definitions['role'] },
+  'rollback': { ...a656, ...definitions['rollback'] },
+  'roller-coaster': { ...a657, ...definitions['roller-coaster'] },
+  'rope': { ...a658, ...definitions['rope'] },
+  'rose': { ...a659, ...definitions['rose'] },
+  'rota': { ...a660, ...definitions['rota'] },
+  'router': { ...a661, ...definitions['router'] },
+  'router-offline': { ...a662, ...definitions['router-offline'] },
+  'rubber-duck': { ...a663, ...definitions['rubber-duck'] },
+  'rugby': { ...a664, ...definitions['rugby'] },
+  'ruler': { ...a665, ...definitions['ruler'] },
+  'safe': { ...a666, ...definitions['safe'] },
+  'safe-open': { ...a667, ...definitions['safe-open'] },
+  'sailboat': { ...a668, ...definitions['sailboat'] },
+  'salad': { ...a669, ...definitions['salad'] },
+  'sandbox': { ...a670, ...definitions['sandbox'] },
+  'satellite': { ...a671, ...definitions['satellite'] },
+  'satellite-dish': { ...a672, ...definitions['satellite-dish'] },
+  'saw': { ...a673, ...definitions['saw'] },
+  'saxophone': { ...a674, ...definitions['saxophone'] },
+  'scale': { ...a675, ...definitions['scale'] },
+  'scale-tipped': { ...a676, ...definitions['scale-tipped'] },
+  'scanner': { ...a677, ...definitions['scanner'] },
+  'scatter-plot': { ...a678, ...definitions['scatter-plot'] },
+  'schema': { ...a679, ...definitions['schema'] },
+  'school': { ...a680, ...definitions['school'] },
+  'scientist': { ...a681, ...definitions['scientist'] },
+  'scissors': { ...a682, ...definitions['scissors'] },
+  'scissors-cutting': { ...a683, ...definitions['scissors-cutting'] },
+  'scooter': { ...a684, ...definitions['scooter'] },
+  'scope': { ...a685, ...definitions['scope'] },
+  'scoreboard': { ...a686, ...definitions['scoreboard'] },
+  'screw': { ...a687, ...definitions['screw'] },
+  'screwdriver': { ...a688, ...definitions['screwdriver'] },
+  'scroll': { ...a689, ...definitions['scroll'] },
+  'scroll-sealed': { ...a690, ...definitions['scroll-sealed'] },
+  'search-index': { ...a691, ...definitions['search-index'] },
+  'security-camera': { ...a692, ...definitions['security-camera'] },
+  'sensor': { ...a693, ...definitions['sensor'] },
+  'sensor-offline': { ...a694, ...definitions['sensor-offline'] },
+  'server': { ...a695, ...definitions['server'] },
+  'server-down': { ...a696, ...definitions['server-down'] },
+  'server-warning': { ...a697, ...definitions['server-warning'] },
+  'service': { ...a698, ...definitions['service'] },
+  'service-down': { ...a699, ...definitions['service-down'] },
+  'service-healthy': { ...a700, ...definitions['service-healthy'] },
+  'service-mesh': { ...a701, ...definitions['service-mesh'] },
+  'session': { ...a702, ...definitions['session'] },
+  'set-square': { ...a703, ...definitions['set-square'] },
+  'shark': { ...a704, ...definitions['shark'] },
+  'shelf': { ...a705, ...definitions['shelf'] },
+  'shelf-empty': { ...a706, ...definitions['shelf-empty'] },
+  'shield': { ...a707, ...definitions['shield'] },
+  'shield-broken': { ...a708, ...definitions['shield-broken'] },
+  'shield-warning': { ...a709, ...definitions['shield-warning'] },
+  'ship': { ...a710, ...definitions['ship'] },
+  'shirt': { ...a711, ...definitions['shirt'] },
+  'shoe': { ...a712, ...definitions['shoe'] },
+  'shopping-bag': { ...a713, ...definitions['shopping-bag'] },
+  'shopping-basket': { ...a714, ...definitions['shopping-basket'] },
+  'shopping-basket-full': { ...a715, ...definitions['shopping-basket-full'] },
+  'shovel': { ...a716, ...definitions['shovel'] },
+  'shredder': { ...a717, ...definitions['shredder'] },
+  'signpost': { ...a718, ...definitions['signpost'] },
+  'silo': { ...a719, ...definitions['silo'] },
+  'sim-card': { ...a720, ...definitions['sim-card'] },
+  'single-point-of-failure': { ...a721, ...definitions['single-point-of-failure'] },
+  'single-sign-on': { ...a722, ...definitions['single-sign-on'] },
+  'siren': { ...a723, ...definitions['siren'] },
+  'siren-unlit': { ...a724, ...definitions['siren-unlit'] },
+  'skateboard': { ...a725, ...definitions['skateboard'] },
+  'ski': { ...a726, ...definitions['ski'] },
+  'skull': { ...a727, ...definitions['skull'] },
+  'sliders': { ...a728, ...definitions['sliders'] },
+  'slot-machine': { ...a729, ...definitions['slot-machine'] },
+  'smart-speaker': { ...a730, ...definitions['smart-speaker'] },
+  'smartwatch': { ...a731, ...definitions['smartwatch'] },
+  'smoke-detector': { ...a732, ...definitions['smoke-detector'] },
+  'snail': { ...a733, ...definitions['snail'] },
+  'snake': { ...a734, ...definitions['snake'] },
+  'snowball': { ...a735, ...definitions['snowball'] },
+  'snowflake': { ...a736, ...definitions['snowflake'] },
+  'soap': { ...a737, ...definitions['soap'] },
+  'social-post': { ...a738, ...definitions['social-post'] },
+  'sock': { ...a739, ...definitions['sock'] },
+  'sofa': { ...a740, ...definitions['sofa'] },
+  'solar-panel': { ...a741, ...definitions['solar-panel'] },
+  'spam': { ...a742, ...definitions['spam'] },
+  'sparkles': { ...a743, ...definitions['sparkles'] },
+  'speaker': { ...a744, ...definitions['speaker'] },
+  'speech-to-text': { ...a745, ...definitions['speech-to-text'] },
+  'spider': { ...a746, ...definitions['spider'] },
+  'spotlight': { ...a747, ...definitions['spotlight'] },
+  'spray-can': { ...a748, ...definitions['spray-can'] },
+  'spreadsheet': { ...a749, ...definitions['spreadsheet'] },
+  'sprout': { ...a750, ...definitions['sprout'] },
+  'spy': { ...a751, ...definitions['spy'] },
+  'stadium': { ...a752, ...definitions['stadium'] },
+  'stairs': { ...a753, ...definitions['stairs'] },
+  'stamp': { ...a754, ...definitions['stamp'] },
+  'stamp-approved': { ...a755, ...definitions['stamp-approved'] },
+  'stapler': { ...a756, ...definitions['stapler'] },
+  'star': { ...a757, ...definitions['star'] },
+  'star-empty': { ...a758, ...definitions['star-empty'] },
+  'star-half': { ...a759, ...definitions['star-half'] },
+  'state-machine': { ...a760, ...definitions['state-machine'] },
+  'steering-wheel': { ...a761, ...definitions['steering-wheel'] },
+  'stethoscope': { ...a762, ...definitions['stethoscope'] },
+  'sticky-note': { ...a763, ...definitions['sticky-note'] },
+  'stomach': { ...a764, ...definitions['stomach'] },
+  'stop-sign': { ...a765, ...definitions['stop-sign'] },
+  'storage-bucket': { ...a766, ...definitions['storage-bucket'] },
+  'store': { ...a767, ...definitions['store'] },
+  'store-closed': { ...a768, ...definitions['store-closed'] },
+  'storm': { ...a769, ...definitions['storm'] },
+  'strawberry': { ...a770, ...definitions['strawberry'] },
+  'street-lamp': { ...a771, ...definitions['street-lamp'] },
+  'stroller': { ...a772, ...definitions['stroller'] },
+  'student': { ...a773, ...definitions['student'] },
+  'submarine': { ...a774, ...definitions['submarine'] },
+  'suggestion-box': { ...a775, ...definitions['suggestion-box'] },
+  'sun': { ...a776, ...definitions['sun'] },
+  'sun-cloudy': { ...a777, ...definitions['sun-cloudy'] },
+  'sun-rising': { ...a778, ...definitions['sun-rising'] },
+  'supply-chain-attack': { ...a779, ...definitions['supply-chain-attack'] },
+  'sushi': { ...a780, ...definitions['sushi'] },
+  'swimming-pool': { ...a781, ...definitions['swimming-pool'] },
+  'switch': { ...a782, ...definitions['switch'] },
+  'sword': { ...a783, ...definitions['sword'] },
+  'synagogue': { ...a784, ...definitions['synagogue'] },
+  'syringe': { ...a785, ...definitions['syringe'] },
+  'table-tennis': { ...a786, ...definitions['table-tennis'] },
+  'tablet': { ...a787, ...definitions['tablet'] },
+  'tap': { ...a788, ...definitions['tap'] },
+  'tap-closed': { ...a789, ...definitions['tap-closed'] },
+  'tape-measure': { ...a790, ...definitions['tape-measure'] },
+  'target': { ...a791, ...definitions['target'] },
+  'target-hit': { ...a792, ...definitions['target-hit'] },
+  'target-missed': { ...a793, ...definitions['target-missed'] },
+  'tax': { ...a794, ...definitions['tax'] },
+  'teacher': { ...a795, ...definitions['teacher'] },
+  'team': { ...a796, ...definitions['team'] },
+  'teapot': { ...a797, ...definitions['teapot'] },
+  'tech-debt': { ...a798, ...definitions['tech-debt'] },
+  'teddy-bear': { ...a799, ...definitions['teddy-bear'] },
+  'telephone': { ...a800, ...definitions['telephone'] },
+  'telescope': { ...a801, ...definitions['telescope'] },
+  'temple': { ...a802, ...definitions['temple'] },
+  'tennis': { ...a803, ...definitions['tennis'] },
+  'tent': { ...a804, ...definitions['tent'] },
+  'terminal': { ...a805, ...definitions['terminal'] },
+  'test-tube': { ...a806, ...definitions['test-tube'] },
+  'test-tube-rack': { ...a807, ...definitions['test-tube-rack'] },
+  'text-to-speech': { ...a808, ...definitions['text-to-speech'] },
+  'theatre-masks': { ...a809, ...definitions['theatre-masks'] },
+  'thermometer': { ...a810, ...definitions['thermometer'] },
+  'thermometer-cold': { ...a811, ...definitions['thermometer-cold'] },
+  'thermometer-hot': { ...a812, ...definitions['thermometer-hot'] },
+  'thermostat': { ...a813, ...definitions['thermostat'] },
+  'ticket': { ...a814, ...definitions['ticket'] },
+  'ticket-used': { ...a815, ...definitions['ticket-used'] },
+  'tightrope': { ...a816, ...definitions['tightrope'] },
+  'timer': { ...a817, ...definitions['timer'] },
+  'timesheet': { ...a818, ...definitions['timesheet'] },
+  'tire': { ...a819, ...definitions['tire'] },
+  'toaster': { ...a820, ...definitions['toaster'] },
+  'toggle': { ...a821, ...definitions['toggle'] },
+  'toggle-off': { ...a822, ...definitions['toggle-off'] },
+  'toilet': { ...a823, ...definitions['toilet'] },
+  'tomato': { ...a824, ...definitions['tomato'] },
+  'toolbox': { ...a825, ...definitions['toolbox'] },
+  'tooth': { ...a826, ...definitions['tooth'] },
+  'tooth-cavity': { ...a827, ...definitions['tooth-cavity'] },
+  'toothbrush': { ...a828, ...definitions['toothbrush'] },
+  'tornado': { ...a829, ...definitions['tornado'] },
+  'toy-blocks': { ...a830, ...definitions['toy-blocks'] },
+  'trace': { ...a831, ...definitions['trace'] },
+  'tractor': { ...a832, ...definitions['tractor'] },
+  'traffic-cone': { ...a833, ...definitions['traffic-cone'] },
+  'traffic-light': { ...a834, ...definitions['traffic-light'] },
+  'traffic-light-amber': { ...a835, ...definitions['traffic-light-amber'] },
+  'traffic-light-red': { ...a836, ...definitions['traffic-light-red'] },
+  'train': { ...a837, ...definitions['train'] },
+  'translate': { ...a838, ...definitions['translate'] },
+  'trash': { ...a839, ...definitions['trash'] },
+  'trash-full': { ...a840, ...definitions['trash-full'] },
+  'treasure-chest': { ...a841, ...definitions['treasure-chest'] },
+  'treasure-chest-closed': { ...a842, ...definitions['treasure-chest-closed'] },
+  'tree': { ...a843, ...definitions['tree'] },
+  'tree-bare': { ...a844, ...definitions['tree-bare'] },
+  'trojan-horse': { ...a845, ...definitions['trojan-horse'] },
+  'trophy': { ...a846, ...definitions['trophy'] },
+  'truck': { ...a847, ...definitions['truck'] },
+  'truck-delayed': { ...a848, ...definitions['truck-delayed'] },
+  'truck-front': { ...a849, ...definitions['truck-front'] },
+  'truck-open': { ...a850, ...definitions['truck-open'] },
+  'trumpet': { ...a851, ...definitions['trumpet'] },
+  'tug-of-war': { ...a852, ...definitions['tug-of-war'] },
+  'tunnel': { ...a853, ...definitions['tunnel'] },
+  'turnstile': { ...a854, ...definitions['turnstile'] },
+  'turtle': { ...a855, ...definitions['turtle'] },
+  'tv': { ...a856, ...definitions['tv'] },
+  'tv-offline': { ...a857, ...definitions['tv-offline'] },
+  'two-factor': { ...a858, ...definitions['two-factor'] },
+  'typewriter': { ...a859, ...definitions['typewriter'] },
+  'umbrella': { ...a860, ...definitions['umbrella'] },
+  'umbrella-closed': { ...a861, ...definitions['umbrella-closed'] },
+  'umbrella-rain': { ...a862, ...definitions['umbrella-rain'] },
+  'usb-stick': { ...a863, ...definitions['usb-stick'] },
+  'vacuum-cleaner': { ...a864, ...definitions['vacuum-cleaner'] },
+  'valve': { ...a865, ...definitions['valve'] },
+  'van': { ...a866, ...definitions['van'] },
+  'vector-store': { ...a867, ...definitions['vector-store'] },
+  'vending-machine': { ...a868, ...definitions['vending-machine'] },
+  'vendor-lock-in': { ...a869, ...definitions['vendor-lock-in'] },
+  'venn-diagram': { ...a870, ...definitions['venn-diagram'] },
+  'video': { ...a871, ...definitions['video'] },
+  'video-off': { ...a872, ...definitions['video-off'] },
+  'vinyl-record': { ...a873, ...definitions['vinyl-record'] },
+  'violin': { ...a874, ...definitions['violin'] },
+  'virtual-machine': { ...a875, ...definitions['virtual-machine'] },
+  'virus': { ...a876, ...definitions['virus'] },
+  'vital-signs': { ...a877, ...definitions['vital-signs'] },
+  'volcano': { ...a878, ...definitions['volcano'] },
+  'volcano-dormant': { ...a879, ...definitions['volcano-dormant'] },
+  'volleyball': { ...a880, ...definitions['volleyball'] },
+  'vpn': { ...a881, ...definitions['vpn'] },
+  'vr-headset': { ...a882, ...definitions['vr-headset'] },
+  'walkie-talkie': { ...a883, ...definitions['walkie-talkie'] },
+  'wallet': { ...a884, ...definitions['wallet'] },
+  'warehouse': { ...a885, ...definitions['warehouse'] },
+  'warning': { ...a886, ...definitions['warning'] },
+  'washing-machine': { ...a887, ...definitions['washing-machine'] },
+  'watermelon': { ...a888, ...definitions['watermelon'] },
+  'wave': { ...a889, ...definitions['wave'] },
+  'webcam': { ...a890, ...definitions['webcam'] },
+  'webhook': { ...a891, ...definitions['webhook'] },
+  'whale': { ...a892, ...definitions['whale'] },
+  'wheat': { ...a893, ...definitions['wheat'] },
+  'wheelbarrow': { ...a894, ...definitions['wheelbarrow'] },
+  'wheelchair': { ...a895, ...definitions['wheelchair'] },
+  'whistle': { ...a896, ...definitions['whistle'] },
+  'whiteboard': { ...a897, ...definitions['whiteboard'] },
+  'wind': { ...a898, ...definitions['wind'] },
+  'wind-turbine': { ...a899, ...definitions['wind-turbine'] },
+  'window': { ...a900, ...definitions['window'] },
+  'window-locked': { ...a901, ...definitions['window-locked'] },
+  'window-open': { ...a902, ...definitions['window-open'] },
+  'wine-glass': { ...a903, ...definitions['wine-glass'] },
+  'wireframe': { ...a904, ...definitions['wireframe'] },
+  'work-in-progress': { ...a905, ...definitions['work-in-progress'] },
+  'worker': { ...a906, ...definitions['worker'] },
+  'wrecking-ball': { ...a907, ...definitions['wrecking-ball'] },
+  'wrench': { ...a908, ...definitions['wrench'] },
+  'zero-trust': { ...a909, ...definitions['zero-trust'] },
 };
 /** For 48 px and larger. */
 export const illustrations: Record<IconName, Icon> = {
@@ -3662,849 +3706,860 @@ export const illustrations: Record<IconName, Icon> = {
   'barrel': { ...b51, ...definitions['barrel'] },
   'baseball': { ...b52, ...definitions['baseball'] },
   'basketball': { ...b53, ...definitions['basketball'] },
-  'bath': { ...b54, ...definitions['bath'] },
-  'battery': { ...b55, ...definitions['battery'] },
-  'battery-charging': { ...b56, ...definitions['battery-charging'] },
-  'battery-empty': { ...b57, ...definitions['battery-empty'] },
-  'battery-low': { ...b58, ...definitions['battery-low'] },
-  'battery-low-charging': { ...b59, ...definitions['battery-low-charging'] },
-  'bear': { ...b60, ...definitions['bear'] },
-  'bed': { ...b61, ...definitions['bed'] },
-  'bed-bunk': { ...b62, ...definitions['bed-bunk'] },
-  'bee': { ...b63, ...definitions['bee'] },
-  'beehive': { ...b64, ...definitions['beehive'] },
-  'beer': { ...b65, ...definitions['beer'] },
-  'bell': { ...b66, ...definitions['bell'] },
-  'bell-notification': { ...b67, ...definitions['bell-notification'] },
-  'bell-off': { ...b68, ...definitions['bell-off'] },
-  'bell-ringing': { ...b69, ...definitions['bell-ringing'] },
-  'bicycle': { ...b70, ...definitions['bicycle'] },
-  'binder': { ...b71, ...definitions['binder'] },
-  'binoculars': { ...b72, ...definitions['binoculars'] },
-  'biohazard': { ...b73, ...definitions['biohazard'] },
-  'bird': { ...b74, ...definitions['bird'] },
-  'blackboard': { ...b75, ...definitions['blackboard'] },
-  'blender': { ...b76, ...definitions['blender'] },
-  'blockchain': { ...b77, ...definitions['blockchain'] },
-  'blood-bag': { ...b78, ...definitions['blood-bag'] },
-  'blueprint': { ...b79, ...definitions['blueprint'] },
-  'bolt': { ...b80, ...definitions['bolt'] },
-  'bomb': { ...b81, ...definitions['bomb'] },
-  'bone': { ...b82, ...definitions['bone'] },
-  'book': { ...b83, ...definitions['book'] },
-  'book-closed': { ...b84, ...definitions['book-closed'] },
-  'book-stack': { ...b85, ...definitions['book-stack'] },
-  'bookmark': { ...b86, ...definitions['bookmark'] },
-  'bottle': { ...b87, ...definitions['bottle'] },
-  'bottle-empty': { ...b88, ...definitions['bottle-empty'] },
-  'bottleneck': { ...b89, ...definitions['bottleneck'] },
-  'bow-tie': { ...b90, ...definitions['bow-tie'] },
-  'bowling': { ...b91, ...definitions['bowling'] },
-  'boxing-glove': { ...b92, ...definitions['boxing-glove'] },
-  'brain': { ...b93, ...definitions['brain'] },
-  'bread': { ...b94, ...definitions['bread'] },
-  'bread-slice': { ...b95, ...definitions['bread-slice'] },
-  'breaking-change': { ...b96, ...definitions['breaking-change'] },
-  'bricks': { ...b97, ...definitions['bricks'] },
-  'bridge': { ...b98, ...definitions['bridge'] },
-  'bridge-broken': { ...b99, ...definitions['bridge-broken'] },
-  'briefcase': { ...b100, ...definitions['briefcase'] },
-  'broccoli': { ...b101, ...definitions['broccoli'] },
-  'broom': { ...b102, ...definitions['broom'] },
-  'browser': { ...b103, ...definitions['browser'] },
-  'browser-error': { ...b104, ...definitions['browser-error'] },
-  'browser-extension': { ...b105, ...definitions['browser-extension'] },
-  'browser-loading': { ...b106, ...definitions['browser-loading'] },
-  'browser-login': { ...b107, ...definitions['browser-login'] },
-  'bucket': { ...b108, ...definitions['bucket'] },
-  'bucket-empty': { ...b109, ...definitions['bucket-empty'] },
-  'bug': { ...b110, ...definitions['bug'] },
-  'bug-fixed': { ...b111, ...definitions['bug-fixed'] },
-  'bulb': { ...b112, ...definitions['bulb'] },
-  'bulb-unlit': { ...b113, ...definitions['bulb-unlit'] },
-  'bulldozer': { ...b114, ...definitions['bulldozer'] },
-  'burger': { ...b115, ...definitions['burger'] },
-  'bus': { ...b116, ...definitions['bus'] },
-  'bus-stop': { ...b117, ...definitions['bus-stop'] },
-  'butterfly': { ...b118, ...definitions['butterfly'] },
-  'cable': { ...b119, ...definitions['cable'] },
-  'cable-car': { ...b120, ...definitions['cable-car'] },
-  'cache': { ...b121, ...definitions['cache'] },
-  'cactus': { ...b122, ...definitions['cactus'] },
-  'cake': { ...b123, ...definitions['cake'] },
-  'cake-slice': { ...b124, ...definitions['cake-slice'] },
-  'calculator': { ...b125, ...definitions['calculator'] },
-  'calendar': { ...b126, ...definitions['calendar'] },
-  'calendar-cancelled': { ...b127, ...definitions['calendar-cancelled'] },
-  'calendar-done': { ...b128, ...definitions['calendar-done'] },
-  'calendar-locked': { ...b129, ...definitions['calendar-locked'] },
-  'calendar-overdue': { ...b130, ...definitions['calendar-overdue'] },
-  'call': { ...b131, ...definitions['call'] },
-  'camera': { ...b132, ...definitions['camera'] },
-  'camera-off': { ...b133, ...definitions['camera-off'] },
-  'campfire': { ...b134, ...definitions['campfire'] },
-  'canary-release': { ...b135, ...definitions['canary-release'] },
-  'candle': { ...b136, ...definitions['candle'] },
-  'candle-unlit': { ...b137, ...definitions['candle-unlit'] },
-  'candy': { ...b138, ...definitions['candy'] },
-  'canoe': { ...b139, ...definitions['canoe'] },
-  'captcha': { ...b140, ...definitions['captcha'] },
-  'car': { ...b141, ...definitions['car'] },
-  'car-electric': { ...b142, ...definitions['car-electric'] },
-  'car-front': { ...b143, ...definitions['car-front'] },
-  'car-taxi': { ...b144, ...definitions['car-taxi'] },
-  'caravan': { ...b145, ...definitions['caravan'] },
-  'card': { ...b146, ...definitions['card'] },
-  'card-declined': { ...b147, ...definitions['card-declined'] },
-  'card-expired': { ...b148, ...definitions['card-expired'] },
-  'carrot': { ...b149, ...definitions['carrot'] },
-  'cart': { ...b150, ...definitions['cart'] },
-  'cart-full': { ...b151, ...definitions['cart-full'] },
-  'cash-register': { ...b152, ...definitions['cash-register'] },
-  'cassette': { ...b153, ...definitions['cassette'] },
-  'castle': { ...b154, ...definitions['castle'] },
-  'castle-ruined': { ...b155, ...definitions['castle-ruined'] },
-  'cat': { ...b156, ...definitions['cat'] },
-  'certificate': { ...b157, ...definitions['certificate'] },
-  'certificate-expired': { ...b158, ...definitions['certificate-expired'] },
-  'chair': { ...b159, ...definitions['chair'] },
-  'charging-station': { ...b160, ...definitions['charging-station'] },
-  'chart': { ...b161, ...definitions['chart'] },
-  'chat': { ...b162, ...definitions['chat'] },
-  'check-seal': { ...b163, ...definitions['check-seal'] },
-  'checklist': { ...b164, ...definitions['checklist'] },
-  'checklist-done': { ...b165, ...definitions['checklist-done'] },
-  'checkpoint': { ...b166, ...definitions['checkpoint'] },
-  'cheese': { ...b167, ...definitions['cheese'] },
-  'chef': { ...b168, ...definitions['chef'] },
-  'cherry': { ...b169, ...definitions['cherry'] },
-  'chess': { ...b170, ...definitions['chess'] },
-  'chess-bishop': { ...b171, ...definitions['chess-bishop'] },
-  'chess-king': { ...b172, ...definitions['chess-king'] },
-  'chess-pawn': { ...b173, ...definitions['chess-pawn'] },
-  'chess-queen': { ...b174, ...definitions['chess-queen'] },
-  'chess-rook': { ...b175, ...definitions['chess-rook'] },
-  'chicken': { ...b176, ...definitions['chicken'] },
-  'child': { ...b177, ...definitions['child'] },
-  'chip': { ...b178, ...definitions['chip'] },
-  'chocolate': { ...b179, ...definitions['chocolate'] },
-  'church': { ...b180, ...definitions['church'] },
-  'circuit-board': { ...b181, ...definitions['circuit-board'] },
-  'circuit-breaker': { ...b182, ...definitions['circuit-breaker'] },
-  'circuit-breaker-tripped': { ...b183, ...definitions['circuit-breaker-tripped'] },
-  'city': { ...b184, ...definitions['city'] },
-  'clapperboard': { ...b185, ...definitions['clapperboard'] },
-  'cleaner': { ...b186, ...definitions['cleaner'] },
-  'clock': { ...b187, ...definitions['clock'] },
-  'cloud': { ...b188, ...definitions['cloud'] },
-  'cloud-hosting': { ...b189, ...definitions['cloud-hosting'] },
-  'cloud-offline': { ...b190, ...definitions['cloud-offline'] },
-  'cloud-synced': { ...b191, ...definitions['cloud-synced'] },
-  'clover': { ...b192, ...definitions['clover'] },
-  'cluster': { ...b193, ...definitions['cluster'] },
-  'cluster-warning': { ...b194, ...definitions['cluster-warning'] },
-  'code': { ...b195, ...definitions['code'] },
-  'code-review': { ...b196, ...definitions['code-review'] },
-  'code-tangled': { ...b197, ...definitions['code-tangled'] },
-  'coffee': { ...b198, ...definitions['coffee'] },
-  'coffee-empty': { ...b199, ...definitions['coffee-empty'] },
-  'coins': { ...b200, ...definitions['coins'] },
-  'cold-start': { ...b201, ...definitions['cold-start'] },
-  'community': { ...b202, ...definitions['community'] },
-  'compass': { ...b203, ...definitions['compass'] },
-  'component': { ...b204, ...definitions['component'] },
-  'container': { ...b205, ...definitions['container'] },
-  'container-open': { ...b206, ...definitions['container-open'] },
-  'container-stack': { ...b207, ...definitions['container-stack'] },
-  'contract': { ...b208, ...definitions['contract'] },
-  'control-plane': { ...b209, ...definitions['control-plane'] },
-  'control-tower': { ...b210, ...definitions['control-tower'] },
-  'conveyor': { ...b211, ...definitions['conveyor'] },
-  'cookie': { ...b212, ...definitions['cookie'] },
-  'cookie-consent': { ...b213, ...definitions['cookie-consent'] },
-  'cooking-pot': { ...b214, ...definitions['cooking-pot'] },
-  'corn': { ...b215, ...definitions['corn'] },
-  'cow': { ...b216, ...definitions['cow'] },
-  'crab': { ...b217, ...definitions['crab'] },
-  'crane': { ...b218, ...definitions['crane'] },
-  'croissant': { ...b219, ...definitions['croissant'] },
-  'cron-job': { ...b220, ...definitions['cron-job'] },
-  'crowd': { ...b221, ...definitions['crowd'] },
-  'crown': { ...b222, ...definitions['crown'] },
-  'crutches': { ...b223, ...definitions['crutches'] },
-  'crystal-ball': { ...b224, ...definitions['crystal-ball'] },
-  'cupcake': { ...b225, ...definitions['cupcake'] },
-  'cutlery': { ...b226, ...definitions['cutlery'] },
-  'dam': { ...b227, ...definitions['dam'] },
-  'dashboard': { ...b228, ...definitions['dashboard'] },
-  'data-catalog': { ...b229, ...definitions['data-catalog'] },
-  'data-center': { ...b230, ...definitions['data-center'] },
-  'data-lake': { ...b231, ...definitions['data-lake'] },
-  'data-privacy': { ...b232, ...definitions['data-privacy'] },
-  'data-stream': { ...b233, ...definitions['data-stream'] },
-  'data-stream-stopped': { ...b234, ...definitions['data-stream-stopped'] },
-  'data-table': { ...b235, ...definitions['data-table'] },
-  'data-warehouse': { ...b236, ...definitions['data-warehouse'] },
-  'database': { ...b237, ...definitions['database'] },
-  'database-locked': { ...b238, ...definitions['database-locked'] },
-  'database-replica': { ...b239, ...definitions['database-replica'] },
-  'database-search': { ...b240, ...definitions['database-search'] },
-  'database-verified': { ...b241, ...definitions['database-verified'] },
-  'database-warning': { ...b242, ...definitions['database-warning'] },
-  'desk': { ...b243, ...definitions['desk'] },
-  'desktop': { ...b244, ...definitions['desktop'] },
-  'dice': { ...b245, ...definitions['dice'] },
-  'digital-twin': { ...b246, ...definitions['digital-twin'] },
-  'dna': { ...b247, ...definitions['dna'] },
-  'dns': { ...b248, ...definitions['dns'] },
-  'doctor': { ...b249, ...definitions['doctor'] },
-  'document': { ...b250, ...definitions['document'] },
-  'document-approved': { ...b251, ...definitions['document-approved'] },
-  'document-code': { ...b252, ...definitions['document-code'] },
-  'document-locked': { ...b253, ...definitions['document-locked'] },
-  'document-rejected': { ...b254, ...definitions['document-rejected'] },
-  'document-stack': { ...b255, ...definitions['document-stack'] },
-  'dog': { ...b256, ...definitions['dog'] },
-  'dolphin': { ...b257, ...definitions['dolphin'] },
-  'domino': { ...b258, ...definitions['domino'] },
-  'donut': { ...b259, ...definitions['donut'] },
-  'donut-bitten': { ...b260, ...definitions['donut-bitten'] },
-  'door': { ...b261, ...definitions['door'] },
-  'door-open': { ...b262, ...definitions['door-open'] },
-  'dress': { ...b263, ...definitions['dress'] },
-  'drill': { ...b264, ...definitions['drill'] },
-  'drill-down': { ...b265, ...definitions['drill-down'] },
-  'driver': { ...b266, ...definitions['driver'] },
-  'drone': { ...b267, ...definitions['drone'] },
-  'drop': { ...b268, ...definitions['drop'] },
-  'drum': { ...b269, ...definitions['drum'] },
-  'duck': { ...b270, ...definitions['duck'] },
-  'dumbbell': { ...b271, ...definitions['dumbbell'] },
-  'ear': { ...b272, ...definitions['ear'] },
-  'earbuds': { ...b273, ...definitions['earbuds'] },
-  'easel': { ...b274, ...definitions['easel'] },
-  'edge-server': { ...b275, ...definitions['edge-server'] },
-  'egg': { ...b276, ...definitions['egg'] },
-  'egg-cracked': { ...b277, ...definitions['egg-cracked'] },
-  'egg-fried': { ...b278, ...definitions['egg-fried'] },
-  'elephant': { ...b279, ...definitions['elephant'] },
-  'elevator': { ...b280, ...definitions['elevator'] },
-  'elevator-open': { ...b281, ...definitions['elevator-open'] },
-  'emergency-exit': { ...b282, ...definitions['emergency-exit'] },
-  'engine': { ...b283, ...definitions['engine'] },
-  'eraser': { ...b284, ...definitions['eraser'] },
-  'event-bus': { ...b285, ...definitions['event-bus'] },
-  'event-log': { ...b286, ...definitions['event-log'] },
-  'excavator': { ...b287, ...definitions['excavator'] },
-  'eye': { ...b288, ...definitions['eye'] },
-  'eye-closed': { ...b289, ...definitions['eye-closed'] },
-  'face-mask': { ...b290, ...definitions['face-mask'] },
-  'factory': { ...b291, ...definitions['factory'] },
-  'failover': { ...b292, ...definitions['failover'] },
-  'fan': { ...b293, ...definitions['fan'] },
-  'farmer': { ...b294, ...definitions['farmer'] },
-  'feather': { ...b295, ...definitions['feather'] },
-  'fence': { ...b296, ...definitions['fence'] },
-  'ferris-wheel': { ...b297, ...definitions['ferris-wheel'] },
-  'ferry': { ...b298, ...definitions['ferry'] },
-  'film-reel': { ...b299, ...definitions['film-reel'] },
-  'fingerprint': { ...b300, ...definitions['fingerprint'] },
-  'fingerprint-scan': { ...b301, ...definitions['fingerprint-scan'] },
-  'fire': { ...b302, ...definitions['fire'] },
-  'fire-engine': { ...b303, ...definitions['fire-engine'] },
-  'fire-extinguisher': { ...b304, ...definitions['fire-extinguisher'] },
-  'firefighter': { ...b305, ...definitions['firefighter'] },
-  'firewall': { ...b306, ...definitions['firewall'] },
-  'firewall-breached': { ...b307, ...definitions['firewall-breached'] },
-  'firework': { ...b308, ...definitions['firework'] },
-  'first-aid': { ...b309, ...definitions['first-aid'] },
-  'fish': { ...b310, ...definitions['fish'] },
-  'fishing-rod': { ...b311, ...definitions['fishing-rod'] },
-  'flag': { ...b312, ...definitions['flag'] },
-  'flag-finish': { ...b313, ...definitions['flag-finish'] },
-  'flashlight': { ...b314, ...definitions['flashlight'] },
-  'flask': { ...b315, ...definitions['flask'] },
-  'flask-reaction': { ...b316, ...definitions['flask-reaction'] },
-  'floppy-disk': { ...b317, ...definitions['floppy-disk'] },
-  'flowchart': { ...b318, ...definitions['flowchart'] },
-  'flower': { ...b319, ...definitions['flower'] },
-  'flower-wilted': { ...b320, ...definitions['flower-wilted'] },
-  'flute': { ...b321, ...definitions['flute'] },
-  'flywheel': { ...b322, ...definitions['flywheel'] },
-  'fog': { ...b323, ...definitions['fog'] },
-  'folder': { ...b324, ...definitions['folder'] },
-  'folder-locked': { ...b325, ...definitions['folder-locked'] },
-  'folder-open': { ...b326, ...definitions['folder-open'] },
-  'football': { ...b327, ...definitions['football'] },
-  'forklift': { ...b328, ...definitions['forklift'] },
-  'form': { ...b329, ...definitions['form'] },
-  'fountain': { ...b330, ...definitions['fountain'] },
-  'french-fries': { ...b331, ...definitions['french-fries'] },
-  'fridge': { ...b332, ...definitions['fridge'] },
-  'fridge-open': { ...b333, ...definitions['fridge-open'] },
-  'frog': { ...b334, ...definitions['frog'] },
-  'fuel-pump': { ...b335, ...definitions['fuel-pump'] },
-  'function': { ...b336, ...definitions['function'] },
-  'funnel': { ...b337, ...definitions['funnel'] },
-  'galaxy': { ...b338, ...definitions['galaxy'] },
-  'game-controller': { ...b339, ...definitions['game-controller'] },
-  'garage': { ...b340, ...definitions['garage'] },
-  'garbage-truck': { ...b341, ...definitions['garbage-truck'] },
-  'gate': { ...b342, ...definitions['gate'] },
-  'gateway': { ...b343, ...definitions['gateway'] },
-  'gauge': { ...b344, ...definitions['gauge'] },
-  'gauge-high': { ...b345, ...definitions['gauge-high'] },
-  'gauge-low': { ...b346, ...definitions['gauge-low'] },
-  'gavel': { ...b347, ...definitions['gavel'] },
-  'gear': { ...b348, ...definitions['gear'] },
-  'gear-pair': { ...b349, ...definitions['gear-pair'] },
-  'gem': { ...b350, ...definitions['gem'] },
-  'generator': { ...b351, ...definitions['generator'] },
-  'ghost': { ...b352, ...definitions['ghost'] },
-  'gift': { ...b353, ...definitions['gift'] },
-  'gift-open': { ...b354, ...definitions['gift-open'] },
-  'git-branch': { ...b355, ...definitions['git-branch'] },
-  'git-branch-conflict': { ...b356, ...definitions['git-branch-conflict'] },
-  'git-branch-merged': { ...b357, ...definitions['git-branch-merged'] },
-  'git-commit': { ...b358, ...definitions['git-commit'] },
-  'glasses': { ...b359, ...definitions['glasses'] },
-  'globe': { ...b360, ...definitions['globe'] },
-  'globe-network': { ...b361, ...definitions['globe-network'] },
-  'glove': { ...b362, ...definitions['glove'] },
-  'glove-leather': { ...b363, ...definitions['glove-leather'] },
-  'glove-leather-pair': { ...b364, ...definitions['glove-leather-pair'] },
-  'glove-pair': { ...b365, ...definitions['glove-pair'] },
-  'gold-bar': { ...b366, ...definitions['gold-bar'] },
-  'golf': { ...b367, ...definitions['golf'] },
-  'graduation-cap': { ...b368, ...definitions['graduation-cap'] },
-  'grapes': { ...b369, ...definitions['grapes'] },
-  'graphics-card': { ...b370, ...definitions['graphics-card'] },
-  'greenhouse': { ...b371, ...definitions['greenhouse'] },
-  'guardrail': { ...b372, ...definitions['guardrail'] },
-  'guitar': { ...b373, ...definitions['guitar'] },
-  'hammer': { ...b374, ...definitions['hammer'] },
-  'hammer-nail': { ...b375, ...definitions['hammer-nail'] },
-  'hand': { ...b376, ...definitions['hand'] },
-  'hand-pointing': { ...b377, ...definitions['hand-pointing'] },
-  'hand-truck': { ...b378, ...definitions['hand-truck'] },
-  'handbag': { ...b379, ...definitions['handbag'] },
-  'handcuffs': { ...b380, ...definitions['handcuffs'] },
-  'handshake': { ...b381, ...definitions['handshake'] },
-  'hard-drive': { ...b382, ...definitions['hard-drive'] },
-  'hard-hat': { ...b383, ...definitions['hard-hat'] },
-  'hat': { ...b384, ...definitions['hat'] },
-  'headphones': { ...b385, ...definitions['headphones'] },
-  'headphones-muted': { ...b386, ...definitions['headphones-muted'] },
-  'headset': { ...b387, ...definitions['headset'] },
-  'hearing-aid': { ...b388, ...definitions['hearing-aid'] },
-  'heart': { ...b389, ...definitions['heart'] },
-  'heart-broken': { ...b390, ...definitions['heart-broken'] },
-  'heatmap': { ...b391, ...definitions['heatmap'] },
-  'helicopter': { ...b392, ...definitions['helicopter'] },
-  'hockey': { ...b393, ...definitions['hockey'] },
-  'home': { ...b394, ...definitions['home'] },
-  'home-solar': { ...b395, ...definitions['home-solar'] },
-  'honey-pot': { ...b396, ...definitions['honey-pot'] },
-  'hook': { ...b397, ...definitions['hook'] },
-  'horse': { ...b398, ...definitions['horse'] },
-  'horseshoe': { ...b399, ...definitions['horseshoe'] },
-  'hospital': { ...b400, ...definitions['hospital'] },
-  'hospital-bed': { ...b401, ...definitions['hospital-bed'] },
-  'hot-air-balloon': { ...b402, ...definitions['hot-air-balloon'] },
-  'hotel': { ...b403, ...definitions['hotel'] },
-  'hourglass': { ...b404, ...definitions['hourglass'] },
-  'hourglass-finished': { ...b405, ...definitions['hourglass-finished'] },
-  'house-of-cards': { ...b406, ...definitions['house-of-cards'] },
-  'human-in-the-loop': { ...b407, ...definitions['human-in-the-loop'] },
-  'ice-cream': { ...b408, ...definitions['ice-cream'] },
-  'ice-skate': { ...b409, ...definitions['ice-skate'] },
-  'iceberg': { ...b410, ...definitions['iceberg'] },
-  'id-card': { ...b411, ...definitions['id-card'] },
-  'image-recognition': { ...b412, ...definitions['image-recognition'] },
-  'inbox': { ...b413, ...definitions['inbox'] },
-  'inbox-empty': { ...b414, ...definitions['inbox-empty'] },
-  'infinity': { ...b415, ...definitions['infinity'] },
-  'iron': { ...b416, ...definitions['iron'] },
-  'island': { ...b417, ...definitions['island'] },
-  'kanban-board': { ...b418, ...definitions['kanban-board'] },
-  'kettle': { ...b419, ...definitions['kettle'] },
-  'key': { ...b420, ...definitions['key'] },
-  'key-card': { ...b421, ...definitions['key-card'] },
-  'key-expired': { ...b422, ...definitions['key-expired'] },
-  'key-pair': { ...b423, ...definitions['key-pair'] },
-  'keyboard': { ...b424, ...definitions['keyboard'] },
-  'kidney': { ...b425, ...definitions['kidney'] },
-  'kiosk': { ...b426, ...definitions['kiosk'] },
-  'kite': { ...b427, ...definitions['kite'] },
-  'knowledge-graph': { ...b428, ...definitions['knowledge-graph'] },
-  'ladder': { ...b429, ...definitions['ladder'] },
-  'lamp': { ...b430, ...definitions['lamp'] },
-  'lamp-unlit': { ...b431, ...definitions['lamp-unlit'] },
-  'laptop': { ...b432, ...definitions['laptop'] },
-  'laptop-closed': { ...b433, ...definitions['laptop-closed'] },
-  'laptop-code': { ...b434, ...definitions['laptop-code'] },
-  'lawyer': { ...b435, ...definitions['lawyer'] },
-  'layers': { ...b436, ...definitions['layers'] },
-  'leaf': { ...b437, ...definitions['leaf'] },
-  'lectern': { ...b438, ...definitions['lectern'] },
-  'legacy-system': { ...b439, ...definitions['legacy-system'] },
-  'lemon': { ...b440, ...definitions['lemon'] },
-  'lemon-slice': { ...b441, ...definitions['lemon-slice'] },
-  'licence': { ...b442, ...definitions['licence'] },
-  'life-buoy': { ...b443, ...definitions['life-buoy'] },
-  'lighthouse': { ...b444, ...definitions['lighthouse'] },
-  'lightning': { ...b445, ...definitions['lightning'] },
-  'line-chart': { ...b446, ...definitions['line-chart'] },
-  'line-chart-falling': { ...b447, ...definitions['line-chart-falling'] },
-  'link': { ...b448, ...definitions['link'] },
-  'link-broken': { ...b449, ...definitions['link-broken'] },
-  'load-balancer': { ...b450, ...definitions['load-balancer'] },
-  'load-test': { ...b451, ...definitions['load-test'] },
-  'loan': { ...b452, ...definitions['loan'] },
-  'lock': { ...b453, ...definitions['lock'] },
-  'lock-open': { ...b454, ...definitions['lock-open'] },
-  'long-term-support': { ...b455, ...definitions['long-term-support'] },
-  'loyalty-card': { ...b456, ...definitions['loyalty-card'] },
-  'luggage': { ...b457, ...definitions['luggage'] },
-  'lungs': { ...b458, ...definitions['lungs'] },
-  'magic-wand': { ...b459, ...definitions['magic-wand'] },
-  'magnet': { ...b460, ...definitions['magnet'] },
-  'magnifier': { ...b461, ...definitions['magnifier'] },
-  'magnifier-document': { ...b462, ...definitions['magnifier-document'] },
-  'mail': { ...b463, ...definitions['mail'] },
-  'mail-notification': { ...b464, ...definitions['mail-notification'] },
-  'mail-open': { ...b465, ...definitions['mail-open'] },
-  'mail-scheduled': { ...b466, ...definitions['mail-scheduled'] },
-  'mainframe': { ...b467, ...definitions['mainframe'] },
-  'maintenance-window': { ...b468, ...definitions['maintenance-window'] },
-  'map': { ...b469, ...definitions['map'] },
-  'map-pin': { ...b470, ...definitions['map-pin'] },
-  'map-pin-off': { ...b471, ...definitions['map-pin-off'] },
-  'market-stall': { ...b472, ...definitions['market-stall'] },
-  'maze': { ...b473, ...definitions['maze'] },
-  'medal': { ...b474, ...definitions['medal'] },
-  'medicine-bottle': { ...b475, ...definitions['medicine-bottle'] },
-  'meeting': { ...b476, ...definitions['meeting'] },
-  'megaphone': { ...b477, ...definitions['megaphone'] },
-  'memory-card': { ...b478, ...definitions['memory-card'] },
-  'message-in-a-bottle': { ...b479, ...definitions['message-in-a-bottle'] },
-  'meteor': { ...b480, ...definitions['meteor'] },
-  'meter': { ...b481, ...definitions['meter'] },
-  'metronome': { ...b482, ...definitions['metronome'] },
-  'microphone': { ...b483, ...definitions['microphone'] },
-  'microphone-muted': { ...b484, ...definitions['microphone-muted'] },
-  'microscope': { ...b485, ...definitions['microscope'] },
-  'microwave': { ...b486, ...definitions['microwave'] },
-  'migration': { ...b487, ...definitions['migration'] },
-  'milk': { ...b488, ...definitions['milk'] },
-  'mind-map': { ...b489, ...definitions['mind-map'] },
-  'mirror': { ...b490, ...definitions['mirror'] },
-  'model': { ...b491, ...definitions['model'] },
-  'molecule': { ...b492, ...definitions['molecule'] },
-  'monkey': { ...b493, ...definitions['monkey'] },
-  'monolith': { ...b494, ...definitions['monolith'] },
-  'moon': { ...b495, ...definitions['moon'] },
-  'moon-full': { ...b496, ...definitions['moon-full'] },
-  'mortgage': { ...b497, ...definitions['mortgage'] },
-  'mosque': { ...b498, ...definitions['mosque'] },
-  'motorcycle': { ...b499, ...definitions['motorcycle'] },
-  'mountain': { ...b500, ...definitions['mountain'] },
-  'mountain-flag': { ...b501, ...definitions['mountain-flag'] },
-  'mouse': { ...b502, ...definitions['mouse'] },
-  'mouth': { ...b503, ...definitions['mouth'] },
-  'multi-tenancy': { ...b504, ...definitions['multi-tenancy'] },
-  'museum': { ...b505, ...definitions['museum'] },
-  'mushroom': { ...b506, ...definitions['mushroom'] },
-  'music': { ...b507, ...definitions['music'] },
-  'needle': { ...b508, ...definitions['needle'] },
-  'newspaper': { ...b509, ...definitions['newspaper'] },
-  'noodles': { ...b510, ...definitions['noodles'] },
-  'nose': { ...b511, ...definitions['nose'] },
-  'notebook': { ...b512, ...definitions['notebook'] },
-  'notebook-code': { ...b513, ...definitions['notebook-code'] },
-  'notebook-open': { ...b514, ...definitions['notebook-open'] },
-  'nut': { ...b515, ...definitions['nut'] },
-  'octopus': { ...b516, ...definitions['octopus'] },
-  'office': { ...b517, ...definitions['office'] },
-  'office-chair': { ...b518, ...definitions['office-chair'] },
-  'oil-barrel': { ...b519, ...definitions['oil-barrel'] },
-  'onion': { ...b520, ...definitions['onion'] },
-  'orange-slice': { ...b521, ...definitions['orange-slice'] },
-  'org-chart': { ...b522, ...definitions['org-chart'] },
-  'oven': { ...b523, ...definitions['oven'] },
-  'owl': { ...b524, ...definitions['owl'] },
-  'paint-brush': { ...b525, ...definitions['paint-brush'] },
-  'paint-roller': { ...b526, ...definitions['paint-roller'] },
-  'palette': { ...b527, ...definitions['palette'] },
-  'pallet': { ...b528, ...definitions['pallet'] },
-  'palm-tree': { ...b529, ...definitions['palm-tree'] },
-  'panda': { ...b530, ...definitions['panda'] },
-  'paperclip': { ...b531, ...definitions['paperclip'] },
-  'paperclip-document': { ...b532, ...definitions['paperclip-document'] },
-  'parachute': { ...b533, ...definitions['parachute'] },
-  'parcel': { ...b534, ...definitions['parcel'] },
-  'parcel-delivered': { ...b535, ...definitions['parcel-delivered'] },
-  'parcel-open': { ...b536, ...definitions['parcel-open'] },
-  'parcel-returned': { ...b537, ...definitions['parcel-returned'] },
-  'parliament': { ...b538, ...definitions['parliament'] },
-  'passkey': { ...b539, ...definitions['passkey'] },
-  'passport': { ...b540, ...definitions['passport'] },
-  'password': { ...b541, ...definitions['password'] },
-  'password-manager': { ...b542, ...definitions['password-manager'] },
-  'paw': { ...b543, ...definitions['paw'] },
-  'payment-terminal': { ...b544, ...definitions['payment-terminal'] },
-  'payslip': { ...b545, ...definitions['payslip'] },
-  'pen': { ...b546, ...definitions['pen'] },
-  'pencil-ruler': { ...b547, ...definitions['pencil-ruler'] },
-  'penguin': { ...b548, ...definitions['penguin'] },
-  'pepper': { ...b549, ...definitions['pepper'] },
-  'person': { ...b550, ...definitions['person'] },
-  'person-away': { ...b551, ...definitions['person-away'] },
-  'person-blocked': { ...b552, ...definitions['person-blocked'] },
-  'person-running': { ...b553, ...definitions['person-running'] },
-  'person-verified': { ...b554, ...definitions['person-verified'] },
-  'person-walking': { ...b555, ...definitions['person-walking'] },
-  'petri-dish': { ...b556, ...definitions['petri-dish'] },
-  'phone': { ...b557, ...definitions['phone'] },
-  'phone-off': { ...b558, ...definitions['phone-off'] },
-  'phone-ringing': { ...b559, ...definitions['phone-ringing'] },
-  'photo': { ...b560, ...definitions['photo'] },
-  'photo-missing': { ...b561, ...definitions['photo-missing'] },
-  'photo-stack': { ...b562, ...definitions['photo-stack'] },
-  'piano': { ...b563, ...definitions['piano'] },
-  'pie-chart': { ...b564, ...definitions['pie-chart'] },
-  'pie-chart-donut': { ...b565, ...definitions['pie-chart-donut'] },
-  'pig': { ...b566, ...definitions['pig'] },
-  'piggy-bank': { ...b567, ...definitions['piggy-bank'] },
-  'piggy-bank-broken': { ...b568, ...definitions['piggy-bank-broken'] },
-  'pill': { ...b569, ...definitions['pill'] },
-  'pilot': { ...b570, ...definitions['pilot'] },
-  'pine-tree': { ...b571, ...definitions['pine-tree'] },
-  'pineapple': { ...b572, ...definitions['pineapple'] },
-  'pipeline': { ...b573, ...definitions['pipeline'] },
-  'pipeline-failed': { ...b574, ...definitions['pipeline-failed'] },
-  'pizza': { ...b575, ...definitions['pizza'] },
-  'pizza-whole': { ...b576, ...definitions['pizza-whole'] },
-  'plane': { ...b577, ...definitions['plane'] },
-  'plane-landing': { ...b578, ...definitions['plane-landing'] },
-  'plane-takeoff': { ...b579, ...definitions['plane-takeoff'] },
-  'planet': { ...b580, ...definitions['planet'] },
-  'platform': { ...b581, ...definitions['platform'] },
-  'playing-cards': { ...b582, ...definitions['playing-cards'] },
-  'pliers': { ...b583, ...definitions['pliers'] },
-  'plug': { ...b584, ...definitions['plug'] },
-  'plug-connected': { ...b585, ...definitions['plug-connected'] },
-  'pocket-knife': { ...b586, ...definitions['pocket-knife'] },
-  'pod': { ...b587, ...definitions['pod'] },
-  'pod-crashed': { ...b588, ...definitions['pod-crashed'] },
-  'podium': { ...b589, ...definitions['podium'] },
-  'polaroid': { ...b590, ...definitions['polaroid'] },
-  'police-badge': { ...b591, ...definitions['police-badge'] },
-  'police-car': { ...b592, ...definitions['police-car'] },
-  'police-officer': { ...b593, ...definitions['police-officer'] },
-  'popcorn': { ...b594, ...definitions['popcorn'] },
-  'postbox': { ...b595, ...definitions['postbox'] },
-  'power-plant': { ...b596, ...definitions['power-plant'] },
-  'power-tower': { ...b597, ...definitions['power-tower'] },
-  'presentation': { ...b598, ...definitions['presentation'] },
-  'price-tag': { ...b599, ...definitions['price-tag'] },
-  'price-tag-discount': { ...b600, ...definitions['price-tag-discount'] },
-  'printer': { ...b601, ...definitions['printer'] },
-  'printer-error': { ...b602, ...definitions['printer-error'] },
-  'prism': { ...b603, ...definitions['prism'] },
-  'prison': { ...b604, ...definitions['prison'] },
-  'progress-bar': { ...b605, ...definitions['progress-bar'] },
-  'projector': { ...b606, ...definitions['projector'] },
-  'prompt': { ...b607, ...definitions['prompt'] },
-  'pushpin': { ...b608, ...definitions['pushpin'] },
-  'puzzle': { ...b609, ...definitions['puzzle'] },
-  'puzzle-complete': { ...b610, ...definitions['puzzle-complete'] },
-  'pyramid': { ...b611, ...definitions['pyramid'] },
-  'qr-code': { ...b612, ...definitions['qr-code'] },
-  'quantum-computer': { ...b613, ...definitions['quantum-computer'] },
-  'question': { ...b614, ...definitions['question'] },
-  'queue': { ...b615, ...definitions['queue'] },
-  'queue-empty': { ...b616, ...definitions['queue-empty'] },
-  'queue-failed': { ...b617, ...definitions['queue-failed'] },
-  'queue-full': { ...b618, ...definitions['queue-full'] },
-  'rabbit': { ...b619, ...definitions['rabbit'] },
-  'radar': { ...b620, ...definitions['radar'] },
-  'radar-chart': { ...b621, ...definitions['radar-chart'] },
-  'radiation': { ...b622, ...definitions['radiation'] },
-  'radio': { ...b623, ...definitions['radio'] },
-  'railway-track': { ...b624, ...definitions['railway-track'] },
-  'rain': { ...b625, ...definitions['rain'] },
-  'rainbow': { ...b626, ...definitions['rainbow'] },
-  'ransomware': { ...b627, ...definitions['ransomware'] },
-  'razor': { ...b628, ...definitions['razor'] },
-  'receipt': { ...b629, ...definitions['receipt'] },
-  'receipt-overdue': { ...b630, ...definitions['receipt-overdue'] },
-  'receipt-paid': { ...b631, ...definitions['receipt-paid'] },
-  'recycle': { ...b632, ...definitions['recycle'] },
-  'relay-baton': { ...b633, ...definitions['relay-baton'] },
-  'release-notes': { ...b634, ...definitions['release-notes'] },
-  'remote-control': { ...b635, ...definitions['remote-control'] },
-  'repository': { ...b636, ...definitions['repository'] },
-  'repository-locked': { ...b637, ...definitions['repository-locked'] },
-  'resume': { ...b638, ...definitions['resume'] },
-  'rice': { ...b639, ...definitions['rice'] },
-  'road': { ...b640, ...definitions['road'] },
-  'roadmap': { ...b641, ...definitions['roadmap'] },
-  'robot': { ...b642, ...definitions['robot'] },
-  'robot-arm': { ...b643, ...definitions['robot-arm'] },
-  'robot-chat': { ...b644, ...definitions['robot-chat'] },
-  'rocket': { ...b645, ...definitions['rocket'] },
-  'rocket-launch': { ...b646, ...definitions['rocket-launch'] },
-  'role': { ...b647, ...definitions['role'] },
-  'rollback': { ...b648, ...definitions['rollback'] },
-  'roller-coaster': { ...b649, ...definitions['roller-coaster'] },
-  'rope': { ...b650, ...definitions['rope'] },
-  'rose': { ...b651, ...definitions['rose'] },
-  'rota': { ...b652, ...definitions['rota'] },
-  'router': { ...b653, ...definitions['router'] },
-  'router-offline': { ...b654, ...definitions['router-offline'] },
-  'rubber-duck': { ...b655, ...definitions['rubber-duck'] },
-  'rugby': { ...b656, ...definitions['rugby'] },
-  'ruler': { ...b657, ...definitions['ruler'] },
-  'safe': { ...b658, ...definitions['safe'] },
-  'safe-open': { ...b659, ...definitions['safe-open'] },
-  'sailboat': { ...b660, ...definitions['sailboat'] },
-  'salad': { ...b661, ...definitions['salad'] },
-  'sandbox': { ...b662, ...definitions['sandbox'] },
-  'satellite': { ...b663, ...definitions['satellite'] },
-  'satellite-dish': { ...b664, ...definitions['satellite-dish'] },
-  'saw': { ...b665, ...definitions['saw'] },
-  'saxophone': { ...b666, ...definitions['saxophone'] },
-  'scale': { ...b667, ...definitions['scale'] },
-  'scale-tipped': { ...b668, ...definitions['scale-tipped'] },
-  'scanner': { ...b669, ...definitions['scanner'] },
-  'scatter-plot': { ...b670, ...definitions['scatter-plot'] },
-  'schema': { ...b671, ...definitions['schema'] },
-  'school': { ...b672, ...definitions['school'] },
-  'scientist': { ...b673, ...definitions['scientist'] },
-  'scissors': { ...b674, ...definitions['scissors'] },
-  'scissors-cutting': { ...b675, ...definitions['scissors-cutting'] },
-  'scooter': { ...b676, ...definitions['scooter'] },
-  'scope': { ...b677, ...definitions['scope'] },
-  'scoreboard': { ...b678, ...definitions['scoreboard'] },
-  'screw': { ...b679, ...definitions['screw'] },
-  'screwdriver': { ...b680, ...definitions['screwdriver'] },
-  'scroll': { ...b681, ...definitions['scroll'] },
-  'scroll-sealed': { ...b682, ...definitions['scroll-sealed'] },
-  'search-index': { ...b683, ...definitions['search-index'] },
-  'security-camera': { ...b684, ...definitions['security-camera'] },
-  'sensor': { ...b685, ...definitions['sensor'] },
-  'sensor-offline': { ...b686, ...definitions['sensor-offline'] },
-  'server': { ...b687, ...definitions['server'] },
-  'server-down': { ...b688, ...definitions['server-down'] },
-  'server-warning': { ...b689, ...definitions['server-warning'] },
-  'service': { ...b690, ...definitions['service'] },
-  'service-down': { ...b691, ...definitions['service-down'] },
-  'service-healthy': { ...b692, ...definitions['service-healthy'] },
-  'session': { ...b693, ...definitions['session'] },
-  'set-square': { ...b694, ...definitions['set-square'] },
-  'shark': { ...b695, ...definitions['shark'] },
-  'shelf': { ...b696, ...definitions['shelf'] },
-  'shelf-empty': { ...b697, ...definitions['shelf-empty'] },
-  'shield': { ...b698, ...definitions['shield'] },
-  'shield-broken': { ...b699, ...definitions['shield-broken'] },
-  'shield-warning': { ...b700, ...definitions['shield-warning'] },
-  'ship': { ...b701, ...definitions['ship'] },
-  'shirt': { ...b702, ...definitions['shirt'] },
-  'shoe': { ...b703, ...definitions['shoe'] },
-  'shopping-bag': { ...b704, ...definitions['shopping-bag'] },
-  'shopping-basket': { ...b705, ...definitions['shopping-basket'] },
-  'shopping-basket-full': { ...b706, ...definitions['shopping-basket-full'] },
-  'shovel': { ...b707, ...definitions['shovel'] },
-  'shredder': { ...b708, ...definitions['shredder'] },
-  'signpost': { ...b709, ...definitions['signpost'] },
-  'silo': { ...b710, ...definitions['silo'] },
-  'sim-card': { ...b711, ...definitions['sim-card'] },
-  'single-point-of-failure': { ...b712, ...definitions['single-point-of-failure'] },
-  'single-sign-on': { ...b713, ...definitions['single-sign-on'] },
-  'siren': { ...b714, ...definitions['siren'] },
-  'siren-unlit': { ...b715, ...definitions['siren-unlit'] },
-  'skateboard': { ...b716, ...definitions['skateboard'] },
-  'ski': { ...b717, ...definitions['ski'] },
-  'skull': { ...b718, ...definitions['skull'] },
-  'sliders': { ...b719, ...definitions['sliders'] },
-  'slot-machine': { ...b720, ...definitions['slot-machine'] },
-  'smart-speaker': { ...b721, ...definitions['smart-speaker'] },
-  'smartwatch': { ...b722, ...definitions['smartwatch'] },
-  'smoke-detector': { ...b723, ...definitions['smoke-detector'] },
-  'snail': { ...b724, ...definitions['snail'] },
-  'snake': { ...b725, ...definitions['snake'] },
-  'snowball': { ...b726, ...definitions['snowball'] },
-  'snowflake': { ...b727, ...definitions['snowflake'] },
-  'soap': { ...b728, ...definitions['soap'] },
-  'social-post': { ...b729, ...definitions['social-post'] },
-  'sock': { ...b730, ...definitions['sock'] },
-  'sofa': { ...b731, ...definitions['sofa'] },
-  'solar-panel': { ...b732, ...definitions['solar-panel'] },
-  'spam': { ...b733, ...definitions['spam'] },
-  'sparkles': { ...b734, ...definitions['sparkles'] },
-  'speaker': { ...b735, ...definitions['speaker'] },
-  'spider': { ...b736, ...definitions['spider'] },
-  'spotlight': { ...b737, ...definitions['spotlight'] },
-  'spray-can': { ...b738, ...definitions['spray-can'] },
-  'spreadsheet': { ...b739, ...definitions['spreadsheet'] },
-  'sprout': { ...b740, ...definitions['sprout'] },
-  'spy': { ...b741, ...definitions['spy'] },
-  'stadium': { ...b742, ...definitions['stadium'] },
-  'stairs': { ...b743, ...definitions['stairs'] },
-  'stamp': { ...b744, ...definitions['stamp'] },
-  'stamp-approved': { ...b745, ...definitions['stamp-approved'] },
-  'stapler': { ...b746, ...definitions['stapler'] },
-  'star': { ...b747, ...definitions['star'] },
-  'star-empty': { ...b748, ...definitions['star-empty'] },
-  'star-half': { ...b749, ...definitions['star-half'] },
-  'state-machine': { ...b750, ...definitions['state-machine'] },
-  'steering-wheel': { ...b751, ...definitions['steering-wheel'] },
-  'stethoscope': { ...b752, ...definitions['stethoscope'] },
-  'sticky-note': { ...b753, ...definitions['sticky-note'] },
-  'stomach': { ...b754, ...definitions['stomach'] },
-  'stop-sign': { ...b755, ...definitions['stop-sign'] },
-  'storage-bucket': { ...b756, ...definitions['storage-bucket'] },
-  'store': { ...b757, ...definitions['store'] },
-  'store-closed': { ...b758, ...definitions['store-closed'] },
-  'storm': { ...b759, ...definitions['storm'] },
-  'strawberry': { ...b760, ...definitions['strawberry'] },
-  'street-lamp': { ...b761, ...definitions['street-lamp'] },
-  'stroller': { ...b762, ...definitions['stroller'] },
-  'student': { ...b763, ...definitions['student'] },
-  'submarine': { ...b764, ...definitions['submarine'] },
-  'suggestion-box': { ...b765, ...definitions['suggestion-box'] },
-  'sun': { ...b766, ...definitions['sun'] },
-  'sun-cloudy': { ...b767, ...definitions['sun-cloudy'] },
-  'sun-rising': { ...b768, ...definitions['sun-rising'] },
-  'supply-chain-attack': { ...b769, ...definitions['supply-chain-attack'] },
-  'sushi': { ...b770, ...definitions['sushi'] },
-  'swimming-pool': { ...b771, ...definitions['swimming-pool'] },
-  'switch': { ...b772, ...definitions['switch'] },
-  'sword': { ...b773, ...definitions['sword'] },
-  'synagogue': { ...b774, ...definitions['synagogue'] },
-  'syringe': { ...b775, ...definitions['syringe'] },
-  'table-tennis': { ...b776, ...definitions['table-tennis'] },
-  'tablet': { ...b777, ...definitions['tablet'] },
-  'tap': { ...b778, ...definitions['tap'] },
-  'tap-closed': { ...b779, ...definitions['tap-closed'] },
-  'tape-measure': { ...b780, ...definitions['tape-measure'] },
-  'target': { ...b781, ...definitions['target'] },
-  'target-hit': { ...b782, ...definitions['target-hit'] },
-  'target-missed': { ...b783, ...definitions['target-missed'] },
-  'tax': { ...b784, ...definitions['tax'] },
-  'teacher': { ...b785, ...definitions['teacher'] },
-  'team': { ...b786, ...definitions['team'] },
-  'teapot': { ...b787, ...definitions['teapot'] },
-  'tech-debt': { ...b788, ...definitions['tech-debt'] },
-  'teddy-bear': { ...b789, ...definitions['teddy-bear'] },
-  'telephone': { ...b790, ...definitions['telephone'] },
-  'telescope': { ...b791, ...definitions['telescope'] },
-  'temple': { ...b792, ...definitions['temple'] },
-  'tennis': { ...b793, ...definitions['tennis'] },
-  'tent': { ...b794, ...definitions['tent'] },
-  'terminal': { ...b795, ...definitions['terminal'] },
-  'test-tube': { ...b796, ...definitions['test-tube'] },
-  'test-tube-rack': { ...b797, ...definitions['test-tube-rack'] },
-  'theatre-masks': { ...b798, ...definitions['theatre-masks'] },
-  'thermometer': { ...b799, ...definitions['thermometer'] },
-  'thermometer-cold': { ...b800, ...definitions['thermometer-cold'] },
-  'thermometer-hot': { ...b801, ...definitions['thermometer-hot'] },
-  'thermostat': { ...b802, ...definitions['thermostat'] },
-  'ticket': { ...b803, ...definitions['ticket'] },
-  'ticket-used': { ...b804, ...definitions['ticket-used'] },
-  'tightrope': { ...b805, ...definitions['tightrope'] },
-  'timer': { ...b806, ...definitions['timer'] },
-  'timesheet': { ...b807, ...definitions['timesheet'] },
-  'tire': { ...b808, ...definitions['tire'] },
-  'toaster': { ...b809, ...definitions['toaster'] },
-  'toggle': { ...b810, ...definitions['toggle'] },
-  'toggle-off': { ...b811, ...definitions['toggle-off'] },
-  'toilet': { ...b812, ...definitions['toilet'] },
-  'tomato': { ...b813, ...definitions['tomato'] },
-  'toolbox': { ...b814, ...definitions['toolbox'] },
-  'tooth': { ...b815, ...definitions['tooth'] },
-  'tooth-cavity': { ...b816, ...definitions['tooth-cavity'] },
-  'toothbrush': { ...b817, ...definitions['toothbrush'] },
-  'tornado': { ...b818, ...definitions['tornado'] },
-  'toy-blocks': { ...b819, ...definitions['toy-blocks'] },
-  'trace': { ...b820, ...definitions['trace'] },
-  'tractor': { ...b821, ...definitions['tractor'] },
-  'traffic-cone': { ...b822, ...definitions['traffic-cone'] },
-  'traffic-light': { ...b823, ...definitions['traffic-light'] },
-  'traffic-light-amber': { ...b824, ...definitions['traffic-light-amber'] },
-  'traffic-light-red': { ...b825, ...definitions['traffic-light-red'] },
-  'train': { ...b826, ...definitions['train'] },
-  'translate': { ...b827, ...definitions['translate'] },
-  'trash': { ...b828, ...definitions['trash'] },
-  'trash-full': { ...b829, ...definitions['trash-full'] },
-  'treasure-chest': { ...b830, ...definitions['treasure-chest'] },
-  'treasure-chest-closed': { ...b831, ...definitions['treasure-chest-closed'] },
-  'tree': { ...b832, ...definitions['tree'] },
-  'tree-bare': { ...b833, ...definitions['tree-bare'] },
-  'trojan-horse': { ...b834, ...definitions['trojan-horse'] },
-  'trophy': { ...b835, ...definitions['trophy'] },
-  'truck': { ...b836, ...definitions['truck'] },
-  'truck-delayed': { ...b837, ...definitions['truck-delayed'] },
-  'truck-front': { ...b838, ...definitions['truck-front'] },
-  'truck-open': { ...b839, ...definitions['truck-open'] },
-  'trumpet': { ...b840, ...definitions['trumpet'] },
-  'tug-of-war': { ...b841, ...definitions['tug-of-war'] },
-  'tunnel': { ...b842, ...definitions['tunnel'] },
-  'turnstile': { ...b843, ...definitions['turnstile'] },
-  'turtle': { ...b844, ...definitions['turtle'] },
-  'tv': { ...b845, ...definitions['tv'] },
-  'tv-offline': { ...b846, ...definitions['tv-offline'] },
-  'two-factor': { ...b847, ...definitions['two-factor'] },
-  'typewriter': { ...b848, ...definitions['typewriter'] },
-  'umbrella': { ...b849, ...definitions['umbrella'] },
-  'umbrella-closed': { ...b850, ...definitions['umbrella-closed'] },
-  'umbrella-rain': { ...b851, ...definitions['umbrella-rain'] },
-  'usb-stick': { ...b852, ...definitions['usb-stick'] },
-  'vacuum-cleaner': { ...b853, ...definitions['vacuum-cleaner'] },
-  'valve': { ...b854, ...definitions['valve'] },
-  'van': { ...b855, ...definitions['van'] },
-  'vector-store': { ...b856, ...definitions['vector-store'] },
-  'vending-machine': { ...b857, ...definitions['vending-machine'] },
-  'vendor-lock-in': { ...b858, ...definitions['vendor-lock-in'] },
-  'venn-diagram': { ...b859, ...definitions['venn-diagram'] },
-  'video': { ...b860, ...definitions['video'] },
-  'video-off': { ...b861, ...definitions['video-off'] },
-  'vinyl-record': { ...b862, ...definitions['vinyl-record'] },
-  'violin': { ...b863, ...definitions['violin'] },
-  'virtual-machine': { ...b864, ...definitions['virtual-machine'] },
-  'virus': { ...b865, ...definitions['virus'] },
-  'vital-signs': { ...b866, ...definitions['vital-signs'] },
-  'volcano': { ...b867, ...definitions['volcano'] },
-  'volcano-dormant': { ...b868, ...definitions['volcano-dormant'] },
-  'volleyball': { ...b869, ...definitions['volleyball'] },
-  'vpn': { ...b870, ...definitions['vpn'] },
-  'vr-headset': { ...b871, ...definitions['vr-headset'] },
-  'walkie-talkie': { ...b872, ...definitions['walkie-talkie'] },
-  'wallet': { ...b873, ...definitions['wallet'] },
-  'warehouse': { ...b874, ...definitions['warehouse'] },
-  'warning': { ...b875, ...definitions['warning'] },
-  'washing-machine': { ...b876, ...definitions['washing-machine'] },
-  'watermelon': { ...b877, ...definitions['watermelon'] },
-  'wave': { ...b878, ...definitions['wave'] },
-  'webcam': { ...b879, ...definitions['webcam'] },
-  'webhook': { ...b880, ...definitions['webhook'] },
-  'whale': { ...b881, ...definitions['whale'] },
-  'wheat': { ...b882, ...definitions['wheat'] },
-  'wheelbarrow': { ...b883, ...definitions['wheelbarrow'] },
-  'wheelchair': { ...b884, ...definitions['wheelchair'] },
-  'whistle': { ...b885, ...definitions['whistle'] },
-  'whiteboard': { ...b886, ...definitions['whiteboard'] },
-  'wind': { ...b887, ...definitions['wind'] },
-  'wind-turbine': { ...b888, ...definitions['wind-turbine'] },
-  'window': { ...b889, ...definitions['window'] },
-  'window-locked': { ...b890, ...definitions['window-locked'] },
-  'window-open': { ...b891, ...definitions['window-open'] },
-  'wine-glass': { ...b892, ...definitions['wine-glass'] },
-  'wireframe': { ...b893, ...definitions['wireframe'] },
-  'work-in-progress': { ...b894, ...definitions['work-in-progress'] },
-  'worker': { ...b895, ...definitions['worker'] },
-  'wrecking-ball': { ...b896, ...definitions['wrecking-ball'] },
-  'wrench': { ...b897, ...definitions['wrench'] },
-  'zero-trust': { ...b898, ...definitions['zero-trust'] },
+  'bastion-host': { ...b54, ...definitions['bastion-host'] },
+  'bath': { ...b55, ...definitions['bath'] },
+  'battery': { ...b56, ...definitions['battery'] },
+  'battery-charging': { ...b57, ...definitions['battery-charging'] },
+  'battery-empty': { ...b58, ...definitions['battery-empty'] },
+  'battery-low': { ...b59, ...definitions['battery-low'] },
+  'battery-low-charging': { ...b60, ...definitions['battery-low-charging'] },
+  'bear': { ...b61, ...definitions['bear'] },
+  'bed': { ...b62, ...definitions['bed'] },
+  'bed-bunk': { ...b63, ...definitions['bed-bunk'] },
+  'bee': { ...b64, ...definitions['bee'] },
+  'beehive': { ...b65, ...definitions['beehive'] },
+  'beer': { ...b66, ...definitions['beer'] },
+  'bell': { ...b67, ...definitions['bell'] },
+  'bell-notification': { ...b68, ...definitions['bell-notification'] },
+  'bell-off': { ...b69, ...definitions['bell-off'] },
+  'bell-ringing': { ...b70, ...definitions['bell-ringing'] },
+  'bicycle': { ...b71, ...definitions['bicycle'] },
+  'binder': { ...b72, ...definitions['binder'] },
+  'binoculars': { ...b73, ...definitions['binoculars'] },
+  'biohazard': { ...b74, ...definitions['biohazard'] },
+  'bird': { ...b75, ...definitions['bird'] },
+  'blackboard': { ...b76, ...definitions['blackboard'] },
+  'blender': { ...b77, ...definitions['blender'] },
+  'blockchain': { ...b78, ...definitions['blockchain'] },
+  'blood-bag': { ...b79, ...definitions['blood-bag'] },
+  'blueprint': { ...b80, ...definitions['blueprint'] },
+  'bolt': { ...b81, ...definitions['bolt'] },
+  'bomb': { ...b82, ...definitions['bomb'] },
+  'bone': { ...b83, ...definitions['bone'] },
+  'book': { ...b84, ...definitions['book'] },
+  'book-closed': { ...b85, ...definitions['book-closed'] },
+  'book-stack': { ...b86, ...definitions['book-stack'] },
+  'bookmark': { ...b87, ...definitions['bookmark'] },
+  'bottle': { ...b88, ...definitions['bottle'] },
+  'bottle-empty': { ...b89, ...definitions['bottle-empty'] },
+  'bottleneck': { ...b90, ...definitions['bottleneck'] },
+  'bow-tie': { ...b91, ...definitions['bow-tie'] },
+  'bowling': { ...b92, ...definitions['bowling'] },
+  'boxing-glove': { ...b93, ...definitions['boxing-glove'] },
+  'brain': { ...b94, ...definitions['brain'] },
+  'bread': { ...b95, ...definitions['bread'] },
+  'bread-slice': { ...b96, ...definitions['bread-slice'] },
+  'breaking-change': { ...b97, ...definitions['breaking-change'] },
+  'bricks': { ...b98, ...definitions['bricks'] },
+  'bridge': { ...b99, ...definitions['bridge'] },
+  'bridge-broken': { ...b100, ...definitions['bridge-broken'] },
+  'briefcase': { ...b101, ...definitions['briefcase'] },
+  'broccoli': { ...b102, ...definitions['broccoli'] },
+  'broom': { ...b103, ...definitions['broom'] },
+  'browser': { ...b104, ...definitions['browser'] },
+  'browser-error': { ...b105, ...definitions['browser-error'] },
+  'browser-extension': { ...b106, ...definitions['browser-extension'] },
+  'browser-loading': { ...b107, ...definitions['browser-loading'] },
+  'browser-login': { ...b108, ...definitions['browser-login'] },
+  'bucket': { ...b109, ...definitions['bucket'] },
+  'bucket-empty': { ...b110, ...definitions['bucket-empty'] },
+  'bug': { ...b111, ...definitions['bug'] },
+  'bug-fixed': { ...b112, ...definitions['bug-fixed'] },
+  'bulb': { ...b113, ...definitions['bulb'] },
+  'bulb-unlit': { ...b114, ...definitions['bulb-unlit'] },
+  'bulldozer': { ...b115, ...definitions['bulldozer'] },
+  'burger': { ...b116, ...definitions['burger'] },
+  'bus': { ...b117, ...definitions['bus'] },
+  'bus-stop': { ...b118, ...definitions['bus-stop'] },
+  'butterfly': { ...b119, ...definitions['butterfly'] },
+  'cable': { ...b120, ...definitions['cable'] },
+  'cable-car': { ...b121, ...definitions['cable-car'] },
+  'cache': { ...b122, ...definitions['cache'] },
+  'cactus': { ...b123, ...definitions['cactus'] },
+  'cake': { ...b124, ...definitions['cake'] },
+  'cake-slice': { ...b125, ...definitions['cake-slice'] },
+  'calculator': { ...b126, ...definitions['calculator'] },
+  'calendar': { ...b127, ...definitions['calendar'] },
+  'calendar-cancelled': { ...b128, ...definitions['calendar-cancelled'] },
+  'calendar-done': { ...b129, ...definitions['calendar-done'] },
+  'calendar-locked': { ...b130, ...definitions['calendar-locked'] },
+  'calendar-overdue': { ...b131, ...definitions['calendar-overdue'] },
+  'call': { ...b132, ...definitions['call'] },
+  'camera': { ...b133, ...definitions['camera'] },
+  'camera-off': { ...b134, ...definitions['camera-off'] },
+  'campfire': { ...b135, ...definitions['campfire'] },
+  'canary-release': { ...b136, ...definitions['canary-release'] },
+  'candle': { ...b137, ...definitions['candle'] },
+  'candle-unlit': { ...b138, ...definitions['candle-unlit'] },
+  'candy': { ...b139, ...definitions['candy'] },
+  'canoe': { ...b140, ...definitions['canoe'] },
+  'captcha': { ...b141, ...definitions['captcha'] },
+  'car': { ...b142, ...definitions['car'] },
+  'car-electric': { ...b143, ...definitions['car-electric'] },
+  'car-front': { ...b144, ...definitions['car-front'] },
+  'car-taxi': { ...b145, ...definitions['car-taxi'] },
+  'caravan': { ...b146, ...definitions['caravan'] },
+  'card': { ...b147, ...definitions['card'] },
+  'card-declined': { ...b148, ...definitions['card-declined'] },
+  'card-expired': { ...b149, ...definitions['card-expired'] },
+  'carrot': { ...b150, ...definitions['carrot'] },
+  'cart': { ...b151, ...definitions['cart'] },
+  'cart-full': { ...b152, ...definitions['cart-full'] },
+  'cash-register': { ...b153, ...definitions['cash-register'] },
+  'cassette': { ...b154, ...definitions['cassette'] },
+  'castle': { ...b155, ...definitions['castle'] },
+  'castle-ruined': { ...b156, ...definitions['castle-ruined'] },
+  'cat': { ...b157, ...definitions['cat'] },
+  'certificate': { ...b158, ...definitions['certificate'] },
+  'certificate-expired': { ...b159, ...definitions['certificate-expired'] },
+  'chair': { ...b160, ...definitions['chair'] },
+  'charging-station': { ...b161, ...definitions['charging-station'] },
+  'chart': { ...b162, ...definitions['chart'] },
+  'chat': { ...b163, ...definitions['chat'] },
+  'check-seal': { ...b164, ...definitions['check-seal'] },
+  'checklist': { ...b165, ...definitions['checklist'] },
+  'checklist-done': { ...b166, ...definitions['checklist-done'] },
+  'checkpoint': { ...b167, ...definitions['checkpoint'] },
+  'cheese': { ...b168, ...definitions['cheese'] },
+  'chef': { ...b169, ...definitions['chef'] },
+  'cherry': { ...b170, ...definitions['cherry'] },
+  'chess': { ...b171, ...definitions['chess'] },
+  'chess-bishop': { ...b172, ...definitions['chess-bishop'] },
+  'chess-king': { ...b173, ...definitions['chess-king'] },
+  'chess-pawn': { ...b174, ...definitions['chess-pawn'] },
+  'chess-queen': { ...b175, ...definitions['chess-queen'] },
+  'chess-rook': { ...b176, ...definitions['chess-rook'] },
+  'chicken': { ...b177, ...definitions['chicken'] },
+  'child': { ...b178, ...definitions['child'] },
+  'chip': { ...b179, ...definitions['chip'] },
+  'chocolate': { ...b180, ...definitions['chocolate'] },
+  'church': { ...b181, ...definitions['church'] },
+  'circuit-board': { ...b182, ...definitions['circuit-board'] },
+  'circuit-breaker': { ...b183, ...definitions['circuit-breaker'] },
+  'circuit-breaker-tripped': { ...b184, ...definitions['circuit-breaker-tripped'] },
+  'city': { ...b185, ...definitions['city'] },
+  'clapperboard': { ...b186, ...definitions['clapperboard'] },
+  'cleaner': { ...b187, ...definitions['cleaner'] },
+  'clock': { ...b188, ...definitions['clock'] },
+  'cloud': { ...b189, ...definitions['cloud'] },
+  'cloud-hosting': { ...b190, ...definitions['cloud-hosting'] },
+  'cloud-offline': { ...b191, ...definitions['cloud-offline'] },
+  'cloud-synced': { ...b192, ...definitions['cloud-synced'] },
+  'clover': { ...b193, ...definitions['clover'] },
+  'cluster': { ...b194, ...definitions['cluster'] },
+  'cluster-warning': { ...b195, ...definitions['cluster-warning'] },
+  'code': { ...b196, ...definitions['code'] },
+  'code-review': { ...b197, ...definitions['code-review'] },
+  'code-tangled': { ...b198, ...definitions['code-tangled'] },
+  'coffee': { ...b199, ...definitions['coffee'] },
+  'coffee-empty': { ...b200, ...definitions['coffee-empty'] },
+  'coins': { ...b201, ...definitions['coins'] },
+  'cold-start': { ...b202, ...definitions['cold-start'] },
+  'community': { ...b203, ...definitions['community'] },
+  'compass': { ...b204, ...definitions['compass'] },
+  'component': { ...b205, ...definitions['component'] },
+  'container': { ...b206, ...definitions['container'] },
+  'container-open': { ...b207, ...definitions['container-open'] },
+  'container-registry': { ...b208, ...definitions['container-registry'] },
+  'container-stack': { ...b209, ...definitions['container-stack'] },
+  'contract': { ...b210, ...definitions['contract'] },
+  'control-plane': { ...b211, ...definitions['control-plane'] },
+  'control-tower': { ...b212, ...definitions['control-tower'] },
+  'conveyor': { ...b213, ...definitions['conveyor'] },
+  'cookie': { ...b214, ...definitions['cookie'] },
+  'cookie-consent': { ...b215, ...definitions['cookie-consent'] },
+  'cooking-pot': { ...b216, ...definitions['cooking-pot'] },
+  'corn': { ...b217, ...definitions['corn'] },
+  'cow': { ...b218, ...definitions['cow'] },
+  'crab': { ...b219, ...definitions['crab'] },
+  'crane': { ...b220, ...definitions['crane'] },
+  'croissant': { ...b221, ...definitions['croissant'] },
+  'cron-job': { ...b222, ...definitions['cron-job'] },
+  'crowd': { ...b223, ...definitions['crowd'] },
+  'crown': { ...b224, ...definitions['crown'] },
+  'crutches': { ...b225, ...definitions['crutches'] },
+  'crystal-ball': { ...b226, ...definitions['crystal-ball'] },
+  'cupcake': { ...b227, ...definitions['cupcake'] },
+  'cutlery': { ...b228, ...definitions['cutlery'] },
+  'dam': { ...b229, ...definitions['dam'] },
+  'dashboard': { ...b230, ...definitions['dashboard'] },
+  'data-catalog': { ...b231, ...definitions['data-catalog'] },
+  'data-center': { ...b232, ...definitions['data-center'] },
+  'data-lake': { ...b233, ...definitions['data-lake'] },
+  'data-privacy': { ...b234, ...definitions['data-privacy'] },
+  'data-stream': { ...b235, ...definitions['data-stream'] },
+  'data-stream-stopped': { ...b236, ...definitions['data-stream-stopped'] },
+  'data-table': { ...b237, ...definitions['data-table'] },
+  'data-warehouse': { ...b238, ...definitions['data-warehouse'] },
+  'database': { ...b239, ...definitions['database'] },
+  'database-locked': { ...b240, ...definitions['database-locked'] },
+  'database-replica': { ...b241, ...definitions['database-replica'] },
+  'database-search': { ...b242, ...definitions['database-search'] },
+  'database-verified': { ...b243, ...definitions['database-verified'] },
+  'database-warning': { ...b244, ...definitions['database-warning'] },
+  'dedicated-line': { ...b245, ...definitions['dedicated-line'] },
+  'denial-of-service': { ...b246, ...definitions['denial-of-service'] },
+  'desk': { ...b247, ...definitions['desk'] },
+  'desktop': { ...b248, ...definitions['desktop'] },
+  'dice': { ...b249, ...definitions['dice'] },
+  'digital-twin': { ...b250, ...definitions['digital-twin'] },
+  'dna': { ...b251, ...definitions['dna'] },
+  'dns': { ...b252, ...definitions['dns'] },
+  'doctor': { ...b253, ...definitions['doctor'] },
+  'document': { ...b254, ...definitions['document'] },
+  'document-approved': { ...b255, ...definitions['document-approved'] },
+  'document-code': { ...b256, ...definitions['document-code'] },
+  'document-locked': { ...b257, ...definitions['document-locked'] },
+  'document-rejected': { ...b258, ...definitions['document-rejected'] },
+  'document-stack': { ...b259, ...definitions['document-stack'] },
+  'dog': { ...b260, ...definitions['dog'] },
+  'dolphin': { ...b261, ...definitions['dolphin'] },
+  'domino': { ...b262, ...definitions['domino'] },
+  'donut': { ...b263, ...definitions['donut'] },
+  'donut-bitten': { ...b264, ...definitions['donut-bitten'] },
+  'door': { ...b265, ...definitions['door'] },
+  'door-open': { ...b266, ...definitions['door-open'] },
+  'dress': { ...b267, ...definitions['dress'] },
+  'drill': { ...b268, ...definitions['drill'] },
+  'drill-down': { ...b269, ...definitions['drill-down'] },
+  'driver': { ...b270, ...definitions['driver'] },
+  'drone': { ...b271, ...definitions['drone'] },
+  'drop': { ...b272, ...definitions['drop'] },
+  'drum': { ...b273, ...definitions['drum'] },
+  'duck': { ...b274, ...definitions['duck'] },
+  'dumbbell': { ...b275, ...definitions['dumbbell'] },
+  'ear': { ...b276, ...definitions['ear'] },
+  'earbuds': { ...b277, ...definitions['earbuds'] },
+  'easel': { ...b278, ...definitions['easel'] },
+  'edge-server': { ...b279, ...definitions['edge-server'] },
+  'egg': { ...b280, ...definitions['egg'] },
+  'egg-cracked': { ...b281, ...definitions['egg-cracked'] },
+  'egg-fried': { ...b282, ...definitions['egg-fried'] },
+  'elephant': { ...b283, ...definitions['elephant'] },
+  'elevator': { ...b284, ...definitions['elevator'] },
+  'elevator-open': { ...b285, ...definitions['elevator-open'] },
+  'emergency-exit': { ...b286, ...definitions['emergency-exit'] },
+  'engine': { ...b287, ...definitions['engine'] },
+  'eraser': { ...b288, ...definitions['eraser'] },
+  'event-bus': { ...b289, ...definitions['event-bus'] },
+  'event-log': { ...b290, ...definitions['event-log'] },
+  'excavator': { ...b291, ...definitions['excavator'] },
+  'eye': { ...b292, ...definitions['eye'] },
+  'eye-closed': { ...b293, ...definitions['eye-closed'] },
+  'face-mask': { ...b294, ...definitions['face-mask'] },
+  'factory': { ...b295, ...definitions['factory'] },
+  'failover': { ...b296, ...definitions['failover'] },
+  'fan': { ...b297, ...definitions['fan'] },
+  'farmer': { ...b298, ...definitions['farmer'] },
+  'feather': { ...b299, ...definitions['feather'] },
+  'fence': { ...b300, ...definitions['fence'] },
+  'ferris-wheel': { ...b301, ...definitions['ferris-wheel'] },
+  'ferry': { ...b302, ...definitions['ferry'] },
+  'film-reel': { ...b303, ...definitions['film-reel'] },
+  'fingerprint': { ...b304, ...definitions['fingerprint'] },
+  'fingerprint-scan': { ...b305, ...definitions['fingerprint-scan'] },
+  'fire': { ...b306, ...definitions['fire'] },
+  'fire-engine': { ...b307, ...definitions['fire-engine'] },
+  'fire-extinguisher': { ...b308, ...definitions['fire-extinguisher'] },
+  'firefighter': { ...b309, ...definitions['firefighter'] },
+  'firewall': { ...b310, ...definitions['firewall'] },
+  'firewall-breached': { ...b311, ...definitions['firewall-breached'] },
+  'firework': { ...b312, ...definitions['firework'] },
+  'first-aid': { ...b313, ...definitions['first-aid'] },
+  'fish': { ...b314, ...definitions['fish'] },
+  'fishing-rod': { ...b315, ...definitions['fishing-rod'] },
+  'flag': { ...b316, ...definitions['flag'] },
+  'flag-finish': { ...b317, ...definitions['flag-finish'] },
+  'flashlight': { ...b318, ...definitions['flashlight'] },
+  'flask': { ...b319, ...definitions['flask'] },
+  'flask-reaction': { ...b320, ...definitions['flask-reaction'] },
+  'floppy-disk': { ...b321, ...definitions['floppy-disk'] },
+  'flowchart': { ...b322, ...definitions['flowchart'] },
+  'flower': { ...b323, ...definitions['flower'] },
+  'flower-wilted': { ...b324, ...definitions['flower-wilted'] },
+  'flute': { ...b325, ...definitions['flute'] },
+  'flywheel': { ...b326, ...definitions['flywheel'] },
+  'fog': { ...b327, ...definitions['fog'] },
+  'folder': { ...b328, ...definitions['folder'] },
+  'folder-locked': { ...b329, ...definitions['folder-locked'] },
+  'folder-open': { ...b330, ...definitions['folder-open'] },
+  'football': { ...b331, ...definitions['football'] },
+  'forklift': { ...b332, ...definitions['forklift'] },
+  'form': { ...b333, ...definitions['form'] },
+  'fountain': { ...b334, ...definitions['fountain'] },
+  'french-fries': { ...b335, ...definitions['french-fries'] },
+  'fridge': { ...b336, ...definitions['fridge'] },
+  'fridge-open': { ...b337, ...definitions['fridge-open'] },
+  'frog': { ...b338, ...definitions['frog'] },
+  'fuel-pump': { ...b339, ...definitions['fuel-pump'] },
+  'function': { ...b340, ...definitions['function'] },
+  'funnel': { ...b341, ...definitions['funnel'] },
+  'galaxy': { ...b342, ...definitions['galaxy'] },
+  'game-controller': { ...b343, ...definitions['game-controller'] },
+  'garage': { ...b344, ...definitions['garage'] },
+  'garbage-truck': { ...b345, ...definitions['garbage-truck'] },
+  'gate': { ...b346, ...definitions['gate'] },
+  'gateway': { ...b347, ...definitions['gateway'] },
+  'gauge': { ...b348, ...definitions['gauge'] },
+  'gauge-high': { ...b349, ...definitions['gauge-high'] },
+  'gauge-low': { ...b350, ...definitions['gauge-low'] },
+  'gavel': { ...b351, ...definitions['gavel'] },
+  'gear': { ...b352, ...definitions['gear'] },
+  'gear-pair': { ...b353, ...definitions['gear-pair'] },
+  'gem': { ...b354, ...definitions['gem'] },
+  'generator': { ...b355, ...definitions['generator'] },
+  'ghost': { ...b356, ...definitions['ghost'] },
+  'gift': { ...b357, ...definitions['gift'] },
+  'gift-open': { ...b358, ...definitions['gift-open'] },
+  'git-branch': { ...b359, ...definitions['git-branch'] },
+  'git-branch-conflict': { ...b360, ...definitions['git-branch-conflict'] },
+  'git-branch-merged': { ...b361, ...definitions['git-branch-merged'] },
+  'git-commit': { ...b362, ...definitions['git-commit'] },
+  'glasses': { ...b363, ...definitions['glasses'] },
+  'globe': { ...b364, ...definitions['globe'] },
+  'globe-network': { ...b365, ...definitions['globe-network'] },
+  'glove': { ...b366, ...definitions['glove'] },
+  'glove-leather': { ...b367, ...definitions['glove-leather'] },
+  'glove-leather-pair': { ...b368, ...definitions['glove-leather-pair'] },
+  'glove-pair': { ...b369, ...definitions['glove-pair'] },
+  'gold-bar': { ...b370, ...definitions['gold-bar'] },
+  'golf': { ...b371, ...definitions['golf'] },
+  'graduation-cap': { ...b372, ...definitions['graduation-cap'] },
+  'grapes': { ...b373, ...definitions['grapes'] },
+  'graphics-card': { ...b374, ...definitions['graphics-card'] },
+  'greenhouse': { ...b375, ...definitions['greenhouse'] },
+  'guardrail': { ...b376, ...definitions['guardrail'] },
+  'guitar': { ...b377, ...definitions['guitar'] },
+  'hammer': { ...b378, ...definitions['hammer'] },
+  'hammer-nail': { ...b379, ...definitions['hammer-nail'] },
+  'hand': { ...b380, ...definitions['hand'] },
+  'hand-pointing': { ...b381, ...definitions['hand-pointing'] },
+  'hand-truck': { ...b382, ...definitions['hand-truck'] },
+  'handbag': { ...b383, ...definitions['handbag'] },
+  'handcuffs': { ...b384, ...definitions['handcuffs'] },
+  'handshake': { ...b385, ...definitions['handshake'] },
+  'hard-drive': { ...b386, ...definitions['hard-drive'] },
+  'hard-hat': { ...b387, ...definitions['hard-hat'] },
+  'hat': { ...b388, ...definitions['hat'] },
+  'headphones': { ...b389, ...definitions['headphones'] },
+  'headphones-muted': { ...b390, ...definitions['headphones-muted'] },
+  'headset': { ...b391, ...definitions['headset'] },
+  'hearing-aid': { ...b392, ...definitions['hearing-aid'] },
+  'heart': { ...b393, ...definitions['heart'] },
+  'heart-broken': { ...b394, ...definitions['heart-broken'] },
+  'heatmap': { ...b395, ...definitions['heatmap'] },
+  'helicopter': { ...b396, ...definitions['helicopter'] },
+  'hockey': { ...b397, ...definitions['hockey'] },
+  'home': { ...b398, ...definitions['home'] },
+  'home-solar': { ...b399, ...definitions['home-solar'] },
+  'honey-pot': { ...b400, ...definitions['honey-pot'] },
+  'hook': { ...b401, ...definitions['hook'] },
+  'horse': { ...b402, ...definitions['horse'] },
+  'horseshoe': { ...b403, ...definitions['horseshoe'] },
+  'hospital': { ...b404, ...definitions['hospital'] },
+  'hospital-bed': { ...b405, ...definitions['hospital-bed'] },
+  'hot-air-balloon': { ...b406, ...definitions['hot-air-balloon'] },
+  'hotel': { ...b407, ...definitions['hotel'] },
+  'hourglass': { ...b408, ...definitions['hourglass'] },
+  'hourglass-finished': { ...b409, ...definitions['hourglass-finished'] },
+  'house-of-cards': { ...b410, ...definitions['house-of-cards'] },
+  'human-in-the-loop': { ...b411, ...definitions['human-in-the-loop'] },
+  'hybrid-cloud': { ...b412, ...definitions['hybrid-cloud'] },
+  'ice-cream': { ...b413, ...definitions['ice-cream'] },
+  'ice-skate': { ...b414, ...definitions['ice-skate'] },
+  'iceberg': { ...b415, ...definitions['iceberg'] },
+  'id-card': { ...b416, ...definitions['id-card'] },
+  'image-recognition': { ...b417, ...definitions['image-recognition'] },
+  'inbox': { ...b418, ...definitions['inbox'] },
+  'inbox-empty': { ...b419, ...definitions['inbox-empty'] },
+  'infinity': { ...b420, ...definitions['infinity'] },
+  'iron': { ...b421, ...definitions['iron'] },
+  'island': { ...b422, ...definitions['island'] },
+  'kanban-board': { ...b423, ...definitions['kanban-board'] },
+  'kettle': { ...b424, ...definitions['kettle'] },
+  'key': { ...b425, ...definitions['key'] },
+  'key-card': { ...b426, ...definitions['key-card'] },
+  'key-expired': { ...b427, ...definitions['key-expired'] },
+  'key-pair': { ...b428, ...definitions['key-pair'] },
+  'keyboard': { ...b429, ...definitions['keyboard'] },
+  'kidney': { ...b430, ...definitions['kidney'] },
+  'kiosk': { ...b431, ...definitions['kiosk'] },
+  'kite': { ...b432, ...definitions['kite'] },
+  'knowledge-graph': { ...b433, ...definitions['knowledge-graph'] },
+  'ladder': { ...b434, ...definitions['ladder'] },
+  'lamp': { ...b435, ...definitions['lamp'] },
+  'lamp-unlit': { ...b436, ...definitions['lamp-unlit'] },
+  'laptop': { ...b437, ...definitions['laptop'] },
+  'laptop-closed': { ...b438, ...definitions['laptop-closed'] },
+  'laptop-code': { ...b439, ...definitions['laptop-code'] },
+  'lawyer': { ...b440, ...definitions['lawyer'] },
+  'layers': { ...b441, ...definitions['layers'] },
+  'leaf': { ...b442, ...definitions['leaf'] },
+  'lectern': { ...b443, ...definitions['lectern'] },
+  'legacy-system': { ...b444, ...definitions['legacy-system'] },
+  'lemon': { ...b445, ...definitions['lemon'] },
+  'lemon-slice': { ...b446, ...definitions['lemon-slice'] },
+  'licence': { ...b447, ...definitions['licence'] },
+  'life-buoy': { ...b448, ...definitions['life-buoy'] },
+  'lighthouse': { ...b449, ...definitions['lighthouse'] },
+  'lightning': { ...b450, ...definitions['lightning'] },
+  'line-chart': { ...b451, ...definitions['line-chart'] },
+  'line-chart-falling': { ...b452, ...definitions['line-chart-falling'] },
+  'link': { ...b453, ...definitions['link'] },
+  'link-broken': { ...b454, ...definitions['link-broken'] },
+  'load-balancer': { ...b455, ...definitions['load-balancer'] },
+  'load-test': { ...b456, ...definitions['load-test'] },
+  'loan': { ...b457, ...definitions['loan'] },
+  'lock': { ...b458, ...definitions['lock'] },
+  'lock-open': { ...b459, ...definitions['lock-open'] },
+  'long-term-support': { ...b460, ...definitions['long-term-support'] },
+  'loyalty-card': { ...b461, ...definitions['loyalty-card'] },
+  'luggage': { ...b462, ...definitions['luggage'] },
+  'lungs': { ...b463, ...definitions['lungs'] },
+  'magic-wand': { ...b464, ...definitions['magic-wand'] },
+  'magnet': { ...b465, ...definitions['magnet'] },
+  'magnifier': { ...b466, ...definitions['magnifier'] },
+  'magnifier-document': { ...b467, ...definitions['magnifier-document'] },
+  'mail': { ...b468, ...definitions['mail'] },
+  'mail-notification': { ...b469, ...definitions['mail-notification'] },
+  'mail-open': { ...b470, ...definitions['mail-open'] },
+  'mail-scheduled': { ...b471, ...definitions['mail-scheduled'] },
+  'mainframe': { ...b472, ...definitions['mainframe'] },
+  'maintenance-window': { ...b473, ...definitions['maintenance-window'] },
+  'map': { ...b474, ...definitions['map'] },
+  'map-pin': { ...b475, ...definitions['map-pin'] },
+  'map-pin-off': { ...b476, ...definitions['map-pin-off'] },
+  'market-stall': { ...b477, ...definitions['market-stall'] },
+  'maze': { ...b478, ...definitions['maze'] },
+  'medal': { ...b479, ...definitions['medal'] },
+  'medicine-bottle': { ...b480, ...definitions['medicine-bottle'] },
+  'meeting': { ...b481, ...definitions['meeting'] },
+  'megaphone': { ...b482, ...definitions['megaphone'] },
+  'memory-card': { ...b483, ...definitions['memory-card'] },
+  'message-in-a-bottle': { ...b484, ...definitions['message-in-a-bottle'] },
+  'meteor': { ...b485, ...definitions['meteor'] },
+  'meter': { ...b486, ...definitions['meter'] },
+  'metronome': { ...b487, ...definitions['metronome'] },
+  'microphone': { ...b488, ...definitions['microphone'] },
+  'microphone-muted': { ...b489, ...definitions['microphone-muted'] },
+  'microscope': { ...b490, ...definitions['microscope'] },
+  'microwave': { ...b491, ...definitions['microwave'] },
+  'migration': { ...b492, ...definitions['migration'] },
+  'milk': { ...b493, ...definitions['milk'] },
+  'mind-map': { ...b494, ...definitions['mind-map'] },
+  'mirror': { ...b495, ...definitions['mirror'] },
+  'model': { ...b496, ...definitions['model'] },
+  'model-training': { ...b497, ...definitions['model-training'] },
+  'molecule': { ...b498, ...definitions['molecule'] },
+  'monkey': { ...b499, ...definitions['monkey'] },
+  'monolith': { ...b500, ...definitions['monolith'] },
+  'moon': { ...b501, ...definitions['moon'] },
+  'moon-full': { ...b502, ...definitions['moon-full'] },
+  'mortgage': { ...b503, ...definitions['mortgage'] },
+  'mosque': { ...b504, ...definitions['mosque'] },
+  'motorcycle': { ...b505, ...definitions['motorcycle'] },
+  'mountain': { ...b506, ...definitions['mountain'] },
+  'mountain-flag': { ...b507, ...definitions['mountain-flag'] },
+  'mouse': { ...b508, ...definitions['mouse'] },
+  'mouth': { ...b509, ...definitions['mouth'] },
+  'multi-tenancy': { ...b510, ...definitions['multi-tenancy'] },
+  'museum': { ...b511, ...definitions['museum'] },
+  'mushroom': { ...b512, ...definitions['mushroom'] },
+  'music': { ...b513, ...definitions['music'] },
+  'needle': { ...b514, ...definitions['needle'] },
+  'network-drive': { ...b515, ...definitions['network-drive'] },
+  'newspaper': { ...b516, ...definitions['newspaper'] },
+  'noodles': { ...b517, ...definitions['noodles'] },
+  'nose': { ...b518, ...definitions['nose'] },
+  'notebook': { ...b519, ...definitions['notebook'] },
+  'notebook-code': { ...b520, ...definitions['notebook-code'] },
+  'notebook-open': { ...b521, ...definitions['notebook-open'] },
+  'nut': { ...b522, ...definitions['nut'] },
+  'octopus': { ...b523, ...definitions['octopus'] },
+  'office': { ...b524, ...definitions['office'] },
+  'office-chair': { ...b525, ...definitions['office-chair'] },
+  'oil-barrel': { ...b526, ...definitions['oil-barrel'] },
+  'onion': { ...b527, ...definitions['onion'] },
+  'orange-slice': { ...b528, ...definitions['orange-slice'] },
+  'org-chart': { ...b529, ...definitions['org-chart'] },
+  'oven': { ...b530, ...definitions['oven'] },
+  'owl': { ...b531, ...definitions['owl'] },
+  'paint-brush': { ...b532, ...definitions['paint-brush'] },
+  'paint-roller': { ...b533, ...definitions['paint-roller'] },
+  'palette': { ...b534, ...definitions['palette'] },
+  'pallet': { ...b535, ...definitions['pallet'] },
+  'palm-tree': { ...b536, ...definitions['palm-tree'] },
+  'panda': { ...b537, ...definitions['panda'] },
+  'paperclip': { ...b538, ...definitions['paperclip'] },
+  'paperclip-document': { ...b539, ...definitions['paperclip-document'] },
+  'parachute': { ...b540, ...definitions['parachute'] },
+  'parcel': { ...b541, ...definitions['parcel'] },
+  'parcel-delivered': { ...b542, ...definitions['parcel-delivered'] },
+  'parcel-open': { ...b543, ...definitions['parcel-open'] },
+  'parcel-returned': { ...b544, ...definitions['parcel-returned'] },
+  'parliament': { ...b545, ...definitions['parliament'] },
+  'passkey': { ...b546, ...definitions['passkey'] },
+  'passport': { ...b547, ...definitions['passport'] },
+  'password': { ...b548, ...definitions['password'] },
+  'password-manager': { ...b549, ...definitions['password-manager'] },
+  'paw': { ...b550, ...definitions['paw'] },
+  'payment-terminal': { ...b551, ...definitions['payment-terminal'] },
+  'payslip': { ...b552, ...definitions['payslip'] },
+  'pen': { ...b553, ...definitions['pen'] },
+  'pencil-ruler': { ...b554, ...definitions['pencil-ruler'] },
+  'penguin': { ...b555, ...definitions['penguin'] },
+  'pepper': { ...b556, ...definitions['pepper'] },
+  'person': { ...b557, ...definitions['person'] },
+  'person-away': { ...b558, ...definitions['person-away'] },
+  'person-blocked': { ...b559, ...definitions['person-blocked'] },
+  'person-running': { ...b560, ...definitions['person-running'] },
+  'person-verified': { ...b561, ...definitions['person-verified'] },
+  'person-walking': { ...b562, ...definitions['person-walking'] },
+  'petri-dish': { ...b563, ...definitions['petri-dish'] },
+  'phone': { ...b564, ...definitions['phone'] },
+  'phone-off': { ...b565, ...definitions['phone-off'] },
+  'phone-ringing': { ...b566, ...definitions['phone-ringing'] },
+  'photo': { ...b567, ...definitions['photo'] },
+  'photo-missing': { ...b568, ...definitions['photo-missing'] },
+  'photo-stack': { ...b569, ...definitions['photo-stack'] },
+  'piano': { ...b570, ...definitions['piano'] },
+  'pie-chart': { ...b571, ...definitions['pie-chart'] },
+  'pie-chart-donut': { ...b572, ...definitions['pie-chart-donut'] },
+  'pig': { ...b573, ...definitions['pig'] },
+  'piggy-bank': { ...b574, ...definitions['piggy-bank'] },
+  'piggy-bank-broken': { ...b575, ...definitions['piggy-bank-broken'] },
+  'pill': { ...b576, ...definitions['pill'] },
+  'pilot': { ...b577, ...definitions['pilot'] },
+  'pine-tree': { ...b578, ...definitions['pine-tree'] },
+  'pineapple': { ...b579, ...definitions['pineapple'] },
+  'pipeline': { ...b580, ...definitions['pipeline'] },
+  'pipeline-failed': { ...b581, ...definitions['pipeline-failed'] },
+  'pizza': { ...b582, ...definitions['pizza'] },
+  'pizza-whole': { ...b583, ...definitions['pizza-whole'] },
+  'plane': { ...b584, ...definitions['plane'] },
+  'plane-landing': { ...b585, ...definitions['plane-landing'] },
+  'plane-takeoff': { ...b586, ...definitions['plane-takeoff'] },
+  'planet': { ...b587, ...definitions['planet'] },
+  'platform': { ...b588, ...definitions['platform'] },
+  'playing-cards': { ...b589, ...definitions['playing-cards'] },
+  'pliers': { ...b590, ...definitions['pliers'] },
+  'plug': { ...b591, ...definitions['plug'] },
+  'plug-connected': { ...b592, ...definitions['plug-connected'] },
+  'pocket-knife': { ...b593, ...definitions['pocket-knife'] },
+  'pod': { ...b594, ...definitions['pod'] },
+  'pod-crashed': { ...b595, ...definitions['pod-crashed'] },
+  'podium': { ...b596, ...definitions['podium'] },
+  'polaroid': { ...b597, ...definitions['polaroid'] },
+  'police-badge': { ...b598, ...definitions['police-badge'] },
+  'police-car': { ...b599, ...definitions['police-car'] },
+  'police-officer': { ...b600, ...definitions['police-officer'] },
+  'popcorn': { ...b601, ...definitions['popcorn'] },
+  'postbox': { ...b602, ...definitions['postbox'] },
+  'power-plant': { ...b603, ...definitions['power-plant'] },
+  'power-tower': { ...b604, ...definitions['power-tower'] },
+  'presentation': { ...b605, ...definitions['presentation'] },
+  'price-tag': { ...b606, ...definitions['price-tag'] },
+  'price-tag-discount': { ...b607, ...definitions['price-tag-discount'] },
+  'printer': { ...b608, ...definitions['printer'] },
+  'printer-error': { ...b609, ...definitions['printer-error'] },
+  'prism': { ...b610, ...definitions['prism'] },
+  'prison': { ...b611, ...definitions['prison'] },
+  'private-network': { ...b612, ...definitions['private-network'] },
+  'progress-bar': { ...b613, ...definitions['progress-bar'] },
+  'projector': { ...b614, ...definitions['projector'] },
+  'prompt': { ...b615, ...definitions['prompt'] },
+  'pushpin': { ...b616, ...definitions['pushpin'] },
+  'puzzle': { ...b617, ...definitions['puzzle'] },
+  'puzzle-complete': { ...b618, ...definitions['puzzle-complete'] },
+  'pyramid': { ...b619, ...definitions['pyramid'] },
+  'qr-code': { ...b620, ...definitions['qr-code'] },
+  'quantum-computer': { ...b621, ...definitions['quantum-computer'] },
+  'question': { ...b622, ...definitions['question'] },
+  'queue': { ...b623, ...definitions['queue'] },
+  'queue-empty': { ...b624, ...definitions['queue-empty'] },
+  'queue-failed': { ...b625, ...definitions['queue-failed'] },
+  'queue-full': { ...b626, ...definitions['queue-full'] },
+  'rabbit': { ...b627, ...definitions['rabbit'] },
+  'radar': { ...b628, ...definitions['radar'] },
+  'radar-chart': { ...b629, ...definitions['radar-chart'] },
+  'radiation': { ...b630, ...definitions['radiation'] },
+  'radio': { ...b631, ...definitions['radio'] },
+  'railway-track': { ...b632, ...definitions['railway-track'] },
+  'rain': { ...b633, ...definitions['rain'] },
+  'rainbow': { ...b634, ...definitions['rainbow'] },
+  'ransomware': { ...b635, ...definitions['ransomware'] },
+  'razor': { ...b636, ...definitions['razor'] },
+  'receipt': { ...b637, ...definitions['receipt'] },
+  'receipt-overdue': { ...b638, ...definitions['receipt-overdue'] },
+  'receipt-paid': { ...b639, ...definitions['receipt-paid'] },
+  'recycle': { ...b640, ...definitions['recycle'] },
+  'relay-baton': { ...b641, ...definitions['relay-baton'] },
+  'release-notes': { ...b642, ...definitions['release-notes'] },
+  'remote-control': { ...b643, ...definitions['remote-control'] },
+  'repository': { ...b644, ...definitions['repository'] },
+  'repository-locked': { ...b645, ...definitions['repository-locked'] },
+  'resume': { ...b646, ...definitions['resume'] },
+  'rice': { ...b647, ...definitions['rice'] },
+  'road': { ...b648, ...definitions['road'] },
+  'roadmap': { ...b649, ...definitions['roadmap'] },
+  'robot': { ...b650, ...definitions['robot'] },
+  'robot-arm': { ...b651, ...definitions['robot-arm'] },
+  'robot-chat': { ...b652, ...definitions['robot-chat'] },
+  'rocket': { ...b653, ...definitions['rocket'] },
+  'rocket-launch': { ...b654, ...definitions['rocket-launch'] },
+  'role': { ...b655, ...definitions['role'] },
+  'rollback': { ...b656, ...definitions['rollback'] },
+  'roller-coaster': { ...b657, ...definitions['roller-coaster'] },
+  'rope': { ...b658, ...definitions['rope'] },
+  'rose': { ...b659, ...definitions['rose'] },
+  'rota': { ...b660, ...definitions['rota'] },
+  'router': { ...b661, ...definitions['router'] },
+  'router-offline': { ...b662, ...definitions['router-offline'] },
+  'rubber-duck': { ...b663, ...definitions['rubber-duck'] },
+  'rugby': { ...b664, ...definitions['rugby'] },
+  'ruler': { ...b665, ...definitions['ruler'] },
+  'safe': { ...b666, ...definitions['safe'] },
+  'safe-open': { ...b667, ...definitions['safe-open'] },
+  'sailboat': { ...b668, ...definitions['sailboat'] },
+  'salad': { ...b669, ...definitions['salad'] },
+  'sandbox': { ...b670, ...definitions['sandbox'] },
+  'satellite': { ...b671, ...definitions['satellite'] },
+  'satellite-dish': { ...b672, ...definitions['satellite-dish'] },
+  'saw': { ...b673, ...definitions['saw'] },
+  'saxophone': { ...b674, ...definitions['saxophone'] },
+  'scale': { ...b675, ...definitions['scale'] },
+  'scale-tipped': { ...b676, ...definitions['scale-tipped'] },
+  'scanner': { ...b677, ...definitions['scanner'] },
+  'scatter-plot': { ...b678, ...definitions['scatter-plot'] },
+  'schema': { ...b679, ...definitions['schema'] },
+  'school': { ...b680, ...definitions['school'] },
+  'scientist': { ...b681, ...definitions['scientist'] },
+  'scissors': { ...b682, ...definitions['scissors'] },
+  'scissors-cutting': { ...b683, ...definitions['scissors-cutting'] },
+  'scooter': { ...b684, ...definitions['scooter'] },
+  'scope': { ...b685, ...definitions['scope'] },
+  'scoreboard': { ...b686, ...definitions['scoreboard'] },
+  'screw': { ...b687, ...definitions['screw'] },
+  'screwdriver': { ...b688, ...definitions['screwdriver'] },
+  'scroll': { ...b689, ...definitions['scroll'] },
+  'scroll-sealed': { ...b690, ...definitions['scroll-sealed'] },
+  'search-index': { ...b691, ...definitions['search-index'] },
+  'security-camera': { ...b692, ...definitions['security-camera'] },
+  'sensor': { ...b693, ...definitions['sensor'] },
+  'sensor-offline': { ...b694, ...definitions['sensor-offline'] },
+  'server': { ...b695, ...definitions['server'] },
+  'server-down': { ...b696, ...definitions['server-down'] },
+  'server-warning': { ...b697, ...definitions['server-warning'] },
+  'service': { ...b698, ...definitions['service'] },
+  'service-down': { ...b699, ...definitions['service-down'] },
+  'service-healthy': { ...b700, ...definitions['service-healthy'] },
+  'service-mesh': { ...b701, ...definitions['service-mesh'] },
+  'session': { ...b702, ...definitions['session'] },
+  'set-square': { ...b703, ...definitions['set-square'] },
+  'shark': { ...b704, ...definitions['shark'] },
+  'shelf': { ...b705, ...definitions['shelf'] },
+  'shelf-empty': { ...b706, ...definitions['shelf-empty'] },
+  'shield': { ...b707, ...definitions['shield'] },
+  'shield-broken': { ...b708, ...definitions['shield-broken'] },
+  'shield-warning': { ...b709, ...definitions['shield-warning'] },
+  'ship': { ...b710, ...definitions['ship'] },
+  'shirt': { ...b711, ...definitions['shirt'] },
+  'shoe': { ...b712, ...definitions['shoe'] },
+  'shopping-bag': { ...b713, ...definitions['shopping-bag'] },
+  'shopping-basket': { ...b714, ...definitions['shopping-basket'] },
+  'shopping-basket-full': { ...b715, ...definitions['shopping-basket-full'] },
+  'shovel': { ...b716, ...definitions['shovel'] },
+  'shredder': { ...b717, ...definitions['shredder'] },
+  'signpost': { ...b718, ...definitions['signpost'] },
+  'silo': { ...b719, ...definitions['silo'] },
+  'sim-card': { ...b720, ...definitions['sim-card'] },
+  'single-point-of-failure': { ...b721, ...definitions['single-point-of-failure'] },
+  'single-sign-on': { ...b722, ...definitions['single-sign-on'] },
+  'siren': { ...b723, ...definitions['siren'] },
+  'siren-unlit': { ...b724, ...definitions['siren-unlit'] },
+  'skateboard': { ...b725, ...definitions['skateboard'] },
+  'ski': { ...b726, ...definitions['ski'] },
+  'skull': { ...b727, ...definitions['skull'] },
+  'sliders': { ...b728, ...definitions['sliders'] },
+  'slot-machine': { ...b729, ...definitions['slot-machine'] },
+  'smart-speaker': { ...b730, ...definitions['smart-speaker'] },
+  'smartwatch': { ...b731, ...definitions['smartwatch'] },
+  'smoke-detector': { ...b732, ...definitions['smoke-detector'] },
+  'snail': { ...b733, ...definitions['snail'] },
+  'snake': { ...b734, ...definitions['snake'] },
+  'snowball': { ...b735, ...definitions['snowball'] },
+  'snowflake': { ...b736, ...definitions['snowflake'] },
+  'soap': { ...b737, ...definitions['soap'] },
+  'social-post': { ...b738, ...definitions['social-post'] },
+  'sock': { ...b739, ...definitions['sock'] },
+  'sofa': { ...b740, ...definitions['sofa'] },
+  'solar-panel': { ...b741, ...definitions['solar-panel'] },
+  'spam': { ...b742, ...definitions['spam'] },
+  'sparkles': { ...b743, ...definitions['sparkles'] },
+  'speaker': { ...b744, ...definitions['speaker'] },
+  'speech-to-text': { ...b745, ...definitions['speech-to-text'] },
+  'spider': { ...b746, ...definitions['spider'] },
+  'spotlight': { ...b747, ...definitions['spotlight'] },
+  'spray-can': { ...b748, ...definitions['spray-can'] },
+  'spreadsheet': { ...b749, ...definitions['spreadsheet'] },
+  'sprout': { ...b750, ...definitions['sprout'] },
+  'spy': { ...b751, ...definitions['spy'] },
+  'stadium': { ...b752, ...definitions['stadium'] },
+  'stairs': { ...b753, ...definitions['stairs'] },
+  'stamp': { ...b754, ...definitions['stamp'] },
+  'stamp-approved': { ...b755, ...definitions['stamp-approved'] },
+  'stapler': { ...b756, ...definitions['stapler'] },
+  'star': { ...b757, ...definitions['star'] },
+  'star-empty': { ...b758, ...definitions['star-empty'] },
+  'star-half': { ...b759, ...definitions['star-half'] },
+  'state-machine': { ...b760, ...definitions['state-machine'] },
+  'steering-wheel': { ...b761, ...definitions['steering-wheel'] },
+  'stethoscope': { ...b762, ...definitions['stethoscope'] },
+  'sticky-note': { ...b763, ...definitions['sticky-note'] },
+  'stomach': { ...b764, ...definitions['stomach'] },
+  'stop-sign': { ...b765, ...definitions['stop-sign'] },
+  'storage-bucket': { ...b766, ...definitions['storage-bucket'] },
+  'store': { ...b767, ...definitions['store'] },
+  'store-closed': { ...b768, ...definitions['store-closed'] },
+  'storm': { ...b769, ...definitions['storm'] },
+  'strawberry': { ...b770, ...definitions['strawberry'] },
+  'street-lamp': { ...b771, ...definitions['street-lamp'] },
+  'stroller': { ...b772, ...definitions['stroller'] },
+  'student': { ...b773, ...definitions['student'] },
+  'submarine': { ...b774, ...definitions['submarine'] },
+  'suggestion-box': { ...b775, ...definitions['suggestion-box'] },
+  'sun': { ...b776, ...definitions['sun'] },
+  'sun-cloudy': { ...b777, ...definitions['sun-cloudy'] },
+  'sun-rising': { ...b778, ...definitions['sun-rising'] },
+  'supply-chain-attack': { ...b779, ...definitions['supply-chain-attack'] },
+  'sushi': { ...b780, ...definitions['sushi'] },
+  'swimming-pool': { ...b781, ...definitions['swimming-pool'] },
+  'switch': { ...b782, ...definitions['switch'] },
+  'sword': { ...b783, ...definitions['sword'] },
+  'synagogue': { ...b784, ...definitions['synagogue'] },
+  'syringe': { ...b785, ...definitions['syringe'] },
+  'table-tennis': { ...b786, ...definitions['table-tennis'] },
+  'tablet': { ...b787, ...definitions['tablet'] },
+  'tap': { ...b788, ...definitions['tap'] },
+  'tap-closed': { ...b789, ...definitions['tap-closed'] },
+  'tape-measure': { ...b790, ...definitions['tape-measure'] },
+  'target': { ...b791, ...definitions['target'] },
+  'target-hit': { ...b792, ...definitions['target-hit'] },
+  'target-missed': { ...b793, ...definitions['target-missed'] },
+  'tax': { ...b794, ...definitions['tax'] },
+  'teacher': { ...b795, ...definitions['teacher'] },
+  'team': { ...b796, ...definitions['team'] },
+  'teapot': { ...b797, ...definitions['teapot'] },
+  'tech-debt': { ...b798, ...definitions['tech-debt'] },
+  'teddy-bear': { ...b799, ...definitions['teddy-bear'] },
+  'telephone': { ...b800, ...definitions['telephone'] },
+  'telescope': { ...b801, ...definitions['telescope'] },
+  'temple': { ...b802, ...definitions['temple'] },
+  'tennis': { ...b803, ...definitions['tennis'] },
+  'tent': { ...b804, ...definitions['tent'] },
+  'terminal': { ...b805, ...definitions['terminal'] },
+  'test-tube': { ...b806, ...definitions['test-tube'] },
+  'test-tube-rack': { ...b807, ...definitions['test-tube-rack'] },
+  'text-to-speech': { ...b808, ...definitions['text-to-speech'] },
+  'theatre-masks': { ...b809, ...definitions['theatre-masks'] },
+  'thermometer': { ...b810, ...definitions['thermometer'] },
+  'thermometer-cold': { ...b811, ...definitions['thermometer-cold'] },
+  'thermometer-hot': { ...b812, ...definitions['thermometer-hot'] },
+  'thermostat': { ...b813, ...definitions['thermostat'] },
+  'ticket': { ...b814, ...definitions['ticket'] },
+  'ticket-used': { ...b815, ...definitions['ticket-used'] },
+  'tightrope': { ...b816, ...definitions['tightrope'] },
+  'timer': { ...b817, ...definitions['timer'] },
+  'timesheet': { ...b818, ...definitions['timesheet'] },
+  'tire': { ...b819, ...definitions['tire'] },
+  'toaster': { ...b820, ...definitions['toaster'] },
+  'toggle': { ...b821, ...definitions['toggle'] },
+  'toggle-off': { ...b822, ...definitions['toggle-off'] },
+  'toilet': { ...b823, ...definitions['toilet'] },
+  'tomato': { ...b824, ...definitions['tomato'] },
+  'toolbox': { ...b825, ...definitions['toolbox'] },
+  'tooth': { ...b826, ...definitions['tooth'] },
+  'tooth-cavity': { ...b827, ...definitions['tooth-cavity'] },
+  'toothbrush': { ...b828, ...definitions['toothbrush'] },
+  'tornado': { ...b829, ...definitions['tornado'] },
+  'toy-blocks': { ...b830, ...definitions['toy-blocks'] },
+  'trace': { ...b831, ...definitions['trace'] },
+  'tractor': { ...b832, ...definitions['tractor'] },
+  'traffic-cone': { ...b833, ...definitions['traffic-cone'] },
+  'traffic-light': { ...b834, ...definitions['traffic-light'] },
+  'traffic-light-amber': { ...b835, ...definitions['traffic-light-amber'] },
+  'traffic-light-red': { ...b836, ...definitions['traffic-light-red'] },
+  'train': { ...b837, ...definitions['train'] },
+  'translate': { ...b838, ...definitions['translate'] },
+  'trash': { ...b839, ...definitions['trash'] },
+  'trash-full': { ...b840, ...definitions['trash-full'] },
+  'treasure-chest': { ...b841, ...definitions['treasure-chest'] },
+  'treasure-chest-closed': { ...b842, ...definitions['treasure-chest-closed'] },
+  'tree': { ...b843, ...definitions['tree'] },
+  'tree-bare': { ...b844, ...definitions['tree-bare'] },
+  'trojan-horse': { ...b845, ...definitions['trojan-horse'] },
+  'trophy': { ...b846, ...definitions['trophy'] },
+  'truck': { ...b847, ...definitions['truck'] },
+  'truck-delayed': { ...b848, ...definitions['truck-delayed'] },
+  'truck-front': { ...b849, ...definitions['truck-front'] },
+  'truck-open': { ...b850, ...definitions['truck-open'] },
+  'trumpet': { ...b851, ...definitions['trumpet'] },
+  'tug-of-war': { ...b852, ...definitions['tug-of-war'] },
+  'tunnel': { ...b853, ...definitions['tunnel'] },
+  'turnstile': { ...b854, ...definitions['turnstile'] },
+  'turtle': { ...b855, ...definitions['turtle'] },
+  'tv': { ...b856, ...definitions['tv'] },
+  'tv-offline': { ...b857, ...definitions['tv-offline'] },
+  'two-factor': { ...b858, ...definitions['two-factor'] },
+  'typewriter': { ...b859, ...definitions['typewriter'] },
+  'umbrella': { ...b860, ...definitions['umbrella'] },
+  'umbrella-closed': { ...b861, ...definitions['umbrella-closed'] },
+  'umbrella-rain': { ...b862, ...definitions['umbrella-rain'] },
+  'usb-stick': { ...b863, ...definitions['usb-stick'] },
+  'vacuum-cleaner': { ...b864, ...definitions['vacuum-cleaner'] },
+  'valve': { ...b865, ...definitions['valve'] },
+  'van': { ...b866, ...definitions['van'] },
+  'vector-store': { ...b867, ...definitions['vector-store'] },
+  'vending-machine': { ...b868, ...definitions['vending-machine'] },
+  'vendor-lock-in': { ...b869, ...definitions['vendor-lock-in'] },
+  'venn-diagram': { ...b870, ...definitions['venn-diagram'] },
+  'video': { ...b871, ...definitions['video'] },
+  'video-off': { ...b872, ...definitions['video-off'] },
+  'vinyl-record': { ...b873, ...definitions['vinyl-record'] },
+  'violin': { ...b874, ...definitions['violin'] },
+  'virtual-machine': { ...b875, ...definitions['virtual-machine'] },
+  'virus': { ...b876, ...definitions['virus'] },
+  'vital-signs': { ...b877, ...definitions['vital-signs'] },
+  'volcano': { ...b878, ...definitions['volcano'] },
+  'volcano-dormant': { ...b879, ...definitions['volcano-dormant'] },
+  'volleyball': { ...b880, ...definitions['volleyball'] },
+  'vpn': { ...b881, ...definitions['vpn'] },
+  'vr-headset': { ...b882, ...definitions['vr-headset'] },
+  'walkie-talkie': { ...b883, ...definitions['walkie-talkie'] },
+  'wallet': { ...b884, ...definitions['wallet'] },
+  'warehouse': { ...b885, ...definitions['warehouse'] },
+  'warning': { ...b886, ...definitions['warning'] },
+  'washing-machine': { ...b887, ...definitions['washing-machine'] },
+  'watermelon': { ...b888, ...definitions['watermelon'] },
+  'wave': { ...b889, ...definitions['wave'] },
+  'webcam': { ...b890, ...definitions['webcam'] },
+  'webhook': { ...b891, ...definitions['webhook'] },
+  'whale': { ...b892, ...definitions['whale'] },
+  'wheat': { ...b893, ...definitions['wheat'] },
+  'wheelbarrow': { ...b894, ...definitions['wheelbarrow'] },
+  'wheelchair': { ...b895, ...definitions['wheelchair'] },
+  'whistle': { ...b896, ...definitions['whistle'] },
+  'whiteboard': { ...b897, ...definitions['whiteboard'] },
+  'wind': { ...b898, ...definitions['wind'] },
+  'wind-turbine': { ...b899, ...definitions['wind-turbine'] },
+  'window': { ...b900, ...definitions['window'] },
+  'window-locked': { ...b901, ...definitions['window-locked'] },
+  'window-open': { ...b902, ...definitions['window-open'] },
+  'wine-glass': { ...b903, ...definitions['wine-glass'] },
+  'wireframe': { ...b904, ...definitions['wireframe'] },
+  'work-in-progress': { ...b905, ...definitions['work-in-progress'] },
+  'worker': { ...b906, ...definitions['worker'] },
+  'wrecking-ball': { ...b907, ...definitions['wrecking-ball'] },
+  'wrench': { ...b908, ...definitions['wrench'] },
+  'zero-trust': { ...b909, ...definitions['zero-trust'] },
 };

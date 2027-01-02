@@ -1,0 +1,18 @@
+{
+  "area": "security",
+  "standsFor": "the one guarded machine that administrators go through",
+  "use": "Put it at the edge of a closed network, where administrators sign in before they reach any other machine. For the entrance that ordinary requests use, use `gateway`. For a wall that filters traffic, use `firewall`.",
+  "mustShow": "servers behind a wall with one gate, and a terminal prompt in the gate",
+  "moves": "the prompt",
+  "not": {
+    "castle": "a machine, not a place",
+    "gateway": "for administrators, not for requests"
+  },
+  "tags": [
+    "jump host",
+    "jump server",
+    "jump box",
+    "bastion",
+    "admin access"
+  ]
+}

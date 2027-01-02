@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(3.9 2.1) scale(0.88)">
+    <path d="M6.600 19.200a4.600 4.600 0 0 1-.5-9.150 6 6 0 0 1 11.700-.250 4.750 4.750 0 0 1-.5 9.400z" fill="blue.l"/>
+    <path d="M2.700 16.800A4.600 4.600 0 0 0 6.600 19.200H17.300A4.700 4.700 0 0 0 21.300 16.900Q19.500 17.600 17.300 17.600H6.600Q4.500 17.600 2.700 16.800Z" fill="blue"/>
+  </g>
+  <rect x="1.5" y="2.4" width="9.2" height="19.8" rx="0.8" fill="blue.s"/>
+  <rect x="0.8" y="1.2" width="10.6" height="2.2" rx="0.8" fill="blue.d"/>
+  <rect x="3.1" y="4.9" width="2.2" height="2.2" rx="0.4" fill="blue.l"/>
+  <rect x="6.8" y="4.9" width="2.2" height="2.2" rx="0.4" fill="amber"/>
+  <rect x="0.8" y="21.4" width="10.8" height="1.7" rx="0.8" fill="slate"/>
+  <rect x="3" y="10" width="16" height="4" rx="1" fill="slate"/>
+  <circle cx="5.3" cy="12" r="0.95" fill="green"/>
+  <path d="M7.700 12H9.300" stroke="steel" stroke-width="1.1"/>
+  <path d="M15.800 12H17" stroke="steel" stroke-width="1.1"/>
+  <rect x="3" y="14.6" width="16" height="4" rx="1" fill="slate"/>
+  <circle cx="5.3" cy="16.6" r="0.95" fill="green"/>
+  <path d="M7.700 16.6H9.300" stroke="steel" stroke-width="1.1"/>
+  <path d="M15.800 16.6H17" stroke="steel" stroke-width="1.1"/>
+  <g class="act">
+    <circle cx="13.1" cy="12" r="0.95" fill="green"/>
+    <circle cx="13.1" cy="16.6" r="0.95" fill="amber"/>
+  </g>
+</svg>

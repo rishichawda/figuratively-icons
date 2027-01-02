@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "services that talk through small helpers beside them",
+  "use": "Use it when each service has a proxy next to it that handles encryption, retries and routing. For one entrance in front of all services, use `gateway`. For a single service, use `service`.",
+  "mustShow": "four services with a small helper each, and lines between the helpers only",
+  "moves": "the helpers",
+  "not": {
+    "gateway": "a helper at every service, not one entrance",
+    "cluster": "different services, not copies of a machine"
+  },
+  "tags": [
+    "sidecar",
+    "proxy mesh",
+    "microservices",
+    "service to service",
+    "mesh"
+  ]
+}

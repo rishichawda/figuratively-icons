@@ -1,0 +1,18 @@
+{
+  "area": "security",
+  "standsFor": "a machine under more requests than it can take",
+  "use": "Show an attack that floods a server until real visitors no longer get through. For a planned trial of the same pressure, use `load-test`. For a server that has already stopped, use `server-down`.",
+  "mustShow": "server that tips over under a flood of requests",
+  "moves": "the warning lights",
+  "not": {
+    "load-test": "an attack, not a trial",
+    "server-down": "still standing, but overrun"
+  },
+  "tags": [
+    "ddos",
+    "dos attack",
+    "flood",
+    "botnet",
+    "overload"
+  ]
+}

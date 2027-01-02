@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(8 -2.4) scale(0.72)">
+    <path d="M6.600 19.200a4.600 4.600 0 0 1-.5-9.150 6 6 0 0 1 11.700-.250 4.750 4.750 0 0 1-.5 9.400z" fill="blue.l"/>
+    <path d="M2.700 16.800A4.600 4.600 0 0 0 6.600 19.200H17.300A4.700 4.700 0 0 0 21.300 16.900Q19.500 17.600 17.300 17.600H6.600Q4.500 17.600 2.700 16.800Z" fill="blue"/>
+  </g>
+  <path d="M9 19.300H12.500Q16.700 19.300 16.700 15V12" stroke="orange" stroke-width="2.8" data-area="" class="act"/>
+  <rect x="14.2" y="7.9" width="5" height="5.4" rx="1" fill="slate"/>
+  <path d="M15.900 9.800V11.200M17.500 9.800V11.200" stroke="slate.l" stroke-width="0.8"/>
+  <rect x="1.3" y="9.4" width="6.2" height="13.4" rx="0.8" fill="steel"/>
+  <rect x="0.7" y="8.3" width="7.4" height="2.2" rx="0.8" fill="slate"/>
+  <rect x="2.3" y="12" width="1.8" height="1.9" rx="0.4" fill="steel.l"/>
+  <rect x="4.8" y="12" width="1.8" height="1.9" rx="0.4" fill="amber"/>
+  <rect x="2.3" y="15" width="1.8" height="1.9" rx="0.4" fill="steel.l"/>
+  <rect x="6.4" y="16.9" width="4.4" height="4.8" rx="1" fill="slate"/>
+</svg>

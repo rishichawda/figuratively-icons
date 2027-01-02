@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="4" y="12" width="42" height="90" rx="6" fill="blue.d"/>
+  <rect x="9" y="18" width="32" height="15" rx="4" fill="slate"/>
+  <circle cx="17.25" cy="25.5" r="3" fill="green"/>
+  <path d="M27.75 25.5H33.5" stroke="steel" stroke-width="3.3"/>
+  <rect x="9" y="37" width="32" height="15" rx="4" fill="slate"/>
+  <circle cx="17.25" cy="44.5" r="3" fill="green"/>
+  <path d="M27.75 44.5H33.5" stroke="steel" stroke-width="3.3"/>
+  <rect x="9" y="56" width="32" height="15" rx="4" fill="slate"/>
+  <circle cx="17.25" cy="63.5" r="3" fill="green"/>
+  <path d="M27.75 63.5H33.5" stroke="steel" stroke-width="3.3"/>
+  <rect x="98" y="12" width="42" height="90" rx="6" fill="blue.d"/>
+  <rect x="103" y="18" width="32" height="15" rx="4" fill="slate"/>
+  <circle cx="111.25" cy="25.5" r="3" fill="green"/>
+  <path d="M121.75 25.5H127.5" stroke="steel" stroke-width="3.3"/>
+  <rect x="103" y="37" width="32" height="15" rx="4" fill="slate"/>
+  <circle cx="111.25" cy="44.5" r="3" fill="green"/>
+  <path d="M121.75 44.5H127.5" stroke="steel" stroke-width="3.3"/>
+  <rect x="103" y="56" width="32" height="15" rx="4" fill="slate"/>
+  <circle cx="111.25" cy="63.5" r="3" fill="green"/>
+  <path d="M121.75 63.5H127.5" stroke="steel" stroke-width="3.3"/>
+  <rect x="2" y="78" width="9.33" height="13" rx="2" fill="steel.s"/>
+  <rect x="20.67" y="78" width="9.33" height="13" rx="2" fill="steel.s"/>
+  <rect x="39.33" y="78" width="9.33" height="13" rx="2" fill="steel.s"/>
+  <rect x="58" y="78" width="9.33" height="13" rx="2" fill="steel.s"/>
+  <rect x="76.67" y="78" width="9.33" height="13" rx="2" fill="steel.s"/>
+  <rect x="95.33" y="78" width="9.33" height="13" rx="2" fill="steel.s"/>
+  <rect x="114" y="78" width="9.33" height="13" rx="2" fill="steel.s"/>
+  <rect x="132.67" y="78" width="9.33" height="13" rx="2" fill="steel.s"/>
+  <rect x="2" y="87" width="140" height="43" rx="2" fill="steel.s"/>
+  <path d="M10 100H24M18 112H32M8 122H20M112 100H126M120 112H134M114 122H128" stroke="steel.d" stroke-width="3"/>
+  <rect x="40" y="42" width="12.8" height="19" rx="3" fill="steel"/>
+  <rect x="65.6" y="42" width="12.8" height="19" rx="3" fill="steel"/>
+  <rect x="91.2" y="42" width="12.8" height="19" rx="3" fill="steel"/>
+  <rect x="40" y="55" width="64" height="75" rx="3" fill="steel"/>
+  <path d="M47 66H58M86 72H96" stroke="steel.s" stroke-width="3"/>
+  <path d="M50 130V102a22 22 0 0 1 44 0V130z" fill="ink"/>
+  <g class="act">
+    <path d="M60 101L68 109L60 117" stroke="green" stroke-width="5" data-area=""/>
+    <path d="M74 118H84" stroke="paper" stroke-width="5"/>
+  </g>
+  <rect x="2" y="128" width="140" height="8" rx="4" fill="steel.d"/>
+</svg>

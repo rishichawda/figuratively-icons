@@ -1,0 +1,19 @@
+{
+  "area": "communication",
+  "standsFor": "a text read out by a machine",
+  "use": "Use it for a voice that reads an article, a screen or an answer aloud. For speech that is written down, use `speech-to-text`. For sound in general, use `speaker`.",
+  "mustShow": "page with one line lit, and a loudspeaker with sound waves",
+  "moves": "the sound waves",
+  "not": {
+    "speech-to-text": "from text to sound, not the other way",
+    "speaker": "reads a text, not any sound"
+  },
+  "tags": [
+    "read aloud",
+    "speech synthesis",
+    "voice output",
+    "screen reader",
+    "narration",
+    "tts"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "area": "software",
+  "standsFor": "machines that only see each other",
+  "use": "Put it around machines that nobody outside can reach, such as a virtual network in a cloud or an office network. For a private way in from elsewhere, use `vpn`. For a wall that filters traffic, use `firewall`.",
+  "mustShow": "computers joined by a line inside a closed frame with a padlock",
+  "moves": "the padlock",
+  "not": {
+    "vpn": "a closed space, not a way into one",
+    "cluster": "machines that share a network, not one job"
+  },
+  "tags": [
+    "vpc",
+    "virtual network",
+    "vnet",
+    "subnet",
+    "lan",
+    "intranet"
+  ]
+}

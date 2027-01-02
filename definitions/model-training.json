@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "a model that learns from examples",
+  "use": "Put it on the step where a network learns from data, before anyone uses it. For the finished model that answers, use `model`. For a person who finished a course, use `graduation-cap`.",
+  "mustShow": "the network of `model` inside two arrows that go round, with a graduation cap in the corner",
+  "moves": "the output node",
+  "not": {
+    "model": "still learning, not in use yet",
+    "graduation-cap": "a network learns, not a person"
+  },
+  "tags": [
+    "machine learning",
+    "training",
+    "fine-tuning",
+    "deep learning",
+    "training job"
+  ]
+}

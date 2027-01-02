@@ -4,6 +4,8 @@ The versions follow [Semantic Versioning](https://semver.org). A new icon, varia
 
 ## Unreleased
 
+Eleven new icons for cloud and AI figures: `bastion-host`, `container-registry`, `dedicated-line`, `denial-of-service`, `hybrid-cloud`, `model-training`, `network-drive`, `private-network`, `service-mesh`, `speech-to-text` and `text-to-speech`.
+
 `contrast: 'more'` works for illustrations too. It now gives a drawing a darker outline and leaves the inside alone. Rays, steam and other thin lines take the darker colour themselves.
 
 Twenty-five icons have more search words, such as "send", "eat", "audit log" and "runbook".

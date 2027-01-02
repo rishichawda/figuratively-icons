@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="7" y="6" width="9" height="132" rx="3" fill="blue.d"/>
+  <rect x="128" y="6" width="9" height="132" rx="3" fill="blue.d"/>
+  <rect x="5" y="44" width="134" height="8" rx="2.5" fill="orange"/>
+  <path d="M38 48H50M94 48H106" stroke="orange.d" stroke-width="2.4"/>
+  <rect x="5" y="86" width="134" height="8" rx="2.5" fill="orange"/>
+  <path d="M38 90H50M94 90H106" stroke="orange.d" stroke-width="2.4"/>
+  <rect x="5" y="128" width="134" height="8" rx="2.5" fill="orange"/>
+  <path d="M38 132H50M94 132H106" stroke="orange.d" stroke-width="2.4"/>
+  <rect x="19" y="14" width="51" height="30" rx="2.5" fill="green"/>
+  <path d="M26 21v16M32 21v16M57 21v16M63 21v16" stroke="green.d" stroke-width="2.8"/>
+  <rect x="36.5" y="22" width="16" height="14" rx="2.5" fill="paper"/>
+  <path d="M40.5 29h8" stroke="slate" stroke-width="3"/>
+  <rect x="18.5" y="13.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="61.5" y="13.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="18.5" y="38.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="61.5" y="38.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="19" y="56" width="51" height="30" rx="2.5" fill="violet"/>
+  <path d="M26 63v16M32 63v16M57 63v16M63 63v16" stroke="violet.d" stroke-width="2.8"/>
+  <rect x="36.5" y="64" width="16" height="14" rx="2.5" fill="paper"/>
+  <path d="M40.5 71h8" stroke="slate" stroke-width="3"/>
+  <rect x="18.5" y="55.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="61.5" y="55.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="18.5" y="80.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="61.5" y="80.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="74" y="56" width="51" height="30" rx="2.5" fill="green"/>
+  <path d="M81 63v16M87 63v16M112 63v16M118 63v16" stroke="green.d" stroke-width="2.8"/>
+  <rect x="91.5" y="64" width="16" height="14" rx="2.5" fill="paper"/>
+  <path d="M95.5 71h8" stroke="slate" stroke-width="3"/>
+  <rect x="73.5" y="55.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="116.5" y="55.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="73.5" y="80.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="116.5" y="80.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="19" y="98" width="51" height="30" rx="2.5" fill="amber"/>
+  <path d="M26 105v16M32 105v16M57 105v16M63 105v16" stroke="amber.d" stroke-width="2.8"/>
+  <rect x="36.5" y="106" width="16" height="14" rx="2.5" fill="paper"/>
+  <path d="M40.5 113h8" stroke="slate" stroke-width="3"/>
+  <rect x="18.5" y="97.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="61.5" y="97.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="18.5" y="122.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="61.5" y="122.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="74" y="98" width="51" height="30" rx="2.5" fill="rose"/>
+  <path d="M81 105v16M87 105v16M112 105v16M118 105v16" stroke="rose.d" stroke-width="2.8"/>
+  <rect x="91.5" y="106" width="16" height="14" rx="2.5" fill="paper"/>
+  <path d="M95.5 113h8" stroke="slate" stroke-width="3"/>
+  <rect x="73.5" y="97.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="116.5" y="97.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="73.5" y="122.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <rect x="116.5" y="122.5" width="9" height="6" rx="1.5" fill="slate"/>
+  <g class="act">
+    <rect x="74" y="14" width="51" height="30" rx="2.5" fill="amber"/>
+    <path d="M81 21v16M87 21v16M112 21v16M118 21v16" stroke="amber.d" stroke-width="2.8"/>
+    <rect x="91.5" y="22" width="16" height="14" rx="2.5" fill="paper"/>
+    <path d="M95.5 29h8" stroke="slate" stroke-width="3"/>
+    <rect x="73.5" y="13.5" width="9" height="6" rx="1.5" fill="slate"/>
+    <rect x="116.5" y="13.5" width="9" height="6" rx="1.5" fill="slate"/>
+    <rect x="73.5" y="38.5" width="9" height="6" rx="1.5" fill="slate"/>
+    <rect x="116.5" y="38.5" width="9" height="6" rx="1.5" fill="slate"/>
+  </g>
+</svg>

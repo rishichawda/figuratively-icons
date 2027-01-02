@@ -4,9 +4,9 @@
 
 <p align="center"><a href="https://icons.figuratively.dev">Find an icon</a> · <a href="#use-the-code">Use the code</a> · <a href="#variants-and-marks">Variants and marks</a> · <a href="#use-it-in-a-diagram">Diagrams</a> · <a href="#use-it-with-an-agent">Agents</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 
-<p align="center"><a href="assets/icons.dusk.svg#gh-dark-mode-only"><img src="assets/icons.dusk.svg#gh-dark-mode-only" alt="A selection of the 700 icons, from people and vehicles to servers and signs." width="880"></a><a href="assets/icons.light.svg#gh-light-mode-only"><img src="assets/icons.light.svg#gh-light-mode-only" alt="A selection of the 700 icons, from people and vehicles to servers and signs." width="880"></a></p>
+<p align="center"><a href="assets/icons.dusk.svg#gh-dark-mode-only"><img src="assets/icons.dusk.svg#gh-dark-mode-only" alt="A selection of the 711 icons, from people and vehicles to servers and signs." width="880"></a><a href="assets/icons.light.svg#gh-light-mode-only"><img src="assets/icons.light.svg#gh-light-mode-only" alt="A selection of the 711 icons, from people and vehicles to servers and signs." width="880"></a></p>
 
-- 700 icons in 19 areas, such as people, work, transport, food, health, nature, energy and software
+- 711 icons in 19 areas, such as people, work, transport, food, health, nature, energy and software
 - Every name is drawn twice, as a simple **icon** for 16 to 47 px and as a detailed **illustration** for 48 px and up
 - 199 variants that show an icon in another state, such as `door-open`, and 7 marks that you can put over any drawing
 - Three themes, `light`, `dusk` and `mono`, each of them flat or with a soft shading

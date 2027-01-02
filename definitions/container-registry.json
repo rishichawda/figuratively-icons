@@ -1,0 +1,18 @@
+{
+  "area": "software",
+  "standsFor": "the place where finished containers wait to be fetched",
+  "use": "Put it between the build and the machines that run the result, as the store for finished images. For a container that runs, use `container`. For several that run together, use `container-stack`.",
+  "mustShow": "storage rack full of labelled containers",
+  "moves": "one container",
+  "not": {
+    "container-stack": "stored on shelves, not in use",
+    "warehouse": "holds containers only"
+  },
+  "tags": [
+    "image registry",
+    "artifact registry",
+    "docker registry",
+    "artifacts",
+    "image store"
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4.7 1.7L7.56 3.35L7.56 6.65L4.7 8.3L1.84 6.65L1.84 3.35z" fill="blue" stroke="blue" stroke-width="1.6"/>
+  <path d="M19.3 1.7L22.16 3.35L22.16 6.65L19.3 8.3L16.44 6.65L16.44 3.35z" fill="blue" stroke="blue" stroke-width="1.6"/>
+  <path d="M4.7 15.7L7.56 17.35L7.56 20.65L4.7 22.3L1.84 20.65L1.84 17.35z" fill="blue" stroke="blue" stroke-width="1.6"/>
+  <path d="M19.3 15.7L22.16 17.35L22.16 20.65L19.3 22.3L16.44 20.65L16.44 17.35z" fill="blue" stroke="blue" stroke-width="1.6"/>
+  <circle cx="8" cy="8.2" r="2.7" fill="page"/>
+  <circle cx="16" cy="8.2" r="2.7" fill="page"/>
+  <circle cx="8" cy="15.8" r="2.7" fill="page"/>
+  <circle cx="16" cy="15.8" r="2.7" fill="page"/>
+  <path d="M8 8.200H16V15.800H8ZM8 8.200L16 15.800M16 8.200L8 15.800" stroke="steel.d" stroke-width="1.2"/>
+  <g class="act">
+    <circle cx="8" cy="8.2" r="2" fill="amber"/>
+    <circle cx="16" cy="8.2" r="2" fill="amber"/>
+    <circle cx="8" cy="15.8" r="2" fill="amber"/>
+    <circle cx="16" cy="15.8" r="2" fill="amber"/>
+  </g>
+</svg>

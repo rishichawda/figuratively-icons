@@ -1,0 +1,19 @@
+{
+  "area": "software",
+  "standsFor": "a cable of your own to the provider",
+  "use": "Show it where an office or data centre reaches a cloud over its own line, away from the public internet. For a closed connection across the internet, use `vpn`. For a cable as a thing, use `cable`.",
+  "mustShow": "building and cloud joined by one thick cable",
+  "moves": "the cable",
+  "not": {
+    "vpn": "a line of its own, not a closed path through the internet",
+    "cable": "joins two places, not two devices"
+  },
+  "tags": [
+    "leased line",
+    "direct connect",
+    "interconnect",
+    "expressroute",
+    "private line",
+    "fiber"
+  ]
+}

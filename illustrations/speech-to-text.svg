@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M14 20Q14 10 24 10L71 10Q74 10 76.120 12.120L95.880 31.880Q98 34 98 37L98 116Q98 126 88 126L24 126Q14 126 14 116Z" fill="blue"/>
+  <path d="M74 10L98 34H81Q74 34 74 27Z" fill="blue.l"/>
+  <path d="M28 30V38M38 24V44M48 29V39M58 26V42" stroke="paper" stroke-width="5"/>
+  <path d="M28 60H82M28 75H74M28 90H68" stroke="blue.l" stroke-width="6"/>
+  <path d="M28 105H56" stroke="blue.l" stroke-width="6" class="act"/>
+  <path d="M83 84v6a24 24 0 0 0 48 0v-6M107 114v14" stroke="page" stroke-width="15"/>
+  <rect x="89" y="48" width="36" height="58" rx="18" fill="page"/>
+  <rect x="82" y="106" width="50" height="36" rx="8" fill="page"/>
+  <path d="M83 86v4a24 24 0 0 0 48 0v-4M107 114v14" stroke="steel.d" stroke-width="5.5"/>
+  <rect x="94" y="53" width="26" height="48" rx="13" fill="steel"/>
+  <path d="M94 82H120V88a13 13 0 0 1-26 0z" fill="slate"/>
+  <path d="M94 82H120" stroke="ink" stroke-width="2.5"/>
+  <path d="M101 66V72M107 62V76M113 66V72" stroke="rose.d" stroke-width="4"/>
+  <rect x="90" y="126" width="34" height="10" rx="5" fill="slate"/>
+</svg>

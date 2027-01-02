@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M26 9L42.45 18.5L42.45 37.5L26 47L9.55 37.5L9.55 18.5z" fill="blue" stroke="blue" stroke-width="7"/>
+  <path d="M17 23H33M17 33H27" stroke="paper" stroke-width="4.4"/>
+  <path d="M118 9L134.45 18.5L134.45 37.5L118 47L101.55 37.5L101.55 18.5z" fill="blue" stroke="blue" stroke-width="7"/>
+  <path d="M109 23H125M109 33H119" stroke="paper" stroke-width="4.4"/>
+  <path d="M26 97L42.45 106.5L42.45 125.5L26 135L9.55 125.5L9.55 106.5z" fill="blue" stroke="blue" stroke-width="7"/>
+  <path d="M17 111H33M17 121H27" stroke="paper" stroke-width="4.4"/>
+  <path d="M118 97L134.45 106.5L134.45 125.5L118 135L101.55 125.5L101.55 106.5z" fill="blue" stroke="blue" stroke-width="7"/>
+  <path d="M109 111H125M109 121H119" stroke="paper" stroke-width="4.4"/>
+  <circle cx="48" cy="48" r="14.5" fill="page"/>
+  <circle cx="96" cy="48" r="14.5" fill="page"/>
+  <circle cx="48" cy="96" r="14.5" fill="page"/>
+  <circle cx="96" cy="96" r="14.5" fill="page"/>
+  <path d="M48 48H96V96H48ZM48 48L96 96M96 48L48 96" stroke="steel.d" stroke-width="5"/>
+  <g class="act">
+    <circle cx="48" cy="48" r="11" fill="amber"/>
+    <circle cx="96" cy="48" r="11" fill="amber"/>
+    <circle cx="48" cy="96" r="11" fill="amber"/>
+    <circle cx="96" cy="96" r="11" fill="amber"/>
+  </g>
+  <circle cx="48" cy="48" r="4" fill="slate"/>
+  <circle cx="96" cy="48" r="4" fill="slate"/>
+  <circle cx="48" cy="96" r="4" fill="slate"/>
+  <circle cx="96" cy="96" r="4" fill="slate"/>
+</svg>
