@@ -2,7 +2,7 @@
 
 The versions follow [Semantic Versioning](https://semver.org). A new icon, variant or mark comes as a minor version, and an icon that is redrawn but keeps its meaning is a patch. When an icon is renamed, you can still import it under its old name.
 
-## Unreleased
+## 0.1.0-alpha.3
 
 Eleven new icons for cloud and AI figures: `bastion-host`, `container-registry`, `dedicated-line`, `denial-of-service`, `hybrid-cloud`, `model-training`, `network-drive`, `private-network`, `service-mesh`, `speech-to-text` and `text-to-speech`.
 
