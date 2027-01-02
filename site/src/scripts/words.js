@@ -26,10 +26,10 @@ function index(icons, small) {
   return { entries, skip };
 }
 
-/** Icons for these words, best first: the name, then a tag, where an earlier tag counts more. The plain icon comes before a variant. */
+/** Icons for these words, best first: the name, then a tag, where an earlier tag counts more. The plain icon comes before a variant. Two names can have the same words, as in text-to-speech and speech-to-text, and then the order of the words decides. */
 function exact({ entries }, stems) {
-  const key = same(stems);
-  return entries.map(entry => [entry.key === key ? -1 : entry.keys.includes(key) ? entry.keys.indexOf(key) + (entry.variant ? 100 : 0) : Infinity, entry.name])
+  const key = same(stems), typed = stems.join(' ');
+  return entries.map(entry => [entry.key === key ? (entry.own.join(' ') === typed ? -2 : -1) : entry.keys.includes(key) ? entry.keys.indexOf(key) + (entry.variant ? 100 : 0) : Infinity, entry.name])
     .filter(([place]) => place < Infinity).sort((a, b) => a[0] - b[0]).map(([, name]) => name);
 }
 
