@@ -73,12 +73,17 @@ const hero = page.slice(page.indexOf('<div class="hero">'), page.indexOf('<div c
 const columns = hero.split('<div class="moving" aria-hidden="true">')[1]?.split('<div>').slice(1).map(column => [...column.matchAll(/<use href="#d-([a-z-]+)"/g)].map(m => m[1]! as IconName)) ?? [];
 
 test('the banner stands above the sentence and says in words what the pack is, and its drawings are not read aloud', () => {
-  assert.match(hero, /^<div class="hero"><p>Icons and illustrations for apps, diagrams, docs and slides<\/p><div class="moving" aria-hidden="true">/);
+  assert.match(hero, /^<div class="hero"><p>Free icons and illustrations for apps, diagrams, docs and slides<\/p><div class="moving" aria-hidden="true">/);
   const shown = columns.flat();
   assert.equal(shown.length, hero.split('<svg').length - 1);
   // a variant comes in a file, after the page
   assert.deepEqual(shown.filter(name => !defaults.includes(name)), []);
   assert.ok(new Set(shown.map(name => icons[name].area)).size >= 8, 'many categories');
+});
+
+test('search results say that the icons are free', () => {
+  assert.ok(page.includes('<title>figuratively icons: free SVG icons and illustrations</title>'));
+  assert.match(page, new RegExp(`<meta name="description" content="[^"]*${defaults.length} free icons and illustrations, plus ${variants.length} variants`));
 });
 
 test('the long columns of the banner are cut by their own box, because they would stretch the banner and push its line out of sight', () => {

@@ -15,7 +15,7 @@ const result = show.row(steps, [], { icons: data.icons, art: again, drawing: dra
 // search engines show this name
 const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'figuratively icons', url: new URL(Astro.url.pathname, Astro.site).href };
 ---
-<Shell title="figuratively icons: write it and see it drawn" description={`Type a word or a whole sentence and watch it turn into pictures. ${defaults.length} icons and illustrations, plus ${names.length - defaults.length} variants, to copy as an image, SVG or code.`} here="icons">
+<Shell title="figuratively icons: free SVG icons and illustrations" description={`Type a word or a whole sentence and watch it turn into pictures. ${defaults.length} free icons and illustrations, plus ${names.length - defaults.length} variants, to copy as an image, SVG or code.`} here="icons">
 <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(website)} />
 {/* The small set comes in a file that page.js gets. The pages of the categories show both sets without a script. */}
 <noscript slot="head"><style is:inline>#sets { display: none !important; }</style></noscript>
