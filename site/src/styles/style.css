@@ -78,7 +78,9 @@ body { margin: 0; }
 [data-example] .rest { visibility: hidden; }
 [data-example='waits'] :is(.mirror, .figure) { visibility: hidden; }
 [data-example='waits'] .wall .lit { border-color: transparent; background: none; box-shadow: none; }
-[data-link] main > * { visibility: hidden; }
+[data-link='waits'] main > * { visibility: hidden; }
+/* After Back or a reload WebKit restores the old place first, and would then move the page by what the drawing of the link adds to its height. */
+[data-link] { overflow-anchor: none; }
 .later { opacity: 0; }
 
 /* The result: always in this zone, on every page. */

@@ -280,10 +280,14 @@ for (const event of ['focus', 'blur']) field.addEventListener(event, invite);
 for (const event of ['pointerdown', 'keydown', 'focusin']) document.addEventListener(event, stop, true);
 
 follow();
-delete root.dataset.link;
+if (root.dataset.link) root.dataset.link = 'drawn';
 addEventListener('popstate', follow);
 // the buttons, the wall of small icons and the variants are ready before they are asked for, but not before the page is there
-const rest = () => setTimeout(() => load('icons').then(() => load('variants')));
+const rest = () => {
+  // the browser has laid out the drawing of a link by the second frame
+  requestAnimationFrame(() => requestAnimationFrame(() => { delete root.dataset.link; }));
+  setTimeout(() => load('icons').then(() => load('variants')));
+};
 if (document.readyState === 'complete') rest(); else addEventListener('load', rest);
 // a page that opens in the background waits until it is seen
 if (root.dataset.example) {
