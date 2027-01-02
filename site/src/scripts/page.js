@@ -210,6 +210,8 @@ $('#sets').addEventListener('change', ({ target }) => {
 });
 $('#sets').addEventListener('submit', event => event.preventDefault());
 
+/** Whether the page was opened with Back or a reload, or was scrolled before this script came. */
+let returned = performance.getEntriesByType('navigation')[0]?.type !== 'navigate' || scrollY > 0;
 function follow() {
   sets.set.value = show.setOf(location.href);
   if (sets.set.value === 'icons') load('icons');
@@ -217,8 +219,13 @@ function follow() {
   const hash = location.hash.slice(1), said = new URLSearchParams(hash);
   if (hash.startsWith('area-')) return;
   picks = new Map((said.get('pick') ?? '').split(',').map(pair => pair.split(':')).filter(([at, icon]) => /^\d+$/.test(at) && (icon === '' || Object.hasOwn(data.icons, icon ?? ' '))).map(([at, icon]) => [Number(at), icon || null]));
-  field.value = Object.hasOwn(data.icons, hash) ? hash.replace(/-/g, ' ') : (said.get('say')?.slice(0, field.maxLength) ?? first);
+  const text = show.textOf(location.href, data.icons);
+  stop(); // while the field still holds the example that is being typed
+  field.value = text?.slice(0, field.maxLength) ?? first;
   draw();
+  // a link opens at the sentence, below the banner. After Back or a reload the browser returns to the old place by itself
+  if (text !== undefined && !returned) $('.say').scrollIntoView();
+  returned = false;
 }
 
 field.addEventListener('input', () => {

@@ -164,6 +164,14 @@ test('a text without a drawing says so, and an empty one offers a start that wor
   }
 });
 
+test('a link gives the text of the sentence, and an address that gives none is told from an empty text', () => {
+  const icons = { bell: {}, 'bell-off': {} };
+  for (const [address, text] of [
+    ['https://a.dev/#bell', 'bell'], ['https://a.dev/?set=icons#bell-off', 'bell off'], ['https://a.dev/#say=a+bell%2C+please&pick=0:bell-off', 'a bell, please'], ['https://a.dev/#say=', ''],
+    ['https://a.dev/', undefined], ['https://a.dev/?set=icons', undefined], ['https://a.dev/#area-food', undefined], ['https://a.dev/#top', undefined], ['https://a.dev/#toString', undefined],
+  ] as const) assert.equal(show.textOf(address, icons), text, address);
+});
+
 test('the chosen set stands in an address, and the illustrations, which come first, are not named', () => {
   assert.equal(show.withSet('https://a.dev/icons/bell/', 'icons'), 'https://a.dev/icons/bell/?set=icons');
   assert.equal(show.withSet('https://a.dev/?set=icons#say=a%20bell', 'icons'), 'https://a.dev/?set=icons#say=a%20bell');

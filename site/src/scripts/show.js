@@ -15,6 +15,11 @@ function withSet(address, set) {
   if (set === 'icons') url.searchParams.set('set', set); else url.searchParams.delete('set');
   return url.href;
 }
+/** The text that a link asks for, such as #bell or #say=…, or undefined if it asks for none. */
+function textOf(address, icons) {
+  const hash = new URL(address).hash.slice(1);
+  return Object.hasOwn(icons, hash) ? hash.replace(/-/g, ' ') : new URLSearchParams(hash).get('say') ?? undefined;
+}
 /** The start of a drawing. */
 const open = (set = 'illustrations', size) => `<svg class="art${set === 'icons' ? ' small' : ''}" viewBox="0 0 ${SETS[set].canvas} ${SETS[set].canvas}"${size ? ` width="${size}" height="${size}"` : ''} aria-hidden="true">`;
 /** A drawing whose shapes are already on the page. `at` is the corner that the icon asks for, if the mark is one that stands in a corner. */
@@ -139,4 +144,4 @@ function code(tool, steps, theme, drawn = '', set = 'illustrations') {
   }
 }
 
-export { SETS, setOf, withSet, open, again, dressed, counted, variable, root, family, mirror, picture, row, marked, variants, stage, one, lit, nothing, start, leftOut, code };
+export { SETS, setOf, withSet, textOf, open, again, dressed, counted, variable, root, family, mirror, picture, row, marked, variants, stage, one, lit, nothing, start, leftOut, code };
