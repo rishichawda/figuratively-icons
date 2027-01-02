@@ -2,6 +2,7 @@
 // The first page, with its example already drawn.
 import Sets from '../components/Sets.astro';
 import Take from '../components/Take.astro';
+import hero from '../data/hero.json';
 import Shell from '../layouts/Shell.astro';
 import { above, again, areas, data, defaults, drawingOf, example, icons, names, markStore, type IconName } from '../lib/pack.ts';
 import * as show from '../scripts/show.js';
@@ -21,6 +22,8 @@ const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'f
 <main id="top">
 {/* Hides the example before it is painted, because page.js types it, and all of the page when a link names something else to draw. Without page.js both come back. */}
 <script is:inline>{ let wrote; try { wrote = sessionStorage.getItem('wrote'); } catch {} const { dataset } = document.documentElement; if (!wrote && !location.hash && matchMedia('(prefers-reduced-motion: no-preference)').matches) { dataset.example = 'waits'; setTimeout(() => { if (dataset.example === 'waits') delete dataset.example; }, 2000); } if (location.hash && !location.hash.startsWith('#area-')) { dataset.link = 'waits'; setTimeout(() => { delete dataset.link; }, 2000); } }</script>
+{/* Each column four times, so that drawings follow while it moves, also in the widest window that shows them as rows. */}
+<div class="hero"><p>{hero.text}</p><div class="moving" aria-hidden="true">{hero.columns.map(column => <div set:html={[...column, ...column, ...column, ...column].map(name => again(name as IconName)).join('')} />)}</div></div>
 <div class="say">
   <div class="promise"><h1>Write it and see it drawn</h1><p>{defaults.length} icons and illustrations, plus {names.length - defaults.length} variants, drawn for apps, diagrams, docs and slides. Each one tells you what it means and when to use it.</p></div>
   <div class="field"><div class="mirror" id="mirror" aria-hidden="true" set:html={show.mirror(example.text, hits, again)} /><textarea id="field" rows="1" maxlength="140" spellcheck="false" autocomplete="off" autocapitalize="off" enterkeyhint="done" aria-label="Now type your own sentence, or just one word, to see it drawn" set:text={example.text} /></div>

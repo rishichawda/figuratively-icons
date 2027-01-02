@@ -69,6 +69,41 @@ test('the page arrives with its example drawn', () => {
   assert.equal([...wall.matchAll(/class="lit"/g)].length, shown);
 });
 
+const hero = page.slice(page.indexOf('<div class="hero">'), page.indexOf('<div class="say">'));
+const columns = hero.split('<div class="moving" aria-hidden="true">')[1]?.split('<div>').slice(1).map(column => [...column.matchAll(/<use href="#d-([a-z-]+)"/g)].map(m => m[1]! as IconName)) ?? [];
+
+test('the banner stands above the sentence and says in words what the pack is, and its drawings are not read aloud', () => {
+  assert.match(hero, /^<div class="hero"><p>Icons and illustrations for apps, diagrams, docs and slides<\/p><div class="moving" aria-hidden="true">/);
+  const shown = columns.flat();
+  assert.equal(shown.length, hero.split('<svg').length - 1);
+  // a variant comes in a file, after the page
+  assert.deepEqual(shown.filter(name => !defaults.includes(name)), []);
+  assert.ok(new Set(shown.map(name => icons[name].area)).size >= 8, 'many categories');
+});
+
+test('the long columns of the banner are cut by their own box, because they would stretch the banner and push its line out of sight', () => {
+  assert.match(css(), /^\.moving \{[^}]*overflow: hidden;/m);
+});
+
+test('the banner moves without end, and not with reduced motion', () => {
+  const styles = css(), moves = /@media \(prefers-reduced-motion: no-preference\) \{.*?\n\}/s.exec(styles)![0];
+  const animated = /\.moving[^{}]*\{[^}]*animation(?:-name)?:[^}]*\}/g;
+  const inside = moves.match(animated) ?? [];
+  assert.match(inside[0] ?? '', / linear infinite;/);
+  assert.equal(styles.match(animated)!.length, inside.length);
+});
+
+test('each column of the banner holds its drawings four times and moves by one of the four, so that it starts again unseen', () => {
+  assert.match(css(), /@keyframes drift \{ to \{ translate: 0 -25%; \} \}/);
+  assert.match(css(), /@keyframes across \{ to \{ translate: -25%; \} \}/);
+  assert.equal(columns.length, 4);
+  for (const shown of columns) {
+    const once = shown.slice(0, shown.length / 4);
+    assert.ok(once.length >= 5);
+    assert.deepEqual(shown, [...once, ...once, ...once, ...once]);
+  }
+});
+
 test('the field says that it can be typed in, in words that are also in its name', () => {
   const hint = /<label[^>]* for="field"[^>]*>([^<]+)</.exec(page)![1]!;
   assert.match(hint, /type/i);
@@ -280,7 +315,7 @@ test('every colour a drawing asks for is defined, in the value the package gives
 
 test('every kind of place for a drawing gives it a width, because browsers disagree about one without', () => {
   const styles = css();
-  const places = new Set(Object.values(local).flatMap(html => [...html.matchAll(/<(?:div|ul|nav|section) (?:[^>]* )?class="(rules|unlike|near|variants|part|try|wall|pics|drawn|also|shelf)[" ]/g)].map(m => m[1]!)));
+  const places = new Set(Object.values(local).flatMap(html => [...html.matchAll(/<(?:div|ul|nav|section) (?:[^>]* )?class="(rules|unlike|near|variants|part|try|wall|pics|drawn|also|shelf|moving)[" ]/g)].map(m => m[1]!)));
   assert.ok(places.size > 6);
   for (const place of [...places, 'rules']) assert.match(styles, new RegExp(`\\.${place}[^{}]*svg[^{}]*\\{[^}]*width:`), place);
 });
